@@ -27,7 +27,7 @@ Doa ini mengingatkan bahwa belajar adalah proses yang terus berlangsung. Kita pe
 
 ## 3. Tekun dan bertahap
 
-Belajar secara teratur, membuat catatan, mengulang materi, dan bertanya saat belum paham. Mulailah dari dasar dan gunakan sumber yang dapat dipertanggungjawabkan; tidak semua materi cocok dipelajari tanpa bimbingan.
+Belajarlah secara teratur, buat catatan, ulangi materi, dan bertanyalah ketika belum memahami suatu hal. Mulailah dari dasar dan gunakan sumber yang dapat dipertanggungjawabkan; tidak semua materi cocok dipelajari tanpa bimbingan.
 
 ## 4. Menghormati guru dan sesama penuntut ilmu
 
@@ -35,7 +35,7 @@ Dengarkan penjelasan dengan saksama, bertanya dengan bahasa yang baik, dan berbe
 
 ## 5. Memeriksa informasi sebelum menyebarkan
 
-Periksa sumber, konteks, dan ketepatan kutipan—terutama ketika menyampaikan ayat atau hadis. Jika belum mengetahui jawabannya, katakan belum tahu dan rujuk kepada orang yang memiliki keahlian.
+Periksa sumber, konteks, dan ketepatan kutipan—terutama ketika menyampaikan ayat atau hadis. Jika belum mengetahui jawabannya, akui bahwa Anda belum tahu dan rujuklah kepada orang yang memiliki keahlian.
 
 ## 6. Mengamalkan dan membagikan manfaatnya
 
