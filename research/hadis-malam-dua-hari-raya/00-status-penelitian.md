@@ -83,3 +83,15 @@
 ## Aturan pembaruan checklist
 
 Centang hanya jika kriteria benar-benar terpenuhi dan bukti sudah dicatat pada dokumen terkait. Jangan menandai satu tahap selesai hanya karena sudah ada jawaban sementara. Tahap-tahap boleh berjalan paralel: temuan baru pada Tahap 2 dapat langsung memperbarui Tahap 3 dan Tahap 4.
+
+## Pembaruan sesi 2026-12-27: audit lanjutan jalur Ubadah
+
+- [x] Membaca ulang teks primer al-Tabarani, *al-Mu‘jam al-Awsat* 1/57, no. 159.
+- [x] Memastikan bahwa teks sumber menulis «حامد بن يحيى البلخي», bukan «حميد».
+- [x] Memastikan bahwa al-Tabarani sendiri mengidentifikasi perawi mubham sebagai Umar bin Harun: «عن رجل وهو: عمر بن هارون البلخي».
+- [x] Menemukan biografi Hāmid bin Yahya bin Hani’ al-Balkhi dalam *Tahdhib al-Kamal* no. 1063, 5/325–326.
+- [ ] Menemukan entri biografi dan penilaian rijal Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi.
+- [ ] Membaca entri biografi lengkap Jarir bin ‘Abd al-Hamid dan menginventarisasi jarh wa ta‘dilnya.
+- [ ] Memverifikasi teks primer al-Mu‘jam al-Kabir yang dinisbatkan al-Haythami.
+ 
+**Status Tahap 2 tetap berjalan.** Penemuan teks primer dan identifikasi Hāmid menambah kelengkapan jalur Ubadah, tetapi dua perawi utama masih perlu audit rijal.
