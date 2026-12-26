@@ -7,7 +7,7 @@ tags: [markdown, tabel, codeblock, gambar, sintaks]
 description: Demonstrasi komprehensif seluruh elemen Markdown yang didukung oleh Arsip Tutorial.
 ---
 
-# Demonstrasi Format Markdown
+# Uji Coba Elemen Markdown
 
 Halaman ini mendemonstrasikan berbagai format elemen Markdown yang didukung oleh parser ringan bawaan Arsip Tutorial.
 
