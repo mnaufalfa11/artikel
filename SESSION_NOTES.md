@@ -44,6 +44,7 @@ Landing page menampilkan pengenalan situs, satu artikel pilihan berdasarkan tang
 ## Catatan teknis
 
 - Query aset dinaikkan menjadi `style.css?v=2` dan `app.js?v=2`.
+- Jalur indeks fallback di JavaScript kini konsisten memakai `articles/index.json`; nama situs default juga `Artikel`.
 - Jumlah artikel pada indeks saat pemeriksaan terakhir adalah tujuh entri. Jangan mengasumsikan delapan sebelum indeks diperiksa lagi.
 - Pencarian masih menggunakan mekanisme lama dan berada pada sidebar pembaca; pencarian beranda belum dibuat.
 - Pengujian visual di browser belum dilakukan dalam sesi ini.
