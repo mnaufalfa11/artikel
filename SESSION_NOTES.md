@@ -45,6 +45,6 @@ Landing page menampilkan pengenalan situs, satu artikel pilihan berdasarkan tang
 
 - Query aset dinaikkan menjadi `style.css?v=2` dan `app.js?v=2`.
 - Jalur indeks fallback di JavaScript kini konsisten memakai `articles/index.json`; nama situs default juga `Artikel`.
-- Jumlah artikel pada indeks saat pemeriksaan terakhir adalah tujuh entri. Jangan mengasumsikan delapan sebelum indeks diperiksa lagi.
+- Pemeriksaan ulang indeks terbaru menunjukkan delapan entri artikel; seluruh delapan jalur berkas Markdown ditemukan pada tree repository.
 - Pencarian masih menggunakan mekanisme lama dan berada pada sidebar pembaca; pencarian beranda belum dibuat.
-- Pengujian visual di browser belum dilakukan dalam sesi ini.
+- Pengujian visual di browser belum dilakukan dalam sesi ini. Akses halaman GitHub Pages melalui alat pemeriksaan web tidak berhasil, sehingga status tampilan terbit belum dapat dipastikan.
