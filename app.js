@@ -43,7 +43,11 @@
     navPrev: document.getElementById('nav-prev-container'),
     navNext: document.getElementById('nav-next-container'),
     toast: document.getElementById('toast'),
-    brandLink: document.getElementById('brand-link')
+    brandLink: document.getElementById('brand-link'),
+    landingView: document.getElementById('landing-view'),
+    appLayout: document.querySelector('.app-layout'),
+    categoryToggle: document.getElementById('category-toggle'),
+    categoryMenu: document.getElementById('category-menu')
   };
 
   // =========================================================================
@@ -525,6 +529,7 @@
       }
 
       renderSidebar();
+      renderCategoryMenu();
       handleRoute();
     } catch (err) {
       console.error(err);
@@ -586,6 +591,124 @@
     });
   }
 
+
+  function getCategories() {
+    const categories = new Map();
+    state.articles.forEach(article => {
+      const name = article.category || 'Umum';
+      categories.set(name, (categories.get(name) || 0) + 1);
+    });
+    return [...categories.entries()].sort((a, b) => a[0].localeCompare(b[0], 'id'));
+  }
+
+  function renderCategoryMenu() {
+    if (!dom.categoryMenu) return;
+    const categories = getCategories();
+    dom.categoryMenu.innerHTML = categories.map(([name, count]) => `
+      <a href="#kategori/${encodeURIComponent(name)}" class="category-menu-item">
+        <span>${escapeHtml(name)}</span><small>${count}</small>
+      </a>`).join('') || '<span class="category-menu-empty">Belum ada kategori</span>';
+  }
+
+  function articleLink(article, compact = false) {
+    return `
+      <a class="article-preview-link${compact ? ' compact' : ''}" href="#${escapeHtml(article.id)}">
+        <span class="article-preview-section">${escapeHtml(article.section || 'Artikel')} · ${escapeHtml(article.category || 'Umum')}</span>
+        <strong>${escapeHtml(article.title)}</strong>
+        ${article.description ? `<span class="article-preview-description">${escapeHtml(article.description)}</span>` : ''}
+        <span class="article-preview-date">${escapeHtml(article.date || '')}</span>
+      </a>`;
+  }
+
+  function showLanding(content, title = 'Artikel') {
+    document.title = title + ' - Artikel';
+    if (dom.appLayout) dom.appLayout.classList.add('hidden');
+    if (dom.landingView) {
+      dom.landingView.classList.remove('hidden');
+      dom.landingView.innerHTML = content;
+    }
+    closeCategoryMenu();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderHomePage() {
+    const latest = [...state.articles].sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 5);
+    const featured = latest[0];
+    const categories = getCategories();
+    const collections = [...new Set(state.articles.map(a => a.section || 'Artikel'))];
+    const content = `
+      <section class="landing-hero">
+        <p class="eyebrow">RUANG BACA DAN DOKUMENTASI</p>
+        <h1>Gagasan, pengetahuan, dan panduan dalam satu ruang.</h1>
+        <p class="hero-description">Artikel keislaman dan tutorial teknis yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
+        <a class="text-link" href="#koleksi-terbaru">Jelajahi tulisan <span aria-hidden="true">→</span></a>
+      </section>
+      ${featured ? `
+      <section class="featured-section">
+        <div class="section-heading"><div><p class="eyebrow">PILIHAN</p><h2>Artikel Pilihan</h2></div></div>
+        <a class="featured-article" href="#${escapeHtml(featured.id)}">
+          <span class="featured-meta">${escapeHtml(featured.section || 'Artikel')} · ${escapeHtml(featured.category || 'Umum')}</span>
+          <h3>${escapeHtml(featured.title)}</h3>
+          <p>${escapeHtml(featured.description || '')}</p>
+          <span class="text-link">Baca artikel <span aria-hidden="true">→</span></span>
+        </a>
+      </section>` : ''}
+      <section id="koleksi-terbaru" class="latest-section">
+        <div class="section-heading"><div><p class="eyebrow">YANG TERBARU</p><h2>Tulisan Terbaru</h2></div></div>
+        <div class="article-preview-list">${latest.map(a => articleLink(a, true)).join('')}</div>
+      </section>
+      <section class="browse-section">
+        <div class="section-heading"><div><p class="eyebrow">JELAJAHI</p><h2>Telusuri Berdasarkan Kategori</h2></div></div>
+        <div class="category-index">${categories.map(([name, count]) => `<a href="#kategori/${encodeURIComponent(name)}"><span>${escapeHtml(name)}</span><small>${count} artikel</small></a>`).join('')}</div>
+        <div class="collection-index">${collections.map(name => `<span>${escapeHtml(name)}</span>`).join('')}</div>
+      </section>
+      <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`;
+    showLanding(content, 'Beranda');
+  }
+
+  function renderCategoryPage(category) {
+    const articles = state.articles.filter(a => (a.category || 'Umum').toLowerCase() === category.toLowerCase());
+    const content = `
+      <section class="landing-page-heading">
+        <p class="eyebrow">KATEGORI</p><h1>${escapeHtml(category)}</h1>
+        <p>${articles.length} artikel dalam kategori ini.</p>
+        <a class="text-link" href="#beranda">← Kembali ke beranda</a>
+      </section>
+      <div class="article-preview-list">${articles.map(a => articleLink(a)).join('') || '<p>Belum ada artikel dalam kategori ini.</p>'}</div>
+      <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`;
+    showLanding(content, category);
+  }
+
+  function renderAboutPage() {
+    showLanding(`
+      <section class="landing-page-heading">
+        <p class="eyebrow">TENTANG</p><h1>Tentang Artikel</h1>
+        <p>Artikel adalah ruang dokumentasi untuk tulisan keislaman dan tutorial teknis. Konten disimpan dalam format Markdown agar mudah dibaca, diperbarui, dan dikembangkan.</p>
+        <a class="text-link" href="#beranda">← Kembali ke beranda</a>
+      </section>
+      <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`, 'Tentang');
+  }
+
+  function closeCategoryMenu() {
+    if (!dom.categoryMenu || !dom.categoryToggle) return;
+    dom.categoryMenu.classList.add('hidden');
+    dom.categoryToggle.setAttribute('aria-expanded', 'false');
+  }
+
+  function setupCategoryMenu() {
+    if (!dom.categoryToggle || !dom.categoryMenu) return;
+    dom.categoryToggle.addEventListener('click', () => {
+      const open = dom.categoryMenu.classList.toggle('hidden') === false;
+      dom.categoryToggle.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', event => {
+      if (!event.target.closest('.nav-dropdown')) closeCategoryMenu();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeCategoryMenu();
+    });
+  }
+
   async function loadArticleById(id, allowFirstArticleFallback = true) {
     let article = state.articles.find(a => a.id === id);
     
@@ -609,6 +732,8 @@
       return;
     }
 
+    if (dom.landingView) dom.landingView.classList.add('hidden');
+    if (dom.appLayout) dom.appLayout.classList.remove('hidden');
     state.currentArticle = article;
     updateActiveSidebarItem();
 
@@ -884,17 +1009,26 @@
 
   function handleRoute() {
     const rawHash = window.location.hash.replace(/^#/, '').trim();
-    if (rawHash) {
-      // Cek apakah target hash adalah anchor heading dalam halaman aktif
-      const targetAnchor = document.getElementById(rawHash);
-      if (targetAnchor && state.currentArticle) {
-        targetAnchor.scrollIntoView({ behavior: 'smooth' });
-        return;
-      }
-      loadArticleById(rawHash);
-    } else if (state.articles.length > 0) {
-      loadArticleById(state.articles[0].id);
+    if (!rawHash || rawHash === 'beranda') {
+      renderHomePage();
+      return;
     }
+    if (rawHash === 'tentang') {
+      renderAboutPage();
+      return;
+    }
+    if (rawHash.startsWith('kategori/')) {
+      const category = decodeURIComponent(rawHash.slice('kategori/'.length));
+      const match = getCategories().find(([name]) => name.toLowerCase() === category.toLowerCase());
+      renderCategoryPage(match ? match[0] : category);
+      return;
+    }
+    const targetAnchor = document.getElementById(rawHash);
+    if (targetAnchor && state.currentArticle) {
+      targetAnchor.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+    loadArticleById(rawHash);
   }
 
   // =========================================================================
@@ -904,6 +1038,7 @@
   function init() {
     setupMobileSidebar();
     setupSearch();
+    setupCategoryMenu();
     loadIndexData();
 
     window.addEventListener('hashchange', () => {
