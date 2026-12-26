@@ -145,3 +145,16 @@ Untuk Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi, sejauh penelusuran sesi in
 Untuk Jarir bin ‘Abd al-Hamid, identitas sebagai perawi yang dikenal dalam kitab rijal sudah muncul di *Tahdhib al-Kamal*, tetapi entri biografi lengkap belum berhasil dipastikan pada sesi ini. Jangan mengisi penilaian rijalnya berdasarkan nama yang hanya muncul di daftar guru/murid orang lain.
 
 Kesimpulan metodologis: jalur J-04 secara eksplisit melewati Umar bin Harun yang dinilai matruk oleh al-Nasa’i. Namun, kelemahan perawi ini tidak menjadikan jalur tersebut sebagai bukti bahwa Baqiyyah pada sanad Ibn Majah menerima hadis dari Umar. J-04 adalah sanad berbeda dengan sahabat berbeda.
+
+## 10. Dampak biografi Jarir bin ‘Abd al-Hamid pada jalur Ubadah
+
+Ibn Hajar, *Tahdhib al-Tahdhib* 2/583–585, no. 969 (https://shamela.ws/book/1278/1684), menukil beberapa penilaian Jarir bin ‘Abd al-Hamid:
+- Ibn Sa‘d: «كان ثقة كثير العلم، يرحل إليه».
+- Ibn ‘Ammar: «حجة، كانت كتبه صحاحا».
+- Abu Khaythama: «لم يكن يدلس».
+- Al-‘Ijli dan Ibn Abi Hatim menilainya tsiqah; al-Nasa’i juga berkata «ثقة».
+
+### Implikasi
+Pada jalur Ubadah, Jarir meriwayatkan dari Umar bin Harun dengan صيغة «عن». Keterangan Abu Khaythama bahwa Jarir tidak melakukan tadlis berarti tidak tepat memperlakukan ‘an‘anah Jarir sebagai cacat tadlis tanpa bukti lain. Akan tetapi, keterangan ini bukan bukti tersendiri bahwa Jarir bertemu atau mendengar dari Umar; bukti periwayatan pada hadis ini tetap berasal dari sanad al-Tabarani yang secara eksplisit menyebut Umar sebagai perawi yang dimaksud.
+
+Kualitas Jarir yang tsiqah tidak menghilangkan cacat besar pada Umar bin Harun yang dinilai matruk. Dengan demikian, titik kritik utama jalur J-04 tetap Umar bin Harun, disertai pemeriksaan sambungan Khalid bin Ma‘dan dari Ubadah yang menurut al-Mizzi tidak disebutkan sama‘-nya.
