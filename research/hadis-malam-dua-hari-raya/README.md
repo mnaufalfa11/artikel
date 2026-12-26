@@ -1,0 +1,46 @@
+# Riset: Menguji Penilaian al-Albani terhadap Hadis Malam Dua Hari Raya
+
+Folder ini menyimpan dokumentasi kerja penelitian, bukan artikel publikasi. Isinya dapat berubah selama verifikasi sumber berlangsung.
+
+## Fokus penelitian
+
+**Menguji Penilaian al-Albani terhadap Hadis Menghidupkan Dua Malam Hari Raya: Telaah Berdasarkan Kaidah Ilmu Musthalah Hadis**
+
+Hadis yang diteliti:
+
+> مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+
+Riwayat Sunan Ibn Majah no. 1782.
+
+## Pertanyaan inti
+
+Apakah identifikasi Umar bin Harun al-Balkhi sebagai perawi yang mungkin digugurkan Baqiyyah bin al-Walid cukup untuk menetapkan hadis ini sebagai maudhu‘? Apa bukti hubungan antara kedua jalur, dan bagaimana kesimpulan itu diuji dengan kaidah tadlis, ‘an‘anah, mutaba‘at, syawahid, serta kritik seluruh jalur?
+
+## Prinsip kerja
+
+1. Sumber utama penelitian hadis adalah kitab-kitab di Maktabah Syamilah melalui MCP Shamela.
+2. Baca konteks halaman, bukan hanya hasil pencarian atau potongan kutipan.
+3. Setiap kutipan Arab harus dicocokkan dengan teks kitab dan diberi tautan langsung.
+4. Bedakan teks pengarang, komentar ulama yang dikutip, catatan tahqiq, dan catatan penyunting.
+5. Jangan menyamakan sanad lemah, sangat lemah, dan maudhu‘.
+6. Jangan menganggap jalur-jalur saling menguatkan sebelum independensi dan keadaan perawinya diperiksa.
+7. Jangan menyimpulkan bahwa kemungkinan (احتمال) adalah bukti kepastian.
+8. Catat perbedaan edisi, jilid, halaman cetak, dan nomor halaman digital bila ada.
+9. Jangan mengubah artikel publikasi atau indeks situs sebelum naskah akhir disetujui.
+10. Setiap sesi harus memperbarui catatan perkembangan dan konteks untuk sesi berikutnya.
+
+## Peta dokumen
+
+- [Status dan checklist](00-status-penelitian.md)
+- [Audit referensi awal](01-audit-referensi.md)
+- [Penelusuran sumber primer](02-penelusuran-sumber-primer.md)
+- [Matriks jalur sanad](03-matriks-sanad.md)
+- [Analisis musthalah](04-analisis-musthalah.md)
+- [Kesimpulan sementara](05-kesimpulan-sementara.md)
+- [Catatan perkembangan](catatan-perkembangan.md)
+- [Konteks untuk chat baru](konteks-chat-baru.md)
+- [Panduan perintah untuk setiap tahap](panduan-perintah-chat.md)
+
+## Status
+
+Penelitian masih pada tahap audit awal. Temuan yang sudah tercatat belum boleh dianggap sebagai hasil akhir sebelum kutipan, sanad, identitas perawi, dan rujukan halaman diverifikasi ulang.
