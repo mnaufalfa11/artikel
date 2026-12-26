@@ -35,7 +35,7 @@
 - [x] Menelusuri sumber primer jalur Abu al-Darda: al-Bayhaqi, al-Sunan al-Kubra dan dua edisi Syu‘ab al-Iman, telah dibaca langsung.
 - [ ] Menelusuri pembahasan tadlis Baqiyyah dan hubungan periwayatannya dari Tsaur secara khusus.
 - [x] Mencatat sumber, teks, konteks, dan tautan untuk temuan yang sudah dibaca.
-**Status:** sebagian dikerjakan. Sumber primer al-Tabarani untuk jalur Ubadah ditemukan dalam al-Mu‘jam al-Awsat 1/57, no. 159. Al-Haythami menisbatkannya kepada al-Kabir dan al-Awsat, tetapi teks al-Kabir belum berhasil diperiksa langsung. Data Taqrib al-Tahdhib awal untuk Baqiyyah, Tsaur, dan Umar bin Harun telah dicatat. Al-Isfahani dan al-Tabarani sama-sama memuat jalur Umar dari Tsaur; ini belum membuktikan bahwa Baqiyyah menerima hadis Ibn Majah dari Umar. Penelusuran rijal dan tadlis masih berjalan.
+**Status:** sebagian dikerjakan. Sumber primer al-Tabarani untuk jalur Ubadah ditemukan dalam al-Mu‘jam al-Awsat 1/57, no. 159. Al-Haythami menisbatkannya kepada al-Kabir dan al-Awsat, tetapi teks al-Kabir belum berhasil diperiksa langsung. Data Taqrib al-Tahdhib awal untuk Baqiyyah, Tsaur, dan Umar bin Harun telah dicatat. Al-Isfahani dan al-Tabarani sama-sama memuat jalur Umar dari Tsaur; ini belum membuktikan bahwa Baqiyyah menerima hadis Ibn Majah dari Umar. Penelusuran rijal dan tadlis masih berjalan. Tambahan penting: Ibn Hajar memasukkan Baqiyyah ke tingkatan keempat dalam Tabaqat al-Mudallisin; al-Mizzi mencatat Tsaur sebagai guru Baqiyyah. Sanad Ibn Majah tetap berbentuk ‘an‘anah, dan belum ditemukan bukti eksplisit Baqiyyah meriwayatkan dari Umar bin Harun.
 
 ### Tahap 3. Matriks seluruh jalur sanad
 - [ ] Menginventarisasi setiap jalur secara terpisah.
