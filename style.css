@@ -1112,3 +1112,28 @@ a:hover {
  .featured-section,.latest-section,.browse-section{padding:1.8rem 0}
  .category-index{grid-template-columns:1fr}
 }
+
+
+/* ==========================================================================
+   Transisi antarhalaman: fade + slide vertikal yang ringan
+   ========================================================================== */
+.page-transition-enter {
+  animation: page-transition-in 220ms cubic-bezier(.22, .68, 0, 1) both;
+}
+
+@keyframes page-transition-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition-enter {
+    animation: none;
+  }
+}
