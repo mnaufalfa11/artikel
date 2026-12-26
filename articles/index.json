@@ -3,6 +3,23 @@
   "siteDescription": "Kumpulan artikel keislaman dan tutorial.",
   "articles": [
     {
+      "id": "fikih-salat-idul-fitri",
+      "title": "Fikih Salat Idul Fitri",
+      "file": "articles/fikih-salat-idul-fitri.md",
+      "category": "Fikih",
+      "tags": [
+        "fikih",
+        "salat Idul Fitri",
+        "takbiran",
+        "hari raya",
+        "mazhab Syafi'i"
+      ],
+      "date": "2026-12-27",
+      "author": "Arsip Artikel",
+      "description": "Ringkasan kesunahan Idul Fitri, waktu dan tempat salat, tata cara salat dua rakaat, serta beberapa ketentuan khutbah berdasarkan kitab-kitab fikih.",
+      "section": "Keislaman"
+    },
+    {
       "id": "sanad-ambigu-amr-bin-syu-aib",
       "title": "Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya",
       "file": "articles/sanad-ambigu-amr-bin-syu-aib.md",
