@@ -20,11 +20,35 @@
       "section": "Keislaman"
     },
     {
+      "id": "takhrij-hadis-malam-dua-hari-raya",
+      "title": "Takhrij Hadis Menghidupkan Dua Malam Hari Raya",
+      "file": "articles/takhrij-hadis-malam-dua-hari-raya.md",
+      "category": "Hadis",
+      "tags": [
+        "takhrij",
+        "hadis daif",
+        "Baqiyyah bin al-Walid",
+        "malam hari raya",
+        "kritik sanad"
+      ],
+      "date": "2026-12-27",
+      "author": "Arsip Artikel",
+      "description": "Kajian sanad dan penilaian ulama terhadap hadis من قام ليلتي العيدين محتسبا لله, beserta pemeriksaan jalur-jalur periwayatan dan sebab kelemahannya.",
+      "section": "Keislaman"
+    },
+    {
       "id": "sanad-ambigu-amr-bin-syu-aib",
       "title": "Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya",
       "file": "articles/sanad-ambigu-amr-bin-syu-aib.md",
       "category": "Hadis",
-      "tags": ["sanad", "hadis", "Amr bin Syu'aib", "Syu'aib", "Abdullah bin Amr", "periwayatan"],
+      "tags": [
+        "sanad",
+        "hadis",
+        "Amr bin Syu'aib",
+        "Syu'aib",
+        "Abdullah bin Amr",
+        "periwayatan"
+      ],
       "date": "2026-12-27",
       "author": "Arsip Artikel",
       "description": "Menelaah ambiguitas dhamir pada sanad Amr bin Syu'aib dari ayahnya, dari kakeknya, berdasarkan penjelasan Adz-Dzahabi dalam Tarikh al-Islam.",
@@ -35,7 +59,12 @@
       "title": "Kisah Nabi Yaqub",
       "file": "articles/kisah-nabi-yaqub.md",
       "category": "Kisah Nabi",
-      "tags": ["Nabi Yaqub", "kisah nabi", "sejarah", "Bani Israil"],
+      "tags": [
+        "Nabi Yaqub",
+        "kisah nabi",
+        "sejarah",
+        "Bani Israil"
+      ],
       "date": "2026-12-27",
       "author": "Arsip Artikel",
       "description": "Kisah perjalanan Nabi Yaqub ke Fadan-Aram, pernikahannya dengan Liya dan Rahel, serta keturunannya, berdasarkan saduran dari kitab An-Nubuwwah wal Anbiya.",
@@ -46,7 +75,11 @@
       "title": "Adab Menuntut Ilmu",
       "file": "articles/adab-thalabul-ilmi.md",
       "category": "Adab",
-      "tags": ["ilmu", "adab", "belajar"],
+      "tags": [
+        "ilmu",
+        "adab",
+        "belajar"
+      ],
       "date": "2026-12-25",
       "author": "Arsip Tutorial",
       "description": "Prinsip-prinsip dasar menjaga adab dalam perjalanan menuntut ilmu.",
@@ -57,7 +90,12 @@
       "title": "Tawassul dan Istighatsah: Tidak Otomatis Syirik",
       "file": "articles/tawassul-istighathah.md",
       "category": "Akidah",
-      "tags": ["tawassul", "istighatsah", "tauhid", "dalil"],
+      "tags": [
+        "tawassul",
+        "istighatsah",
+        "tauhid",
+        "dalil"
+      ],
       "date": "2026-12-25",
       "author": "Wawasan Keislaman",
       "description": "Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan istighatsah.",
@@ -68,7 +106,12 @@
       "title": "Nama Adalah Doa: Adab Memberi Nama Anak Menurut Sunnah",
       "file": "articles/nama-adalah-doa.md",
       "category": "Keluarga",
-      "tags": ["nama anak", "sunnah", "adab", "keluarga"],
+      "tags": [
+        "nama anak",
+        "sunnah",
+        "adab",
+        "keluarga"
+      ],
       "date": "2026-12-26",
       "author": "Wawasan Keislaman",
       "description": "Panduan memberi nama anak menurut sunnah, disertai kutipan ulama dan rujukan Maktabah Syamilah.",
@@ -79,7 +122,11 @@
       "title": "Panduan Memulai Arsip Tutorial",
       "file": "docs/panduan-memulai.md",
       "category": "Dasar",
-      "tags": ["panduan", "setup", "offline"],
+      "tags": [
+        "panduan",
+        "setup",
+        "offline"
+      ],
       "date": "2026-12-25",
       "author": "Tim Pengembang",
       "description": "Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.",
@@ -90,7 +137,12 @@
       "title": "Uji Coba Elemen Markdown",
       "file": "docs/contoh-sintaks.md",
       "category": "Referensi",
-      "tags": ["markdown", "tabel", "codeblock", "gambar"],
+      "tags": [
+        "markdown",
+        "tabel",
+        "codeblock",
+        "gambar"
+      ],
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Demonstrasi lengkap heading, list, blockquote, kode program, tabel, dan gambar dari docs/assets/.",
@@ -101,7 +153,12 @@
       "title": "GPT vs MS-DOS/MBR",
       "file": "docs/gpt-vs-msdos.md",
       "category": "Penyimpanan",
-      "tags": ["gpt", "mbr", "partisi", "uefi"],
+      "tags": [
+        "gpt",
+        "mbr",
+        "partisi",
+        "uefi"
+      ],
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Perbandingan skema partisi GPT dan MS-DOS/MBR serta panduan memilihnya.",
@@ -112,7 +169,13 @@
       "title": "Memilih EXT4, Btrfs, atau XFS",
       "file": "docs/ext4-btrfs-xfs.md",
       "category": "Penyimpanan",
-      "tags": ["linux", "filesystem", "ext4", "btrfs", "xfs"],
+      "tags": [
+        "linux",
+        "filesystem",
+        "ext4",
+        "btrfs",
+        "xfs"
+      ],
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Ringkasan karakteristik dan skenario penggunaan EXT4, Btrfs, dan XFS.",
@@ -123,7 +186,13 @@
       "title": "MCP Shamela: Membawa Maktabah Syamilah ke Era Kecerdasan Buatan",
       "file": "docs/mcp-shamela.md",
       "category": "Tutorial",
-      "tags": ["MCP", "Shamela Link", "Maktabah Syamilah", "AI", "penelitian kitab"],
+      "tags": [
+        "MCP",
+        "Shamela Link",
+        "Maktabah Syamilah",
+        "AI",
+        "penelitian kitab"
+      ],
       "date": "2026-12-25",
       "author": "Arsip Tutorial",
       "description": "Cara baru menelusuri, membaca, dan meneliti ribuan kitab turats dengan bantuan AI.",
