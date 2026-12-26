@@ -511,7 +511,7 @@ Ditemukan dua contoh sanad dalam kitab-kitab yang memuat lafaz eksplisit Baqiyya
 - Lafaz penting: «حدثني ثور بن يزيد».
 - Ini contoh kedua yang memperlihatkan Baqiyyah menyatakan menerima langsung dari Tsaur. Matan dan rangkaian setelah Tsaur berbeda dari hadis yang sedang diteliti.
 
-**Batas inferensi:** dua contoh ini membuktikan adanya hubungan sama‘ langsung Baqiyyah dari Tsaur secara umum. Keduanya tidak membuktikan bahwa hadis dua malam hari raya yang diriwayatkan Ibn Majah juga didengar Baqiyyah langsung dari Tsaur. Untuk hadis Ibn Majah, lafaz yang tercantum tetap «عن ثور بن يزيد». Namun, bukti ini berarti tidak tepat menyatakan bahwa hubungan langsung Baqiyyah–Tsaur tidak terbukti sama sekali atau bahwa perantara pasti ada pada setiap riwayat mu‘an‘an Baqiyyah dari Tsaur.
+**Batas inferensi:** dua contoh ini membuktikan adanya hubungan sama‘ langsung Baqiyyah dari Tsaur secara umum. Keduanya tidak membuktikan bahwa hadis dua malam hari raya yang diriwayatkan Ibn Majah juga didengar Baqiyyah langsung dari Tsaur. Untuk hadis Ibn Majah, lafaz yang tercantum tetap «عن ثور بن يزيد». Namun, menurut definisi tingkat keempat Ibn Hajar yang kini telah dibaca langsung, riwayat Baqiyyah tidak dijadikan hujah kecuali ia menyatakan sama‘ secara eksplisit pada riwayat yang sedang dinilai. Karena sanad Ibn Majah tetap memakai «عن», bukti sama‘ pada riwayat lain tidak menghilangkan cacat ‘an‘anah pada hadis ini.
 
 ### 4. Dampak baru terhadap hipotesis Umar bin Harun
 
@@ -520,4 +520,28 @@ Ditemukan dua contoh sanad dalam kitab-kitab yang memuat lafaz eksplisit Baqiyya
 - Hal ini memperkuat kemungkinan bahwa Baqiyyah memang dapat menerima hadis langsung dari Tsaur tanpa perantara. Karena itu, dugaan bahwa Umar bin Harun pasti merupakan perawi yang digugurkan tidak dapat didasarkan hanya pada keberadaan jalur Umar dari Tsaur.
 - Akan tetapi, dua contoh sama‘ tersebut tidak menafikan kemungkinan adanya perantara pada hadis tertentu. Pemeriksaan sanad khusus hadis Ibn Majah tetap diperlukan.
 - Sampai pembacaan ini, belum ditemukan bukti eksplisit Baqiyyah meriwayatkan dari Umar bin Harun. Daftar guru Baqiyyah dan murid Umar yang diperiksa juga belum menampilkan hubungan tersebut; ketidaktercantuman bukan bukti mutlak ketiadaan hubungan.
+
+
+
+## K. Definisi tingkatan keempat dalam Tabaqat al-Mudallisin
+
+**Ibn Hajar, Tabaqat al-Mudallisin**, edisi yang dibaca:
+- Pendahuluan pembagian tingkatan: halaman 13, halaman digital 9.
+- Definisi tingkat keempat: halaman 14, halaman digital 10.
+- Tautan definisi: https://shamela.ws/book/1186/10
+
+Redaksi Ibn Hajar:
+
+~~~arabic
+الرابعة (٠) من اتفق على أنه لا يحتج بشئ من حديثهم الا بما صرحوا فيه بالسماع لكثرة تدليسهم على الضعفاء والمجاهيل كبقية بن الوليد
+~~~
+
+Makna: tingkatan keempat adalah para perawi yang disepakati bahwa hadis mereka tidak dijadikan hujah kecuali pada riwayat yang mereka nyatakan secara eksplisit mendengar langsung, karena banyaknya tadlis mereka dari perawi lemah dan majhul. Ibn Hajar mencontohkan Baqiyyah bin al-Walid.
+
+**Implikasi untuk sanad Ibn Majah no. 1782:**
+- Sambungan Baqiyyah → Tsaur dalam sanad Ibn Majah menggunakan «عن».
+- Dua riwayat lain yang memakai «حدثني ثور بن يزيد» membuktikan Baqiyyah pernah mendengar langsung dari Tsaur pada riwayat-riwayat tersebut.
+- Namun, menurut rumusan tingkat keempat Ibn Hajar, bukti sama‘ pada riwayat lain tidak menggantikan keharusan adanya pernyataan sama‘ pada hadis yang sedang dinilai. Untuk hadis Ibn Majah ini, pernyataan sama‘ khusus belum ditemukan.
+- Maka ‘an‘anah Baqiyyah tetap menjadi cacat yang harus diperhitungkan dalam sanad Ibn Majah. Yang belum terbukti ialah identitas perantara yang mungkin digugurkan; tidak ada dasar untuk memastikan bahwa perantara itu Umar bin Harun.
+- Jangan mencampur dua kesimpulan: (a) sanad Ibn Majah bermasalah karena ‘an‘anah seorang mudallis tingkat keempat; (b) Umar bin Harun adalah orang tertentu yang digugurkan. Kesimpulan pertama memiliki dasar kaidah yang jelas, sedangkan kesimpulan kedua masih hipotesis al-Albani.
 
