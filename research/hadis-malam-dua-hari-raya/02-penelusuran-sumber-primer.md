@@ -144,3 +144,25 @@ Dokumen kerja untuk menambahkan hasil pembacaan sumber primer. Jangan mengisi ha
 ## Log sumber
 
 Sumber yang telah dibaca langsung dan dicatat pada sesi ini: ‘Ilal al-Daraquthni 12/269; Sunan Ibn Majah, halaman 384; al-Sunan al-Kubra 6/627; Syu‘ab al-Iman 5/287; al-Du‘afa’ wa al-Matrukun, halaman 84; dan al-Kamil fi Du‘afa’ al-Rijal 6/57–58. Penelusuran belum menyeluruh; jangan menganggap daftar ini sebagai seluruh sumber hadis.
+
+
+## 7. Biografi Abu Ahmad al-Marrar bin Hamuwiyah
+
+**Al-Dhahabi, Siyar A‘lam al-Nubala’**, 10/30, no. 2081:
+- Tautan: https://shamela.ws/book/22669/5510
+- Nama lengkap: al-Marrar bin Hamuwiyah bin Mansur, Abu Ahmad al-Tsaqafi al-Hamadzani.
+- Al-Dhahabi menyebut Ibn Majah meriwayatkan darinya dalam Sunan-nya; perawi Ibn Majah dari al-Marrar adalah Muhammad bin al-Mushaffa al-Himshi. Ini mengidentifikasi tepat sambungan awal sanad Ibn Majah no. 1782.
+- Al-Dhahabi menukil Salih bin Ahmad al-Tamimi: «وكان ثقة عالمًا فقيهًا سنيًا», kemudian al-Dhahabi sendiri berkomentar: «كان من أئمة الإسلام».
+- Status al-Marrar sebagai perawi pertama sanad Ibn Majah kini memiliki dasar identifikasi dan ta‘dil yang jelas.
+
+**Catatan pembanding:** al-Baji, *al-Ta‘dil wa al-Tajrih*, 2/752: https://shamela.ws/book/5851/480, membahas perselisihan identitas Abu Ahmad yang meriwayatkan dari Muhammad bin Yahya dalam Sahih al-Bukhari. Perselisihan itu tidak boleh dicampur dengan sanad Ibn Majah, karena Ibn Majah menuliskan nama al-Marrar secara eksplisit dan al-Dhahabi menyebutnya sebagai gurunya.
+
+## 8. Bukti sama‘ langsung Baqiyyah dari Tsaur dalam riwayat lain
+
+Dua contoh sumber yang dibaca langsung:
+
+1. **Al-Bayhaqi, Syu‘ab al-Iman**, edisi al-Rushd, 6/489: https://shamela.ws/book/10660/3270. Sanad memuat: «حدثنا بقية، حدثني ثور بن يزيد، عن خالد بن معدان، عن معاذ بن جبل». Matan tentang sebaik-baik penghasilan pedagang. Ini bukan hadis dua malam hari raya.
+2. **Ibn ‘Abd al-Barr, al-Tamhid**, 6/552: https://shamela.ws/book/236/3709. Sanad memuat: «حدثنا بقية، قال: حدثني ثور بن يزيد» dalam riwayat tentang larangan daging kuda, bagal, dan keledai. Ini juga bukan hadis yang sedang diuji.
+
+Kedua contoh membuktikan Baqiyyah pernah menyatakan sama‘ langsung dari Tsaur dalam riwayat lain. Keduanya tidak membuktikan bahwa sanad Ibn Majah no. 1782 didengar langsung dari Tsaur, sebab sanad khusus itu tetap menggunakan «عن». Dengan demikian, hubungan sama‘ Baqiyyah–Tsaur terbukti secara umum, tetapi status periwayatan hadis ini secara khusus masih perlu diuji.
+
