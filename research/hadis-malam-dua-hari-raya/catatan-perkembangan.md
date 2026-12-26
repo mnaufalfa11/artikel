@@ -182,3 +182,25 @@ Maknanya: riwayat para perawi tingkat keempat tidak dijadikan hujah kecuali yang
 
 ### Dampak penelitian
 Jalur Ubadah sekarang lebih jelas secara tekstual, terutama identifikasi Umar bin Harun yang tercantum di dalam sumber primer. Namun, jalur ini tetap berbeda dari sanad Ibn Majah. Ia tidak membuktikan Baqiyyah menerima hadis Ibn Majah dari Umar. Tahap 2 tetap berjalan; matriks J-04 dan analisis musthalah diperbarui sebagian.
+
+## 2026-12-27 — Biografi Jarir bin ‘Abd al-Hamid
+
+### Sumber primer rijal yang dibaca
+**Ibn Hajar, Tahdhib al-Tahdhib**, edisi Dubai, jilid 2, halaman 583–585, biografi no. 969, halaman digital 1684–1686: https://shamela.ws/book/1278/1684.
+
+### Identitas
+جرير بن عبد الحميد بن قرط الضبي، أبو عبد الله الرازي القاضي. Ia berasal dari salah satu desa di Ashbahan, tumbuh di Kufah, dan kemudian tinggal di Rayy.
+
+### Penilaian ulama yang dinukil Ibn Hajar
+- Ibn Sa‘d: «كان ثقة كثير العلم، يرحل إليه».
+- Ibn ‘Ammar al-Mawsili: «حجة، كانت كتبه صحاحا».
+- Abu Khaythama: «لم يكن يدلس».
+- Al-‘Ijli: «كوفي ثقة نزل الري».
+- Ibn Abi Hatim menukil ayahnya: «جرير ثقة».
+- Al-Nasa’i: «ثقة».
+
+### Dampak pada jalur Ubadah
+Jarir dinilai tsiqah dan Abu Khaythama menyatakan ia tidak melakukan tadlis. Karena itu, jangan menjadikan ‘an‘anah Jarir dari Umar sebagai cacat tadlis tanpa bukti tambahan. Namun, status tsiqah tidak otomatis membuktikan sama‘ dari Umar. Sanad al-Tabarani sendiri secara eksplisit menghubungkan Jarir dengan Umar pada riwayat ini. Titik kritik besar tetap Umar bin Harun yang matruk, serta sambungan Khalid bin Ma‘dan dari Ubadah yang sama‘-nya tidak disebutkan menurut catatan al-Mizzi.
+
+### Status
+Biografi Jarir telah diperiksa. Biografi rijal Ahmad bin Yahya bin Khalid bin Hayyan belum ditemukan secara memadai; Hāmid bin Yahya telah diidentifikasi tetapi ta‘dilnya belum ditemukan.
