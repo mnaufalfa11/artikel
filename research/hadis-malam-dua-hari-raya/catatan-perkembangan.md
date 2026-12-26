@@ -141,3 +141,21 @@ Ibn Hajar, *Zahr al-Firdaws* 1/556: https://shamela.ws/book/154/540, pada catata
 - J-06 ditambahkan untuk jalur Umar bin Harun dari Abu Umamah melalui al-Isfahani.
 - J-01 diperbarui: al-Marrar tidak lagi menjadi perawi yang statusnya belum diketahui.
 - Hubungan Baqiyyah–Tsaur kini memiliki bukti sama‘ eksplisit dalam riwayat lain, tetapi status hadis Ibn Majah secara khusus tetap terbuka.
+
+
+## 2026-12-27 — Pembacaan definisi tingkat keempat dalam Tabaqat al-Mudallisin
+
+Ibn Hajar, *Tabaqat al-Mudallisin*, halaman 14, halaman digital 10: https://shamela.ws/book/1186/10, mendefinisikan tingkat keempat:
+
+~~~arabic
+الرابعة (٠) من اتفق على أنه لا يحتج بشئ من حديثهم الا بما صرحوا فيه بالسماع لكثرة تدليسهم على الضعفاء والمجاهيل كبقية بن الوليد
+~~~
+
+Maknanya: riwayat para perawi tingkat keempat tidak dijadikan hujah kecuali yang mereka nyatakan secara eksplisit sama‘-nya, karena banyak melakukan tadlis dari perawi lemah dan majhul. Ibn Hajar menyebut Baqiyyah sebagai contoh.
+
+### Dampak koreksi terhadap analisis
+- Dua contoh «حدثني ثور بن يزيد» dari Baqiyyah pada al-Bayhaqi dan Ibn ‘Abd al-Barr membuktikan sama‘ langsung dari Tsaur pada riwayat lain.
+- Tetapi definisi kelas keempat mengharuskan sama‘ eksplisit pada riwayat yang sedang dinilai. Sanad Ibn Majah no. 1782 tetap memakai «عن ثور بن يزيد», sehingga masalah ‘an‘anah tetap ada.
+- Bukti sama‘ pada riwayat lain membuktikan hubungan langsung itu mungkin dan pernah terjadi; ia tidak membuktikan bahwa hadis ini didengar langsung.
+- Cacat ‘an‘anah Baqiyyah dapat dinyatakan berdasarkan kaidah yang telah ditemukan. Akan tetapi, identitas perantara yang mungkin digugurkan tidak dapat dipastikan sebagai Umar bin Harun. Hipotesis al-Albani tentang Umar tetap belum terbukti secara spesifik.
+
