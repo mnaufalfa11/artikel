@@ -11,7 +11,7 @@ description: Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan ist
 
 Tawassul dan istighatsah sering dituduh sebagai perbuatan syirik. Tuduhan seperti ini perlu diperiksa dengan ilmu. Tidak setiap permohonan kepada makhluk adalah ibadah, dan tidak setiap penggunaan perantara berarti menyekutukan Allah. Al-Qur'an dan hadis menunjukkan beberapa bentuk tawassul dan permintaan pertolongan yang dibenarkan.
 
-Namun, istilah-istilah ini memiliki beberapa bentuk. Karena itu, dalil harus ditempatkan sesuai konteksnya. Membuktikan bolehnya satu bentuk tawassul tidak berarti semua bentuk permohonan otomatis dibenarkan.
+Namun, istilah-istilah ini memiliki beberapa bentuk. Karena itu, dalil harus ditempatkan sesuai konteksnya. Adanya dalil yang membolehkan satu bentuk tawassul tidak berarti semua bentuk permohonan otomatis dibenarkan.
 
 ## 1. Pengertian tawassul
 
@@ -47,9 +47,9 @@ Allah berfirman:
 
 Artinya: “Dan sekiranya ketika mereka menzalimi dirinya datang kepadamu (Muhammad), lalu memohon ampun kepada Allah, dan Rasul pun memohonkan ampun untuk mereka, niscaya mereka mendapati Allah Maha Penerima tobat lagi Maha Penyayang.” (QS. An-Nisā’: 64)
 
-Ayat ini menyebut tiga hal: mereka datang kepada Rasulullah ﷺ, mereka memohon ampun kepada Allah, dan Rasulullah ﷺ memohonkan ampun bagi mereka. Dengan demikian, meminta doa dari Rasulullah bukanlah menyembah Rasul. Permohonan ampun tetap ditujukan kepada Allah, sedangkan doa Rasul menjadi sebab yang dimohonkan.
+Ayat ini menyebut tiga hal: mereka datang kepada Rasulullah ﷺ, mereka memohon ampun kepada Allah, dan Rasulullah ﷺ memohonkan ampun bagi mereka. Dengan demikian, meminta Rasulullah mendoakan seseorang tidak sama dengan menyembah beliau. Permohonan ampun tetap ditujukan kepada Allah, sedangkan doa Rasul menjadi sebab yang dimohonkan.
 
-Ayat ini secara langsung berbicara tentang Rasulullah ketika beliau hidup. Karena itu, ayat ini tidak boleh dipakai sendirian untuk menetapkan semua bentuk permohonan kepada orang yang telah wafat. Tetapi ayat ini jelas membantah anggapan bahwa meminta doa atau menjadikan doa seorang nabi sebagai wasilah pasti merupakan syirik.
+Ayat ini secara langsung berbicara tentang Rasulullah ketika beliau hidup. Karena itu, ayat ini tidak boleh dipakai sendirian untuk menetapkan semua bentuk permohonan kepada orang yang telah wafat. Namun, ayat ini membantah anggapan bahwa meminta doa atau menjadikan doa seorang nabi sebagai wasilah pasti merupakan syirik.
 
 ## 3. Dalil tawassul dari hadis
 
@@ -79,7 +79,7 @@ Riwayat ini dicatat Imam al-Bukhari dalam *Shahih*-nya dan juga diriwayatkan Ima
 
 **Verifikasi sumber:** [Al-Baihaqi, as-Sunan al-Kubrā, jilid 3, hlm. 491, hadis no. 6427](https://shamela.ws/book/7861/7397).
 
-Peristiwa ini menunjukkan kebolehan bertawassul melalui doa orang saleh yang masih hidup. Umar tidak meminta hujan kepada Abbas sebagai pemberi hujan. Ia berdoa kepada Allah dan meminta Abbas turut berdoa.
+Peristiwa ini menunjukkan kebolehan bertawassul melalui doa orang saleh yang masih hidup. Umar tidak meminta hujan kepada Abbas sebagai pemberi hujan. Umar berdoa kepada Allah dan meminta Abbas turut berdoa.
 
 ## 4. Pengertian istighatsah
 
@@ -103,7 +103,7 @@ Allah berfirman:
 
 Artinya: “(Ingatlah) ketika kamu memohon pertolongan kepada Tuhanmu, lalu Dia mengabulkan permohonanmu: ‘Sungguh, Aku akan mendatangkan bala bantuan kepadamu dengan seribu malaikat yang datang berturut-turut.’” (QS. Al-Anfāl: 9)
 
-Ayat ini menggunakan kata *tastaghītsūna* untuk permohonan pertolongan kepada Allah. Jadi, istighatsah kepada Allah adalah bentuk doa yang jelas disyariatkan.
+Ayat ini menggunakan kata *tastaghītsūna* untuk permohonan pertolongan kepada Allah. Dengan demikian, istighatsah kepada Allah merupakan bentuk doa yang disyariatkan.
 
 **Verifikasi tafsir ayat:** [Ibn Katsir, Tafsīr al-Qur’ān al-‘Azhīm, jilid 3, hlm. 152, tafsir QS. Al-Anfāl: 9](https://shamela.ws/book/1503/1358).
 
@@ -119,7 +119,7 @@ Imam al-Baghawi menjelaskan bahwa orang dari Bani Israil itu meminta pertolongan
 
 **Verifikasi tafsir ayat:** [Al-Baghawi, Ma‘ālim at-Tanzīl, jilid 6, hlm. 197, tafsir QS. Al-Qashash: 15](https://shamela.ws/book/41/2331).
 
-Kisah ini menunjukkan bahwa meminta bantuan kepada makhluk dalam perkara yang mampu dilakukannya bukanlah syirik. Orang tersebut meminta bantuan kepada Musa, seorang manusia, dalam urusan yang dapat dilakukan manusia. Al-Qur'an menyebutnya dengan kata *istighatsah*, bukan menyebut permintaan itu sebagai penyembahan kepada Musa.
+Kisah ini menunjukkan bahwa meminta bantuan kepada makhluk dalam perkara yang mampu dilakukannya bukanlah syirik. Orang tersebut meminta bantuan kepada Musa, seorang manusia, untuk urusan yang dapat dilakukan oleh manusia. Al-Qur'an menyebutnya dengan kata *istighatsah*, bukan menyebut permintaan itu sebagai penyembahan kepada Musa.
 
 ## 6. Apakah semua bentuk tawassul dan istighatsah sama hukumnya?
 
