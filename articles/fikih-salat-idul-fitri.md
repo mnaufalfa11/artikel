@@ -4,130 +4,121 @@ category: Fikih
 date: 2026-12-27
 author: Arsip Artikel
 tags: [fikih, salat Idul Fitri, takbiran, hari raya, mazhab Syafi'i]
-description: Ringkasan kesunahan Idul Fitri, waktu dan tempat salat, tata cara salat dua rakaat, serta beberapa ketentuan khutbah berdasarkan kitab-kitab fikih.
+description: Kesunahan Idul Fitri, ketentuan takbir, tata cara salat dua rakaat, dan hukum makmum masbuk berdasarkan rujukan fikih mazhab Syafi'i.
 ---
 
 # Fikih Salat Idul Fitri
 
 ## Pendahuluan
 
-Hari Raya Idul Fitri memiliki sejumlah kesunahan yang berkaitan dengan takbir, menghidupkan malam hari raya, berhias, makan sebelum salat, perjalanan menuju tempat salat, pelaksanaan salat Id, dan khutbah. Tulisan ini merangkum beberapa ketentuan tersebut berdasarkan keterangan dalam kitab-kitab fikih, terutama *Minhajul Qawim* dan *Busyra al-Karim*.
+Hari Raya Idul Fitri memiliki sejumlah kesunahan yang berkaitan dengan takbir, ibadah pada malam hari raya, berhias, makan sebelum salat, perjalanan menuju tempat salat, dan pelaksanaan salat Id. Artikel ini merangkum beberapa ketentuan tersebut berdasarkan kitab-kitab fikih mazhab Syafi'i. Rujukan dicantumkan sedekat mungkin dengan kutipan atau keterangan yang didukungnya agar pembaca dapat memeriksa sumber secara langsung.
 
-## 1. Kesunahan Takbiran
+## 1. Takbir Hari Raya
 
-Takbir pada hari raya dapat dibedakan menjadi dua macam: takbir mursal dan takbir muqayyad.
+Takbir hari raya dapat dibedakan menjadi dua macam: takbir mursal dan takbir muqayyad.
 
 ### a. Takbir Mursal
 
-Takbir mursal adalah takbir yang tidak terikat dengan waktu setelah salat. Untuk Idul Fitri, waktunya dimulai sejak terbenam matahari pada malam 1 Syawal dan berakhir ketika imam memulai salat Id dengan takbiratul ihram.
+Takbir mursal adalah takbir yang tidak terikat dengan waktu setelah salat. Takbir ini disyariatkan pada Idul Fitri dan Idul Adha. Untuk Idul Fitri, waktunya dimulai sejak matahari terbenam pada malam hari raya.
 
-Takbir ini disunahkan untuk dibaca di berbagai tempat dan keadaan, baik di rumah, masjid, pasar, ketika berjalan, berkendara, berdiri, maupun duduk. Bagi laki-laki, disunahkan mengeraskan suara sebagai bentuk menampakkan syiar hari raya.
+Dalam mazhab Syafi'i terdapat beberapa pendapat mengenai batas akhir takbir mursal Idul Fitri. Pendapat yang lebih kuat dan masyhur menyatakan bahwa waktunya berakhir ketika imam memulai salat Id. Ada pula pendapat yang mengakhirinya ketika imam berangkat atau setelah salat maupun khutbah selesai.
 
-Membaca takbir secara bersama-sama juga disebut sebagai bentuk yang lebih kuat kesunahannya. Keterangan ini dapat dilihat dalam [*Minhajul Qawim*, halaman 197](https://app.turath.io/book/9973?page=197).
+Keterangan tentang awal dan perbedaan pendapat mengenai akhir waktu takbir mursal dapat dibaca dalam [*Al-Majmu' Syarh al-Muhadzdzab*, jilid 5, halaman 32](https://app.turath.io/book/2186?page=2345). Pembahasan takbir mursal juga terdapat dalam [*Al-Minhaj al-Qawim*, halaman 194](https://app.turath.io/book/9973?page=194).
+
+Takbir mursal dianjurkan untuk ditampakkan dengan mengeraskan suara, khususnya bagi laki-laki. Anjuran ini berlaku di rumah, masjid, pasar, jalan, ketika bepergian, maupun ketika berada di tempat salat.
 
 ### b. Takbir Muqayyad
 
-Takbir muqayyad adalah takbir yang terikat dengan waktu salat. Maksudnya, takbir dibaca setelah selesai melaksanakan salat. Ketentuan ini berbeda dari takbir mursal yang tidak dibatasi oleh waktu setelah salat.
+Takbir muqayyad adalah takbir yang dibaca setelah salat fardu. Ketentuannya perlu dibedakan antara Idul Adha dan Idul Fitri.
+
+Takbir muqayyad setelah salat fardu disyariatkan pada Idul Adha. Adapun untuk Idul Fitri, terdapat dua pendapat dalam mazhab Syafi'i. Pendapat yang lebih kuat menurut mayoritas ulama mazhab menyatakan bahwa takbir muqayyad tidak disunahkan pada Idul Fitri. Pendapat lain menyatakan bahwa takbir tersebut tetap disunahkan.
+
+Perbedaan ini disebutkan oleh Imam an-Nawawi dalam [*Al-Majmu' Syarh al-Muhadzdzab*, jilid 5, halaman 32](https://app.turath.io/book/2186?page=2345). Karena itu, takbir setelah salat pada Idul Fitri tidak tepat disajikan sebagai ketentuan yang disepakati tanpa menyebutkan adanya perbedaan pendapat.
 
 ## 2. Menghidupkan Malam Hari Raya
 
-Menghidupkan malam hari raya dapat dilakukan dengan berbagai bentuk ibadah, seperti salat, membaca Al-Qur'an, dan berzikir.
+Menghidupkan malam hari raya dapat dilakukan dengan berbagai bentuk ibadah, seperti salat, membaca Al-Qur'an, berzikir, dan berdoa.
 
-Dalam tulisan asal, anjuran ini dikaitkan dengan hadis:
+Di antara hadis yang diriwayatkan mengenai keutamaan menghidupkan dua malam hari raya adalah riwayat Ibnu Majah berikut:
 
-> مَنْ أَحْيَا لَيْلَةَ الْعِيدِ أَحْيَا اللَّهُ قَلْبَهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+> حَدَّثَنَا أَبُو أَحْمَدَ الْمَرَّارُ بْنُ حَمُّويَةَ قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى قَالَ: حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ ﷺ قَالَ: «مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ»
 
-Artinya: “Barang siapa menghidupkan malam hari raya, Allah akan menghidupkan hatinya pada hari ketika hati manusia menjadi mati.” Hadis ini dinisbatkan kepada Ibnu Majah.
+**Sumber:** [Sunan Ibnu Majah, Kitab ash-Shiyam, Bab tentang orang yang beribadah pada dua malam hari raya, hadis no. 1782, jilid 1, halaman 567](https://app.turath.io/book/1198?page=567).
 
-Menghidupkan malam hari raya tidak harus dilakukan sepanjang malam. Dalam keterangan yang dinukil dari *Taqrirat Sadidah* halaman 342, disebutkan bahwa seseorang tidak harus begadang semalam suntuk; pelaksanaan salat Isya dan Subuh secara berjamaah termasuk bentuk minimal yang disebutkan dalam pembahasan tersebut.
+Artinya: “Barang siapa beribadah pada dua malam hari raya karena mengharap pahala dari Allah, hatinya tidak akan mati pada hari ketika hati-hati manusia mati.”
+
+Perlu diperhatikan bahwa redaksi yang tercantum di atas adalah redaksi riwayat Ibnu Majah. Redaksi ini berbeda dari ungkapan populer **مَنْ أَحْيَا لَيْلَةَ الْعِيدِ أَحْيَا اللَّهُ قَلْبَهُ** yang kadang dinisbatkan kepadanya. Dalam riwayat Ibnu Majah, lafaznya adalah **مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ** dan menyebut dua malam hari raya.
+
+Adapun kualitas sanadnya, catatan pada edisi yang dirujuk menyebutkan:
+
+> في الزوائد إسناده ضعيف لتدليس بقية
+
+**Sumber catatan:** [Sunan Ibnu Majah, edisi Muhammad Fu'ad 'Abd al-Baqi, jilid 1, halaman 567](https://app.turath.io/book/1198?page=567).
+
+Artinya, “Dalam *Az-Zawa'id*, sanadnya dinilai lemah karena tadlis yang dilakukan Baqiyyah.” Dengan demikian, hadis ini perlu disampaikan dengan keterangan kelemahan sanadnya, bukan dinyatakan sahih tanpa penjelasan.
+
+Pembahasan tambahan mengenai jalur dan penilaian riwayat ini dapat dilihat dalam [*Jawahir ad-Durar fi Hall Alfaz al-Mukhtashar*, jilid 2, halaman 495](https://app.turath.io/book/150676?page=495). Kitab tersebut merupakan rujukan pendukung dalam pembahasan kualitas riwayat, bukan sumber primer untuk menukil redaksi hadis Ibnu Majah.
 
 ## 3. Kesunahan-Kesunahan pada Hari Raya Idul Fitri
 
-Beberapa kesunahan yang disebutkan dalam pembahasan fikih Idul Fitri antara lain:
+Di antara kesunahan yang disebutkan dalam pembahasan fikih Idul Fitri ialah:
 
-1. **Mengucapkan selamat hari raya.** Waktunya dimulai sejak matahari terbenam pada malam 1 Syawal.
-2. **Mandi.** Waktunya dimulai sejak tengah malam. Kesunahan mandi ini berkaitan dengan hari raya, bukan semata-mata karena hendak melaksanakan salat Id.
-3. **Memakai wewangian dan berhias.** Berhias dilakukan dengan mengenakan pakaian terbaik yang dimiliki. Pakaian tersebut tidak harus baru dan tidak harus berwarna putih. Jika pakaian terbaik yang dimiliki berwarna putih, hal itu lebih utama. Kesunahan ini berlaku bagi orang yang keluar untuk salat Id maupun yang tidak keluar.
-4. **Makan sebelum salat Id.** Yang paling utama adalah makan kurma dalam jumlah ganjil. Kismis juga disebut sebagai makanan yang baik untuk ditambahkan.
-5. **Melaksanakan salat Id.** Salat Id lebih utama dilaksanakan secara berjamaah.
-6. **Berangkat lebih awal bagi makmum.** Makmum disunahkan berangkat sejak fajar agar memperoleh tempat yang dekat dengan imam dan pahala menunggu salat. Adapun imam disunahkan datang belakangan, mendekati waktu pelaksanaan salat, agar memiliki waktu lebih luas untuk mengurus zakat fitrah.
-7. **Berangkat dengan berjalan kaki secara tenang**, apabila memungkinkan.
-8. **Membedakan jalan berangkat dan pulang.** Jalan ketika berangkat dianjurkan lebih jauh daripada jalan ketika pulang.
+1. **Mandi hari raya.** Mandi disunahkan untuk hari raya. Waktunya dimulai sejak tengah malam.
+2. **Memakai wewangian dan berhias.** Disunahkan mengenakan pakaian terbaik yang dimiliki. Pakaian tersebut tidak harus baru. Kesunahan berhias berlaku bagi orang yang menghadiri salat Id maupun yang tidak menghadirinya.
+3. **Makan sebelum salat Id.** Pada Idul Fitri, disunahkan makan sebelum berangkat salat. Makan kurma dalam jumlah ganjil termasuk bentuk yang dianjurkan.
+4. **Berangkat lebih awal bagi makmum.** Makmum dianjurkan datang lebih awal agar memperoleh tempat dan keutamaan menunggu salat. Imam dianjurkan datang lebih belakangan.
+5. **Berangkat dengan berjalan kaki**, apabila memungkinkan.
+6. **Menempuh jalan yang berbeda ketika pulang.** Jalan pulang dianjurkan berbeda dari jalan berangkat.
 
-Di antara hikmah menempuh jalan yang berbeda ialah agar jalan yang dilalui menjadi saksi, memberi kesempatan kepada masyarakat sekitar untuk memperoleh keberkahan, membuka kesempatan bertanya kepada orang alim, memudahkan bersedekah kepada fakir miskin yang dijumpai, mempererat silaturahim, dan menjadi bentuk harapan baik agar keadaan berubah menuju yang lebih baik.
+Keterangan mengenai kesunahan-kesunahan tersebut dapat diperiksa dalam [*Busyra al-Karim*, halaman 423](https://app.turath.io/book/26535?page=423).
 
-Keterangan mengenai sejumlah kesunahan ini dapat dirujuk dalam [*Minhajul Qawim*, halaman 194](https://app.turath.io/book/9973?page=194).
+## 4. Tata Cara Salat Idul Fitri
 
-## 4. Waktu dan Tempat Salat Idul Fitri
+Salat Idul Fitri dilaksanakan sebanyak dua rakaat. Kekhususannya antara lain terdapat pada takbir tambahan sebelum membaca Al-Fatihah.
 
-Pembahasan waktu dan tempat salat Id dalam bagian ini merujuk kepada kitab [*Busyra al-Karim*, halaman 380](https://app.turath.io/book/26535?page=380).
+### a. Takbir Tambahan
 
-### Waktu Salat
+Pada rakaat pertama terdapat tujuh takbir tambahan, sedangkan pada rakaat kedua terdapat lima takbir tambahan. Takbiratul ihram tidak dihitung sebagai bagian dari tujuh takbir tersebut. Takbir tambahan rakaat pertama dilakukan setelah doa iftitah dan sebelum membaca taawuz.
 
-Waktu salat Id dimulai ketika matahari mulai terbit, yaitu ketika sebagian lingkaran matahari telah tampak. Waktu pelaksanaannya berakhir ketika masuk waktu Zuhur, yakni setelah matahari bergeser dari titik istiwa. Waktu yang disunahkan untuk memulai salat adalah ketika waktu Duha telah masuk.
+Ketentuan jumlah dan tata cara takbir tambahan ini dibahas dalam [*Busyra al-Karim*, halaman 424](https://app.turath.io/book/26535?page=424).
 
-### Tempat Salat
+Di antara takbir tambahan disunahkan membaca zikir:
 
-Tempat yang lebih utama untuk melaksanakan salat Id adalah masjid. Apabila salat dilaksanakan di lapangan, dianjurkan agar masjid tetap diisi oleh sebagian orang yang melaksanakan salat.
+> سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ
 
-## 5. Tata Cara Salat Idul Fitri
+**Rujukan pembahasan:** [*Busyra al-Karim*, halaman 424](https://app.turath.io/book/26535?page=424).
 
-Salat Idul Fitri dilaksanakan sebanyak dua rakaat. Pada dasarnya, ketentuan salat ini mengikuti ketentuan salat sunah lainnya, baik dalam hal syarat sah, kesunahan, maupun perkara yang dimakruhkan. Kekhususannya antara lain terdapat pada takbir tambahan setelah takbiratul ihram.
+### b. Makmum Masbuk dalam Takbir Salat Id
 
-Berikut beberapa ketentuannya:
+Makmum masbuk hanya mengikuti takbir tambahan yang masih dijumpainya bersama imam. Ia tidak perlu menambah takbir sendiri setelah imam selesai hanya untuk menyempurnakan jumlah takbir yang tidak sempat diikutinya.
 
-1. **Jumlah takbir tambahan.** Pada rakaat pertama terdapat tujuh takbir, sedangkan pada rakaat kedua terdapat lima takbir. Tujuh takbir pada rakaat pertama dilakukan setelah doa iftitah dan sebelum membaca taawuz. Jumlah tersebut tidak termasuk takbiratul ihram dan takbir ketika hendak rukuk.
-2. **Memastikan jumlah takbir.** Orang yang salat hendaknya memastikan jumlah takbirnya. Jika ragu apakah takbir yang dilakukan merupakan takbir keempat atau kelima, ia mengambil jumlah yang lebih sedikit.
-3. **Mengeraskan suara takbir.** Takbir tambahan disunahkan dibaca dengan suara keras, baik oleh imam maupun makmum.
-4. **Mengangkat kedua tangan.** Kedua tangan diangkat hingga sejajar dengan pundak pada setiap takbir tambahan, sebagaimana pada takbir salat lainnya.
-5. **Membaca zikir di antara takbir.** Di antara dua takbir disunahkan membaca *al-baqiyatus shalihat* secara pelan:
+Dalam *Al-Minhaj al-Qawim* disebutkan:
 
-   > سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ
+> وَلَا يُكَبِّرُ الْمَسْبُوقُ إِلَّا مَا أَدْرَكَ مِنَ التَّكْبِيرَاتِ مَعَ الْإِمَامِ
 
-6. **Meletakkan tangan di antara takbir.** Setelah selesai satu takbir, disunahkan meletakkan tangan kanan di atas tangan kiri di bawah dada.
-7. **Membaca taawuz setelah takbir tambahan.** Setelah menyelesaikan seluruh takbir tambahan, orang yang salat membaca taawuz sebelum membaca Surah Al-Fatihah.
-8. **Jika takbir tambahan terlewat.** Apabila seseorang belum membaca Al-Fatihah, ia masih dapat melakukan takbir tambahan yang tertinggal. Misalnya, jika ia telah membaca taawuz tetapi belum memulai Al-Fatihah, ia masih dapat kembali membaca takbir tambahan. Namun, apabila telah memulai Al-Fatihah, kesempatan melakukan kesunahan takbir tambahan telah lewat.
-
-   Jika takbir tambahan dilakukan setelah seseorang terlanjur membaca Al-Fatihah, disunahkan baginya mengulangi Al-Fatihah. Akan tetapi, terdapat pendapat lemah yang menyatakan bahwa pengulangan tersebut membatalkan salat. Apabila ia telah sampai pada rukuk lalu kembali berdiri untuk melakukan takbir tambahan, salatnya batal.
-9. **Mengikuti imam.** Jika imam tidak membaca takbir-takbir tambahan, makmum tetap mengikuti imam.
-10. **Makruh meninggalkan atau mengubah ketentuannya.** Makruh meninggalkan takbir tambahan, menambah atau mengurangi jumlahnya, meninggalkan mengangkat tangan, dan meninggalkan zikir di antara takbir.
-
-Setelah membaca Al-Fatihah, disunahkan membaca Surah Qaf dan Al-Qamar, atau Surah Al-A'la dan Al-Ghasyiyah.
-
-### Makmum Masbuk dalam Takbir Salat Id
-
-Bagaimana jika makmum terlambat sehingga tidak menjumpai seluruh takbir tambahan bersama imam?
-
-Makmum hanya mengikuti takbir yang masih dijumpainya bersama imam. Jika ia hanya mendapati satu takbir terakhir imam, ia cukup mengikuti satu takbir tersebut. Ia tidak perlu menambah enam takbir setelah imam selesai agar jumlahnya menjadi tujuh.
-
-Dalam *Minhajul Qawim* disebutkan:
-
-> «وَلَا يُكَبِّرُ الْمَسْبُوقُ إِلَّا مَا أَدْرَكَ» مِنَ التَّكْبِيرَاتِ مَعَ الْإِمَامِ
+**Sumber:** [*Al-Minhaj al-Qawim Syarh al-Muqaddimah al-Hadramiyyah*, halaman 193](https://app.turath.io/book/9973?page=193).
 
 Artinya: “Makmum masbuk tidak bertakbir kecuali takbir yang ia dapati bersama imam.”
 
-Rujukan: [*Minhajul Qawim*, halaman 197](https://app.turath.io/book/9973?page=197).
+Misalnya, apabila makmum masuk ketika imam tinggal melakukan satu takbir tambahan, ia mengikuti satu takbir tersebut. Ia tidak menambahkan enam takbir setelah imam selesai.
 
-## 6. Kesunahan dalam Khutbah Hari Raya
+Pembahasan makmum masbuk dan contoh-contohnya juga dapat dibaca dalam [*Busyra al-Karim*, halaman 425](https://app.turath.io/book/26535?page=425).
 
-Apabila salat Id dilaksanakan secara berjamaah, disunahkan menyampaikan dua khutbah setelah salat. Ketentuan khutbahnya menyerupai khutbah Jumat, tetapi waktunya setelah salat Id. Jika seseorang melaksanakan salat Id sendirian, tidak disunahkan khutbah.
+## Catatan Batas Pembahasan
 
-Beberapa kesunahan bagi khatib antara lain:
-
-1. Pada khutbah pertama, khatib disunahkan memulai dengan takbir sebanyak sembilan kali secara berurutan.
-2. Pada khutbah kedua, khatib disunahkan memulai dengan takbir sebanyak tujuh kali secara berurutan.
-3. Khatib disunahkan duduk sebelum khutbah pertama dan sebelum khutbah kedua. Lama duduknya kira-kira sepanjang waktu antara dua khutbah Jumat.
-4. Materi khutbah disesuaikan dengan keadaan dan kebutuhan jamaah.
+Artikel ini memusatkan pembahasan pada ketentuan yang rujukan halamannya telah diperiksa. Uraian terperinci mengenai waktu dan tempat pelaksanaan salat Id serta tata cara dua khutbah tidak dimasukkan di sini karena rujukan halaman yang sebelumnya dicantumkan untuk bagian tersebut ternyata tidak sesuai dengan pembahasannya. Bagian itu perlu ditambahkan kembali setelah sumber dan halaman yang tepat ditemukan.
 
 ## Referensi
 
-1. [*Minhajul Qawim Syarh al-Muqaddimah al-Hadramiyyah*, halaman 194](https://app.turath.io/book/9973?page=194).
-2. [*Minhajul Qawim Syarh al-Muqaddimah al-Hadramiyyah*, halaman 197](https://app.turath.io/book/9973?page=197).
-3. [*Busyra al-Karim*, halaman 380](https://app.turath.io/book/26535?page=380).
-4. *Taqrirat Sadidah*, halaman 342.
+1. [Ibnu Majah, *Sunan Ibnu Majah*, edisi Muhammad Fu'ad 'Abd al-Baqi, jilid 1, halaman 567, hadis no. 1782](https://app.turath.io/book/1198?page=567).
+2. [An-Nawawi, *Al-Majmu' Syarh al-Muhadzdzab*, jilid 5, halaman 32](https://app.turath.io/book/2186?page=2345).
+3. [Ibn Hajar al-Haitami, *Al-Minhaj al-Qawim Syarh al-Muqaddimah al-Hadramiyyah*, halaman 193](https://app.turath.io/book/9973?page=193).
+4. [Ibn Hajar al-Haitami, *Al-Minhaj al-Qawim Syarh al-Muqaddimah al-Hadramiyyah*, halaman 194](https://app.turath.io/book/9973?page=194).
+5. [Sa'id Ba'asyan, *Busyra al-Karim*, halaman 423](https://app.turath.io/book/26535?page=423).
+6. [Sa'id Ba'asyan, *Busyra al-Karim*, halaman 424](https://app.turath.io/book/26535?page=424).
+7. [Sa'id Ba'asyan, *Busyra al-Karim*, halaman 425](https://app.turath.io/book/26535?page=425).
+8. [*Jawahir ad-Durar fi Hall Alfaz al-Mukhtashar*, jilid 2, halaman 495](https://app.turath.io/book/150676?page=495).
 
 ---
 
 **Sumber naskah awal:** [Fiqih Idul Fitri, Telegraph](https://telegra.ph/Fiqih-Sholat-Idul-Fitri-03-20).
-
-*Catatan penyuntingan: Naskah telah dirapikan dari sisi ejaan, struktur, dan keterbacaan. Rujukan kitab ditautkan langsung ke halaman yang dicantumkan dalam naskah sumber. Penautan ini tidak dengan sendirinya berarti seluruh keterangan fikih maupun status hadis telah ditakhrij ulang dalam proses penyuntingan.*
