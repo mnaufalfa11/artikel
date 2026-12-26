@@ -62,7 +62,7 @@
       "date": "2026-12-25",
       "author": "Tim Pengembang",
       "description": "Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.",
-      "section": "Artikel Tutorial"
+      "section": "Tutorial"
     },
     {
       "id": "contoh-sintaks",
@@ -78,7 +78,7 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Demonstrasi lengkap heading, list, blockquote, kode program, tabel, dan gambar dari docs/assets/.",
-      "section": "Artikel Tutorial"
+      "section": "Tutorial"
     },
     {
       "id": "gpt-vs-msdos",
@@ -94,7 +94,7 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Perbandingan skema partisi GPT dan MS-DOS/MBR serta panduan memilihnya.",
-      "section": "Artikel Tutorial"
+      "section": "Tutorial"
     },
     {
       "id": "ext4-btrfs-xfs",
@@ -111,7 +111,7 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Ringkasan karakteristik dan skenario penggunaan EXT4, Btrfs, dan XFS.",
-      "section": "Artikel Tutorial"
+      "section": "Tutorial"
     },
     {
       "id": "mcp-shamela",
@@ -128,7 +128,7 @@
       "date": "2026-12-25",
       "author": "Arsip Tutorial",
       "description": "Cara baru menelusuri, membaca, dan meneliti ribuan kitab turats dengan bantuan AI.",
-      "section": "Artikel Tutorial"
+      "section": "Tutorial"
     }
   ]
 }
