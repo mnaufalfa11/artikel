@@ -387,3 +387,68 @@ Tautan halaman: https://shamela.ws/book/3722/1711 dan https://shamela.ws/book/37
 - Fakta bahwa Baqiyyah dan Umar sama-sama meriwayatkan dari Tsaur tidak membuktikan hubungan Baqiyyah ← Umar.
 - Dengan demikian, pernyataan al-Albani tentang Umar sebagai guru Baqiyyah yang mungkin digugurkan tetap harus disebut sebagai kemungkinan/hipotesis yang ia ajukan, bukan fakta sanad yang telah dibuktikan.
 
+
+
+## I. Data rijal tambahan: Muhammad bin al-Mushaffa, Khalid bin Ma‘dan, dan Abu Umamah
+
+### 1. Muhammad bin al-Mushaffa
+
+**Ibn Hajar, Taqrib al-Tahdhib**, no. 6304, halaman 507:
+~~~arabic
+محمد ابن مصفى ابن بهلول الحمصي القرشي صدوق له أوهام وكان يدلس من العاشرة مات سنة ست وأربعين
+~~~
+Tautan: https://shamela.ws/book/8609/433
+
+**Al-Dhahabi, Mizan al-I‘tidal**, no. 8181, jilid 4, halaman 43:
+~~~arabic
+محمد بن مصفى [د، س، ق] الحمصي.
+صاحب بقية.
+صدوق مشهور.
+قال صالح جزرة: حدث بمناكير، وأرجو أن يكون صدوقا.
+...
+قال أبو حاتم: صدوق.
+~~~
+Tautan: https://shamela.ws/book/1692/2073
+
+**Catatan sanad:** Ibn Hajar menyebut Muhammad bin al-Mushaffa sebagai mudallis, tetapi pada sanad Ibn Majah ia meriwayatkan dari Baqiyyah dengan redaksi eksplisit «حدثنا بقية». Karena itu, tadlis Muhammad bin al-Mushaffa bukan masalah yang tampak pada sambungan Muhammad → Baqiyyah dalam sanad ini.
+
+### 2. Khalid bin Ma‘dan
+
+**Ibn Hajar, Taqrib al-Tahdhib**, no. 1678, halaman 190:
+~~~arabic
+خالد ابن معدان الكلاعي الحمصي أبو عبد الله ثقة عابد يرسل كثيرا من الثالثة مات سنة ثلاث ومائة وقيل بعد ذلك
+~~~
+Tautan: https://shamela.ws/book/8609/116
+
+**Al-Mizzi, Tahdhib al-Kamal**, no. 1653, jilid 8, halaman 167–169:
+- Tautan: https://shamela.ws/book/3722/3879
+- Guru yang dicantumkan termasuk Abu Umamah صدي بن عجلان الباهلي dan Ubadah bin al-Shamit.
+- Pada nama Ubadah, al-Mizzi menambahkan «ولم يذكر سماعا منه» (tidak disebutkan adanya pendengaran langsung darinya).
+- Murid Khalid yang disebut termasuk Tsaur bin Yazid.
+
+Keterangan ini perlu dipisahkan menurut jalur. Pada sanad Ibn Majah, Khalid meriwayatkan dari Abu Umamah, yang tercantum sebagai gurunya. Pada jalur al-Tabarani dari Ubadah, sama‘ Khalid dari Ubadah tidak disebutkan oleh al-Mizzi. Ini menimbulkan pertanyaan tentang kesinambungan sambungan Khalid → Ubadah, tetapi belum cukup untuk menetapkan sanad itu terputus.
+
+### 3. Abu Umamah al-Bahili
+
+**Ibn Hajar, Taqrib al-Tahdhib**, no. 2923, halaman 276:
+~~~arabic
+صدي بالتصغير ابن عجلان أبو أمامة الباهلي صحابي مشهور سكن الشام
+~~~
+Tautan: https://shamela.ws/book/8609/202
+
+### 4. Abu Ahmad al-Marrar bin Hamuwiyah: identifikasi belum tuntas
+
+- Teks Ibn Majah menyebut: «أبو أحمد المرار بن حمويه».
+- Ibn Hajar dalam Taqrib al-Tahdhib, halaman 617, mencatat: «أبو أحمد في البخاري عن محمد ابن يحيى هو المرار ابن حمويه ويقال محمد ابن عبد الوهاب الفراء». Tautan: https://shamela.ws/book/8609/542
+- Al-Mizzi menyebut Abu Ahmad al-Marrar bin Hamuwiyah al-Hamdani dalam daftar murid Muhammad bin Ja‘far al-Kufi, Tahdhib al-Kamal 24/587: https://shamela.ws/book/3722/13098. Konteks tersebut bukan biografi lengkap al-Marrar dan bukan penilaian jarh wa ta‘dil atas dirinya.
+- Belum ditemukan entri biografi yang cukup untuk menetapkan statusnya atau memastikan seluruh rincian identitasnya. Status perawi pertama sanad Ibn Majah tetap belum diputuskan.
+
+### 5. Implikasi sementara bagi matriks sanad
+
+- Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa: sanad Ibn Majah menggunakan «حدثنا»; identitas dan status al-Marrar masih perlu diperjelas.
+- Muhammad bin al-Mushaffa → Baqiyyah: sanad menggunakan «حدثنا»; Muhammad dinilai صدوق oleh Ibn Hajar, tetapi disebut memiliki wahm dan melakukan tadlis secara umum.
+- Baqiyyah → Tsaur: sanad menggunakan «عن». Baqiyyah tercatat meriwayatkan dari Tsaur, tetapi Ibn Hajar memasukkannya ke tingkatan keempat mudallis.
+- Tsaur → Khalid: hubungan guru-murid tercatat dalam kitab rijal.
+- Khalid → Abu Umamah: Abu Umamah tercantum sebagai guru Khalid dalam Tahdhib al-Kamal.
+- Jalur al-Tabarani dari Ubadah memiliki catatan khusus pada sambungan Khalid → Ubadah: al-Mizzi menulis «ولم يذكر سماعا منه». Ini perlu diperiksa sebelum jalur Ubadah dipertimbangkan sebagai penguat.
+
