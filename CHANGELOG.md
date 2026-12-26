@@ -4,20 +4,26 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ## 2026-12-26
 
+### Landing page dan navigasi utama
+
+- Mengubah halaman awal dari tampilan pembaca artikel menjadi landing page.
+- Menyederhanakan header menjadi Beranda, Kategori, dan Tentang.
+- Membuat dropdown kategori secara dinamis berdasarkan metadata dalam `articles/index.json`, termasuk jumlah artikel per kategori.
+- Membatasi tinggi dropdown kategori dan mengaktifkan scroll untuk daftar panjang.
+- Menambahkan halaman kategori dan halaman Tentang berbasis hash route.
+- Menambahkan bagian pengenalan, artikel pilihan, tulisan terbaru, indeks kategori/koleksi, dan footer.
+- Memindahkan pencarian ke sidebar pembaca agar header tetap minimal.
+- Mempertahankan pembaca Markdown, daftar isi, metadata, navigasi antarartikel, dan tautan artikel berbasis ID.
+- Menambahkan gaya landing page yang responsif dan menghindari kartu besar.
+- Menaikkan versi query aset CSS dan JavaScript untuk menghindari cache lama.
+
+### Validasi
+
+- Struktur HTML dan alur routing diperiksa melalui kode terbaru.
+- Pemeriksaan visual lintas perangkat masih perlu dilakukan.
+- Belum ada klaim bahwa seluruh perilaku sudah lolos pengujian browser.
+
 ### Dokumentasi kesinambungan proyek
 
-- Menambahkan `PROJECT_CONTEXT.md` sebagai konteks utama proyek.
-- Menambahkan `ROADMAP.md` sebagai urutan rencana pengembangan.
-- Menambahkan `CHANGELOG.md` untuk mencatat perubahan.
-- Menambahkan `SESSION_NOTES.md` untuk mencatat posisi terakhir pekerjaan.
-
-### Keputusan desain yang dicatat
-
-- Landing page menjadi halaman awal.
-- Header direncanakan berisi Beranda, Kategori, dan Tentang.
-- Kategori ditampilkan melalui dropdown dinamis yang bersumber dari `articles/index.json`.
-- Tampilan diarahkan ke desain minimalis dan mengutamakan kenyamanan membaca.
-
-### Status implementasi
-
-Perubahan pada entri ini hanya berupa dokumentasi. Perombakan UI belum dimulai.
+- Menambahkan `PROJECT_CONTEXT.md`, `ROADMAP.md`, `CHANGELOG.md`, dan `SESSION_NOTES.md`.
+- Mencatat keputusan landing page, navigasi minimal, dan dropdown kategori dinamis.
