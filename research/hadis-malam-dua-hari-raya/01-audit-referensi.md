@@ -320,3 +320,70 @@ Data yang kini telah dibaca menunjukkan:
 Dengan demikian, Umar dan Baqiyyah sama-sama muncul pada jalur yang bertemu di Tsaur. Jalur al-Isfahani bahkan memiliki rangkaian Tsaur–Khalid–Abu Umamah yang sama dengan jalur Ibn Majah. Hal ini menjadikan dugaan al-Albani tentang kemungkinan Baqiyyah menggugurkan Umar sebagai sesuatu yang perlu diuji, tetapi **belum menjadi bukti langsung bahwa Baqiyyah menerima riwayat ini dari Umar**. Diperlukan data eksplisit tentang hubungan Baqiyyah–Umar atau bukti kritik sanad yang lebih spesifik.
 
 Jangan mengubah kata kemungkinan yang dipakai al-Albani menjadi fakta yang telah terbukti. Penelusuran khusus tentang sama‘ Baqiyyah dari Tsaur, bentuk periwayatan Baqiyyah, serta jalur-jalur lain masih berlangsung.
+
+
+## H. Tingkat tadlis Baqiyyah dan relasinya dengan Tsaur (2026-12-27)
+
+### 1. Klasifikasi Baqiyyah dalam Tabaqat al-Mudallisin
+
+- **Kitab:** طبقات المدلسين (تعريف أهل التقديس بمراتب الموصوفين بالتدليس), karya Ibn Hajar.
+- **Lokasi:** halaman 49; halaman digital 47.
+- **Tautan:** https://shamela.ws/book/1186/47
+- **Status:** halaman dibaca langsung.
+
+Ibn Hajar memasukkan Baqiyyah bin al-Walid ke dalam **tingkatan keempat**:
+
+~~~arabic
+المرتبة الرابعة
+وعدتهم اثنا عشر نفسا
+(١١٧) م ٤ بقية بن الوليد الحمصي المحدث المشهور المكثر له في مسلم حديث واحد وكان كثير التدليس عن الضعفاء والمجهولين وصفه الائمة بذلك
+~~~
+
+Klasifikasi ini harus dikutip sesuai rumusan Ibn Hajar. Jangan menggantinya dengan klaim bahwa semua riwayat Baqiyyah otomatis tertolak; penelitian tetap perlu melihat bentuk periwayatan, guru, dan ada tidaknya pernyataan sama‘ pada riwayat tertentu.
+
+### 2. Baqiyyah memang tercatat meriwayatkan dari Tsaur bin Yazid
+
+Dalam **Tahdhib al-Kamal**, biografi Baqiyyah no. 738, jilid 4, halaman 192 (halaman digital 1707), al-Mizzi mencantumkan Tsaur bin Yazid di antara guru Baqiyyah:
+
+~~~arabic
+رَوَى عَن: ... وثور بن يزيد (د س ق) ...
+~~~
+
+Tautan: https://shamela.ws/book/3722/1707
+
+Ini membuktikan bahwa hubungan periwayatan Baqiyyah dari Tsaur dikenal dalam sumber rijal. Namun, hal ini belum membuktikan bahwa Baqiyyah mendengar hadis Ibn Majah yang sedang diteliti secara langsung dari Tsaur; sanad Ibn Majah menggunakan صيغة «عن», sementara Ibn Hajar memasukkan Baqiyyah ke tingkat keempat dalam طبقات المدلسين.
+
+### 3. Keterangan kritikus tentang cara periwayatan Baqiyyah
+
+Al-Mizzi menukil sejumlah penilaian dalam biografi Baqiyyah, **Tahdhib al-Kamal**, jilid 4, halaman 196–200 (halaman digital 1711–1715):
+
+- Dari Ibn al-Mubarak:
+~~~arabic
+كان صدوقا، ولكنه كان يكتب عمن أقبل وأدبر
+~~~
+- Dari Ahmad bin Hanbal:
+~~~arabic
+بقية أحب إلي، وإذا حدث عن قوم ليسوا بمعروفين فلا تقبلوه
+~~~
+- Dari Yahya bin Ma‘in:
+~~~arabic
+إذا حدث عن الثقات مثل صفوان بن عمرو وغيره ... وأما إذا حدث عن أولئك المجهولين فلا
+~~~
+- Dari al-Nasa’i:
+~~~arabic
+إذا قال: حدثنا وأخبرنا، فهو ثقة. وإذا قال: عن فلان فلا يؤخذ عنه، لأنه لا يدرى عمن أخذه
+~~~
+- Al-Mizzi juga menukil penjelasan panjang Ibn Hibban tentang Baqiyyah yang meriwayatkan dari perawi-perawi lemah, lalu menggugurkan mereka di antara dirinya dan perawi yang lebih dikenal. Dalam nukilan tersebut disebutkan bahwa Baqiyyah terkadang menyandarkan riwayat kepada nama perawi yang dikenal padahal ia mengambilnya melalui perawi lemah yang tidak disebutkan.
+
+Tautan halaman: https://shamela.ws/book/3722/1711 dan https://shamela.ws/book/3722/1712 dan https://shamela.ws/book/3722/1713 dan https://shamela.ws/book/3722/1714 dan https://shamela.ws/book/3722/1715
+
+**Batas penerapan:** keterangan-keterangan ini menjelaskan alasan kritikus berhati-hati terhadap ‘an‘anah Baqiyyah, khususnya bila ia meriwayatkan dari perawi yang tidak dikenal atau lemah. Tetapi keterangan umum tersebut belum mengidentifikasi siapa perantara yang mungkin digugurkan dalam sanad Ibn Majah ini.
+
+### 4. Apakah Umar bin Harun terbukti sebagai guru Baqiyyah?
+
+- Dalam biografi Baqiyyah pada Tahdhib al-Kamal 4/192–195, daftar guru yang tercantum meliputi Tsaur bin Yazid, tetapi nama Umar bin Harun tidak tampak pada daftar tersebut.
+- Dalam biografi Umar bin Harun pada Tahdhib al-Kamal 21/520–527, Tsaur bin Yazid tercantum sebagai salah satu gurunya. Nama Baqiyyah tidak tampak pada daftar murid yang dibaca.
+- Ketidaktercantuman nama dalam daftar biografi bukan bukti mutlak bahwa hubungan periwayatan tidak pernah terjadi. Akan tetapi, sampai titik audit ini, **belum ditemukan pernyataan rijal eksplisit bahwa Baqiyyah meriwayatkan dari Umar bin Harun**.
+- Fakta bahwa Baqiyyah dan Umar sama-sama meriwayatkan dari Tsaur tidak membuktikan hubungan Baqiyyah ← Umar.
+- Dengan demikian, pernyataan al-Albani tentang Umar sebagai guru Baqiyyah yang mungkin digugurkan tetap harus disebut sebagai kemungkinan/hipotesis yang ia ajukan, bukan fakta sanad yang telah dibuktikan.
+
