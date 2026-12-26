@@ -645,21 +645,20 @@
     const categories = getCategories();
     const content = `
       <section class="landing-hero">
-        <p class="eyebrow">RUANG BACA DAN DOKUMENTASI</p>
         <h1>Gagasan, pengetahuan, dan panduan dalam satu ruang.</h1>
         <p class="hero-description">Artikel keislaman dan tutorial teknis yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
       </section>
       <section class="browse-section home-categories-section">
-        <div class="section-heading"><div><p class="eyebrow">JELAJAHI</p><h2>Kategori</h2></div></div>
+        <div class="section-heading"><h2>Kategori</h2></div>
         <div class="category-index">${categories.map(([name]) => `<a href="#kategori/${encodeURIComponent(name)}"><span>${escapeHtml(name)}</span><span aria-hidden="true">→</span></a>`).join('')}</div>
       </section>
       <section class="home-articles-section">
-        <div class="section-heading"><div><p class="eyebrow">KOLEKSI TULISAN</p><h2>Semua Artikel</h2></div></div>
+        <div class="section-heading"><h2>Semua Artikel</h2></div>
         <nav class="home-article-list" aria-label="Semua artikel">
           ${articles.map(article => `<a class="home-article-link" href="#${escapeHtml(article.id)}">${escapeHtml(article.title)}</a>`).join('') || '<p>Belum ada artikel.</p>'}
         </nav>
       </section>
-      <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`;
+      <footer class="site-footer">Artikel.</footer>`;
     showLanding(content, 'Beranda');
   }
 
