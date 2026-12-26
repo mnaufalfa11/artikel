@@ -28,15 +28,119 @@ Dokumen kerja untuk menambahkan hasil pembacaan sumber primer. Jangan mengisi ha
 - Apakah sumber primer atau kutipan sekunder?
 - Status: terverifikasi / perlu koreksi / belum ditemukan.
 
-## Prioritas penelusuran
+## Hasil pembacaan langsung sesi 2026-12-27
 
-1. **‘Ilal al-Daraquthni**: telusuri seluruh pembahasan jalur Tsaur bin Yazid, Makhul, Abu Umamah, dan kemungkinan kemauqufan riwayat.
-2. **Sumber jalur Umar bin Harun**: temukan riwayat lengkap yang menjadi dasar al-Albani mengidentifikasi Umar bin Harun; catat sanad dan perbedaan sahabat/matannya.
-3. **Kitab rijal**: telusuri biografi Umar bin Harun al-Balkhi, Baqiyyah bin al-Walid, Tsaur bin Yazid, Khalid bin Ma‘dan, dan perawi lain yang muncul dalam jalur.
-4. **Kitab tentang tadlis**: pastikan tingkatan Baqiyyah, bentuk-bentuk tadlis yang dinisbatkan kepadanya, dan kaidah penerimaan periwayatan mu‘an‘an.
-5. **Sumber jalur sahabat lain**: baca langsung riwayat Ubadah bin al-Shamit, Mu‘adz bin Jabal, Abu al-Darda, serta jalur Makhul.
-6. **Sumber kritik klasik**: telusuri redaksi asli al-Bushiri, al-Mundhiri, al-Nawawi, Ibn Hajar, al-Dhahabi, dan al-Daraquthni.
+### 1. ‘Ilal al-Daraquthni, nomor 2703
+
+- **Kitab:** علل الدارقطني = العلل الواردة في الأحاديث النبوية.
+- **Pengarang:** al-Daraquthni (w. 385 H).
+- **Lokasi:** jilid 12, halaman 269; halaman digital 4520.
+- **Tautan:** https://shamela.ws/book/9082/4520
+- **Jenis teks:** jawaban/kritik al-Daraquthni sendiri atas hadis yang ditanyakan kepadanya.
+- **Kutipan:**
+
+```arabic
+٢٧٠٣- وسئل عن حديث مكحول، عن أبي أمامة، قال: من أحيا ليلة الفطر، أو ليلة الأضحى؛ لم يمت قلبه إذا ماتت القلوب.
+فَقَالَ: يَرْوِيهِ ثَوْرُ بْنُ يَزِيدَ، وَاخْتُلِفَ عَنْهُ؛
+فرواه جرير بن عبد الحميد، عن ثور، عن مكحول، عن أبي أمامة.
+قاله ابن قدامة وغيره، عن جرير.
+ورواه عمر بن هارون، عن جرير، عن ثور، عن مكحول، وأسنده عَنْ مُعَاذِ بْنِ جَبَلٍ، عَنِ النَّبِيِّ ﷺ.
+وَالْمَحْفُوظُ أنه موقوف عن مكحول.
+```
+
+- **Terjemahan kerja:** Al-Daraquthni ditanya tentang riwayat Makhul dari Abu Umamah mengenai orang yang menghidupkan malam Idulfitri atau Iduladha. Ia menerangkan bahwa riwayat itu berporos pada Tsaur bin Yazid dan diperselisihkan periwayatannya. Jarir bin Abdul Hamid meriwayatkannya dari Tsaur, dari Makhul, dari Abu Umamah. Umar bin Harun meriwayatkannya dari Jarir, dari Tsaur, dari Makhul, tetapi menyandarkannya kepada Mu‘adz bin Jabal dari Nabi ﷺ. Menurut al-Daraquthni, bentuk yang mahfuz ialah mauquf pada Makhul.
+- **Catatan penting:** redaksi ini menyebut Umar bin Harun meriwayatkan **dari Jarir**, bukan redaksi langsung “Umar dari Tsaur”. Jalur Umar mengubah ujung sanad menjadi Mu‘adz dan marfu‘. Al-Daraquthni justru menyatakan bentuk mahfuz berhenti pada Makhul. Teks ini tidak menyebut Baqiyyah dan tidak membuktikan bahwa Baqiyyah menerima hadis ini dari Umar bin Harun.
+- **Status:** terverifikasi langsung. Ini temuan utama baru untuk jalur Makhul dan jalur Umar.
+
+### 2. Sunan Ibn Majah nomor 1782
+
+- **Kitab:** سنن ابن ماجه، edisi Hadi.
+- **Pengarang:** Ibn Majah (w. 273 H).
+- **Lokasi:** halaman 384, halaman digital 379.
+- **Bab:** 68, باب: فيمن قام في ليلتي العيدين.
+- **Tautan:** https://shamela.ws/book/1194/379
+- **Jenis teks:** matan dan sanad dalam kitab asli; label “موضوع” merupakan penilaian yang tampil pada edisi digital/penyunting, bukan bagian sanad atau matan Ibn Majah.
+- **Kutipan sanad dan matan:**
+
+```arabic
+١٧٨٢ - (مَوضُوعٌ) حَدَّثَنَا أَبُو أَحْمَدَ الْمَرَّارُ بْنُ حَمُّويَه، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ ثَوْرِ بْن يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ ﷺ قَالَ: "مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا للهِ، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ".
+```
+
+- **Catatan identitas:** nama perawi pertama yang sebelumnya masih diberi tanda tanya kini terbaca pada halaman sumber sebagai **أبو أحمد المرار بن حمويه**. Ejaan nama tetap perlu dicocokkan dengan kitab rijal/nisbah dan manuskrip/edisi lain bila tersedia.
+- **Catatan pemisahan:** jangan menyamakan jalur Ibn Majah (Baqiyyah ← Tsaur ← Khalid ← Abu Umamah) dengan riwayat al-Daraquthni tentang Makhul (Tsaur ← Makhul ← Abu Umamah). Keduanya memiliki susunan perawi berbeda meskipun sahabat dan tema matannya berdekatan.
+- **Status:** teks halaman terverifikasi langsung; identitas perawi pertama perlu audit rijal lanjutan.
+
+### 3. Al-Bayhaqi, al-Sunan al-Kubra, riwayat Abu al-Darda
+
+- **Kitab:** السنن الكبرى، edisi al-Turki.
+- **Pengarang:** al-Bayhaqi (w. 458 H).
+- **Lokasi:** jilid 6, halaman 627, halaman digital 3710.
+- **Bab:** باب عبادة ليلة العيدين.
+- **Tautan:** https://shamela.ws/book/148486/3710
+- **Jenis teks:** riwayat yang dibawakan al-Bayhaqi melalui jalur al-Syafi‘i.
+- **Kutipan:**
+
+```arabic
+٦٣٦٥ - أخبرَنا محمدُ بنُ موسَى بنِ الفَضلِ، حدثنا أبو العباسِ الأصَمُّ، أخبرَنا الرَّبيعُ، أخبرَنا الشّافِعِىُّ، أخبرَنا إبراهيمُ بنُ محمدٍ قال: قال ثَورُ بنُ يَزيدَ، عن خالِدِ بنِ مَعدانَ، عن أبى الدَّرداءِ قال: مَن قامَ لَيلَتَىِ العيدِ للهِ مُحتَسِبًا لَم يَمُتْ قَلبُه حينَ تَموتُ القُلوبُ.
+```
+
+- **Terjemahan kerja:** Ibrahim bin Muhammad menyampaikan dari Tsaur bin Yazid, dari Khalid bin Ma‘dan, dari Abu al-Darda, perkataan tentang orang yang menghidupkan dua malam hari raya. Redaksi sumber menisbatkannya kepada Abu al-Darda, bukan kepada Nabi ﷺ.
+- **Catatan kaki edisi:** merujuk al-Mushannaf fi al-Ma‘rifah nomor 1958 dan al-Syafi‘i 1/231; disebutkan komentar al-Dhahabi 3/1246: “موقوف منقطع مرتين وفيه إبراهيم”.
+- **Status:** teks dan konteks terverifikasi. Penilaian pada catatan kaki harus tetap diatribusikan kepada al-Dhahabi, bukan kepada al-Bayhaqi.
+
+### 4. Al-Bayhaqi, Syu‘ab al-Iman, jalur dan komentar tahqiq
+
+- **Kitab:** شعب الإيمان، edisi al-Rushd.
+- **Pengarang:** al-Bayhaqi.
+- **Lokasi:** jilid 5, halaman 287, halaman digital 2556, nomor riwayat [3438].
+- **Tautan:** https://shamela.ws/book/10660/2556
+- **Jenis teks:** matan riwayat al-Bayhaqi dan catatan kaki tahqiq/penyunting.
+- **Isi penting:** sanad riwayat Abu al-Darda melalui Ibrahim bin Muhammad bin Abi Yahya; catatan kaki menilai sanadnya lemah dan menyebut Ibrahim matruk, serta mengutip sejumlah penilaian kritikus. Catatan kaki juga menyebut jalur Abu Umamah dalam Ibn Majah, jalur Ubadah dalam al-Tabarani yang memuat Umar bin Harun, dan kutipan Ibn al-Qayyim.
+- **Peringatan:** seluruh penilaian rijal dalam catatan kaki adalah kutipan/komentar penyunting edisi, bukan otomatis perkataan al-Bayhaqi. Bagian ini menjadi peta rujukan untuk ditelusuri ke kitab rijal asal, bukan pengganti pembacaan sumber rijal primer.
+- **Status:** halaman dibaca langsung; takhrij dan penilaian di catatan kaki masih perlu dilacak ke sumber-sumber yang dirujuk.
+
+### 5. Al-Nasa’i, al-Du‘afa’ wa al-Matrukun
+
+- **Kitab:** الضعفاء والمتروكون للنسائي.
+- **Pengarang:** al-Nasa’i (w. 303 H).
+- **Lokasi:** halaman 84, halaman digital 74.
+- **Tautan:** https://shamela.ws/book/10805/74
+- **Kutipan:**
+
+```arabic
+٤٧٥ - عمر بن هَارُون الْبَلْخِي مَتْرُوك الحَدِيث بَصرِي
+```
+
+- **Terjemahan:** Umar bin Harun al-Balkhi, matruk al-hadith.
+- **Status:** terverifikasi langsung; ini penilaian eksplisit al-Nasa’i atas Umar bin Harun.
+
+### 6. Ibn ‘Adi, al-Kamil fi Du‘afa’ al-Rijal
+
+- **Kitab:** الكامل في ضعفاء الرجال.
+- **Pengarang:** Ibn ‘Adi (w. 365 H).
+- **Lokasi:** jilid 6, halaman 57–58, halaman digital 2731–2732.
+- **Tautan:** https://shamela.ws/book/12579/2731
+- **Kutipan penting:**
+
+```arabic
+١٢٠١- عُمَر بْن هارون البلخي.
+... سمعت أحمد بن حنبل يَقُولُ عُمَر بْن هارون لا أروي عَنْهُ شيئا ...
+... كَانَ عَبد الرَّحْمَنِ بْنَ مَهْدِيٍّ يَقُولُ لَمْ تكن لَهُ قيمة عندي ...
+... وَقَالَ النسائي عُمَر بْن هارون البلخي متروك الحديث.
+```
+
+- **Catatan:** Ibn ‘Adi menghimpun beberapa kritik terhadap Umar bin Harun, termasuk yang dinisbatkan kepada Ahmad, ‘Abd al-Rahman bin Mahdi, Yahya, al-Sa‘di, dan al-Nasa’i. Setiap ucapan harus tetap dinisbatkan kepada tokoh yang disebut Ibn ‘Adi.
+- **Status:** terverifikasi langsung; pembacaan ini memperkuat dokumentasi kritik terhadap Umar, tetapi belum membuktikan keterlibatannya dalam sanad Ibn Majah.
+
+## Prioritas penelusuran yang masih terbuka
+
+1. **‘Ilal al-Daraquthni:** pembahasan nomor 2703 telah ditemukan dan dibaca langsung. Periksa jalur-jalur lain yang berkaitan dan pastikan konteks keseluruhan pembahasan.
+2. **Sumber jalur Umar bin Harun:** jalur Umar dari Jarir dalam ‘Ilal al-Daraquthni telah diverifikasi. Masih perlu dicari sumber riwayat Ubadah yang disebut al-Tabarani dan dibandingkan dengan jalur Umar tersebut.
+3. **Kitab rijal:** Umar bin Harun telah diperiksa pada al-Nasa’i dan Ibn ‘Adi. Biografi Baqiyyah, Tsaur, Khalid bin Ma‘dan, Makhul, Abu Ahmad al-Marrar bin Hamuwiyah, Jarir bin ‘Abd al-Hamid, dan Ibrahim bin Muhammad bin Abi Yahya masih harus dilengkapi dari sumber rijal.
+4. **Kitab tentang tadlis:** pastikan tingkatan Baqiyyah, bentuk-bentuk tadlis yang dinisbatkan kepadanya, dan kaidah penerimaan periwayatan mu‘an‘an.
+5. **Sumber jalur sahabat lain:** jalur Abu al-Darda telah dibaca melalui al-Bayhaqi; jalur Mu‘adz telah disebut dalam ‘Ilal al-Daraquthni; jalur Ubadah masih harus ditemukan dan dibaca langsung.
+6. **Sumber kritik klasik:** telusuri redaksi asli al-Bushiri, al-Mundhiri, al-Nawawi, Ibn Hajar, al-Dhahabi, dan al-Daraquthni.
 
 ## Log sumber
 
-Belum ada entri yang ditandai terverifikasi penuh dalam dokumen ini. Temuan awal tercatat di [Audit Referensi](01-audit-referensi.md). Setiap entri baru harus disertai tautan halaman yang benar-benar dibaca.
+Sumber yang telah dibaca langsung dan dicatat pada sesi ini: ‘Ilal al-Daraquthni 12/269; Sunan Ibn Majah, halaman 384; al-Sunan al-Kubra 6/627; Syu‘ab al-Iman 5/287; al-Du‘afa’ wa al-Matrukun, halaman 84; dan al-Kamil fi Du‘afa’ al-Rijal 6/57–58. Penelusuran belum menyeluruh; jangan menganggap daftar ini sebagai seluruh sumber hadis.
