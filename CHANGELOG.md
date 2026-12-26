@@ -16,6 +16,7 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Mempertahankan pembaca Markdown, daftar isi, metadata, navigasi antarartikel, dan tautan artikel berbasis ID.
 - Menambahkan gaya landing page yang responsif dan menghindari kartu besar.
 - Menaikkan versi query aset CSS dan JavaScript untuk menghindari cache lama.
+- Menyelaraskan teks fallback dan pesan kesalahan dengan katalog gabungan `articles/index.json`.
 
 ### Validasi
 
