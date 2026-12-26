@@ -95,3 +95,14 @@ Centang hanya jika kriteria benar-benar terpenuhi dan bukti sudah dicatat pada d
 - [ ] Memverifikasi teks primer al-Mu‘jam al-Kabir yang dinisbatkan al-Haythami.
  
 **Status Tahap 2 tetap berjalan.** Penemuan teks primer dan identifikasi Hāmid menambah kelengkapan jalur Ubadah, tetapi dua perawi utama masih perlu audit rijal.
+
+## Pembaruan lanjutan sesi 2026-12-27: biografi Jarir
+
+- [x] Membaca biografi Jarir bin ‘Abd al-Hamid dalam *Tahdhib al-Tahdhib* 2/583–585, no. 969.
+- [x] Mencatat penilaian Ibn Sa‘d, Ibn ‘Ammar, Abu Khaythama, al-‘Ijli, Ibn Abi Hatim, dan al-Nasa’i.
+- [x] Mencatat pernyataan Abu Khaythama: «لم يكن يدلس».
+- [ ] Menemukan biografi rijal Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi.
+- [ ] Menelusuri penilaian rijal Hāmid bin Yahya al-Balkhi.
+- [ ] Memverifikasi teks primer al-Mu‘jam al-Kabir untuk jalur Ubadah.
+
+**Catatan analitis:** Jarir dinilai tsiqah dan disebut tidak melakukan tadlis. Ini mengurangi persoalan ‘an‘anah Jarir pada jalur Ubadah, tetapi tidak menghilangkan kelemahan Umar bin Harun yang matruk atau masalah sama‘ Khalid dari Ubadah.
