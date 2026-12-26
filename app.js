@@ -1,5 +1,5 @@
 /**
- * Arsip Tutorial - Pembaca Artikel Markdown Offline / Statis
+ * Artikel - Pembaca Markdown Statis
  * Murni Vanilla JS tanpa pustaka eksternal.
  * Palet warna: #215d3e & #0a2e27
  */
@@ -512,7 +512,7 @@
   async function loadIndexData() {
     try {
       // Muat katalog relatif agar halaman tetap berjalan di subpath hosting.
-      const indexPath = document.body.dataset.index || 'docs/index.json';
+      const indexPath = document.body.dataset.index || 'articles/index.json';
       const res = await fetch(indexPath.replace(/^\/+/, ''));
       if (!res.ok) {
         throw new Error(`Gagal membaca articles/index.json (${res.status} ${res.statusText})`);
@@ -520,7 +520,7 @@
       const data = await res.json();
       state.articles = data.articles || [];
       state.siteConfig = {
-        siteTitle: data.siteTitle || 'Arsip Tutorial',
+        siteTitle: data.siteTitle || 'Artikel',
         siteDescription: data.siteDescription || ''
       };
 
