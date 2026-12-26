@@ -3,6 +3,24 @@
   "siteDescription": "Kumpulan artikel keislaman dan tutorial.",
   "articles": [
     {
+      "id": "sanad-ambigu-amr-bin-syu-aib",
+      "title": "Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya",
+      "file": "articles/sanad-ambigu-amr-bin-syu-aib.md",
+      "category": "Musthalah Hadis",
+      "tags": [
+        "sanad",
+        "hadis",
+        "Amr bin Syu'aib",
+        "Syu'aib",
+        "Abdullah bin Amr",
+        "periwayatan"
+      ],
+      "date": "2026-12-27",
+      "author": "Arsip Artikel",
+      "description": "Menelaah ambiguitas dhamir pada sanad Amr bin Syu'aib dari ayahnya, dari kakeknya, berdasarkan penjelasan Adz-Dzahabi dalam Tarikh al-Islam.",
+      "section": "Keislaman"
+    },
+    {
       "id": "kisah-nabi-yaqub",
       "title": "Kisah Nabi Yaqub",
       "file": "articles/kisah-nabi-yaqub.md",
