@@ -83,3 +83,15 @@ Ibn Hajar, *Tahdhib al-Tahdhib* edisi Dubai, 2/583–585, no. 969, halaman digit
 Penilaian tersebut mendukung bahwa Jarir adalah perawi tsiqah dan menurut Abu Khaythama bukan mudallis. Ini relevan bagi sighat «عن» Jarir dari Umar dalam jalur J-04. Namun, biografi ringkas ini tidak mencantumkan Umar dalam daftar guru Jarir. Sanad al-Tabarani tetap menjadi bukti bahwa Jarir meriwayatkan jalur ini dari Umar, sedangkan daftar guru yang tidak menyebut Umar bukan bukti mutlak tidak adanya sama‘.
 
 **Status rijal J-04:** Jarir telah memiliki biografi dan ta‘dil yang dapat dicatat. Ahmad bin Yahya bin Khalid bin Hayyan masih belum ditemukan biografi rijal memadai; Hāmid bin Yahya telah teridentifikasi, tetapi penilaian rijalnya masih perlu ditelusuri.
+
+## Tambahan rijal J-04: Hāmid bin Yahya al-Balkhi
+
+Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 3/301, no. 1338, halaman digital 1259: https://shamela.ws/book/2170/1259, menyebut:
+
+~~~arabic
+حامد بن يحيى البلخي وهو ابن يحيى بن هانئ ... سئل أبي عنه فقال: صدوق
+~~~
+
+Dengan demikian, Hāmid bin Yahya al-Balkhi pada sanad al-Tabarani dapat diidentifikasi sebagai Hāmid bin Yahya bin Hani’ al-Balkhi, dan Abu Hatim menilainya **صدوق**. Identifikasi ini cocok dengan biografi no. 1063 dalam *Tahdhib al-Kamal* 5/325–326. Nama Arab pada sanad tetap حامد, bukan حميد.
+
+Status rijal J-04: Jarir bin ‘Abd al-Hamid tsiqah; Hāmid bin Yahya al-Balkhi shaduq; Umar bin Harun matruk; Ahmad bin Yahya bin Khalid bin Hayyan masih belum ditemukan biografi rijal memadai. Khalid bin Ma‘dan dari Ubadah masih memiliki catatan tidak disebut sama‘-nya oleh al-Mizzi.
