@@ -29,10 +29,11 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbaru
 **Status: Implementasi awal selesai, menunggu validasi visual**
 
 - [x] Bagian pengenalan singkat situs.
-- [x] Area artikel pilihan.
-- [x] Daftar artikel terbaru.
-- [x] Akses penjelajahan kategori dan koleksi.
+- [x] Daftar seluruh kategori sebagai tautan langsung.
+- [x] Daftar seluruh judul artikel sebagai tautan langsung.
+- [x] Urutan artikel berdasarkan tanggal terbaru.
 - [x] Footer sederhana.
+- [x] Menghapus bagian artikel pilihan, daftar terbaru terbatas, dan indeks koleksi agar beranda hanya memiliki tiga bagian utama.
 - [x] Menghindari kartu besar yang menghabiskan ruang layar.
 - [ ] Evaluasi komposisi setelah melihat hasil pada perangkat nyata.
 
