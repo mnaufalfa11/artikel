@@ -240,3 +240,14 @@ Dalam salinan *al-Mu‘jam al-Kabir* al-Tabarani (book_id 1733), pencarian redak
 - [x] Menelusuri beberapa redaksi jalur Ubadah dalam *al-Mu‘jam al-Kabir*.
 - [ ] Menemukan penilaian jarh wa ta‘dil khusus Ahmad.
 - [ ] Melanjutkan audit jalur Mu‘adz dan bukti khusus hubungan Baqiyyah–Umar bin Harun pada hadis Ibn Majah.
+
+## Tambahan pencarian rijal Ahmad bin Yahya (2026-12-27)
+
+Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-kitab berikut juga belum menghasilkan entri khusus:
+- *al-Thiqat* Ibn Hibban (book_id 5816).
+- *al-Thiqat* al-‘Ijli, edisi Qal‘aji (book_id 9170).
+- *al-Thiqat* al-‘Ijli, edisi al-Bastawi (book_id 5825).
+- *al-Thiqat mimman lam yaqa‘ fi al-kutub al-sittah* Ibn Qatlubugha (book_id 96165).
+- *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
+
+Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
