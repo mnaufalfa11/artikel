@@ -179,3 +179,22 @@ Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membu
 ### Pemeriksaan silang tambahan: daftar guru Baqiyyah (2026-12-27)
 
 Dibaca langsung *Tahdhib al-Kamal* no. 738, 4/192–195 (https://shamela.ws/book/3722/1707). Daftar guru Baqiyyah mencantumkan Tsaur bin Yazid, tetapi nama Umar bin Harun tidak tampak pada bagian daftar yang diperiksa. Sebaliknya, daftar perawi dari Umar bin Harun pada *Tahdhib al-Kamal* 21/521–522 (https://shamela.ws/book/3722/11169) juga tidak menyebut Baqiyyah. Pemeriksaan silang ini belum membuktikan ketiadaan hubungan secara mutlak karena daftar rijal tidak selalu lengkap. Akan tetapi, sampai sekarang tidak ditemukan bukti positif eksplisit bahwa Baqiyyah menerima hadis ini dari Umar. Hipotesis al-Albani tetap belum terkonfirmasi. Relasi umum Baqiyyah–Tsaur tercatat, tetapi sanad Ibn Majah tetap menggunakan «عن ثور» sehingga sama‘ untuk hadis ini belum terbukti.
+
+## Pembaruan sesi 2026-12-27: pemisahan varian Mu'adz dan audit sanad empat malam
+
+- [x] Membaca langsung al-Daraqutni, al-'Ilal no. 2703, 12/269.
+- [x] Membaca langsung Ibn al-Jawzi, al-'Ilal al-Mutanahiyah no. 934, 2/77–78.
+- [x] Membaca langsung Ibn 'Asakir, Tarikh Dimashq 43/93.
+- [x] Membaca langsung Ibn Qudamah, Fadl Yawm al-Tarwiyah wa 'Arafah no. 15.
+- [x] Membaca langsung al-Daylami, al-Firdaws no. 5937; halaman yang diperiksa tidak memuat sanad lengkap.
+- [x] Membaca langsung al-Isfahani, al-Targhib wa al-Tarhib no. 374, varian lima malam.
+- [x] Memeriksa jarh 'Abd al-Rahim bin Zayd melalui Ibn Abi Hatim dan al-Mizzi.
+- [x] Memeriksa penilaian Zayd al-'Ammi dan Suwayd bin Sa'id.
+- [ ] Menelusuri identitas 'Abd al-Rahman bin Zayd pada varian lima malam secara terpisah.
+- [ ] Menyelesaikan audit seluruh jalur hadis utama Ibn Majah dan varian al-Daraqutni.
+
+**Temuan inti:** ada dua riwayat berbeda yang sama-sama dinisbatkan kepada Mu'adz. Pertama, varian al-Daraqutni no. 2703: Umar bin Harun → Jarir → Tsaur → Makhul, yang disandarkan kepada Mu'adz secara marfu'; al-Daraqutni menyatakan bentuk mahfuz mauquf dari Makhul. Kedua, hadis empat malam: Suwayd → 'Abd al-Rahim bin Zayd → ayahnya → Wahb bin Munabbih → Mu'adz. Hadis empat malam bukan jalur penguat hadis Ibn Majah no. 1782. 'Abd al-Rahim dinilai sangat lemah/ditinggalkan oleh sejumlah kritikus.
+
+Perbedaan nama: sumber empat malam (Ibn al-Jawzi, Ibn 'Asakir, Ibn Qudamah) menulis عبد الرحيم بن زيد; al-Isfahani pada varian lima malam menulis عبد الرحمن بن زيد. Tahdhib al-Kamal 10/57 menyebut keduanya sebagai dua putra Zayd. Jangan satukan tanpa bukti.
+
+Rincian ada dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riwayat-muadh-dan-hadis-empat-malam.md). Tahap 2 masih berjalan; tahap 3 dan 4 diperbarui sebagian; tahap 5–7 belum selesai.
