@@ -197,3 +197,17 @@ Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-k
 - *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
 
 Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
+
+## Pembaruan analisis 2026-12-27: dugaan perawi yang digugurkan
+
+Al-Daraqutni no. 2703 membahas jalur Tsaur → Makhul. Pada varian Umar bin Harun, Umar meriwayatkan dari Jarir, dari Tsaur, dari Makhul, lalu menyandarkannya kepada Mu‘adz secara marfu‘. Bentuk mahfuz menurut al-Daraqutni ialah mauquf dari Makhul. Ini tidak membahas sanad Ibn Majah melalui Khalid bin Ma‘dan.
+
+Ibn Hajar dalam Nata'ij al-Afkar 5/77 membandingkan jalur al-Tabarani melalui Umar bin Harun dari Tsaur → Khalid → Ubadah dengan jalur Ibn Majah melalui Baqiyyah dari Tsaur → Khalid → Abu Umamah. Ia menyebut Baqiyyah صدوق كثير التدليس dan meriwayatkannya dengan ‘an‘anah.
+
+Al-Albani no. 521 mengajukan kemungkinan bahwa Umar adalah guru Baqiyyah yang digugurkan: «فلا أستبعد أن يكون هو الذي تلقاه بقية عنه ثم دلسه وأسقطه». Pada no. 5163 ia tetap memakai «يمكن أن يكون».
+
+**Terbukti:** Umar meriwayatkan versi hadis ini dari Tsaur melalui jalur tersendiri; Baqiyyah meriwayatkan sanad Ibn Majah dari Tsaur secara mu‘an‘an; Ibn Hajar mengkritik ‘an‘anah Baqiyyah.
+
+**Belum terbukti:** Baqiyyah menerima hadis khusus ini dari Umar. Belum ditemukan sanad eksplisit seperti «حدثني عمر بن هارون» pada hadis ini. Maka redaksi ilmiah yang tepat ialah: al-Albani menduga Umar mungkin merupakan perawi yang diterima Baqiyyah lalu digugurkan melalui tadlis; sumber yang diperiksa belum memastikan dugaan itu.
+
+Jalur Makhul/Mu‘adz juga harus dipisahkan dari jalur hadis lain tentang empat/lima malam yang dinisbatkan kepada Mu‘adz melalui ‘Abd al-Rahim bin Zayd al-‘Ammi. Itu sanad dan matan berbeda.
