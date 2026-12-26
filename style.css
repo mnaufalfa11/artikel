@@ -1137,3 +1137,50 @@ a:hover {
     animation: none;
   }
 }
+
+
+/* Beranda ringkas: pengenalan, kategori, dan daftar judul artikel */
+.home-categories-section {
+  padding: 2rem 0;
+}
+
+.home-articles-section {
+  padding: 2rem 0;
+}
+
+.home-article-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border);
+}
+
+.home-article-link {
+  display: block;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-primary-dark);
+  font-size: .98rem;
+  font-weight: 550;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color .15s ease, padding-left .15s ease;
+}
+
+.home-article-link:hover,
+.home-article-link:focus-visible {
+  color: var(--color-primary);
+  padding-left: .25rem;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .home-categories-section,
+  .home-articles-section {
+    padding: 1.55rem 0;
+  }
+
+  .home-article-link {
+    padding: .8rem 0;
+    font-size: .94rem;
+  }
+}
