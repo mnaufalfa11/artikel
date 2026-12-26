@@ -158,3 +158,9 @@ Ibn Hajar, *Tahdhib al-Tahdhib* 2/583–585, no. 969 (https://shamela.ws/book/12
 Pada jalur Ubadah, Jarir meriwayatkan dari Umar bin Harun dengan صيغة «عن». Keterangan Abu Khaythama bahwa Jarir tidak melakukan tadlis berarti tidak tepat memperlakukan ‘an‘anah Jarir sebagai cacat tadlis tanpa bukti lain. Akan tetapi, keterangan ini bukan bukti tersendiri bahwa Jarir bertemu atau mendengar dari Umar; bukti periwayatan pada hadis ini tetap berasal dari sanad al-Tabarani yang secara eksplisit menyebut Umar sebagai perawi yang dimaksud.
 
 Kualitas Jarir yang tsiqah tidak menghilangkan cacat besar pada Umar bin Harun yang dinilai matruk. Dengan demikian, titik kritik utama jalur J-04 tetap Umar bin Harun, disertai pemeriksaan sambungan Khalid bin Ma‘dan dari Ubadah yang menurut al-Mizzi tidak disebutkan sama‘-nya.
+
+## 11. Penilaian rijal Hāmid bin Yahya al-Balkhi
+
+Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 3/301, no. 1338 (https://shamela.ws/book/2170/1259), menyebut Hāmid bin Yahya al-Balkhi sebagai putra Yahya bin Hani’. Ayah Ibn Abi Hatim ditanya tentangnya dan menjawab: «صدوق». Dengan ini, Hāmid pada sanad al-Tabarani dapat dinilai shaduq berdasarkan identifikasi nama dan nisbah yang cocok dengan biografi al-Mizzi, *Tahdhib al-Kamal* no. 1063.
+
+Penilaian ini berarti Hāmid bukan titik kritik utama yang telah terbukti pada jalur J-04. Namun, sanad tetap memuat Umar bin Harun yang matruk. Ahmad bin Yahya bin Khalid bin Hayyan masih belum memiliki biografi rijal yang cukup dalam hasil pencarian sesi ini.
