@@ -4,6 +4,10 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ## 2026-12-26
 
+### Perbaikan cache beranda
+
+- Menaikkan versi cache JavaScript menjadi `app.js?v=5` setelah penghapusan label beranda agar browser mengambil kode terbaru, bukan salinan `v=4` yang tersimpan.
+
 ### Penyederhanaan label beranda
 
 - Menghapus label kecil “Ruang Baca dan Dokumentasi”, “Jelajahi”, dan “Koleksi Tulisan”; judul bagian Kategori dan Semua Artikel tetap dipertahankan.
