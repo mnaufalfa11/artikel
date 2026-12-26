@@ -2,6 +2,10 @@
 
 Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
+## 2026-12-27 (pembaruan kategori)
+
+- Mengubah kategori artikel “Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya” menjadi **Hadis**. Kategori pada halaman artikel dan daftar artikel diselaraskan. Kategori bersifat dinamis dari data artikel, sehingga kategori Hadis otomatis muncul pada navigasi kategori.
+
 ## 2026-12-27
 
 ### Publikasi artikel sanad ambigu
