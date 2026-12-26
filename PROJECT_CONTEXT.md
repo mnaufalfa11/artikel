@@ -30,7 +30,7 @@ Konten artikel disimpan sebagai berkas Markdown. Daftar artikel dan metadata dik
 
 ## Kondisi antarmuka saat ini
 
-Landing page awal sudah diimplementasikan pada root situs. Header memuat Beranda, Kategori (dropdown dinamis), dan Tentang. Beranda menampilkan pengenalan, artikel pilihan, tulisan terbaru, kategori/koleksi, dan footer. Halaman kategori serta Tentang menggunakan hash route.
+Landing page berada pada root situs. Header memuat Beranda, Kategori (dropdown dinamis), dan Tentang. Beranda memiliki tiga bagian utama: pengenalan situs, daftar kategori yang dapat diklik, dan daftar seluruh judul artikel yang dapat dibuka langsung. Kategori dan daftar artikel dibangun dinamis dari `articles/index.json`; daftar artikel diurutkan dari tanggal terbaru dan hanya menampilkan judul. Halaman kategori serta Tentang menggunakan hash route.
 
 Pembaca artikel lama tetap dipertahankan sebagai tampilan terpisah. Sidebar pencarian dan daftar artikel tampil saat sebuah artikel dibuka. Validasi visual dan fungsional lintas perangkat masih perlu dilakukan.
 
@@ -50,7 +50,7 @@ Struktur dan fungsi pemuatan Markdown yang sudah ada perlu dipertahankan selama 
 
 ## Fitur yang direncanakan
 
-- Landing page dengan pengenalan situs, artikel unggulan, artikel terbaru, dan akses penjelajahan kategori.
+- Landing page dengan tiga bagian: pengenalan situs, tautan kategori, dan daftar seluruh judul artikel.
 - Halaman atau tampilan daftar artikel berdasarkan kategori.
 - Halaman Tentang.
 - Pembaca artikel yang nyaman, termasuk daftar isi dan navigasi antarartikel.
