@@ -52,3 +52,20 @@ Matriks ini belum lengkap. Jangan menyimpulkan adanya penguatan atau pemalsuan s
 
 ### Catatan penerapan tingkat keempat Baqiyyah
 Ibn Hajar menyatakan bahwa perawi tingkat keempat tidak dijadikan hujah kecuali pada riwayat yang mereka nyatakan sama‘-nya secara eksplisit. Karena itu, dua contoh sama‘ Baqiyyah dari Tsaur pada riwayat lain tidak menyelesaikan masalah ‘an‘anah pada J-01. Keduanya hanya membuktikan bahwa hubungan sama‘ langsung antara Baqiyyah dan Tsaur memang terjadi pada sebagian riwayat.
+
+## Pembaruan J-04 setelah pembacaan ulang teks primer
+
+**Koreksi nama perawi kedua:** teks al-Tabarani menulis **حَامِدُ بْنُ يَحْيَى الْبَلْخِيّ**, bukan حميد بن يحيى. Karena itu, tuliskan Hāmid bin Yahya al-Balkhi (atau Hamid dengan transliterasi sederhana) secara konsisten. Jangan tulis Humayd/حميد.
+
+Sanad lengkap sesuai teks al-Tabarani:
+Ahmad bin Yahya bin Khalid bin Hayyan → Hāmid bin Yahya al-Balkhi → Jarir bin ‘Abd al-Hamid → Umar bin Harun al-Balkhi → Tsaur bin Yazid → Khalid bin Ma‘dan → ‘Ubadah bin al-Shamit → Nabi ﷺ.
+
+Teks al-Tabarani menyisipkan penjelasan identitas perawi mubham: «عَنْ رَجُلٍ وَهُوَ: عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ». Jadi Umar bukan hasil dugaan peneliti, melainkan identifikasi eksplisit dalam teks sumber. Setelah matan, al-Tabarani menulis: «لَمْ يَرْوِ هَذَا الْحَدِيثَ عَنْ ثَوْرٍ إِلَّا عُمَرُ بْنُ هَارُونَ، تَفَرَّدَ بِهِ: جَرِيرٌ». Perhatikan bahwa sanad yang tercetak menempatkan Jarir sebagai perawi dari Umar; jangan meratakan susunan ini menjadi Jarir → Tsaur.
+
+**Rijal yang sudah ditemukan untuk Hāmid:** al-Mizzi, *Tahdhib al-Kamal* no. 1063, jilid 5, halaman 325–326, halaman digital 2403–2404: https://shamela.ws/book/3722/2403. Nama lengkapnya Hāmid bin Yahya bin Hani’ al-Balkhi, Abu ‘Abd Allah, penduduk Tarsus. Al-Mizzi mencantumkan Umar bin Harun al-Balkhi di antara guru-gurunya; daftar muridnya mencakup Abu Dawud dan sejumlah perawi lain. Kutipan halaman ini belum memberikan penilaian jarh wa ta‘dil eksplisit dari al-Mizzi sendiri. Jangan menganggap daftar guru/murid sebagai ta‘dil.
+ 
+**Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi:** nama dan nisbah al-Raqqi terbaca pada teks al-Tabarani, *al-Mu‘jam al-Awsat* 1/57, no. 159: https://shamela.ws/book/28171/160. Pencarian di *Tarikh Baghdad* menemukan penyebutan namanya dalam sanad lain (12/72, halaman digital 6603: https://shamela.ws/book/736/6603), tetapi bukan biografi rijal yang memuat penilaian. Pencarian frasa nama pada *al-Mu‘jam al-Kabir* menunjukkan beberapa sanad lain melalui dirinya; itu membuktikan pemakaian namanya oleh al-Tabarani, bukan otomatis status keadilannya.
+
+**Jarir bin ‘Abd al-Hamid:** identitas nama lengkap dan nisbah al-Dabbi/al-Razi muncul dalam *Tahdhib al-Kamal* pada berbagai tempat sebagai guru atau murid perawi lain. Biografi lengkap dan penilaian langsung atasnya masih harus ditemukan pada entri khususnya sebelum status rijalnya dirumuskan.
+
+Sumber primer J-04: https://shamela.ws/book/28171/160.
