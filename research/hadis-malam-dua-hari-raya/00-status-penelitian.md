@@ -106,3 +106,12 @@ Centang hanya jika kriteria benar-benar terpenuhi dan bukti sudah dicatat pada d
 - [ ] Memverifikasi teks primer al-Mu‘jam al-Kabir untuk jalur Ubadah.
 
 **Catatan analitis:** Jarir dinilai tsiqah dan disebut tidak melakukan tadlis. Ini mengurangi persoalan ‘an‘anah Jarir pada jalur Ubadah, tetapi tidak menghilangkan kelemahan Umar bin Harun yang matruk atau masalah sama‘ Khalid dari Ubadah.
+
+## Pembaruan sesi 2026-12-27: ta‘dil Hāmid bin Yahya
+
+- [x] Membaca biografi Hāmid bin Yahya al-Balkhi dalam *al-Jarh wa al-Ta‘dil* 3/301, no. 1338.
+- [x] Memastikan Abu Hatim menilainya «صدوق».
+- [x] Mencocokkan identitasnya dengan biografi Hāmid bin Yahya bin Hani’ dalam *Tahdhib al-Kamal* no. 1063.
+- [ ] Menemukan biografi rijal Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi.
+
+**Status jalur Ubadah:** Jarir tsiqah dan bukan mudallis menurut Abu Khaythama; Hāmid shaduq menurut Abu Hatim; Umar bin Harun matruk; Ahmad bin Yahya masih belum teridentifikasi status rijalnya.
