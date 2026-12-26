@@ -1,3 +1,25 @@
+## Posisi penelitian baru — 2026-12-27
+
+Kerangka penelitian **Pandangan Ulama Salaf tentang Bentuk Bumi** telah dibuat di:
+https://github.com/mnaufalfa11/artikel/tree/main/research/pandangan-ulama-salaf-bentuk-bumi
+
+Dokumen yang tersedia:
+- README.md
+- 00-status-penelitian.md
+- 01-kerangka-metodologi.md
+- 02-hadis-dan-takhrij.md
+- 03-pernyataan-bumi-datar.md
+- 04-pernyataan-bumi-bulat.md
+- 05-analisis-kritis.md
+- 06-kesimpulan.md
+- catatan-perkembangan.md
+- konteks-chat-baru.md
+- panduan-perintah-chat.md
+
+Status: baru kerangka; belum ada hadis atau perkataan ulama yang dinyatakan terverifikasi. Langkah berikutnya adalah menyelesaikan Tahap 1 secara substantif, lalu memulai inventarisasi hadis Baitul Ma'mur dari kitab hadis primer melalui MCP Shamela.
+
+Prinsip penting: jangan menganggap ungkapan «بحذاء الكعبة» otomatis membuktikan bumi datar. Pastikan status frasa dalam matan, makna bahasa, penjelasan ulama, dan premis geometrisnya. Teliti juga pendapat ulama yang menyatakan bumi bulat; hasil akhir harus mengikuti bukti.
+
 # Catatan Sesi Terakhir
 
 Dokumen serah-terima untuk melanjutkan pekerjaan di percakapan berikutnya.
