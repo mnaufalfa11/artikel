@@ -6,7 +6,7 @@ Matriks ini memisahkan jalur yang benar-benar berbeda. Kesamaan tema atau sebagi
 
 | ID | Sumber | Sahabat/ujung sanad | Rangkaian sanad sebagaimana sumber | Status riwayat | Titik kritik | Potensi penguatan |
 |---|---|---|---|---|---|---|
-| J-01 | Sunan Ibn Majah no. 1782 | Abu Umamah | Abu Ahmad al-Marrar bin Hamuwiyah → Muhammad bin al-Mushaffa → Baqiyyah → Tsaur bin Yazid → Khalid bin Ma‘dan → Abu Umamah → Nabi ﷺ | Marfu‘ | ‘An‘anah Baqiyyah dari Tsaur; status Baqiyyah sebagai mudallis tingkat keempat perlu diterapkan secara khusus. Al-Marrar telah dinilai tsiqah dalam nukilan Salih bin Ahmad | Belum ditentukan |
+| J-01 | Sunan Ibn Majah no. 1782 | Abu Umamah | Abu Ahmad al-Marrar bin Hamuwiyah → Muhammad bin al-Mushaffa → Baqiyyah → Tsaur bin Yazid → Khalid bin Ma‘dan → Abu Umamah → Nabi ﷺ | Marfu‘ | ‘An‘anah Baqiyyah dari Tsaur. Menurut definisi tingkat keempat Ibn Hajar, riwayat Baqiyyah tidak dijadikan hujah kecuali ia menyatakan sama‘ secara eksplisit pada hadis yang dinilai. Al-Marrar dinilai tsiqah dalam nukilan Salih bin Ahmad | Kelemahan sambungan Baqiyyah → Tsaur tetap ada; sama‘ pada riwayat lain tidak menghapusnya |
 | J-02 | ‘Ilal al-Daraquthni no. 2703, varian Umar bin Harun | Mu‘adz bin Jabal | Umar bin Harun → Jarir bin ‘Abd al-Hamid → Tsaur bin Yazid → Makhul; kemudian disandarkan kepada Mu‘adz bin Jabal dari Nabi ﷺ | Marfu‘ menurut varian yang diriwayatkan Umar; al-Daraquthni menyatakan bentuk mahfuz mauquf pada Makhul | Umar bin Harun dinilai matruk; perlu periksa konteks perbedaan riwayat. Tidak ada penyebutan Baqiyyah dalam sanad ini | Tidak boleh otomatis menjadi penguat J-01; perbedaan Makhul/Khalid dan Abu Umamah/Mu‘adz perlu dianalisis |
 | J-03 | Al-Bayhaqi, al-Sunan al-Kubra 6/627, no. 6365; Syu‘ab al-Iman 5/287, no. 3438 | Abu al-Darda | Muhammad bin Musa bin al-Fadl → Abu al-‘Abbas al-Ashamm → al-Rabi‘ → al-Syafi‘i → Ibrahim bin Muhammad → Tsaur bin Yazid → Khalid bin Ma‘dan → Abu al-Darda | Mauquf pada Abu al-Darda | Ibrahim bin Muhammad bin Abi Yahya; al-Dhahabi dikutip dalam catatan edisi: «موقوف منقطع مرتين وفيه إبراهيم» | Belum ditentukan; kelemahan dan bentuk mauquf harus dianalisis |
 | J-04 | Al-Tabarani, al-Mu‘jam al-Awsat 1/57, no. 159 | Ubadah bin al-Shamit | Ahmad bin Yahya bin Khalid bin Hayyan → Hamid bin Yahya al-Balkhi → Jarir bin ‘Abd al-Hamid → Umar bin Harun → Tsaur → Khalid bin Ma‘dan → Ubadah → Nabi ﷺ | Marfu‘ | Umar bin Harun matruk; al-Mizzi menyebut sama‘ Khalid dari Ubadah tidak tercatat («ولم يذكر سماعا منه») | Sangat lemah sebagai jalur mandiri; tidak otomatis menguatkan J-01 |
@@ -19,7 +19,7 @@ Matriks ini memisahkan jalur yang benar-benar berbeda. Kesamaan tema atau sebagi
 3. **J-05 bukan sanad Ibn Majah:** jalur Makhul yang dibahas al-Daraquthni berbeda dari sanad Ibn Majah yang melalui Khalid bin Ma‘dan. Perbedaan ini harus dipertahankan dalam analisis.
 4. **J-03:** al-Bayhaqi membawa riwayat melalui al-Syafi‘i dan Ibrahim bin Muhammad. Matan berhenti pada Abu al-Darda. Catatan kaki edisi mengutip komentar al-Dhahabi bahwa riwayat itu mauquf, terputus dua kali, dan mengandung Ibrahim.
 
-### Bukti relasi Baqiyyah → Tsaur\n\nDi luar hadis yang diteliti, dua riwayat menunjukkan lafaz tahdits langsung: al-Bayhaqi, *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270) dan Ibn ‘Abd al-Barr, *al-Tamhid* 6/552 (https://shamela.ws/book/236/3709), keduanya memuat «حدثني ثور بن يزيد». Ini membuktikan sama‘ Baqiyyah dari Tsaur pada riwayat lain, bukan pada hadis Ibn Majah no. 1782 yang tetap memakai «عن».\n\n## Format pengembangan setiap jalur
+### Bukti relasi Baqiyyah → Tsaur\n\nDi luar hadis yang diteliti, dua riwayat menunjukkan lafaz tahdits langsung: al-Bayhaqi, *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270) dan Ibn ‘Abd al-Barr, *al-Tamhid* 6/552 (https://shamela.ws/book/236/3709), keduanya memuat «حدثني ثور بن يزيد». Ini membuktikan sama‘ Baqiyyah dari Tsaur pada riwayat lain, bukan pada hadis Ibn Majah no. 1782 yang tetap memakai «عن». Ibn Hajar mendefinisikan tingkat keempat sebagai perawi yang riwayatnya tidak dijadikan hujah kecuali jika sama‘ dinyatakan eksplisit pada riwayat itu sendiri (Tabaqat al-Mudallisin, hlm. 14; https://shamela.ws/book/1186/10).\n\n## Format pengembangan setiap jalur
 
 - **ID jalur:**
 - **Sumber primer dan tautan:**
@@ -40,3 +40,7 @@ Matriks ini memisahkan jalur yang benar-benar berbeda. Kesamaan tema atau sebagi
 ## Peringatan
 
 Matriks ini belum lengkap. Jangan menyimpulkan adanya penguatan atau pemalsuan sebelum sanad lengkap, identitas perawi, dan independensi jalur diperiksa.
+
+
+### Catatan penerapan tingkat keempat Baqiyyah
+Ibn Hajar menyatakan bahwa perawi tingkat keempat tidak dijadikan hujah kecuali pada riwayat yang mereka nyatakan sama‘-nya secara eksplisit. Karena itu, dua contoh sama‘ Baqiyyah dari Tsaur pada riwayat lain tidak menyelesaikan masalah ‘an‘anah pada J-01. Keduanya hanya membuktikan bahwa hubungan sama‘ langsung antara Baqiyyah dan Tsaur memang terjadi pada sebagian riwayat.
