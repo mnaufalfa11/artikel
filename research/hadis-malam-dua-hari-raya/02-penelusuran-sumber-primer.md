@@ -179,3 +179,20 @@ Kedua contoh membuktikan Baqiyyah pernah menyatakan sama‘ langsung dari Tsaur 
 - Ibn Hajar mendefinisikan tingkat keempat sebagai perawi yang hadisnya tidak dijadikan hujah kecuali pada riwayat yang secara eksplisit menyatakan sama‘, karena banyak melakukan tadlis dari perawi lemah dan majhul. Baqiyyah disebut sebagai contoh.
 - Definisi umum tingkat ini memperjelas mengapa ‘an‘anah Baqiyyah dalam sanad Ibn Majah no. 1782 menjadi masalah. Dua contoh «حدثني ثور بن يزيد» pada riwayat lain membuktikan sama‘ Baqiyyah dari Tsaur secara umum, tetapi tidak menggantikan pernyataan sama‘ pada hadis Ibn Majah itu sendiri.
 
+## 10. Al-Tabarani, al-Mu‘jam al-Awsat, jalur Ubadah bin al-Shamit (pembacaan ulang teks primer)
+
+- **Kitab:** المعجم الأوسط للطبراني.
+- **Pengarang:** al-Tabarani (w. 360 H).
+- **Lokasi:** jilid 1, halaman 57, nomor 159; halaman digital 160.
+- **Tautan:** https://shamela.ws/book/28171/160
+- **Teks sanad dan matan sebagaimana terbaca:**
+
+~~~arabic
+١٥٩ - حَدَّثَنَا أَحْمَدُ بْنُ يَحْيَى بْنِ خَالِدِ بْنِ حَيَّانَ قَالَ: نا حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ قَالَ: نا جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ، عَنْ رَجُلٍ وَهُوَ: عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: «مَنْ صَلَّى لَيْلَةَ الْفِطْرِ وَالْأَضْحَى، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ»
+لَمْ يَرْوِ هَذَا الْحَدِيثَ عَنْ ثَوْرٍ إِلَّا عُمَرُ بْنُ هَارُونَ، تَفَرَّدَ بِهِ: جَرِيرٌ
+~~~
+
+- **Koreksi ejaan nama:** teks Arab adalah **حَامِدُ بْنُ يَحْيَى الْبَلْخِيّ** (Hāmid bin Yahya), bukan **حميد** (Humayd). Gunakan bentuk Hāmid/Hamid sesuai sistem transliterasi yang dipilih, tetapi jangan salah menuliskan nama Arab.
+- **Catatan redaksi:** al-Tabarani menyebut Umar bin Harun secara eksplisit sebagai «رجل» yang dimaksud dalam sanad. Setelah matan, ia menyatakan bahwa hadis ini tidak diriwayatkan dari Tsaur kecuali oleh Umar bin Harun, dan Jarir bersendirian dalam meriwayatkannya (تفرد به جرير). Makna tepat cakupan tafarrud perlu dibaca bersama susunan sanad; jangan mengubahnya menjadi klaim bahwa Jarir meriwayatkan langsung dari Tsaur tanpa Umar.
+- **Jenis teks:** sanad dan matan pengarang al-Tabarani; bukan sekadar nukilan al-Haythami.
+- **Status:** terverifikasi langsung pada teks al-Mu‘jam al-Awsat.
