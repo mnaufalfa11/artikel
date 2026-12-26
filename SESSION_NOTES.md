@@ -19,7 +19,7 @@ Perubahan yang sudah masuk:
 - `articles/index.json`: tidak diubah.
 - Konten Markdown: tidak diubah.
 
-Beranda kini memiliki tiga bagian utama: pengenalan situs, tautan seluruh kategori, dan daftar semua judul artikel. Kategori dirender dinamis dari `articles/index.json`; judul artikel ditampilkan sebagai tautan langsung dan diurutkan dari tanggal terbaru. Bagian artikel pilihan, daftar tulisan terbaru terbatas, serta indeks koleksi telah dihapus. Halaman kategori menampilkan artikel yang sesuai. Pembaca artikel tetap menggunakan mekanisme Markdown yang lama dan dibuka melalui hash ID artikel.
+Beranda kini memiliki tiga bagian utama: pengenalan situs, tautan seluruh kategori, dan daftar semua judul artikel. Label dekoratif “Ruang Baca dan Dokumentasi”, “Jelajahi”, dan “Koleksi Tulisan” dihapus; bagian hanya memakai judul utama. Footer diringkas menjadi nama situs. Kategori dirender dinamis dari `articles/index.json`; judul artikel ditampilkan sebagai tautan langsung dan diurutkan dari tanggal terbaru. Bagian artikel pilihan, daftar tulisan terbaru terbatas, serta indeks koleksi telah dihapus. Halaman kategori menampilkan artikel yang sesuai. Pembaca artikel tetap menggunakan mekanisme Markdown yang lama dan dibuka melalui hash ID artikel.
 
 ## Keputusan yang tetap berlaku
 
