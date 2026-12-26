@@ -7,7 +7,7 @@ tags: [panduan, setup, offline]
 description: Selamat datang di Arsip Tutorial, sistem dokumentasi statis berbasis Markdown.
 ---
 
-# Selamat Datang di Arsip Tutorial
+# Panduan Memulai Arsip Tutorial
 
 Arsip Tutorial adalah pembaca artikel Markdown statis dan mandiri tanpa ketergantungan pada pustaka atau kerangka kerja CSS/JavaScript eksternal. Semua fungsi dijalankan langsung di peramban menggunakan JavaScript murni.
 
