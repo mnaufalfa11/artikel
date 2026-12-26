@@ -125,3 +125,15 @@ Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-k
 - *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
 
 Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
+
+## Pembaruan handoff 2026-12-27: jalur Makhul/Mu‘adz dan dugaan Umar
+
+Baca kembali dokumen 02-penelusuran-sumber-primer.md, 03-matriks-sanad.md, dan 04-analisis-musthalah.md.
+
+Sumber primer baru: al-Daraqutni, al-‘Ilal no. 2703 (https://shamela.ws/book/9082/4520); Ibn Hajar, Nata'ij al-Afkar 5/77 (https://shamela.ws/book/30108/1978); al-Isfahani, al-Targhib wa al-Tarhib no. 373 (https://shamela.ws/book/1501/313); al-Albani no. 521 dan 5163 (https://shamela.ws/book/12762/837; https://shamela.ws/book/12762/7108); al-Zabidi, Takhrij Ahadith Ihya' ‘Ulum al-Din 2/896 (https://shamela.ws/book/38171/887).
+
+**Kesimpulan terbatas:** al-Daraqutni menyebut varian Umar bin Harun dari Jarir → Tsaur → Makhul yang disandarkan kepada Mu‘adz secara marfu‘, sedangkan bentuk mahfuz menurutnya mauquf dari Makhul. Ini bukan jalur Ibn Majah melalui Khalid bin Ma‘dan.
+
+Ibn Hajar membandingkan jalur Ubadah melalui Umar dengan jalur Ibn Majah melalui Baqiyyah dan menyebut ‘an‘anah Baqiyyah. Al-Albani menduga Umar mungkin guru yang digugurkan Baqiyyah, tetapi redaksinya «فلا أستبعد» dan «يمكن أن يكون» menunjukkan kemungkinan. Belum ditemukan bukti sanad eksplisit bahwa Baqiyyah menerima hadis ini dari Umar. Jangan mengubah hipotesis menjadi fakta.
+
+Tahap 2 tetap berjalan; tahap 3 dan 4 diperbarui sebagian; tahap 5–7 belum dimulai. Lanjutkan pencarian sumber primer/rijal, khususnya bukti spesifik hubungan Baqiyyah–Umar dan jalur Makhul/Mu‘adz. Jangan menulis artikel final.
