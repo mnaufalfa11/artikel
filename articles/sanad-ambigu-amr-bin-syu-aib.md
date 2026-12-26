@@ -1,6 +1,6 @@
 ---
 title: Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya
-category: Musthalah Hadis
+category: Hadis
 date: 2026-12-27
 author: Arsip Artikel
 tags: [sanad, hadis, Amr bin Syu'aib, Syu'aib, Abdullah bin Amr, periwayatan]
