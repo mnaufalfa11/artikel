@@ -135,10 +135,10 @@ Dokumen kerja untuk menambahkan hasil pembacaan sumber primer. Jangan mengisi ha
 ## Prioritas penelusuran yang masih terbuka
 
 1. **‘Ilal al-Daraquthni:** pembahasan nomor 2703 telah ditemukan dan dibaca langsung. Periksa jalur-jalur lain yang berkaitan dan pastikan konteks keseluruhan pembahasan.
-2. **Sumber jalur Umar bin Harun:** jalur Umar dari Jarir dalam ‘Ilal al-Daraquthni telah diverifikasi. Masih perlu dicari sumber riwayat Ubadah yang disebut al-Tabarani dan dibandingkan dengan jalur Umar tersebut.
-3. **Kitab rijal:** Umar bin Harun telah diperiksa pada al-Nasa’i dan Ibn ‘Adi. Biografi Baqiyyah, Tsaur, Khalid bin Ma‘dan, Makhul, Abu Ahmad al-Marrar bin Hamuwiyah, Jarir bin ‘Abd al-Hamid, dan Ibrahim bin Muhammad bin Abi Yahya masih harus dilengkapi dari sumber rijal.
-4. **Kitab tentang tadlis:** pastikan tingkatan Baqiyyah, bentuk-bentuk tadlis yang dinisbatkan kepadanya, dan kaidah penerimaan periwayatan mu‘an‘an.
-5. **Sumber jalur sahabat lain:** jalur Abu al-Darda telah dibaca melalui al-Bayhaqi; jalur Mu‘adz telah disebut dalam ‘Ilal al-Daraquthni; jalur Ubadah masih harus ditemukan dan dibaca langsung.
+2. **Sumber jalur Umar bin Harun dan Ubadah:** jalur Umar dalam al-Isfahani no. 373 dan jalur Ubadah dalam al-Tabarani, *al-Mu‘jam al-Awsat* 1/57, telah dibaca langsung. Teks al-Mu‘jam al-Kabir yang dinisbatkan al-Haythami belum diverifikasi langsung.
+3. **Kitab rijal:** data awal Umar bin Harun, Baqiyyah, Tsaur, Khalid bin Ma‘dan, Muhammad bin al-Mushaffa, Abu Umamah, dan al-Marrar telah diperoleh. Al-Marrar diidentifikasi melalui al-Dhahabi, *Siyar A‘lam al-Nubala’* 10/30; ia dinilai tsiqah dalam nukilan Salih bin Ahmad. Rijal Jarir, para perawi atas Umar dalam jalur al-Tabarani, Makhul, dan Ibrahim bin Muhammad bin Abi Yahya masih perlu dilengkapi.
+4. **Kitab tentang tadlis:** tingkat Baqiyyah dan kritik para ulama terhadap tadlisnya telah diperiksa. Dua riwayat menunjukkan Baqiyyah menyatakan «حدثني ثور بن يزيد» dalam riwayat lain. Yang belum terjawab ialah apakah hadis Ibn Majah no. 1782 didengar langsung dari Tsaur.
+5. **Sumber jalur sahabat lain:** jalur Abu al-Darda telah dibaca melalui al-Bayhaqi; jalur Mu‘adz telah disebut dalam ‘Ilal al-Daraquthni dan perlu dilacak lebih jauh pada sumber primer; jalur Ubadah telah dibaca langsung dalam al-Mu‘jam al-Awsat.
 6. **Sumber kritik klasik:** telusuri redaksi asli al-Bushiri, al-Mundhiri, al-Nawawi, Ibn Hajar, al-Dhahabi, dan al-Daraquthni.
 
 ## Log sumber
