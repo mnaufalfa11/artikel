@@ -115,3 +115,29 @@ Penelusuran tadlis Baqiyyah kini memiliki dasar rijal yang lebih jelas, tetapi b
 
 ### Status rijal sementara
 Data awal sudah diperoleh untuk Baqiyyah, Tsaur, Khalid, Umar bin Harun, Muhammad bin al-Mushaffa, dan Abu Umamah. Namun, penelusuran belum selesai karena status Abu Ahmad al-Marrar belum teridentifikasi secara memadai, dan masalah sama‘ pada jalur Ubadah masih perlu diteliti.
+
+
+## 2026-12-27 — Identifikasi al-Marrar dan bukti sama‘ Baqiyyah dari Tsaur
+
+### Temuan al-Marrar
+Al-Dhahabi, *Siyar A‘lam al-Nubala’* 10/30, biografi no. 2081: https://shamela.ws/book/22669/5510. Biografi menyebut al-Marrar bin Hamuwiyah bin Mansur, Abu Ahmad al-Tsaqafi al-Hamadzani, sebagai imam, faqih, hafiz, dan syaikh Hamadan. Al-Dhahabi secara eksplisit menulis bahwa Ibn Majah meriwayatkan darinya dalam Sunan dan bahwa perawi Ibn Majah darinya adalah Muhammad bin al-Mushaffa al-Himshi. Ini tepat cocok dengan sanad Ibn Majah no. 1782.
+Al-Dhahabi menukil Salih bin Ahmad al-Tamimi: «وكان ثقة عالمًا فقيهًا سنيًا», kemudian memberi komentar sendiri: «كان من أئمة الإسلام».
+Al-Baji, *al-Ta‘dil wa al-Tajrih* 2/752: https://shamela.ws/book/5851/480, mencatat perselisihan tentang identitas Abu Ahmad pada sanad al-Bukhari dari Muhammad bin Yahya. Perselisihan itu hanya menyangkut identitas Abu Ahmad dalam riwayat al-Bukhari tersebut, bukan sanad Ibn Majah yang menyebut al-Marrar secara eksplisit.
+Ibn Hajar, *Zahr al-Firdaws* 1/556: https://shamela.ws/book/154/540, pada catatan kaki edisi mengidentifikasi al-Marrar dan menyebutnya «ثقة حافظ فقيه».
+
+### Bukti sama‘ Baqiyyah dari Tsaur
+1. Al-Bayhaqi, *Syu‘ab al-Iman* al-Rushd 6/489: https://shamela.ws/book/10660/3270. Sanad: Muhammad bin al-Harith al-Sayyad → Hisham bin ‘Abd al-Malik Abu al-Taqi → Baqiyyah → Tsaur → Khalid → Mu‘adz. Lafaz: «حدثنا بقية، حدثني ثور بن يزيد». Matan tentang perdagangan, bukan hadis dua malam hari raya.
+2. Ibn ‘Abd al-Barr, *al-Tamhid* 6/552: https://shamela.ws/book/236/3709. Sanad memuat: «حدثنا بقية، قال: حدثني ثور بن يزيد» dalam riwayat tentang larangan daging kuda, bagal, dan keledai.
+
+### Analisis
+- Al-Marrar telah teridentifikasi dan memperoleh ta‘dil yang jelas; catatan lama bahwa statusnya belum diketahui harus dianggap telah dikoreksi.
+- Dua riwayat di atas membuktikan Baqiyyah pernah mendengar langsung dari Tsaur. Ini membuat jalur langsung Baqiyyah → Tsaur tetap mungkin pada hadis Ibn Majah.
+- Namun, sanad Ibn Majah no. 1782 tetap menggunakan «عن ثور». Bukti sama‘ pada riwayat lain tidak otomatis membuktikan sama‘ pada hadis ini.
+- Belum ditemukan bukti eksplisit Baqiyyah menerima hadis ini dari Umar bin Harun. Jalur Umar dari Tsaur di al-Isfahani dan al-Tabarani tidak membuktikan hubungan Baqiyyah ← Umar.
+- Kritik tadlis Baqiyyah tetap relevan; tetapi klaim bahwa Umar pasti perawi yang digugurkan belum terbukti.
+
+### Pembaruan matriks
+- J-04 kini diisi dengan sanad primer al-Tabarani dari Ubadah.
+- J-06 ditambahkan untuk jalur Umar bin Harun dari Abu Umamah melalui al-Isfahani.
+- J-01 diperbarui: al-Marrar tidak lagi menjadi perawi yang statusnya belum diketahui.
+- Hubungan Baqiyyah–Tsaur kini memiliki bukti sama‘ eksplisit dalam riwayat lain, tetapi status hadis Ibn Majah secara khusus tetap terbuka.
