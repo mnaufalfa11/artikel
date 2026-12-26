@@ -9,20 +9,20 @@ description: Selamat datang di Arsip Tutorial, sistem dokumentasi statis ringan 
 
 # Selamat Datang di Arsip Tutorial
 
-Arsip Tutorial adalah pembaca artikel Markdown statis dan mandiri tanpa ketergantungan pada pustaka atau framework CSS/JS eksternal. Semua fungsi dijalankan langsung di peramban (browser) menggunakan Vanilla JavaScript murni.
+Arsip Tutorial adalah pembaca artikel Markdown statis dan mandiri tanpa ketergantungan pada pustaka atau kerangka kerja CSS/JavaScript eksternal. Semua fungsi dijalankan langsung di peramban menggunakan JavaScript murni.
 
 ![Logo Arsip Tutorial](docs/assets/logo.svg)
 
-> **Catatan Penting:** Proyek ini dirancang agar aman di-host pada penyedia hosting statis seperti **GitHub Pages** maupun **Cloudflare Pages** berkat penggunaan alamat relatif (*relative paths*).
+> **Catatan Penting:** Proyek ini dirancang agar aman dihosting pada penyedia hosting statis seperti **GitHub Pages** maupun **Cloudflare Pages** berkat penggunaan alamat relatif (*relative paths*).
 
 ---
 
 ## Fitur Utama
 
-Berikut adalah kapabilitas yang didukung secara bawaan oleh pembaca ini:
+Berikut adalah kemampuan yang didukung secara bawaan oleh pembaca ini:
 
 1. **Frontmatter Parser:** Ekstraksi otomatis metadata judul, tanggal, kategori, tag, dan deskripsi.
-2. **Offline & Statis:** Beroperasi tanpa runtime server kompleks, hanya memerlukan static web server.
+2. **Offline & Statis:** Beroperasi tanpa runtime server kompleks, hanya memerlukan server web statis.
 3. **Format Markdown Kaya:**
    - Heading berjenjang (`#` hingga `######`)
    - Daftar berurut dan tak berurut, serta *checklist*
