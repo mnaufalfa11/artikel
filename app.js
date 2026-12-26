@@ -641,35 +641,23 @@
   }
 
   function renderHomePage() {
-    const latest = [...state.articles].sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 5);
-    const featured = latest[0];
+    const articles = [...state.articles].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     const categories = getCategories();
-    const collections = [...new Set(state.articles.map(a => a.section || 'Artikel'))];
     const content = `
       <section class="landing-hero">
         <p class="eyebrow">RUANG BACA DAN DOKUMENTASI</p>
         <h1>Gagasan, pengetahuan, dan panduan dalam satu ruang.</h1>
         <p class="hero-description">Artikel keislaman dan tutorial teknis yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
-        <a class="text-link" href="#koleksi-terbaru">Jelajahi tulisan <span aria-hidden="true">→</span></a>
       </section>
-      ${featured ? `
-      <section class="featured-section">
-        <div class="section-heading"><div><p class="eyebrow">PILIHAN</p><h2>Artikel Pilihan</h2></div></div>
-        <a class="featured-article" href="#${escapeHtml(featured.id)}">
-          <span class="featured-meta">${escapeHtml(featured.section || 'Artikel')} · ${escapeHtml(featured.category || 'Umum')}</span>
-          <h3>${escapeHtml(featured.title)}</h3>
-          <p>${escapeHtml(featured.description || '')}</p>
-          <span class="text-link">Baca artikel <span aria-hidden="true">→</span></span>
-        </a>
-      </section>` : ''}
-      <section id="koleksi-terbaru" class="latest-section">
-        <div class="section-heading"><div><p class="eyebrow">YANG TERBARU</p><h2>Tulisan Terbaru</h2></div></div>
-        <div class="article-preview-list">${latest.map(a => articleLink(a, true)).join('')}</div>
+      <section class="browse-section home-categories-section">
+        <div class="section-heading"><div><p class="eyebrow">JELAJAHI</p><h2>Kategori</h2></div></div>
+        <div class="category-index">${categories.map(([name]) => `<a href="#kategori/${encodeURIComponent(name)}"><span>${escapeHtml(name)}</span><span aria-hidden="true">→</span></a>`).join('')}</div>
       </section>
-      <section class="browse-section">
-        <div class="section-heading"><div><p class="eyebrow">JELAJAHI</p><h2>Telusuri Berdasarkan Kategori</h2></div></div>
-        <div class="category-index">${categories.map(([name, count]) => `<a href="#kategori/${encodeURIComponent(name)}"><span>${escapeHtml(name)}</span><small>${count} artikel</small></a>`).join('')}</div>
-        <div class="collection-index">${collections.map(name => `<span>${escapeHtml(name)}</span>`).join('')}</div>
+      <section class="home-articles-section">
+        <div class="section-heading"><div><p class="eyebrow">KOLEKSI TULISAN</p><h2>Semua Artikel</h2></div></div>
+        <nav class="home-article-list" aria-label="Semua artikel">
+          ${articles.map(article => `<a class="home-article-link" href="#${escapeHtml(article.id)}">${escapeHtml(article.title)}</a>`).join('') || '<p>Belum ada artikel.</p>'}
+        </nav>
       </section>
       <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`;
     showLanding(content, 'Beranda');
