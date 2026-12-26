@@ -10,40 +10,40 @@ Dokumen serah-terima untuk melanjutkan pekerjaan di percakapan berikutnya.
 
 ## Posisi terakhir
 
-Pada 2026-12-26, repository diperiksa dan dokumentasi kesinambungan proyek disiapkan.
+Pada 2026-12-26, Tahap 1 dan implementasi awal Tahap 2 mulai dikerjakan langsung pada branch `main`.
 
-Repository berisi situs statis dengan `index.html`, `style.css`, `app.js`, `articles/index.json`, folder `articles/`, dan folder `docs/`. Indeks artikel yang diperiksa memuat delapan artikel.
+Perubahan yang sudah masuk:
+- `index.html`: header minimal, landing page root, pencarian dipindahkan ke sidebar pembaca.
+- `app.js`: render beranda, halaman kategori, halaman Tentang, dropdown kategori dinamis dari `articles/index.json`, dan routing hash.
+- `style.css`: gaya landing page, navigasi, dropdown yang dapat di-scroll, dan responsivitas.
+- `articles/index.json`: tidak diubah.
+- Konten Markdown: tidak diubah.
 
-Antarmuka yang ada masih berorientasi pada pembaca artikel dengan sidebar. Landing page baru dan navigasi header yang direncanakan belum diimplementasikan.
+Landing page menampilkan pengenalan situs, satu artikel pilihan berdasarkan tanggal terbaru, lima tulisan terbaru, kategori, koleksi, dan footer. Halaman kategori menampilkan artikel yang sesuai. Pembaca artikel tetap menggunakan mekanisme Markdown yang lama dan dibuka melalui hash ID artikel.
 
-## Keputusan terakhir
+## Keputusan yang tetap berlaku
 
-- Landing page menjadi halaman awal.
-- Header hanya memiliki tiga menu: Beranda, Kategori, dan Tentang.
-- Kategori dibuka melalui dropdown dinamis, bukan tab kategori permanen.
-- Data kategori diambil dari `articles/index.json`.
-- Dropdown perlu tetap praktis ketika kategori bertambah banyak.
-- Desain harus sederhana, bersih, dan tidak dipenuhi kartu besar.
-- Fungsi pembaca Markdown dan konten artikel yang sudah ada harus dipertahankan.
+- Header hanya memiliki Beranda, Kategori, dan Tentang.
+- Kategori dibuka melalui dropdown dinamis, bukan tab permanen.
+- Sumber kategori adalah `articles/index.json`.
+- Desain sederhana, bersih, hemat ruang, dan responsif.
+- Konten keislaman dan tutorial tetap dalam satu proyek Artikel.
+- Jangan mengubah konten artikel ketika mengerjakan antarmuka kecuali diminta.
 
-## Pekerjaan berikutnya
+## Status dan pekerjaan berikutnya
 
-**Mulai Tahap 1 dan Tahap 2 pada ROADMAP.md:**
+**Tahap 1 dan 2: implementasi awal selesai, validasi belum selesai.**
 
-1. Rancang ulang kerangka halaman menjadi landing page.
-2. Ubah header menjadi Beranda, Kategori, dan Tentang.
-3. Implementasikan dropdown kategori dinamis.
-4. Susun bagian pengenalan, artikel unggulan, artikel terbaru, dan penjelajahan kategori.
-5. Pastikan pembaca artikel tetap dapat dibuka melalui tautan langsung.
-6. Uji tampilan desktop dan seluler.
+1. Buka https://mnaufalfa11.github.io/artikel/ dan periksa tampilan beranda.
+2. Uji dropdown kategori, halaman kategori, dan halaman Tentang.
+3. Buka beberapa artikel dari beranda serta tautan hash langsung; pastikan Markdown, RTL Arab, daftar isi, dan navigasi antarartikel tetap berfungsi.
+4. Uji pada layar ponsel dan desktop, terutama header dan dropdown.
+5. Perbaiki masalah yang ditemukan, lalu perbarui dokumentasi.
+6. Setelah validasi selesai, lanjutkan Tahap 3 pada `ROADMAP.md`.
 
-## Instruksi untuk melanjutkan
+## Catatan teknis
 
-Sebelum mengubah kode:
-
-1. Baca `PROJECT_CONTEXT.md`, `ROADMAP.md`, `CHANGELOG.md`, dan catatan ini.
-2. Periksa versi terbaru `index.html`, `style.css`, `app.js`, dan `articles/index.json`.
-3. Cocokkan implementasi aktual dengan keputusan desain.
-4. Jangan menganggap fitur yang baru direncanakan sudah tersedia.
-
-Setelah pekerjaan dilakukan, perbarui changelog dan catatan sesi ini agar percakapan berikutnya dapat melanjutkan dari posisi yang benar.
+- Query aset dinaikkan menjadi `style.css?v=2` dan `app.js?v=2`.
+- Jumlah artikel pada indeks saat pemeriksaan terakhir adalah tujuh entri. Jangan mengasumsikan delapan sebelum indeks diperiksa lagi.
+- Pencarian masih menggunakan mekanisme lama dan berada pada sidebar pembaca; pencarian beranda belum dibuat.
+- Pengujian visual di browser belum dilakukan dalam sesi ini.
