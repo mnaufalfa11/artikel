@@ -28,9 +28,11 @@ Konten artikel disimpan sebagai berkas Markdown. Daftar artikel dan metadata dik
 - `docs/`: berkas Markdown tutorial dan aset pendukung.
 - `README.md`: pengantar repository.
 
-## Kondisi antarmuka saat dokumentasi dibuat
+## Kondisi antarmuka saat ini
 
-Antarmuka masih berpusat pada pembaca artikel: header, pencarian, sidebar daftar artikel, dan area isi artikel. Halaman awal belum dirancang ulang menjadi landing page editorial.
+Landing page awal sudah diimplementasikan pada root situs. Header memuat Beranda, Kategori (dropdown dinamis), dan Tentang. Beranda menampilkan pengenalan, artikel pilihan, tulisan terbaru, kategori/koleksi, dan footer. Halaman kategori serta Tentang menggunakan hash route.
+
+Pembaca artikel lama tetap dipertahankan sebagai tampilan terpisah. Sidebar pencarian dan daftar artikel tampil saat sebuah artikel dibuka. Validasi visual dan fungsional lintas perangkat masih perlu dilakukan.
 
 Struktur dan fungsi pemuatan Markdown yang sudah ada perlu dipertahankan selama perombakan antarmuka, kecuali ada alasan teknis yang jelas untuk mengubahnya.
 
@@ -81,5 +83,5 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Periksa kondisi repository terbaru sebelum mengedit.
 - Jangan menganggap rencana sebagai fitur yang sudah selesai.
 - Pertahankan konten Markdown dan metadata yang sudah ada.
-- Setelah perubahan, perbarui `CHANGELOG.md` dan `SESSION_NOTES.md`.
+- Setelah perubahan, perbarui `CHANGELOG.md`, `ROADMAP.md`, dan `SESSION_NOTES.md`.
 - Jika keputusan desain berubah, perbarui dokumen ini dan `ROADMAP.md`.
