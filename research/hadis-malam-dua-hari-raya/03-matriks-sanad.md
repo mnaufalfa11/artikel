@@ -12,14 +12,22 @@ Matriks ini memisahkan jalur yang benar-benar berbeda. Kesamaan tema atau sebagi
 | J-04 | Al-Tabarani, al-Mu‘jam al-Awsat 1/57, no. 159 | Ubadah bin al-Shamit | Ahmad bin Yahya bin Khalid bin Hayyan → Hamid bin Yahya al-Balkhi → Jarir bin ‘Abd al-Hamid → Umar bin Harun → Tsaur → Khalid bin Ma‘dan → Ubadah → Nabi ﷺ | Marfu‘ | Umar bin Harun matruk; al-Mizzi menyebut sama‘ Khalid dari Ubadah tidak tercatat («ولم يذكر سماعا منه») | Sangat lemah sebagai jalur mandiri; tidak otomatis menguatkan J-01 |
 | J-05 | Jalur Makhul dari Abu Umamah dalam ‘Ilal al-Daraquthni no. 2703 | Bentuk mahfuz berhenti pada Makhul menurut al-Daraquthni | Varian yang disebut: Jarir bin ‘Abd al-Hamid → Tsaur bin Yazid → Makhul → Abu Umamah; kesimpulan al-Daraquthni: «وَالْمَحْفُوظُ أنه موقوف عن مكحول» | Mauquf pada Makhul menurut al-Daraquthni | Perbedaan bentuk periwayatan; jangan disamakan dengan jalur Ibn Majah yang melalui Khalid bin Ma‘dan | Belum ditentukan |
 
-### J-06: Al-Isfahani, al-Targhib wa al-Tarhib no. 373\n\nMuhammad bin Ahmad bin Harun → Abu Bakr bin Mardawayh → Ahmad bin Muhammad ‘Utsman al-Sayd al-Kufi → al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa al-Asadi → Umar bin Harun al-Balkhi → Tsaur → Khalid → Abu Umamah → Nabi ﷺ. Matan: «من أحيا ليلتي العيد إيمانا واحتسابا لم يمت قلبه حين تموت القلوب». Sumber: 1/314, no. 373: https://shamela.ws/book/1501/313. Sanad dinilai sangat lemah dalam catatan edisi karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk. Jalur ini bertemu dengan J-01 pada Tsaur dan rangkaian setelahnya; tidak membuktikan Baqiyyah meriwayatkan dari Umar.\n\n## Catatan koreksi dan pembacaan sumber
+### J-06: Al-Isfahani, al-Targhib wa al-Tarhib no. 373
+
+Muhammad bin Ahmad bin Harun → Abu Bakr bin Mardawayh → Ahmad bin Muhammad ‘Utsman al-Sayd al-Kufi → al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa al-Asadi → Umar bin Harun al-Balkhi → Tsaur → Khalid → Abu Umamah → Nabi ﷺ. Matan: «من أحيا ليلتي العيد إيمانا واحتسابا لم يمت قلبه حين تموت القلوب». Sumber: 1/314, no. 373: https://shamela.ws/book/1501/313. Sanad dinilai sangat lemah dalam catatan edisi karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk. Jalur ini bertemu dengan J-01 pada Tsaur dan rangkaian setelahnya; tidak membuktikan Baqiyyah meriwayatkan dari Umar.
+
+## Catatan koreksi dan pembacaan sumber
 
 1. **Perawi pertama J-01:** halaman Sunan Ibn Majah yang dibaca langsung menuliskan: أَبُو أَحْمَدَ الْمَرَّارُ بْنُ حَمُّويَه. Karena itu, catatan lama “Abu Ahmad al-Marrar bin Hammuwiyah (?)” tidak lagi boleh diperlakukan sebagai bacaan yang belum terbaca. Ejaan latin tetap sementara sampai audit rijal.
 2. **Jalur Umar tidak identik dengan jalur Baqiyyah:** al-Daraquthni menulis bahwa Umar bin Harun meriwayatkan dari Jarir, dari Tsaur, dari Makhul, lalu menyandarkannya kepada Mu‘adz. Teks ini tidak menyebut Baqiyyah. Dengan demikian, ia belum membuktikan bahwa Baqiyyah menerima hadis Ibn Majah dari Umar lalu menyembunyikannya.
 3. **J-05 bukan sanad Ibn Majah:** jalur Makhul yang dibahas al-Daraquthni berbeda dari sanad Ibn Majah yang melalui Khalid bin Ma‘dan. Perbedaan ini harus dipertahankan dalam analisis.
 4. **J-03:** al-Bayhaqi membawa riwayat melalui al-Syafi‘i dan Ibrahim bin Muhammad. Matan berhenti pada Abu al-Darda. Catatan kaki edisi mengutip komentar al-Dhahabi bahwa riwayat itu mauquf, terputus dua kali, dan mengandung Ibrahim.
 
-### Bukti relasi Baqiyyah → Tsaur\n\nDi luar hadis yang diteliti, dua riwayat menunjukkan lafaz tahdits langsung: al-Bayhaqi, *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270) dan Ibn ‘Abd al-Barr, *al-Tamhid* 6/552 (https://shamela.ws/book/236/3709), keduanya memuat «حدثني ثور بن يزيد». Ini membuktikan sama‘ Baqiyyah dari Tsaur pada riwayat lain, bukan pada hadis Ibn Majah no. 1782 yang tetap memakai «عن». Ibn Hajar mendefinisikan tingkat keempat sebagai perawi yang riwayatnya tidak dijadikan hujah kecuali jika sama‘ dinyatakan eksplisit pada riwayat itu sendiri (Tabaqat al-Mudallisin, hlm. 14; https://shamela.ws/book/1186/10).\n\n## Format pengembangan setiap jalur
+### Bukti relasi Baqiyyah → Tsaur
+
+Di luar hadis yang diteliti, dua riwayat menunjukkan lafaz tahdits langsung: al-Bayhaqi, *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270) dan Ibn ‘Abd al-Barr, *al-Tamhid* 6/552 (https://shamela.ws/book/236/3709), keduanya memuat «حدثني ثور بن يزيد». Ini membuktikan sama‘ Baqiyyah dari Tsaur pada riwayat lain, bukan pada hadis Ibn Majah no. 1782 yang tetap memakai «عن». Ibn Hajar mendefinisikan tingkat keempat sebagai perawi yang riwayatnya tidak dijadikan hujah kecuali jika sama‘ dinyatakan eksplisit pada riwayat itu sendiri (Tabaqat al-Mudallisin, hlm. 14; https://shamela.ws/book/1186/10).
+
+## Format pengembangan setiap jalur
 
 - **ID jalur:**
 - **Sumber primer dan tautan:**
