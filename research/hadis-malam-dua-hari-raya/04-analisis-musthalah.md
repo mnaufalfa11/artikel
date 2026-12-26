@@ -134,3 +134,14 @@ Sumber: halaman 14, halaman digital 10: https://shamela.ws/book/1186/10.
 - **Belum terbukti:** Baqiyyah menerima hadis ini dari Umar bin Harun lalu menggugurkannya.
 - **Tidak boleh disimpulkan:** bahwa identifikasi Umar sebagai perawi yang digugurkan telah terbukti hanya karena Umar memiliki jalur lain dari Tsaur.
 
+## 9. Pembacaan ulang jalur Ubadah: identifikasi perawi dan batas penilaian
+
+Teks primer al-Tabarani, *al-Mu‘jam al-Awsat* 1/57 no. 159 (https://shamela.ws/book/28171/160), menyebut secara eksplisit: «عَنْ رَجُلٍ وَهُوَ: عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ». Dengan demikian, identitas Umar bin Harun pada jalur Ubadah bukan hasil rekonstruksi belakangan, melainkan keterangan di dalam teks al-Tabarani.
+
+Nama perawi kedua adalah **حامد بن يحيى البلخي** (Hāmid bin Yahya al-Balkhi), bukan حميد. Al-Mizzi dalam *Tahdhib al-Kamal* no. 1063, 5/325–326 (https://shamela.ws/book/3722/2403), menyebut nama lengkapnya Hāmid bin Yahya bin Hani’, Abu ‘Abd Allah, penduduk Tarsus. Al-Mizzi mencantumkan Umar bin Harun di antara guru Hāmid. Data guru ini tidak sama dengan penilaian tsiqah dan tidak dengan sendirinya membuktikan bahwa Hāmid menerima hadis yang sedang diteliti langsung dari Umar; sanad al-Tabarani justru menempatkan Jarir di antara Hāmid dan Umar.
+
+Untuk Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi, sejauh penelusuran sesi ini baru ditemukan penyebutan dalam sanad-sanad al-Tabarani dan satu sanad lain yang dikutip dalam *Tarikh Baghdad* 12/72 (https://shamela.ws/book/736/6603). Belum ditemukan entri biografi yang cukup untuk menetapkan jarh wa ta‘dilnya. Statusnya tetap belum terverifikasi.
+
+Untuk Jarir bin ‘Abd al-Hamid, identitas sebagai perawi yang dikenal dalam kitab rijal sudah muncul di *Tahdhib al-Kamal*, tetapi entri biografi lengkap belum berhasil dipastikan pada sesi ini. Jangan mengisi penilaian rijalnya berdasarkan nama yang hanya muncul di daftar guru/murid orang lain.
+
+Kesimpulan metodologis: jalur J-04 secara eksplisit melewati Umar bin Harun yang dinilai matruk oleh al-Nasa’i. Namun, kelemahan perawi ini tidak menjadikan jalur tersebut sebagai bukti bahwa Baqiyyah pada sanad Ibn Majah menerima hadis dari Umar. J-04 adalah sanad berbeda dengan sahabat berbeda.
