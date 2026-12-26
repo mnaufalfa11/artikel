@@ -10,15 +10,28 @@ Dokumen serah-terima untuk melanjutkan pekerjaan di percakapan berikutnya.
 
 ## Posisi terakhir
 
-Pada 2026-12-27, artikel Telegraph “Fiqih Idul Fitri” telah dipindahkan dan disunting menjadi artikel Markdown berjudul **Fikih Salat Idul Fitri**.
+Pada 2026-12-27, artikel **Fikih Salat Idul Fitri** telah diaudit dan diperbaiki berdasarkan pemeriksaan halaman kitab di Maktabah Syamilah/Turath.
 
-Perubahan yang sudah masuk:
-- `articles/fikih-salat-idul-fitri.md`: naskah artikel baru dalam kategori Fikih.
-- `articles/index.json`: artikel didaftarkan pada koleksi Keislaman. Jumlah entri katalog menjadi 11.
-- `CHANGELOG.md`: publikasi artikel dicatat.
-- Naskah memuat tautan langsung ke halaman *Minhajul Qawim* dan *Busyra al-Karim* yang disebutkan pada sumber Telegraph.
+Berkas yang diperbarui:
+- `articles/fikih-salat-idul-fitri.md`: koreksi isi, kutipan hadis, penjelasan perbedaan pendapat, dan tautan halaman sumber.
+- `articles/index.json`: deskripsi artikel disesuaikan dengan isi hasil audit.
+- `CHANGELOG.md`: seluruh koreksi dicatat.
 
-Sumber naskah: https://telegra.ph/Fiqih-Sholat-Idul-Fitri-03-20
+## Hasil koreksi utama
+
+1. **Hadis malam hari raya:** redaksi yang keliru dinisbatkan kepada Ibnu Majah diganti dengan redaksi riwayat *Sunan Ibnu Majah* no. 1782, lengkap dengan sanad dan tautan langsung: https://app.turath.io/book/1198?page=567.
+2. **Derajat hadis:** catatan edisi menyebut sanadnya lemah karena tadlis Baqiyyah. *Jawahir ad-Durar* hanya dipakai sebagai rujukan tambahan untuk pembahasan kualitas riwayat, bukan sebagai sumber primer redaksi hadis.
+3. **Takbir muqayyad:** diperjelas bahwa takbir setelah salat fardu disyariatkan pada Idul Adha, sedangkan untuk Idul Fitri terdapat dua pendapat dalam mazhab Syafi'i. Rujukan: *Al-Majmu'*, jilid 5, hlm. 32: https://app.turath.io/book/2186?page=2345.
+4. **Takbir bersama-sama:** klaim bahwa bentuk berjamaah lebih kuat kesunahannya dihapus karena belum ditemukan rujukan yang mendukung rumusan tersebut.
+5. **Masbuq:** rujukan *Al-Minhaj al-Qawim* dikoreksi dari hlm. 197 menjadi hlm. 193: https://app.turath.io/book/9973?page=193. Ditambahkan rujukan silang *Busyra al-Karim*, hlm. 425: https://app.turath.io/book/26535?page=425.
+6. **Busyra al-Karim:** hlm. 423 digunakan untuk kesunahan hari raya; hlm. 424 untuk tata cara takbir salat; hlm. 425 untuk masbuq.
+7. **Rujukan salah:** tautan *Busyra al-Karim* hlm. 380 dihapus karena halaman tersebut membahas jamak salat sebab sakit, bukan waktu dan tempat salat Id.
+8. **Bagian yang belum terverifikasi:** uraian waktu/tempat salat Id dan khutbah hari raya ditangguhkan sampai rujukan halaman yang tepat ditemukan.
+
+## Tautan artikel
+
+- Naskah: https://github.com/mnaufalfa11/artikel/blob/main/articles/fikih-salat-idul-fitri.md
+- Halaman situs: https://mnaufalfa11.github.io/artikel/
 
 ## Keputusan yang tetap berlaku
 
@@ -28,22 +41,13 @@ Sumber naskah: https://telegra.ph/Fiqih-Sholat-Idul-Fitri-03-20
 - Desain sederhana, bersih, hemat ruang, dan responsif.
 - Konten keislaman dan tutorial tetap dalam satu proyek Artikel.
 - Berkas artikel disimpan sebagai Markdown di `articles/`, lalu didaftarkan dalam `articles/index.json`.
+- Setiap kutipan sumber primer harus segera diikuti tautan langsung ke halaman sumber, jika tersedia.
 
-## Status dan pekerjaan berikutnya
+## Pekerjaan berikutnya
 
-**Artikel telah ditambahkan ke branch main. Pemeriksaan tampilan GitHub Pages masih perlu dilakukan.**
-
-1. Buka https://mnaufalfa11.github.io/artikel/ dan pastikan judul “Fikih Salat Idul Fitri” muncul di daftar artikel.
-2. Buka artikel tersebut dan periksa format teks Arab, tautan rujukan, serta daftar isi.
-3. Periksa halaman kategori Fikih; kategori seharusnya muncul otomatis dari metadata.
-4. Jika daftar belum berubah, periksa status deployment GitHub Pages dan cache browser sebelum mengubah kode.
-
-## Catatan editorial
-
-- Ejaan dan struktur naskah Telegraph telah dirapikan.
-- Tautan kitab mengarah ke halaman Turath yang dicantumkan pada naskah sumber.
-- Penautan sumber tidak berarti seluruh hadis telah ditakhrij ulang atau seluruh rincian fikih telah diverifikasi ulang.
-- Rujukan *Taqrirat Sadidah*, halaman 342, dicantumkan sebagaimana naskah sumber tanpa membuat tautan yang belum terverifikasi.
+1. Periksa tampilan artikel hasil revisi di GitHub Pages, khususnya teks Arab RTL dan tautan sumber.
+2. Jika ingin melengkapi kembali waktu/tempat salat Id dan khutbah, telusuri halaman sumber yang tepat terlebih dahulu di Maktabah Syamilah.
+3. Setelah itu, lanjutkan audit editorial artikel lain dengan pola yang sama: periksa teks sumber, pastikan halaman tepat, lalu tautkan setiap kutipan.
 
 ## Catatan teknis proyek
 
