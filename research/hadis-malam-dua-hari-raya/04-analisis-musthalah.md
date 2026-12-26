@@ -108,3 +108,29 @@ Klasifikasi Ibn Hajar atas Baqiyyah sebagai mudallis tingkat keempat tetap relev
 ### Kesimpulan analitis sementara
 Kritik tadlis terhadap Baqiyyah tetap menjadi titik pemeriksaan sanad Ibn Majah. Namun, hipotesis spesifik al-Albani tentang Umar bin Harun sebagai perawi yang digugurkan belum terbukti. Data yang ada sekarang menunjukkan dua kemungkinan yang harus tetap dibedakan: Baqiyyah bisa meriwayatkan langsung dari Tsaur (terbukti dalam riwayat lain), dan Baqiyyah juga dikenal melakukan tadlis dari perawi lemah/mujhul. Penentuan mana yang terjadi pada hadis Ibn Majah memerlukan bukti khusus atas sanad tersebut, bukan semata analogi dari pola umum tadlisnya.
 
+
+
+## 8. Penerapan definisi tingkat keempat Ibn Hajar secara tepat
+
+Pembacaan langsung pendahuluan Tabaqat al-Mudallisin memperlihatkan bahwa Ibn Hajar mendefinisikan tingkat keempat sebagai:
+
+~~~arabic
+الرابعة (٠) من اتفق على أنه لا يحتج بشئ من حديثهم الا بما صرحوا فيه بالسماع لكثرة تدليسهم على الضعفاء والمجاهيل كبقية بن الوليد
+~~~
+
+Sumber: halaman 14, halaman digital 10: https://shamela.ws/book/1186/10.
+
+### Konsekuensi terhadap sanad Ibn Majah
+1. Baqiyyah masuk kategori yang riwayatnya tidak dijadikan hujah kecuali ia menyatakan sama‘ secara eksplisit pada riwayat yang dinilai.
+2. Dalam sanad Ibn Majah no. 1782, lafaz Baqiyyah kepada Tsaur adalah «عن ثور بن يزيد», bukan «حدثني ثور».
+3. Dua contoh «حدثني ثور بن يزيد» dari al-Bayhaqi dan Ibn ‘Abd al-Barr membuktikan Baqiyyah pernah mendengar langsung dari Tsaur pada riwayat lain. Namun, keduanya tidak mengubah lafaz atau status sanad hadis Ibn Majah.
+4. Karena itu, ‘an‘anah Baqiyyah pada hadis Ibn Majah tetap menjadi cacat sanad menurut kaidah yang dirumuskan Ibn Hajar untuk tingkat keempat.
+5. Bukti tersebut tidak mengidentifikasi perantara yang mungkin digugurkan. Umar bin Harun tetap hanya salah satu kemungkinan yang diajukan al-Albani, bukan fakta yang dibuktikan oleh sanad atau kitab rijal yang telah diperiksa.
+
+### Rumusan yang harus dipakai
+- **Didukung bukti:** sanad Ibn Majah memiliki sambungan mu‘an‘an dari Baqiyyah, seorang mudallis tingkat keempat; menurut rumusan Ibn Hajar, riwayat tingkat ini tidak dijadikan hujah kecuali dengan pernyataan sama‘ eksplisit.
+- **Didukung bukti:** Baqiyyah pernah mendengar langsung dari Tsaur pada riwayat lain.
+- **Belum terbukti:** Baqiyyah mendengar hadis dua malam hari raya ini langsung dari Tsaur.
+- **Belum terbukti:** Baqiyyah menerima hadis ini dari Umar bin Harun lalu menggugurkannya.
+- **Tidak boleh disimpulkan:** bahwa identifikasi Umar sebagai perawi yang digugurkan telah terbukti hanya karena Umar memiliki jalur lain dari Tsaur.
+
