@@ -1,6 +1,6 @@
 # Roadmap Pengembangan Artikel
 
-Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status perlu diperbarui setelah setiap tahap selesai.
+Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbarui berdasarkan implementasi aktual.
 
 ## Prinsip pengerjaan
 
@@ -12,25 +12,27 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status perlu dip
 
 ## Tahap 1: Struktur navigasi dan landing page
 
-**Status: Belum dimulai**
+**Status: Implementasi awal selesai, menunggu validasi visual dan fungsional**
 
-- [ ] Menjadikan landing page sebagai tampilan awal.
-- [ ] Menyederhanakan header menjadi Beranda, Kategori, dan Tentang.
-- [ ] Membuat dropdown Kategori yang dibangun otomatis dari `articles/index.json`.
-- [ ] Memastikan dropdown dapat menampung kategori yang banyak, termasuk perilaku scroll jika diperlukan.
-- [ ] Menyediakan tampilan navigasi yang sesuai untuk perangkat seluler.
-- [ ] Memastikan tautan artikel langsung tetap dapat dibuka.
+- [x] Menjadikan landing page sebagai tampilan awal.
+- [x] Menyederhanakan header menjadi Beranda, Kategori, dan Tentang.
+- [x] Membuat dropdown Kategori yang dibangun otomatis dari `articles/index.json`.
+- [x] Membatasi tinggi dropdown dan menyediakan scroll untuk daftar kategori panjang.
+- [x] Menyediakan struktur navigasi responsif untuk perangkat seluler.
+- [x] Mempertahankan tautan artikel langsung melalui hash ID artikel.
+- [ ] Validasi langsung pada desktop dan perangkat seluler.
 
 ## Tahap 2: Komposisi halaman beranda
 
-**Status: Belum dimulai**
+**Status: Implementasi awal selesai, menunggu validasi visual**
 
-- [ ] Bagian pengenalan singkat situs.
-- [ ] Area artikel unggulan.
-- [ ] Daftar artikel terbaru.
-- [ ] Akses penjelajahan kategori dan koleksi.
-- [ ] Footer sederhana.
-- [ ] Menghindari kartu besar yang menghabiskan ruang layar.
+- [x] Bagian pengenalan singkat situs.
+- [x] Area artikel pilihan.
+- [x] Daftar artikel terbaru.
+- [x] Akses penjelajahan kategori dan koleksi.
+- [x] Footer sederhana.
+- [x] Menghindari kartu besar yang menghabiskan ruang layar.
+- [ ] Evaluasi komposisi setelah melihat hasil pada perangkat nyata.
 
 ## Tahap 3: Pengalaman membaca artikel
 
@@ -66,4 +68,4 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Mulai dari **Tahap 1 dan Tahap 2 sebagai satu pekerjaan terpadu**. Bangun kerangka landing page dan navigasi baru, tetapi pertahankan fungsi pembaca Markdown yang sudah ada.
+Selesaikan validasi Tahap 1 dan Tahap 2 terlebih dahulu. Setelah keduanya lolos pemeriksaan, lanjutkan ke Tahap 3 tanpa mengubah konten artikel atau mekanisme pemuatan Markdown yang sudah berfungsi.
