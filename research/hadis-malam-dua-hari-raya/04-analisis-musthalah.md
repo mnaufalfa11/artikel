@@ -211,3 +211,24 @@ Al-Albani no. 521 mengajukan kemungkinan bahwa Umar adalah guru Baqiyyah yang di
 **Belum terbukti:** Baqiyyah menerima hadis khusus ini dari Umar. Belum ditemukan sanad eksplisit seperti «حدثني عمر بن هارون» pada hadis ini. Maka redaksi ilmiah yang tepat ialah: al-Albani menduga Umar mungkin merupakan perawi yang diterima Baqiyyah lalu digugurkan melalui tadlis; sumber yang diperiksa belum memastikan dugaan itu.
 
 Jalur Makhul/Mu‘adz juga harus dipisahkan dari jalur hadis lain tentang empat/lima malam yang dinisbatkan kepada Mu‘adz melalui ‘Abd al-Rahim bin Zayd al-‘Ammi. Itu sanad dan matan berbeda.
+
+## Pembaruan analisis 2026-12-27: riwayat Mu'adz bukan satu jalur
+
+Penelusuran sumber primer memperlihatkan dua riwayat berbeda yang dinisbatkan kepada Mu'adz bin Jabal:
+
+1. **Varian al-Daraqutni no. 2703:** Umar bin Harun → Jarir → Tsaur → Makhul, lalu disandarkan kepada Mu'adz secara marfu'. Al-Daraqutni menyatakan bentuk mahfuznya mauquf dari Makhul. Ini kritik terhadap ikhtilaf pada jalur Makhul, bukan sanad yang melewati Wahb bin Munabbih.
+2. **Hadis empat malam:** Suwayd → 'Abd al-Rahim bin Zayd → ayahnya, Zayd al-'Ammi → Wahb bin Munabbih → Mu'adz. Jalur ini tercatat dalam Ibn al-Jawzi no. 934, Ibn 'Asakir 43/93, dan Ibn Qudamah no. 15. 'Abd al-Rahim mendapat jarh sangat berat; Zayd juga lemah.
+
+Al-Isfahani no. 374 mencatat varian lima malam melalui Suwayd → 'Abd al-Rahman bin Zayd → ayahnya → Wahb → Mu'adz. Karena Tahdhib al-Kamal 10/57 menyebut 'Abd al-Rahman dan 'Abd al-Rahim sebagai dua putra Zayd, nama dalam kedua varian tidak boleh disamakan tanpa bukti.
+
+### Apakah hadis empat/lima malam dapat menjadi syahid bagi Ibn Majah no. 1782?
+
+Belum. Ada beberapa penghalang:
+- Matan dan cakupan malam berbeda: hadis Ibn Majah menyebut dua malam hari raya, sedangkan riwayat M-02 menyebut empat malam, dan M-03 lima malam.
+- Jalur sanadnya berbeda secara nyata. Ibn Majah melalui Baqiyyah → Tsaur → Khalid bin Ma'dan → Abu Umamah; hadis empat malam melalui Suwayd → 'Abd al-Rahim → Zayd → Wahb → Mu'adz.
+- 'Abd al-Rahim bin Zayd mendapat kritik berat sampai ditinggalkan; ayahnya juga lemah. Jalur seperti ini tidak otomatis menguatkan sanad lain.
+- Entri al-Daylami no. 5937 yang diperiksa tidak menampilkan sanad lengkap; tidak boleh dihitung sebagai jalur independen hanya dari entri matan.
+
+Jadi M-02 dan M-03 dicatat sebagai riwayat tematik yang berkaitan, tetapi bukan mutaba'ah/syahid yang layak dipakai untuk menaikkan hadis Ibn Majah sebelum penelitian lebih lanjut. M-01 juga harus dipisahkan karena al-Daraqutni sedang membahas jalur Makhul dan menyatakan bentuk mahfuz mauquf.
+
+**Batas:** audit ini menguatkan pemetaan jalur Mu'adz, tetapi belum menuntaskan Tahap 2. Tidak ada perubahan terhadap status akhir hadis Ibn Majah; kesimpulan final belum ditetapkan.
