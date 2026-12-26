@@ -3,33 +3,39 @@
 **Judul:** Menguji Penilaian al-Albani terhadap Hadis Menghidupkan Dua Malam Hari Raya: Telaah Berdasarkan Kaidah Ilmu Musthalah Hadis  
 **Status umum:** Berjalan; belum siap menjadi artikel final.  
 **Repositori:** https://github.com/mnaufalfa11/artikel  
-**Folder riset:** `research/hadis-malam-dua-hari-raya/`
+**Folder riset:** research/hadis-malam-dua-hari-raya/
 
 ## Tahapan dan kriteria penyelesaian
 
 ### Tahap 1. Audit data dan referensi
 - [x] Mengidentifikasi sumber utama yang menjadi titik awal.
-- [x] Pemeriksaan awal riwayat Ibn Majah no. 1782.
-- [x] Pemeriksaan awal penilaian al-Albani no. 521 dan no. 5163.
-- [x] Pemeriksaan awal beberapa pembanding: al-Mundhiri, al-Nawawi, Ibn Hajar, al-Dhahabi.
-- [ ] Mencocokkan ulang seluruh kutipan Arab dengan halaman sumber.
-- [ ] Memastikan identitas perawi awal sanad Ibn Majah.
-- [ ] Memastikan perbedaan nomor halaman cetak dan digital.
-- [ ] Memisahkan teks pengarang dari catatan kaki/tahqiq.
-- [ ] Menilai kelengkapan dan ketepatan seluruh tautan.
-**Status:** pemeriksaan awal; belum selesai. Pembacaan halaman Ibn Majah kini mengonfirmasi bacaan nama perawi pertama sebagai أبو أحمد المرار بن حمويه; audit identitas rijalnya masih terbuka.
+- [x] Membaca langsung dan mencocokkan teks Ibn Majah no. 1782 pada edisi ‘Abd al-Baqi.
+- [x] Memastikan nama perawi pertama sebagaimana tertulis pada sumber: أبو أحمد المرار بن حمويه.
+- [x] Membaca langsung Silsilah al-Dha‘ifah no. 521 dan memeriksa redaksi kemungkinan yang digunakan al-Albani.
+- [x] Membaca langsung Silsilah al-Dha‘ifah no. 5163 dan memeriksa dasar jalur Umar bin Harun.
+- [x] Membaca langsung Da‘if al-Targhib no. 666 beserta catatan kaki.
+- [x] Membaca langsung al-Mundhiri, al-Targhib wa al-Tarhib, dan mencatat halaman edisi yang benar.
+- [x] Membaca langsung al-Nawawi, al-Majmu‘, termasuk konteks halaman lanjutan.
+- [x] Membaca langsung Ibn Hajar, al-Talkhis al-Habir 2/190–191.
+- [x] Membaca langsung al-Dhahabi, al-Muhadhdhab 3/1246.
+- [x] Membaca langsung dua edisi Syu‘ab al-Iman dan memisahkan teks riwayat dari catatan tahqiq.
+- [x] Membaca langsung sumber al-Isfahani yang menjadi dasar jalur Umar bin Harun.
+- [x] Memastikan perbedaan nomor halaman cetak dan halaman digital serta membedakan edisi.
+- [x] Memisahkan teks pengarang dari catatan kaki/tahqiq dan label editorial.
+- [x] Menilai ketepatan tautan dan memperbaiki catatan rujukan yang berpotensi membingungkan.
+**Status: SELESAI.** Seluruh sumber yang dicantumkan dalam audit awal telah dibaca langsung pada halaman terkait. Identifikasi biografi perawi dan penilaian rijal bukan bagian yang diklaim selesai pada tahap ini; itu masuk Tahap 2.
 
 ### Tahap 2. Penelusuran sumber primer tambahan
 - [x] Menelusuri ‘Ilal al-Daraquthni secara langsung, khususnya nomor 2703 (12/269).
 - [ ] Menelusuri kitab rijal untuk seluruh perawi yang dipersoalkan.
-- [x] Menelusuri sumber primer jalur Umar bin Harun: varian Umar dari Jarir dalam ‘Ilal al-Daraquthni telah dibaca langsung.
+- [x] Menelusuri sumber primer jalur Umar bin Harun: al-Isfahani no. 373 telah dibaca langsung.
 - [ ] Menelusuri sumber primer jalur Ubadah bin al-Shamit melalui al-Tabarani.
 - [x] Menelusuri sumber primer jalur Makhul: pembahasan langsung al-Daraquthni telah dibaca.
 - [x] Menelusuri sumber primer jalur Mu‘adz: penyandaran dalam varian Umar tercatat langsung pada ‘Ilal al-Daraquthni.
-- [x] Menelusuri sumber primer jalur Abu al-Darda: al-Bayhaqi, *al-Sunan al-Kubra* dan *Syu‘ab al-Iman*, telah dibaca langsung.
+- [x] Menelusuri sumber primer jalur Abu al-Darda: al-Bayhaqi, al-Sunan al-Kubra dan dua edisi Syu‘ab al-Iman, telah dibaca langsung.
 - [ ] Menelusuri pembahasan tadlis Baqiyyah dan hubungan periwayatannya dari Tsaur secara khusus.
 - [x] Mencatat sumber, teks, konteks, dan tautan untuk temuan yang sudah dibaca.
-**Status:** sebagian dikerjakan. Temuan penting: al-Daraquthni menyatakan bentuk mahfuz riwayat Makhul adalah mauquf pada Makhul; varian Umar bin Harun menyandarkannya kepada Mu‘adz secara marfu‘. Temuan ini belum membuktikan bahwa Baqiyyah menggugurkan Umar dari sanad Ibn Majah.
+**Status:** sebagian dikerjakan. Temuan penting: al-Daraquthni menyatakan bentuk mahfuz riwayat Makhul adalah mauquf pada Makhul; varian Umar bin Harun menyandarkannya kepada Mu‘adz secara marfu‘. Al-Isfahani memuat jalur Umar bin Harun dari Tsaur, tetapi ini belum membuktikan bahwa Baqiyyah menerima hadis Ibn Majah dari Umar.
 
 ### Tahap 3. Matriks seluruh jalur sanad
 - [ ] Menginventarisasi setiap jalur secara terpisah.
@@ -70,7 +76,7 @@
 - [ ] Audit logika argumentasi dan konsistensi istilah.
 - [ ] Audit EYD, judul, transliterasi, dan teks Arab.
 - [ ] Persetujuan naskah sebelum publikasi.
-- [ ] Tambahkan artikel ke `articles/` dan `articles/index.json`.
+- [ ] Tambahkan artikel ke articles/ dan articles/index.json.
 - [ ] Verifikasi hasil di GitHub Pages.
 **Status:** belum dimulai.
 
