@@ -72,3 +72,10 @@ Sebuah tahap baru dinyatakan selesai setelah:
 ## Prioritas saat ini
 
 Selesaikan validasi Tahap 1 dan Tahap 2 terlebih dahulu. Setelah keduanya lolos pemeriksaan, lanjutkan ke Tahap 3 tanpa mengubah konten artikel atau mekanisme pemuatan Markdown yang sudah berfungsi.
+
+
+## Catatan publikasi konten (2026-12-27)
+
+- Artikel baru harus disimpan sebagai Markdown di folder `articles/` untuk koleksi Keislaman dan didaftarkan pada `articles/index.json`.
+- Setiap artikel wajib memiliki kategori dan sedikitnya satu tag.
+- Setiap kutipan sumber primer, terutama kutipan Arab, harus segera diikuti tautan yang mengarah langsung ke halaman kitab/rujukan yang dapat dibuka pembaca. Hindari hanya menaruh tautan umum di daftar pustaka jika tautan halaman spesifik tersedia.
