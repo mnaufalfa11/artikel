@@ -4,6 +4,15 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ## 2026-12-26
 
+### Penyederhanaan beranda
+
+- Merampingkan beranda menjadi tiga bagian utama: pengenalan situs, kategori, dan daftar seluruh artikel.
+- Menghapus bagian artikel pilihan, tulisan terbaru yang dibatasi, serta indeks koleksi dari beranda.
+- Menampilkan seluruh kategori yang tersedia secara dinamis dari `articles/index.json` sebagai tautan ke halaman kategori.
+- Menampilkan semua judul artikel sebagai tautan langsung, diurutkan dari tanggal terbaru; tanpa deskripsi, tanggal, atau kartu.
+- Mempertahankan halaman kategori, Tentang, dropdown navigasi, dan pembaca artikel.
+- Menaikkan versi cache aset menjadi `style.css?v=4` dan `app.js?v=4`.
+
 ### Transisi antarhalaman
 
 - Menambahkan animasi masuk berupa fade dan slide vertikal 10 piksel dengan durasi 220 ms saat berpindah antara landing page, halaman kategori, Tentang, dan pembaca artikel.
