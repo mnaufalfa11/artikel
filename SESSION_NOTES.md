@@ -43,7 +43,7 @@ Beranda kini memiliki tiga bagian utama: pengenalan situs, tautan seluruh katego
 
 ## Catatan teknis
 
-- Query aset kini `style.css?v=4` dan `app.js?v=4`.
+- Query aset kini `style.css?v=4` dan `app.js?v=5`; versi JavaScript dinaikkan setelah penghapusan label agar browser memuat kode terbaru.
 - Transisi halaman menggunakan fade + slide vertikal 10 px selama 220 ms pada landing page dan pembaca artikel. Animasi menghormati `prefers-reduced-motion`.
 - Jalur indeks fallback di JavaScript kini konsisten memakai `articles/index.json`; nama situs default juga `Artikel`.
 - Pemeriksaan ulang indeks terbaru menunjukkan delapan entri artikel; seluruh delapan jalur berkas Markdown ditemukan pada tree repository.
