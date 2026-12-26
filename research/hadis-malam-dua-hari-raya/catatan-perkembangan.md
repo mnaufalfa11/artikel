@@ -251,3 +251,15 @@ Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-k
 - *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
 
 Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
+
+## 2026-12-27 — Jalur Makhul/Mu‘adz dan dugaan Umar sebagai guru Baqiyyah
+
+Sumber yang dibaca langsung: al-Daraqutni, al-‘Ilal no. 2703 (https://shamela.ws/book/9082/4520); Ibn Hajar, Nata'ij al-Afkar 5/77 (https://shamela.ws/book/30108/1978); al-Isfahani, al-Targhib wa al-Tarhib no. 373 (https://shamela.ws/book/1501/313); al-Albani no. 521 dan 5163 (https://shamela.ws/book/12762/837; https://shamela.ws/book/12762/7108); al-Zabidi, Takhrij Ahadith Ihya' ‘Ulum al-Din 2/896 (https://shamela.ws/book/38171/887).
+
+Al-Daraqutni membahas jalur Tsaur dari Makhul. Jarir meriwayatkan dari Tsaur dari Makhul dari Abu Umamah; Umar bin Harun meriwayatkan dari Jarir dan menyandarkan riwayat itu kepada Mu‘adz secara marfu‘. Bentuk mahfuz menurut al-Daraqutni mauquf dari Makhul. Ini jalur berbeda dari sanad Ibn Majah yang melewati Khalid bin Ma‘dan.
+
+Ibn Hajar membandingkan jalur Ubadah melalui Umar bin Harun dengan jalur Ibn Majah melalui Baqiyyah. Ia menyebut Baqiyyah صدوق كثير التدليس dan meriwayatkannya dengan ‘an‘anah. Catatan kaki edisi (bukan teks Ibn Hajar) mengarahkan bahwa riwayat Umar sendiri terdapat pada al-Isfahani no. 373.
+
+Al-Albani menduga Umar mungkin guru Baqiyyah yang digugurkan. Redaksinya «فلا أستبعد» dan «يمكن أن يكون» menandakan kemungkinan. Penelusuran sesi ini belum menemukan sanad eksplisit bahwa Baqiyyah menerima hadis khusus ini dari Umar. Dugaan tersebut belum boleh ditulis sebagai fakta.
+
+Batas kesimpulan: jalur Umar dari Tsaur terbukti secara mandiri; jalur Ibn Majah memakai ‘an‘anah; identitas guru yang digugurkan belum terbukti; kritik ‘an‘anah Baqiyyah dan identitas guru yang digugurkan adalah dua persoalan terpisah. Tahap 2 masih berjalan; tahap 3 dan 4 diperbarui sebagian; tahap 5–7 belum dimulai.
