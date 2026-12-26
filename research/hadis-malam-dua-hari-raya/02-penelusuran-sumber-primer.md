@@ -300,3 +300,53 @@ Al-Daraqutni membahas Tsaur → Makhul. Jarir meriwayatkan dari Tsaur, dari Makh
 **Al-Zabidi, Takhrij Ahadith Ihya' ‘Ulum al-Din 2/896:** https://shamela.ws/book/38171/887. Ia membandingkan jalur Baqiyyah dari Abu Umamah dengan jalur al-Tabarani dari Ubadah melalui Umar bin Harun, serta menyebut jalur Abu al-Darda yang mauquf.
 
 **Batas bukti:** Umar terbukti meriwayatkan versi hadis ini dari Tsaur melalui jalur tersendiri; Baqiyyah meriwayatkan sanad Ibn Majah dari Tsaur secara mu‘an‘an. Belum ditemukan sanad eksplisit bahwa Baqiyyah menerima hadis ini dari Umar. Dugaan al-Albani memiliki dasar komparatif, tetapi belum terbukti langsung.
+
+## Pembacaan lanjutan 2026-12-27: varian Mu'adz dan hadis empat malam
+
+### A. Varian Makhul yang disandarkan kepada Mu'adz
+
+Dibaca langsung al-Daraqutni, al-'Ilal, no. 2703, 12/269 (page_id 4520): https://shamela.ws/book/9082/4520.
+
+Redaksi al-Daraqutni:
+~~~arabic
+ورواه عمر بن هارون، عن جرير، عن ثور، عن مكحول، وأسنده عن معاذ بن جبل، عن النبي ﷺ.
+والمحفوظ أنه موقوف عن مكحول.
+~~~
+
+Rangkaian yang dibicarakan ialah Umar bin Harun → Jarir → Tsaur → Makhul. Umar menyandarkannya kepada Mu'adz secara marfu'. Al-Daraqutni menilai bentuk mahfuznya mauquf dari Makhul. Ini bukan jalur Ibn Majah melalui Khalid bin Ma'dan, dan bukan jalur empat malam melalui Wahb.
+
+### B. Hadis empat malam dari Mu'adz melalui Wahb
+
+Matan:
+~~~arabic
+من أحيا الليالي الأربع وجبت له الجنة:
+ليلة التروية، وليلة عرفة، وليلة النحر، وليلة الفطر.
+~~~
+
+Sumber primer yang dibaca langsung:
+- Ibn al-Jawzi, al-'Ilal al-Mutanahiyah no. 934, 2/77–78 (page_id 560–561): https://shamela.ws/book/7351/560. Sanad: Zahir bin Tahir → Abu Sa'd al-Kamrudi → Ibn Sa'id al-Basri → Muhammad bin Idris → Suwayd bin Sa'id → 'Abd al-Rahim bin Zayd al-'Ammi → ayahnya → Wahb bin Munabbih → Mu'adz.
+- Ibn 'Asakir, Tarikh Dimashq 43/93 (page_id 19666): https://shamela.ws/book/71/19666. Sanad bawah: Suwayd bin Sa'id → «حدثني عبد الرحيم بن زيد العمي» → ayahnya → Wahb → Mu'adz.
+- Ibn Qudamah, Fadl Yawm al-Tarwiyah wa 'Arafah no. 15, page_id 16: https://shamela.ws/book/30317/16. Sanad bawah sama: Suwayd → 'Abd al-Rahim → ayahnya → Wahb → Mu'adz.
+- Al-Daylami, al-Firdaws no. 5937, 3/620 (page_id 1565): https://shamela.ws/book/6072/1565. Entri menyebut Mu'adz dan matan empat malam, tanpa sanad lengkap pada halaman yang dibaca.
+
+### C. Varian lima malam dan perbedaan nama
+
+Al-Isfahani, al-Targhib wa al-Tarhib no. 374, 1/314 (page_id 313): https://shamela.ws/book/1501/313, meriwayatkan varian lima malam dengan sanad Suwayd → «عبد الرحمن بن زيد» → ayahnya → Wahb → Mu'adz. Catatan edisi mengidentifikasikannya sebagai 'Abd al-Rahman bin Zayd bin al-Hawari al-'Ammi dan mengarahkan bahwa jalur empat malam diriwayatkan Ibn 'Asakir, Ibn al-Jawzi, Ibn Qudamah, dan al-Suhrawardi melalui Muhammad bin Idris dari Suwayd.
+
+Perbedaan harus dipertahankan: tiga sumber hadis empat malam menulis عبد الرحيم بن زيد; al-Isfahani menulis عبد الرحمن بن زيد. Tahdhib al-Kamal 10/57 (page_id 4830: https://shamela.ws/book/3722/4830) menyebut 'Abd al-Rahman dan 'Abd al-Rahim sebagai dua putra Zayd. Belum ada bukti yang membolehkan menyamakan atau mengoreksi satu nama menjadi lainnya.
+
+### D. Rijal
+
+Al-Mizzi, Tahdhib al-Kamal 18/34–35, no. 3406 (page_id 9068–9069): https://shamela.ws/book/3722/9068, mengidentifikasi 'Abd al-Rahim bin Zayd bin al-Hawari al-'Ammi sebagai Abu Zayd al-Basri, menyebut Suwayd bin Sa'id di antara perawinya, dan menghimpun jarh:
+- Ibn Ma'in: ليس بشيء.
+- Al-Juzajani: غير ثقة.
+- Abu Zur'ah: واهي، ضعيف الحديث.
+- Abu Hatim: ترك حديثه، منكر الحديث، كان يفسد أباه يحدث عنه بالطامات.
+
+Ibn Abi Hatim, al-Jarh wa al-Ta'dil 5/339–340, no. 1603 (page_id 2428–2429): https://shamela.ws/book/2170/2428, memuat nukilan pokok yang sama. Ibn Hajar, Tahdhib al-Tahdhib 8/87–89 (page_id 6049–6051): https://shamela.ws/book/1278/6049, menambahkan penilaian al-Bukhari «تركوه», Abu Dawud «ضعيف», dan al-Nasa'i «متروك الحديث» serta «ليس بثقة، ولا مأمون، ولا يكتب حديثه».
+
+Zayd al-'Ammi, ayahnya, dibaca pada Tahdhib al-Kamal 10/57–59 (page_id 4830–4832): https://shamela.ws/book/3722/4830. Abu Zur'ah menilainya lemah dan tidak kuat; Abu Hatim menyatakan hadisnya lemah, ditulis untuk i'tibar tetapi tidak dijadikan hujah; al-Nasa'i juga menilainya lemah. Ada pula penilaian berbeda dari sebagian imam, sehingga kutipan harus disajikan dengan atribusi masing-masing.
+
+Suwayd bin Sa'id dibaca pada Ibn Abi Hatim, al-Jarh wa al-Ta'dil 4/240 (page_id 1824): https://shamela.ws/book/2170/1824; Abu Hatim menyebutnya jujur tetapi banyak tadlis. Al-Dhahabi, Mizan al-I'tidal 2/248–249 (page_id 915–916): https://shamela.ws/book/1692/915, menjelaskan ia menua dan buta sehingga kadang ditalqin riwayat yang bukan miliknya, dengan penilaian para kritikus yang beragam. Pada sanad empat malam, Suwayd memakai lafaz eksplisit «حدثنا/حدثني» dari 'Abd al-Rahim; cacat utama yang jelas tetap 'Abd al-Rahim.
+
+**Batas kesimpulan:** hadis empat malam melalui 'Abd al-Rahim dan ayahnya adalah jalur tersendiri, sangat lemah, dan tidak dapat dijadikan penguat otomatis bagi hadis Ibn Majah no. 1782. Rincian lengkap ada dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riwayat-muadh-dan-hadis-empat-malam.md).
