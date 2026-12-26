@@ -1,6 +1,6 @@
 ---
 title: MCP Shamela: Membawa Maktabah Syamilah ke Era Kecerdasan Buatan
-category: Artikel Tutorial
+category: Tutorial
 date: 2026-12-25
 author: Arsip Tutorial
 tags: [MCP, Shamela Link, Maktabah Syamilah, AI, penelitian kitab]
@@ -135,7 +135,7 @@ Shamela Link menyediakan pendaftaran gratis. Setiap akun memiliki batas pengguna
 
 Salah satu aplikasi AI yang mendukung koneksi Shamela Link adalah Claude.
 
-Cara paling sederhana adalah menyampaikan kepada Claude atau ChatGPT:  "Tolong pasangkan MCP Shamela di sini." Atau: "Bagaimana cara memasang MCP Shamela di sini?"
+Cara paling sederhana adalah menyampaikan permintaan berikut kepada Claude atau ChatGPT: "Tolong pasangkan MCP Shamela di sini." atau "Bagaimana cara memasang MCP Shamela di sini?"
 
 Silakan ikuti petunjuk yang diberikan. Pastikan kamu telah memiliki akun Shamela Link terlebih dahulu karena nanti diminta login.
 
