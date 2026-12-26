@@ -4,6 +4,11 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ## 2026-12-26
 
+### Penyederhanaan label beranda
+
+- Menghapus label kecil “Ruang Baca dan Dokumentasi”, “Jelajahi”, dan “Koleksi Tulisan”; judul bagian Kategori dan Semua Artikel tetap dipertahankan.
+- Menghilangkan pengulangan frasa “Ruang baca dan dokumentasi” pada footer; footer kini hanya menampilkan nama situs.
+
 ### Penyederhanaan beranda
 
 - Merampingkan beranda menjadi tiga bagian utama: pengenalan situs, kategori, dan daftar seluruh artikel.
