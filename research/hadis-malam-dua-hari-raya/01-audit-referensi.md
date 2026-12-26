@@ -225,3 +225,98 @@ Yang belum selesai adalah pekerjaan tahap berikutnya, bukan kekurangan audit daf
 - Penelusuran lengkap jalur Ubadah dan Mu‘adz pada sumber asal.
 - Kajian tingkatan tadlis Baqiyyah dan data sama‘-nya dari Tsaur.
 - Pengujian independensi dan kekuatan seluruh jalur.
+
+
+## G. Penelusuran sumber primer jalur Ubadah dan data rijal awal (2026-12-27)
+
+### 1. Al-Tabarani, al-Mu‘jam al-Awsat
+
+- **Kitab:** المعجم الأوسط للطبراني.
+- **Lokasi:** jilid 1, halaman 57, no. 159; halaman digital 160.
+- **Tautan:** https://shamela.ws/book/28171/160
+- **Status:** halaman sumber primer dibaca langsung melalui MCP Shamela.
+
+Sanad dan matan sebagaimana tercantum:
+
+~~~arabic
+حَدَّثَنَا أَحْمَدُ بْنُ يَحْيَى بْنِ خَالِدِ بْنِ حَيَّانَ قَالَ: نا حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ قَالَ: نا جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ، عَنْ رَجُلٍ وَهُوَ: عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: «مَنْ صَلَّى لَيْلَةَ الْفِطْرِ وَالْأَضْحَى، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ»
+لَمْ يَرْوِ هَذَا الْحَدِيثَ عَنْ ثَوْرٍ إِلَّا عُمَرُ بْنُ هَارُونَ، تَفَرَّدَ بِهِ: جَرِيرٌ
+~~~
+
+**Catatan pembacaan:**
+- Pada sanad ini, Jarir bin ‘Abd al-Hamid meriwayatkan dari seorang perawi yang disebut secara eksplisit sebagai Umar bin Harun al-Balkhi; Umar meriwayatkan dari Tsaur bin Yazid.
+- Pernyataan al-Tabarani «لم يرو هذا الحديث عن ثور إلا عمر بن هارون، تفرد به جرير» merupakan keterangan tentang keunikan jalur yang sedang dibawakan dalam riwayat Ubadah ini.
+- Jalur ini berasal dari sahabat Ubadah bin al-Shamit dengan redaksi «من صلى ليلة الفطر والأضحى». Jangan menyamakannya begitu saja dengan jalur Ibn Majah dari Abu Umamah yang berbunyi «من قام ليلتي العيدين محتسبا لله».
+- Hasil pencarian pada salinan lokal al-Mu‘jam al-Kabir yang tersedia tidak menemukan teks dengan fragmen yang dicari. Ini hanya berarti teks tersebut belum ditemukan pada buku-buku al-Kabir yang terindeks/tersedia dalam pencarian ini, bukan bukti bahwa riwayat tidak ada di sana.
+
+### 2. Konfirmasi al-Haythami tentang atribusi kepada dua kitab al-Tabarani
+
+- **Kitab:** مجمع الزوائد ومنبع الفوائد.
+- **Lokasi:** jilid 2, halaman 198, no. 3203; halaman digital 528.
+- **Tautan:** https://shamela.ws/book/61/528
+- **Status:** halaman dibaca langsung.
+
+Redaksi al-Haythami:
+
+~~~arabic
+عَنْ عُبَادَةَ بْنِ الصَّامِتِ «أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: مَنْ أَحْيَا لَيْلَةَ الْفِطْرِ وَلَيْلَةَ الْأَضْحَى لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ» رَوَاهُ الطَّبَرَانِيُّ فِي الْكَبِيرِ وَالْأَوْسَطِ وَفِيهِ عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ وَالْغَالِبُ عَلَيْهِ الضَّعْفُ، وَأَثْنَى عَلَيْهِ ابْنُ مَهْدِيٍّ وَغَيْرُهُ، وَلَكِنْ ضَعَّفَهُ جَمَاعَةٌ كَثِيرَةٌ
+~~~
+
+Al-Haythami menisbatkan riwayat Ubadah ini kepada al-Mu‘jam al-Kabir dan al-Awsat. Yang telah ditemukan dan dibaca langsung dalam sesi ini adalah teks al-Awsat 1/57. Atribusi kepada al-Kabir tercatat dari al-Haythami, tetapi teks primer al-Kabir belum berhasil diperiksa secara langsung.
+
+### 3. Data awal perawi dari Taqrib al-Tahdhib
+
+Sumber: ابن حجر العسقلاني، تقريب التهذيب.
+
+**Baqiyyah bin al-Walid**, no. 734, halaman 126:
+~~~arabic
+بقية ابن الوليد ابن صائد ابن كعب الكلاعي أبو يحمد ... صدوق كثير التدليس عن الضعفاء من الثامنة
+~~~
+Tautan: https://shamela.ws/book/8609/52
+
+Ibn Hajar menyebutnya صدوق, tetapi banyak melakukan tadlis dari perawi-perawi lemah. Keterangan ini belum cukup untuk menetapkan tingkat/jenis tadlis yang relevan terhadap riwayat ini; itu masih harus diteliti tersendiri.
+
+**Tsaur bin Yazid**, no. 861, halaman 135:
+~~~arabic
+ثور ابن يزيد ... أبو خالد الحمصي ثقة ثبت إلا أنه يرى القدر من السابعة
+~~~
+Tautan: https://shamela.ws/book/8609/61
+
+**Umar bin Harun bin Yazid al-Thaqafi al-Balkhi**, no. 4979, halaman 417:
+~~~arabic
+عمر ابن هارون ابن يزيد الثقفي مولاهم البلخي متروك وكان حافظا من كبار التاسعة مات سنة أربع وتسعين [ومائة]
+~~~
+Tautan: https://shamela.ws/book/8609/343
+
+Data ini menunjukkan perbedaan status rijal yang penting: Ibn Hajar menyebut Baqiyyah sebagai صدوق كثير التدليس عن الضعفاء, Tsaur sebagai ثقة ثبت, sedangkan Umar bin Harun sebagai متروك. Ini kutipan penilaian Ibn Hajar, bukan penilaian mandiri penelitian ini.
+
+### 4. Data tambahan Umar bin Harun dalam Tahdhib al-Kamal
+
+- **Kitab:** تهذيب الكمال في أسماء الرجال karya al-Mizzi.
+- **Entri:** no. 4317, jilid 21, halaman 520–527; halaman digital mulai 11168.
+- **Tautan:** https://shamela.ws/book/3722/11168
+
+Dalam daftar guru Umar bin Harun, al-Mizzi mencantumkan Tsaur bin Yazid الحمصي. Jadi hubungan Umar → Tsaur memang tercatat dalam sumber rijal, selaras dengan sanad al-Tabarani dan al-Isfahani.
+
+Di antara kritik yang dinukil al-Mizzi:
+~~~arabic
+وَقَال علي بن الحسين بن الجنيد الرازي: سمعت يحيى بن معين يقول: عمر بن هارون كذاب
+~~~
+dan:
+~~~arabic
+وَقَال عبد الرحمن بن أبي حاتم: سألت أبي عنه، فقال: ... هو ضعيف الحديث
+~~~
+Keduanya berada dalam pembahasan biografi Umar bin Harun pada jilid 21, halaman 525–526 (halaman digital 11173–11174).
+
+Daftar murid Umar yang dibaca pada halaman-halaman entri tersebut tidak menampilkan nama Baqiyyah bin al-Walid. Namun, tidak tercantumnya nama dalam daftar bukan bukti pasti bahwa tidak pernah terjadi periwayatan; hal ini hanya berarti belum ditemukan bukti positif hubungan tersebut dalam bagian yang diperiksa.
+
+### 5. Batas kesimpulan sementara tentang Baqiyyah dan Umar
+
+Data yang kini telah dibaca menunjukkan:
+1. Jalur Ibn Majah: Muhammad bin al-Mushaffa → Baqiyyah → Tsaur → Khalid → Abu Umamah.
+2. Jalur al-Isfahani: beberapa perawi → Umar bin Harun → Tsaur → Khalid → Abu Umamah.
+3. Jalur al-Tabarani dari Ubadah: Jarir → Umar bin Harun → Tsaur → Khalid → Ubadah.
+
+Dengan demikian, Umar dan Baqiyyah sama-sama muncul pada jalur yang bertemu di Tsaur. Jalur al-Isfahani bahkan memiliki rangkaian Tsaur–Khalid–Abu Umamah yang sama dengan jalur Ibn Majah. Hal ini menjadikan dugaan al-Albani tentang kemungkinan Baqiyyah menggugurkan Umar sebagai sesuatu yang perlu diuji, tetapi **belum menjadi bukti langsung bahwa Baqiyyah menerima riwayat ini dari Umar**. Diperlukan data eksplisit tentang hubungan Baqiyyah–Umar atau bukti kritik sanad yang lebih spesifik.
+
+Jangan mengubah kata kemungkinan yang dipakai al-Albani menjadi fakta yang telah terbukti. Penelusuran khusus tentang sama‘ Baqiyyah dari Tsaur, bentuk periwayatan Baqiyyah, serta jalur-jalur lain masih berlangsung.
