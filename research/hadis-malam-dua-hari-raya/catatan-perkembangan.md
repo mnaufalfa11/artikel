@@ -46,3 +46,29 @@ Tahap 1 **SELESAI** untuk ruang lingkup sumber yang terdaftar dalam audit awal. 
 
 ### Tugas berikutnya
 Lanjutkan Tahap 2: baca sumber asal jalur Ubadah dalam al-Tabarani, telusuri biografi perawi dari kitab rijal, dan uji secara khusus apakah ada bukti bahwa Baqiyyah menerima riwayat ini dari Umar bin Harun.
+
+
+## 2026-12-27 — Penemuan sumber primer jalur Ubadah dan rijal awal
+
+### Sumber primer yang baru dibaca
+1. **Al-Tabarani, al-Mu‘jam al-Awsat**, 1/57, no. 159: https://shamela.ws/book/28171/160. Sanad: Ahmad bin Yahya bin Khalid bin Hayyan → Hamid bin Yahya al-Balkhi → Jarir bin ‘Abd al-Hamid → Umar bin Harun al-Balkhi → Tsaur bin Yazid → Khalid bin Ma‘dan → Ubadah bin al-Shamit. Matan: «من صلى ليلة الفطر والأضحى، لم يمت قلبه يوم تموت القلوب». Al-Tabarani menambahkan: «لم يرو هذا الحديث عن ثور إلا عمر بن هارون، تفرد به: جرير».
+2. **Al-Haythami, Majma‘ al-Zawa’id**, 2/198, no. 3203: https://shamela.ws/book/61/528. Ia menisbatkan jalur Ubadah kepada al-Tabarani dalam al-Kabir dan al-Awsat. Teks al-Awsat telah diperiksa langsung; teks al-Kabir belum ditemukan dalam pencarian salinan lokal yang tersedia.
+3. **Ibn Hajar, Taqrib al-Tahdhib**, Baqiyyah no. 734, halaman 126: https://shamela.ws/book/8609/52. Redaksi: «صدوق كثير التدليس عن الضعفاء».
+4. **Ibn Hajar, Taqrib al-Tahdhib**, Tsaur bin Yazid no. 861, halaman 135: https://shamela.ws/book/8609/61. Redaksi: «ثقة ثبت إلا أنه يرى القدر».
+5. **Ibn Hajar, Taqrib al-Tahdhib**, Umar bin Harun no. 4979, halaman 417: https://shamela.ws/book/8609/343. Redaksi: «متروك وكان حافظا».
+6. **Al-Mizzi, Tahdhib al-Kamal**, biografi Umar bin Harun no. 4317, 21/520–527: https://shamela.ws/book/3722/11168. Daftar guru mencantumkan Tsaur bin Yazid. Di antara kritik yang dinukil: Yahya bin Ma‘in menyebutnya «كذاب» (21/525), dan Abu Hatim menilainya «ضعيف الحديث» (21/526).
+
+### Analisis sementara
+- Jalur al-Tabarani dari Ubadah berjalan melalui Umar bin Harun dari Tsaur.
+- Jalur Ibn Majah dari Abu Umamah berjalan melalui Baqiyyah dari Tsaur.
+- Jalur al-Isfahani dari Abu Umamah juga memuat Umar bin Harun dari Tsaur; mata rantai Tsaur–Khalid–Abu Umamah sama dengan jalur Ibn Majah.
+- Data tersebut menjadikan dugaan al-Albani tentang kemungkinan Baqiyyah menggugurkan Umar sebagai kemungkinan yang perlu diuji, tetapi belum membuktikan secara langsung bahwa Baqiyyah menerima hadis tersebut dari Umar.
+- Jangan menyamakan jalur Ubadah dengan jalur Abu Umamah; sahabat dan redaksi matannya berbeda.
+- Daftar murid Umar dalam bagian biografi al-Mizzi yang dibaca tidak menyebut Baqiyyah. Ketiadaan nama dari daftar bukan bukti mutlak tidak adanya periwayatan.
+
+### Perubahan status
+- Sumber primer jalur Ubadah melalui al-Mu‘jam al-Awsat: selesai ditemukan dan dibaca.
+- Atribusi jalur Ubadah kepada al-Mu‘jam al-Kabir: belum diverifikasi dari teks primer.
+- Rijal: data awal Baqiyyah, Tsaur, dan Umar telah ditemukan; seluruh perawi sanad Ibn Majah belum selesai ditelusuri.
+- Tadlis dan sama‘ Baqiyyah dari Tsaur: belum selesai.
+- Tahap 2 tetap berjalan; Tahap 3 dan 4 diperbarui sebagian, tanpa kesimpulan akhir.
