@@ -2,6 +2,16 @@
 
 Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
+## 2026-12-27
+
+### Publikasi artikel Fikih Salat Idul Fitri
+
+- Menambahkan artikel “Fikih Salat Idul Fitri” ke koleksi Keislaman dengan kategori **Fikih**.
+- Menempatkan naskah pada `articles/fikih-salat-idul-fitri.md` dan mendaftarkannya pada `articles/index.json`.
+- Merapikan ejaan, struktur, dan keterbacaan naskah yang bersumber dari Telegraph.
+- Menambahkan tautan langsung ke halaman kitab *Minhajul Qawim* dan *Busyra al-Karim* yang dicantumkan dalam naskah sumber.
+- Mempertahankan catatan penyuntingan bahwa penautan sumber tidak sama dengan takhrij ulang seluruh hadis dan verifikasi seluruh rincian fikih.
+
 ## 2026-12-27 (pembaruan kategori)
 
 - Mengubah kategori artikel “Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya” menjadi **Hadis**. Kategori pada halaman artikel dan daftar artikel diselaraskan. Kategori bersifat dinamis dari data artikel, sehingga kategori Hadis otomatis muncul pada navigasi kategori.
