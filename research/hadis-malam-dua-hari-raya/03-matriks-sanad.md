@@ -69,3 +69,17 @@ Teks al-Tabarani menyisipkan penjelasan identitas perawi mubham: «عَنْ رَ
 **Jarir bin ‘Abd al-Hamid:** identitas nama lengkap dan nisbah al-Dabbi/al-Razi muncul dalam *Tahdhib al-Kamal* pada berbagai tempat sebagai guru atau murid perawi lain. Biografi lengkap dan penilaian langsung atasnya masih harus ditemukan pada entri khususnya sebelum status rijalnya dirumuskan.
 
 Sumber primer J-04: https://shamela.ws/book/28171/160.
+
+## Tambahan rijal J-04: Jarir bin ‘Abd al-Hamid
+
+Ibn Hajar, *Tahdhib al-Tahdhib* edisi Dubai, 2/583–585, no. 969, halaman digital 1684–1686: https://shamela.ws/book/1278/1684, mengidentifikasi Jarir bin ‘Abd al-Hamid bin Qurt al-Dabbi, Abu ‘Abd Allah al-Razi. Di antara penilaian yang dinukil:
+- Ibn Sa‘d: «كان ثقة كثير العلم، يرحل إليه».
+- Ibn ‘Ammar al-Mawsili: «حجة، كانت كتبه صحاحا».
+- Abu Khaythama: «لم يكن يدلس».
+- Al-‘Ijli: «كوفي ثقة نزل الري».
+- Ibn Abi Hatim menukil ayahnya: «جرير ثقة».
+- Al-Nasa’i: «ثقة».
+
+Penilaian tersebut mendukung bahwa Jarir adalah perawi tsiqah dan menurut Abu Khaythama bukan mudallis. Ini relevan bagi sighat «عن» Jarir dari Umar dalam jalur J-04. Namun, biografi ringkas ini tidak mencantumkan Umar dalam daftar guru Jarir. Sanad al-Tabarani tetap menjadi bukti bahwa Jarir meriwayatkan jalur ini dari Umar, sedangkan daftar guru yang tidak menyebut Umar bukan bukti mutlak tidak adanya sama‘.
+
+**Status rijal J-04:** Jarir telah memiliki biografi dan ta‘dil yang dapat dicatat. Ahmad bin Yahya bin Khalid bin Hayyan masih belum ditemukan biografi rijal memadai; Hāmid bin Yahya telah teridentifikasi, tetapi penilaian rijalnya masih perlu ditelusuri.
