@@ -13,7 +13,7 @@
     currentArticle: null,
     tocItems: [],
     siteConfig: {
-      siteTitle: 'Arsip Tutorial',
+      siteTitle: 'Artikel',
       siteDescription: ''
     }
   };
@@ -515,7 +515,7 @@
       const indexPath = document.body.dataset.index || 'docs/index.json';
       const res = await fetch(indexPath.replace(/^\/+/, ''));
       if (!res.ok) {
-        throw new Error(`Gagal membaca docs/index.json (${res.status} ${res.statusText})`);
+        throw new Error(`Gagal membaca articles/index.json (${res.status} ${res.statusText})`);
       }
       const data = await res.json();
       state.articles = data.articles || [];
@@ -533,7 +533,7 @@
       handleRoute();
     } catch (err) {
       console.error(err);
-      renderError(`Gagal Menginisialisasi Dokumen`, `Tidak dapat memuat berkas index artikel: ${err.message}. Pastikan berkas docs/index.json tersedia.`);
+      renderError(`Gagal Menginisialisasi Dokumen`, `Tidak dapat memuat berkas index artikel: ${err.message}. Pastikan berkas articles/index.json tersedia.`);
     }
   }
 
@@ -544,7 +544,7 @@
     if (!articlesToRender.length) {
       dom.articleList.innerHTML = `
         <div class="empty-state">
-          <p>Tidak ada tutorial yang cocok.</p>
+          <p>Tidak ada artikel yang cocok.</p>
         </div>
       `;
       return;
@@ -553,7 +553,7 @@
     // Kelompokkan artikel menurut koleksi, lalu kategori topikal.
     const grouped = {};
     articlesToRender.forEach(art => {
-      const section = art.section || 'Artikel Tutorial';
+      const section = art.section || 'Artikel';
       const cat = art.category || 'Umum';
       if (!grouped[section]) grouped[section] = {};
       if (!grouped[section][cat]) grouped[section][cat] = [];
@@ -728,7 +728,7 @@
     }
 
     if (!article) {
-      renderError('Artikel Tidak Ditemukan', 'Belum ada dokumen yang terdaftar dalam berkas docs/index.json.');
+      renderError('Artikel Tidak Ditemukan', 'Belum ada artikel yang terdaftar dalam berkas articles/index.json.');
       return;
     }
 
@@ -765,7 +765,7 @@
         date: meta.date || article.date,
         author: meta.author || article.author || 'Penulis',
         category: meta.category || article.category || 'Tutorial',
-        section: article.section || 'Artikel Tutorial',
+        section: article.section || 'Artikel',
         description: meta.description || article.description || '',
         tags: meta.tags || article.tags || []
       };
