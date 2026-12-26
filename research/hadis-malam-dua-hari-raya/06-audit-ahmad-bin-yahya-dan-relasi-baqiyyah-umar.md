@@ -52,3 +52,16 @@ Karena itu, jangan menyatakan bahwa Baqiyyah pasti menggugurkan Umar. Kritik ter
 - [ ] Menuntaskan audit seluruh rijal jalur Ubadah, Makhul, dan Mu‘adz.
 
 **Kesimpulan sesi:** pencarian ini belum menutup Tahap 2. Bukti langsung hubungan Baqiyyah–Umar pada hadis yang diteliti masih belum ditemukan. Hasil nihil pada daftar rijal tidak boleh diubah menjadi kepastian bahwa hubungan itu mustahil.
+
+
+## 5. Pemeriksaan silang daftar guru Baqiyyah
+
+Dibaca langsung *Tahdhib al-Kamal* karya al-Mizzi, biografi Baqiyyah bin al-Walid no. 738, 4/192–195, halaman digital 1707–1710: https://shamela.ws/book/3722/1707.
+
+- Pada 4/192–194 (page_id 1707–1709), al-Mizzi menyebut daftar guru Baqiyyah dengan formula «روى عن». Tsaur bin Yazid tercantum secara eksplisit.
+- Umar bin Harun tidak tampak dalam daftar guru Baqiyyah pada bagian yang dibaca.
+- Pada bagian daftar perawi dari Umar bin Harun, *Tahdhib al-Kamal* 21/521–522 (page_id 11169–11170), Baqiyyah juga tidak tampak.
+
+**Nilai bukti:** ketidaktercantuman pada kedua daftar biografi adalah hasil pemeriksaan silang yang relevan dan memperlemah dukungan positif bagi dugaan hubungan Baqiyyah ← Umar. Namun, daftar guru dan murid dalam kitab rijal tidak selalu mengklaim lengkap; hasil ini tidak membuktikan kemustahilan hubungan tersebut. Kesimpulan yang dapat dipertanggungjawabkan tetap: belum ditemukan bukti eksplisit bahwa Baqiyyah menerima hadis ini dari Umar, dan hipotesis al-Albani belum terkonfirmasi.
+
+Catatan penting: al-Mizzi memang mencantumkan Tsaur bin Yazid dalam daftar guru Baqiyyah. Hal ini mengonfirmasi relasi umum Baqiyyah–Tsaur, tetapi tidak membuktikan sama‘ Baqiyyah dari Tsaur pada hadis Ibn Majah no. 1782, yang sanadnya tetap memakai lafaz «عن».
