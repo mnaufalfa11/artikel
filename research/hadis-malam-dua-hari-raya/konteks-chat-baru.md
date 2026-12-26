@@ -66,3 +66,19 @@ Pertanyaan utama: apakah Umar bin Harun benar-benar perawi yang digugurkan Baqiy
 5. Lanjutkan pengisian 03-matriks-sanad.md dan 04-analisis-musthalah.md; jangan menulis kesimpulan final dulu.
 
 Setiap sesi, perbarui dokumen riset dan catatan-perkembangan.md. Verifikasi ulang file GitHub setelah commit. Jangan menandai tahap selesai sebelum semua kriterianya terpenuhi.
+
+## Pembaruan terakhir 2026-12-27: audit jalur Ubadah
+
+Teks primer al-Tabarani, *al-Mu‘jam al-Awsat* 1/57 no. 159: https://shamela.ws/book/28171/160, telah dibaca ulang. Sanad yang tepat:
+Ahmad bin Yahya bin Khalid bin Hayyan → **Hāmid bin Yahya al-Balkhi (حامد)** → Jarir bin ‘Abd al-Hamid → Umar bin Harun al-Balkhi → Tsaur bin Yazid → Khalid bin Ma‘dan → ‘Ubadah bin al-Shamit → Nabi ﷺ.
+
+Koreksi penting: nama Arab ialah حامد, bukan حميد. Al-Tabarani sendiri menjelaskan «عن رجل وهو: عمر بن هارون البلخي», sehingga identitas Umar pada jalur ini eksplisit dalam teks sumber. Al-Mizzi, *Tahdhib al-Kamal* no. 1063, 5/325–326: https://shamela.ws/book/3722/2403, mengidentifikasi Hāmid sebagai Hāmid bin Yahya bin Hani’ al-Balkhi, Abu ‘Abd Allah, penduduk Tarsus; Umar bin Harun termasuk guru yang disebutkan dalam biografinya. Ini bukan ta‘dil.
+
+Untuk Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi dan Jarir bin ‘Abd al-Hamid, entri biografi lengkap dan penilaian rijal masih harus ditemukan. Jangan mengisi status berdasarkan penyebutan di sanad atau daftar guru/murid saja.
+
+**Tugas selanjutnya:**
+1. Cari entri khusus Jarir bin ‘Abd al-Hamid dalam *Tahdhib al-Kamal* dan kitab rijal primer lain di Maktabah Syamilah; ambil jarh wa ta‘dil serta data sama‘/riwayatnya dari Umar bin Harun.
+2. Cari biografi Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi, khususnya dalam *Tarikh Baghdad*, *al-Jarh wa al-Ta‘dil*, *al-Thiqat*, dan kitab-kitab rijal yang tersedia.
+3. Telusuri teks primer al-Mu‘jam al-Kabir untuk jalur Ubadah.
+4. Lanjutkan jalur Mu‘adz dan pemeriksaan khusus apakah Baqiyyah menerima hadis ini dari Umar.
+5. Perbarui matriks, analisis, status, dan handoff; tahap 2 belum selesai.
