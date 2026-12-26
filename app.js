@@ -620,12 +620,21 @@
       </a>`;
   }
 
+  function playPageTransition(element) {
+    if (!element) return;
+    element.classList.remove('page-transition-enter');
+    // Memaksa browser memulai ulang animasi saat elemen dipakai kembali.
+    void element.offsetWidth;
+    element.classList.add('page-transition-enter');
+  }
+
   function showLanding(content, title = 'Artikel') {
     document.title = title + ' - Artikel';
     if (dom.appLayout) dom.appLayout.classList.add('hidden');
     if (dom.landingView) {
       dom.landingView.classList.remove('hidden');
       dom.landingView.innerHTML = content;
+      playPageTransition(dom.landingView);
     }
     closeCategoryMenu();
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -733,7 +742,10 @@
     }
 
     if (dom.landingView) dom.landingView.classList.add('hidden');
-    if (dom.appLayout) dom.appLayout.classList.remove('hidden');
+    if (dom.appLayout) {
+      dom.appLayout.classList.remove('hidden');
+      playPageTransition(dom.articleWrapper);
+    }
     state.currentArticle = article;
     updateActiveSidebarItem();
 
