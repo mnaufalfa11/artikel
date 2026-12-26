@@ -221,9 +221,9 @@ Edisi lain, ط شعبان, memuat riwayat no. 373 pada jilid 1 halaman 248: http
 Audit data dan referensi awal selesai untuk sumber-sumber yang tercantum di atas: teks dan konteks halaman telah dibaca, edisi/halaman digital dicatat, dan kekeliruan atribusi yang tampak telah dipisahkan.
 
 Yang belum selesai adalah pekerjaan tahap berikutnya, bukan kekurangan audit daftar ini:
-- Identifikasi biografi dan status seluruh perawi, terutama Abu Ahmad al-Marrar bin Hamuwiyah.
-- Penelusuran lengkap jalur Ubadah dan Mu‘adz pada sumber asal.
-- Kajian tingkatan tadlis Baqiyyah dan data sama‘-nya dari Tsaur.
+- Penilaian rijal seluruh perawi pada semua jalur masih perlu dilengkapi. Khusus al-Marrar bin Hamuwiyah, identitas dan ta‘dil awal telah diperoleh dari al-Dhahabi, *Siyar A‘lam al-Nubala’* 10/30.
+- Jalur Ubadah telah dibaca langsung dari al-Tabarani, *al-Mu‘jam al-Awsat* 1/57; teks primer al-Kabir dan rincian jalur Mu‘adz dari sumber asal masih perlu diperiksa.
+- Tingkat tadlis Baqiyyah telah diperiksa; bukti sama‘ langsungnya dari Tsaur ditemukan pada dua riwayat lain. Sama‘ pada hadis Ibn Majah secara khusus tetap belum terbukti.
 - Pengujian independensi dan kekuatan seluruh jalur.
 
 
