@@ -204,3 +204,17 @@ Jarir dinilai tsiqah dan Abu Khaythama menyatakan ia tidak melakukan tadlis. Kar
 
 ### Status
 Biografi Jarir telah diperiksa. Biografi rijal Ahmad bin Yahya bin Khalid bin Hayyan belum ditemukan secara memadai; Hāmid bin Yahya telah diidentifikasi tetapi ta‘dilnya belum ditemukan.
+
+## 2026-12-27 — Ta‘dil Hāmid bin Yahya al-Balkhi
+
+**Sumber:** Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 3/301, no. 1338, halaman digital 1259: https://shamela.ws/book/2170/1259.
+
+Teks:
+~~~arabic
+١٣٣٨ - حامد بن يحيى البلخي وهو ابن يحيى بن هانئ روى عن ابن عيينة ومروان بن معاوية ومحمد بن معن الغفاري وعبد الله بن الحارث المخزومي سمعت أبي يقول ذلك.
+قال أبو محمد روى عنه أبي وأبو زرعة سئل أبي عنه فقال: صدوق.
+~~~
+
+Ibn Abi Hatim mengidentifikasi Hāmid bin Yahya al-Balkhi sebagai putra Yahya bin Hani’. Ayahnya, Abu Hatim, menilainya **صدوق**. Ini melengkapi biografi al-Mizzi, *Tahdhib al-Kamal* no. 1063, 5/325–326, yang juga mengidentifikasinya sebagai Hāmid bin Yahya bin Hani’ al-Balkhi, Abu ‘Abd Allah, penduduk Tarsus.
+
+**Implikasi:** perawi kedua J-04 kini memiliki identitas dan ta‘dil yang jelas. Titik kritik utama jalur ini tetap Umar bin Harun yang matruk; Ahmad bin Yahya bin Khalid bin Hayyan masih belum ditemukan biografi rijal memadai.
