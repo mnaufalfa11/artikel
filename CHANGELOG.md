@@ -4,6 +4,14 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ## 2026-12-26
 
+### Transisi antarhalaman
+
+- Menambahkan animasi masuk berupa fade dan slide vertikal 10 piksel dengan durasi 220 ms saat berpindah antara landing page, halaman kategori, Tentang, dan pembaca artikel.
+- Menerapkan animasi yang sama saat berpindah dari satu artikel ke artikel lain.
+- Menggunakan CSS animation pada opacity dan transform tanpa pustaka tambahan.
+- Menghormati preferensi sistem `prefers-reduced-motion` dengan menonaktifkan animasi bila pengguna meminta pengurangan gerakan.
+- Menaikkan versi cache aset menjadi `style.css?v=3` dan `app.js?v=3`.
+
 ### Landing page dan navigasi utama
 
 - Mengubah halaman awal dari tampilan pembaca artikel menjadi landing page.
