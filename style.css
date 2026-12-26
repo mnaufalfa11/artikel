@@ -1041,3 +1041,74 @@ a:hover {
 .article-category-badge{max-width:100%;width:max-content}
 .markdown-body [lang="ar"]{direction:rtl;text-align:right}
 .markdown-body blockquote{overflow-wrap:anywhere}
+
+
+/* ==========================================================================
+   Landing page dan navigasi utama
+   ========================================================================== */
+.site-header{position:sticky;top:0;z-index:60;background:var(--color-primary-dark);color:#fff;box-shadow:var(--shadow-sm)}
+.site-header-inner{max-width:1120px;min-height:68px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.site-brand{display:inline-flex;align-items:center;gap:.65rem;color:#fff;font-size:1.08rem;font-weight:750;letter-spacing:-.02em;text-decoration:none}
+.site-brand:hover{color:#e2f8ed;text-decoration:none}
+.site-brand img{display:block;border-radius:7px}
+.site-nav{display:flex;align-items:center;gap:.35rem}
+.site-nav-link{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem .85rem;border:0;border-radius:6px;background:transparent;color:rgba(255,255,255,.88);font:inherit;font-size:.9rem;font-weight:550;text-decoration:none;cursor:pointer}
+.site-nav-link:hover,.site-nav-link:focus-visible{background:rgba(255,255,255,.1);color:#fff;text-decoration:none;outline:none}
+.nav-dropdown{position:relative}
+.category-menu{position:absolute;top:calc(100% + .55rem);left:0;min-width:220px;max-height:min(65vh,360px);overflow-y:auto;padding:.4rem;background:#fff;border:1px solid var(--color-border);border-radius:9px;box-shadow:var(--shadow-lg);z-index:80}
+.category-menu-item{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem .7rem;border-radius:5px;color:var(--color-text-main);font-size:.88rem;text-decoration:none}
+.category-menu-item:hover{background:var(--color-primary-soft);color:var(--color-primary-dark);text-decoration:none}
+.category-menu-item small{color:var(--color-text-muted);font-size:.75rem}
+.category-menu-empty{display:block;padding:.65rem;color:var(--color-text-muted);font-size:.85rem}
+.landing-view{width:min(100% - 2rem,900px);margin:0 auto;padding:3.5rem 0 2rem;min-height:calc(100vh - 68px)}
+.landing-loading{padding:4rem 0;text-align:center;color:var(--color-text-muted)}
+.landing-hero{padding:2.5rem 0 3.2rem;border-bottom:1px solid var(--color-border)}
+.eyebrow{margin:0 0 .75rem;color:var(--color-primary-light);font-size:.7rem;font-weight:800;letter-spacing:.13em}
+.landing-hero h1,.landing-page-heading h1{max-width:760px;color:var(--color-primary-dark);font-size:clamp(2rem,5vw,3.35rem);line-height:1.13;letter-spacing:-.045em;font-weight:780}
+.hero-description{max-width:620px;margin:1rem 0 1.25rem;color:var(--color-text-muted);font-size:1.05rem;line-height:1.75}
+.text-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--color-primary);font-weight:650;font-size:.9rem}
+.featured-section,.latest-section,.browse-section{padding:2.4rem 0;border-bottom:1px solid var(--color-border)}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:1rem}
+.section-heading .eyebrow{margin-bottom:.25rem}
+.section-heading h2{color:var(--color-primary-dark);font-size:1.35rem;letter-spacing:-.025em}
+.featured-article{display:block;padding:1.35rem 0 1.15rem;border-top:1px solid var(--color-border);border-bottom:1px solid var(--color-border);color:inherit;text-decoration:none}
+.featured-article:hover{text-decoration:none}
+.featured-meta,.article-preview-section{display:block;color:var(--color-text-muted);font-size:.76rem;font-weight:650}
+.featured-article h3{margin:.45rem 0;color:var(--color-primary-dark);font-size:1.5rem;line-height:1.3}
+.featured-article p{max-width:680px;margin:0 0 .85rem;color:var(--color-text-muted)}
+.article-preview-list{display:flex;flex-direction:column}
+.article-preview-link{display:block;padding:1rem 0;border-bottom:1px solid var(--color-border);color:inherit;text-decoration:none}
+.article-preview-link:hover strong{color:var(--color-primary)}
+.article-preview-link strong{display:block;margin:.25rem 0;color:var(--color-primary-dark);font-size:1.05rem;line-height:1.4}
+.article-preview-description{display:block;max-width:720px;color:var(--color-text-muted);font-size:.9rem;line-height:1.6}
+.article-preview-date{display:block;margin-top:.4rem;color:var(--color-text-muted);font-size:.75rem}
+.article-preview-link.compact{padding:.85rem 0}
+.category-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}
+.category-index a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--color-border);color:var(--color-primary-dark);font-weight:600;text-decoration:none}
+.category-index a:hover{color:var(--color-primary)}
+.category-index small{color:var(--color-text-muted);font-size:.75rem;font-weight:450;white-space:nowrap}
+.collection-index{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.collection-index span{padding:.3rem .65rem;border:1px solid var(--color-border);border-radius:99px;color:var(--color-text-muted);font-size:.78rem}
+.landing-page-heading{padding:1rem 0 2rem}
+.landing-page-heading h1{font-size:clamp(2rem,4vw,2.8rem)}
+.landing-page-heading p:not(.eyebrow){max-width:680px;margin:1rem 0;color:var(--color-text-muted);font-size:1rem;line-height:1.75}
+.landing-page-heading .text-link{margin-top:.3rem}
+.site-footer{padding:2rem 0 1rem;color:var(--color-text-muted);font-size:.78rem}
+.sidebar-search{max-width:none;margin:.15rem 0 .4rem}
+.sidebar-search .search-input{background:#fff;color:var(--color-text-main);border:1px solid var(--color-border);padding:.5rem 2rem .5rem 2.2rem}
+.sidebar-search .search-input::placeholder{color:#82948a}
+.sidebar-search .search-icon{color:var(--color-text-muted)}
+.sidebar-search .clear-search{color:var(--color-text-muted)}
+@media(max-width:600px){
+ .site-header-inner{min-height:60px;padding:0 1rem;gap:.5rem}
+ .site-brand{font-size:1rem}
+ .site-brand img{width:27px;height:27px}
+ .site-nav{gap:0}
+ .site-nav-link{padding:.5rem .55rem;font-size:.82rem}
+ .category-menu{left:auto;right:-3.8rem;min-width:190px}
+ .landing-view{width:calc(100% - 2rem);padding:2rem 0 1.5rem}
+ .landing-hero{padding:1.7rem 0 2.2rem}
+ .hero-description{font-size:.96rem}
+ .featured-section,.latest-section,.browse-section{padding:1.8rem 0}
+ .category-index{grid-template-columns:1fr}
+}
