@@ -3,6 +3,22 @@
   "siteDescription": "Kumpulan artikel keislaman dan tutorial.",
   "articles": [
     {
+      "id": "kisah-nabi-yaqub",
+      "title": "Kisah Nabi Yaqub",
+      "file": "articles/kisah-nabi-yaqub.md",
+      "category": "Kisah Nabi",
+      "tags": [
+        "Nabi Yaqub",
+        "kisah nabi",
+        "sejarah",
+        "Bani Israil"
+      ],
+      "date": "2026-12-27",
+      "author": "Arsip Artikel",
+      "description": "Kisah perjalanan Nabi Yaqub ke Fadan-Aram, pernikahannya dengan Liya dan Rahel, serta keturunannya, berdasarkan saduran dari kitab An-Nubuwwah wal Anbiya.",
+      "section": "Keislaman"
+    },
+    {
       "id": "adab-thalabul-ilmi",
       "title": "Adab Menuntut Ilmu",
       "file": "articles/adab-thalabul-ilmi.md",
