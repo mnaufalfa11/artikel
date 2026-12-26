@@ -128,3 +128,13 @@ Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-k
 - *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
 
 Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
+
+## Pembaruan matriks 2026-12-27: jalur Makhul/Mu‘adz dan Umar
+
+| Kode | Jalur | Ujung sanad | Penilaian sumber | Batas inferensi |
+|---|---|---|---|---|
+| M-01 | Tsaur → Makhul → Abu Umamah; varian Umar → Jarir → Tsaur → Makhul lalu disandarkan kepada Mu‘adz secara marfu‘ | Abu Umamah / Mu‘adz | Al-Daraqutni no. 2703: «والمحفوظ أنه موقوف عن مكحول» | Bukan jalur Ibn Majah melalui Khalid bin Ma‘dan. |
+| U-02 | Umar bin Harun → Tsaur → Khalid bin Ma‘dan → Abu Umamah | Abu Umamah, marfu‘ | Al-Isfahani no. 373; catatan edisi menyebut al-Mundhir lemah dan Umar matruk | Jalur Umar tersendiri, bukan bukti Baqiyyah menerima darinya. |
+| I-01 | Baqiyyah → (عن) Tsaur → Khalid → Abu Umamah | Abu Umamah, marfu‘ | Ibn Hajar: Baqiyyah صدوق كثير التدليس dan meriwayatkan dengan ‘an‘anah | Belum ada sanad eksplisit Baqiyyah ← Umar pada hadis ini. |
+
+Jalur Umar dari Tsaur, jalur Makhul/Mu‘adz, dan sanad Ibn Majah harus diperlakukan sebagai jalur berbeda. Kesamaan tema tidak membolehkan penggabungan sanad.
