@@ -88,3 +88,7 @@ Untuk Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi dan Jarir bin ‘Abd al-Ham
 Ibn Hajar, *Tahdhib al-Tahdhib* edisi Dubai 2/583–585, no. 969: https://shamela.ws/book/1278/1684. Jarir bin ‘Abd al-Hamid bin Qurt al-Dabbi, Abu ‘Abd Allah al-Razi, dinilai tsiqah oleh Ibn Sa‘d, al-‘Ijli, Ibn Abi Hatim, dan al-Nasa’i; Ibn ‘Ammar menyebutnya hujjah. Abu Khaythama berkata: «لم يكن يدلس». Implikasi: ‘an‘anah Jarir pada sanad al-Tabarani tidak boleh diperlakukan sebagai tadlis tanpa bukti lain. Namun, titik kritik utama J-04 tetap Umar bin Harun yang matruk dan sambungan Khalid dari Ubadah yang sama‘-nya tidak disebut menurut al-Mizzi.
 
 Tugas rijal yang masih terbuka: cari biografi Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi dan penilaian Hāmid bin Yahya al-Balkhi.
+
+### Tambahan: ta‘dil Hāmid bin Yahya al-Balkhi
+
+Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 3/301, no. 1338: https://shamela.ws/book/2170/1259, mengidentifikasi Hāmid bin Yahya al-Balkhi sebagai Hāmid bin Yahya bin Hani’ dan menukil penilaian Abu Hatim: «صدوق». Maka perawi kedua J-04 telah memiliki ta‘dil shaduq. Ahmad bin Yahya bin Khalid bin Hayyan masih belum ditemukan biografi rijal memadai.
