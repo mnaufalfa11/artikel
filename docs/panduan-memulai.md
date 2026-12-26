@@ -4,7 +4,7 @@ date: 2026-12-25
 author: Tim Pengembang
 category: Dasar
 tags: [panduan, setup, offline]
-description: Selamat datang di Arsip Tutorial, sistem dokumentasi statis ringan berbasis Markdown.
+description: Selamat datang di Arsip Tutorial, sistem dokumentasi statis berbasis Markdown.
 ---
 
 # Selamat Datang di Arsip Tutorial
@@ -19,15 +19,15 @@ Arsip Tutorial adalah pembaca artikel Markdown statis dan mandiri tanpa ketergan
 
 ## Fitur Utama
 
-Berikut adalah kemampuan yang didukung secara bawaan oleh pembaca ini:
+Berikut beberapa kemampuan bawaan aplikasi ini:
 
 1. **Frontmatter Parser:** Ekstraksi otomatis metadata judul, tanggal, kategori, tag, dan deskripsi.
-2. **Offline & Statis:** Beroperasi tanpa runtime server kompleks, hanya memerlukan server web statis.
+2. **Offline & Statis:** Beroperasi tanpa lingkungan server yang kompleks dan hanya memerlukan server web statis.
 3. **Format Markdown Kaya:**
    - Heading berjenjang (`#` hingga `######`)
    - Daftar berurut dan tak berurut, serta *checklist*
    - Blok kutipan (*blockquote*)
-   - Blok kode (*syntax highlight styled & copy button*)
+   - Blok kode dengan penyorotan sintaks dan tombol salin
    - Tabel responsif
    - Gambar relatif dari folder `docs/assets/`
 
