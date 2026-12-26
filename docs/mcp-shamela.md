@@ -31,7 +31,7 @@ MCP merupakan singkatan dari *Model Context Protocol*. Secara sederhana, MCP ada
 
 Biasanya, AI hanya menjawab berdasarkan pengetahuan yang telah dipelajarinya dan informasi yang diberikan dalam percakapan. Dengan adanya MCP, AI dapat menggunakan perangkat eksternal untuk melakukan pekerjaan tertentu, misalnya mencari dokumen, membaca data, atau mengakses perpustakaan digital.
 
-Nah, MCP Shamela memungkinkan AI terhubung dengan koleksi kitab Maktabah Syamilah melalui layanan Shamela Link.
+MCP Shamela memungkinkan AI terhubung dengan koleksi kitab Maktabah Syamilah melalui layanan Shamela Link.
 
 Dengan koneksi ini, AI bukan sekadar menjawab berdasarkan pengetahuan yang tersimpan dalam modelnya. AI juga dapat melakukan pencarian langsung pada sumber-sumber kitab yang tersedia melalui layanan tersebut.
 
@@ -59,7 +59,7 @@ Kita dapat meminta AI menunjukkan sumber riwayat, teks hadis, serta informasi ya
 
 ### d. Memeriksa kutipan
 
-Pernah menemukan suatu perkataan yang dinisbatkan kepada seorang ulama, tetapi belum mengetahui apakah benar terdapat dalam kitabnya?
+Pernahkah Anda menemukan perkataan yang dinisbatkan kepada seorang ulama, tetapi belum mengetahui apakah perkataan itu benar-benar tercantum dalam kitabnya?
 
 Kita dapat meminta AI memeriksa kutipan tersebut melalui sumber-sumber yang tersedia, kemudian menunjukkan lokasi teks yang ditemukan.
 
@@ -93,7 +93,7 @@ Sebagai contoh, kita dapat meminta:
 - Carikan hadis berdasarkan potongan lafaznya.
 - Tampilkan teks Arab beserta nama kitab dan lokasi sumbernya.
 
-AI akan menyajikan hasilnya dengan kutipan dari pustaka yang tersedia dalam Maktabah Syamilah. Bahkan kita juga bisa meminta agar disajikan tautan untuk mengakses kutipan langsung di situs Maktabah Syamilah, agar pembaca bisa memeriksa teksnya secara langsung.
+AI akan menyajikan hasilnya dengan kutipan dari pustaka yang tersedia dalam Maktabah Syamilah. Kita juga dapat meminta tautan menuju kutipan tersebut di situs Maktabah Syamilah agar pembaca dapat memeriksa teks sumbernya secara langsung.
 
 # Bagian II. Tutorial Menggunakan MCP Shamela Versi Daring
 
@@ -125,17 +125,17 @@ Sebelum menghubungkan server MCP, kita perlu memiliki akun Shamela Link.
 
 Langkah-langkahnya:
 
-1. Buka situs https://shamela.link/register.
-2. Lakukan pendaftaran akun sesuai petunjuk yang tersedia.
-3. Setelah pendaftaran selesai, masuk menggunakan akun tersebut.
+1. Buka https://shamela.link/register.
+2. Daftarkan akun dengan mengikuti petunjuk yang tersedia.
+3. Setelah pendaftaran selesai, masuk ke akun tersebut.
 
-Shamela Link menyediakan pendaftaran gratis. Setiap akun memiliki batas penggunaan tersendiri, sehingga penggunaan yang terlalu sering dapat terkena pembatasan sementara atau batas harian.
+Shamela Link menyediakan pendaftaran gratis. Setiap akun memiliki batas penggunaan tersendiri, sehingga penggunaan yang terlalu sering dapat terkena pembatasan sementara atau mencapai batas harian.
 
 ## 3. Menghubungkan Shamela Link dengan Claude
 
 Salah satu aplikasi AI yang mendukung koneksi Shamela Link adalah Claude.
 
-Cara paling simpel adalah kamu tinggal bilang ke Claude atau ChatGPT: "Tolong pasangkan MCP Shamela di sini." Atau: "Bagaimana cara memasang MCP Shamela di sini?"
+Cara paling sederhana adalah menyampaikan kepada Claude atau ChatGPT:  "Tolong pasangkan MCP Shamela di sini." Atau: "Bagaimana cara memasang MCP Shamela di sini?"
 
 Silakan ikuti petunjuk yang diberikan. Pastikan kamu telah memiliki akun Shamela Link terlebih dahulu karena nanti diminta login.
 
@@ -143,7 +143,7 @@ Silakan ikuti petunjuk yang diberikan. Pastikan kamu telah memiliki akun Shamela
 
 Setelah proses penghubungan selesai, kita perlu memastikan bahwa MCP Shamela sudah dapat digunakan.
 
-Caranya sederhana. Buka percakapan baru dengan AI yang telah terhubung, kemudian berikan instruksi seperti berikut:
+Untuk memeriksanya, buka percakapan baru dengan AI yang telah terhubung, kemudian berikan instruksi seperti berikut:
 
 > Carilah pembahasan tentang سد الذرائع dalam kitab-kitab usul fikih yang tersedia di Shamela.
 
