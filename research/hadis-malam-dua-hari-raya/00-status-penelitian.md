@@ -29,13 +29,13 @@
 - [x] Menelusuri ‘Ilal al-Daraquthni secara langsung, khususnya nomor 2703 (12/269).
 - [ ] Menelusuri kitab rijal untuk seluruh perawi yang dipersoalkan.
 - [x] Menelusuri sumber primer jalur Umar bin Harun: al-Isfahani no. 373 telah dibaca langsung.
-- [ ] Menelusuri sumber primer jalur Ubadah bin al-Shamit melalui al-Tabarani.
+- [x] Menelusuri sumber primer jalur Ubadah bin al-Shamit melalui al-Tabarani: al-Mu‘jam al-Awsat 1/57, no. 159, telah dibaca langsung; atribusi ke al-Kabir tercatat dari al-Haythami tetapi teks primernya belum diperiksa.
 - [x] Menelusuri sumber primer jalur Makhul: pembahasan langsung al-Daraquthni telah dibaca.
 - [x] Menelusuri sumber primer jalur Mu‘adz: penyandaran dalam varian Umar tercatat langsung pada ‘Ilal al-Daraquthni.
 - [x] Menelusuri sumber primer jalur Abu al-Darda: al-Bayhaqi, al-Sunan al-Kubra dan dua edisi Syu‘ab al-Iman, telah dibaca langsung.
 - [ ] Menelusuri pembahasan tadlis Baqiyyah dan hubungan periwayatannya dari Tsaur secara khusus.
 - [x] Mencatat sumber, teks, konteks, dan tautan untuk temuan yang sudah dibaca.
-**Status:** sebagian dikerjakan. Temuan penting: al-Daraquthni menyatakan bentuk mahfuz riwayat Makhul adalah mauquf pada Makhul; varian Umar bin Harun menyandarkannya kepada Mu‘adz secara marfu‘. Al-Isfahani memuat jalur Umar bin Harun dari Tsaur, tetapi ini belum membuktikan bahwa Baqiyyah menerima hadis Ibn Majah dari Umar.
+**Status:** sebagian dikerjakan. Sumber primer al-Tabarani untuk jalur Ubadah ditemukan dalam al-Mu‘jam al-Awsat 1/57, no. 159. Al-Haythami menisbatkannya kepada al-Kabir dan al-Awsat, tetapi teks al-Kabir belum berhasil diperiksa langsung. Data Taqrib al-Tahdhib awal untuk Baqiyyah, Tsaur, dan Umar bin Harun telah dicatat. Al-Isfahani dan al-Tabarani sama-sama memuat jalur Umar dari Tsaur; ini belum membuktikan bahwa Baqiyyah menerima hadis Ibn Majah dari Umar. Penelusuran rijal dan tadlis masih berjalan.
 
 ### Tahap 3. Matriks seluruh jalur sanad
 - [ ] Menginventarisasi setiap jalur secara terpisah.
