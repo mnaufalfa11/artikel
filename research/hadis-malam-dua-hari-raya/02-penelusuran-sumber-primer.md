@@ -269,3 +269,34 @@ Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-k
 - *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
 
 Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
+
+## Pembacaan lanjutan 2026-12-27: jalur Makhul, Mu‘adz, dan Umar
+
+**Ibn Hajar, Nata'ij al-Afkar 5/77:** https://shamela.ws/book/30108/1978. Ibn Hajar membandingkan jalur al-Tabarani melalui Umar bin Harun dari Tsaur → Khalid → Ubadah dengan jalur Ibn Majah melalui Baqiyyah dari Tsaur → Khalid → Abu Umamah. Ia menilai riwayat pertama غريب مضطرب الإسناد dan Umar bin Harun ضعيف. Tentang Baqiyyah ia menulis:
+
+~~~arabic
+وبقية صدوق، لكنه كثير التدليس، وقد رواه بالعنعنة.
+~~~
+
+Catatan kaki edisi pada catatan (7) menyebut bahwa jalur Umar sendiri terdapat dalam al-Isfahani, al-Targhib wa al-Tarhib no. 373. Ini komentar penyunting, bukan teks Ibn Hajar.
+
+**Al-Isfahani, al-Targhib wa al-Tarhib 1/314, no. 373:** https://shamela.ws/book/1501/313. Sanad: Umar bin Harun → Tsaur → Khalid → Abu Umamah. Matan: «مَنْ أَحْيَا لَيْلَتَيِ الْعِيدِ إِيمَانًا وَاحْتِسَابًا لَمْ يَمُتْ قَلْبُهُ حِينَ تَمُوتُ الْقُلُوبُ». Catatan kaki edisi menyebut sanad sangat lemah karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk.
+
+**Al-Daraqutni, al-‘Ilal no. 2703, 12/269:** https://shamela.ws/book/9082/4520. Teksnya:
+
+~~~arabic
+٢٧٠٣- وسئل عن حديث مكحول، عن أبي أمامة، قال: من أحيا ليلة الفطر، أو ليلة الأضحى؛ لم يمت قلبه إذا ماتت القلوب.
+فَقَالَ: يَرْوِيهِ ثَوْرُ بْنُ يَزِيدَ، وَاخْتُلِفَ عَنْهُ؛
+فرواه جرير بن عبد الحميد، عن ثور، عن مكحول، عن أبي أمامة.
+قاله ابن قدامة وغيره، عن جرير.
+ورواه عمر بن هارون، عن جرير، عن ثور، عن مكحول، وأسنده عَنْ مُعَاذِ بْنِ جَبَلٍ، عَنِ النَّبِيِّ ﷺ.
+وَالْمَحْفُوظُ أنه موقوف عن مكحول.
+~~~
+
+Al-Daraqutni membahas Tsaur → Makhul. Jarir meriwayatkan dari Tsaur, dari Makhul, dari Abu Umamah; Umar bin Harun meriwayatkannya dari Jarir, dari Tsaur, dari Makhul, tetapi menyandarkannya kepada Mu‘adz secara marfu‘. Bentuk mahfuz menurut al-Daraqutni adalah mauquf dari Makhul. Ini bukan sanad Ibn Majah melalui Khalid bin Ma‘dan.
+
+**Al-Albani no. 521 dan 5163:** https://shamela.ws/book/12762/837 dan https://shamela.ws/book/12762/7108. Al-Albani menduga Umar mungkin guru Baqiyyah yang digugurkan. Redaksinya «فلا أستبعد أن يكون هو الذي تلقاه بقية عنه ثم دلسه وأسقطه» dan «يمكن أن يكون بقية تلقاه عنه». Kedua ungkapan menunjukkan kemungkinan, bukan pernyataan sanad eksplisit.
+
+**Al-Zabidi, Takhrij Ahadith Ihya' ‘Ulum al-Din 2/896:** https://shamela.ws/book/38171/887. Ia membandingkan jalur Baqiyyah dari Abu Umamah dengan jalur al-Tabarani dari Ubadah melalui Umar bin Harun, serta menyebut jalur Abu al-Darda yang mauquf.
+
+**Batas bukti:** Umar terbukti meriwayatkan versi hadis ini dari Tsaur melalui jalur tersendiri; Baqiyyah meriwayatkan sanad Ibn Majah dari Tsaur secara mu‘an‘an. Belum ditemukan sanad eksplisit bahwa Baqiyyah menerima hadis ini dari Umar. Dugaan al-Albani memiliki dasar komparatif, tetapi belum terbukti langsung.
