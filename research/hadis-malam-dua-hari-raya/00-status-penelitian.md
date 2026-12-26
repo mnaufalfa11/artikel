@@ -115,3 +115,25 @@ Centang hanya jika kriteria benar-benar terpenuhi dan bukti sudah dicatat pada d
 - [ ] Menemukan biografi rijal Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi.
 
 **Status jalur Ubadah:** Jarir tsiqah dan bukan mudallis menurut Abu Khaythama; Hāmid shaduq menurut Abu Hatim; Umar bin Harun matruk; Ahmad bin Yahya masih belum teridentifikasi status rijalnya.
+
+## Pembaruan sesi 2026-12-27: audit Ahmad bin Yahya dan al-Mu‘jam al-Kabir
+
+Ibn Makula, *al-Ikmal* 2/186, halaman digital 841 (https://shamela.ws/book/843/841), menyatakan:
+
+~~~arabic
+وخالد بن حيان أبو يزيد الخزاز الرقي هو جد أحمد بن يحيى بن خالد بن حيان الرقي، كان بمصر
+~~~
+
+Keterangan ini menguatkan nasab Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi dan menyebut bahwa ia berada di Mesir. Ini data identifikasi, bukan penilaian jarh wa ta‘dil.
+
+Namanya juga tercantum dalam daftar guru/murid di *Tahdhib al-Kamal* 18/330 dan 24/430 (https://shamela.ws/book/3722/9364; https://shamela.ws/book/3722/12941), serta dalam beberapa sanad *Tarikh Baghdad*. Pembacaan *Tarikh Baghdad* 6/76 (https://shamela.ws/book/736/2985) menunjukkan ia tercantum sebagai salah seorang guru Ahmad bin Muhammad bin Tamim al-Wasiti. Pencarian frasa namanya dalam *al-Jarh wa al-Ta‘dil* Ibn Abi Hatim dan *Tahdhib al-Tahdhib* Ibn Hajar belum menemukan entri khusus atau penilaian eksplisit. Rumusan yang tepat: **status jarh wa ta‘dil belum ditemukan dalam sumber yang telah diperiksa**. Jangan menyebutnya tsiqah atau majhul secara mutlak hanya berdasarkan pencarian terbatas.
+
+### Pemeriksaan al-Mu‘jam al-Kabir
+Dalam salinan *al-Mu‘jam al-Kabir* al-Tabarani (book_id 1733), pencarian redaksi 'ليلة الفطر والأضحى', 'ليلة العيدين', 'أحيا ليلتي العيد', 'من صلى ليلتي العيد', 'مات قلبه', dan 'عبادة بن الصامت' tidak menemukan jalur Ubadah atau matan malam dua hari raya yang sedang diteliti. Ini hanya hasil pencarian pada salinan digital yang tersedia, bukan bukti mutlak bahwa riwayat tidak ada pada semua edisi atau naskah. Jalur Ubadah terverifikasi langsung dalam *al-Mu‘jam al-Awsat* no. 159 (https://shamela.ws/book/28171/160); atribusi tambahan ke *al-Mu‘jam al-Kabir* belum terkonfirmasi.
+
+### Pekerjaan berikutnya
+- [x] Menguatkan identitas nasab Ahmad melalui Ibn Makula.
+- [x] Memeriksa beberapa kemunculan namanya dalam kitab rijal dan tarikh.
+- [x] Menelusuri beberapa redaksi jalur Ubadah dalam *al-Mu‘jam al-Kabir*.
+- [ ] Menemukan penilaian jarh wa ta‘dil khusus Ahmad.
+- [ ] Melanjutkan audit jalur Mu‘adz dan bukti khusus hubungan Baqiyyah–Umar bin Harun pada hadis Ibn Majah.
