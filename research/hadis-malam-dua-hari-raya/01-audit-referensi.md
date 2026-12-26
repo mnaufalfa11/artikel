@@ -1,37 +1,227 @@
 # Audit Data dan Referensi Awal
 
-Dokumen ini mencatat sumber yang telah diperiksa secara awal. Status “diperiksa awal” tidak berarti seluruh teks, konteks, dan edisinya telah diaudit tuntas.
+Dokumen ini memuat hasil pemeriksaan langsung halaman kitab melalui MCP Shamela. Nomor halaman cetak dan halaman digital dicatat terpisah. Status terverifikasi berarti teks dan konteks pada edisi yang disebut telah dibaca, bukan berarti semua perawinya telah dinilai.
 
-## A. Sumber utama dan penilaian al-Albani
+## A. Sumber pokok hadis Ibn Majah
 
-| Sumber | Rujukan digital | Temuan awal | Status |
-|---|---|---|---|
-| Sunan Ibn Majah no. 1782 | https://shamela.ws/book/1198/2354 | Riwayat Abu Umamah dengan jalur Baqiyyah dari Tsaur, Khalid bin Ma‘dan, Abu Umamah. | Perlu verifikasi nama rawi awal dan salinan teks lengkap. |
-| Silsilah al-Ahadits al-Dha‘ifah no. 521 | https://shamela.ws/book/12762/837 | Al-Albani menilai riwayat sangat lemah; membahas kemungkinan Baqiyyah menerima dari perawi yang tidak disebutkannya. | Perlu audit konteks lengkap dan redaksi penilaian. |
-| Silsilah al-Ahadits al-Dha‘ifah no. 5163 | https://shamela.ws/book/12762/7108 | Al-Albani memberi label maudhu‘ dan menyebut Umar bin Harun sebagai pendusta yang mungkin menjadi perantara tersembunyi. | Perlu audit argumentasi lengkap. |
-| Da‘if al-Targhib wa al-Tarhib no. 666 | https://shamela.ws/book/179/332 | Al-Albani mencantumkan label maudhu‘; catatan mengulang kemungkinan Baqiyyah menerima dari Umar bin Harun. | Perlu cocokkan halaman dan edisi. |
+| Unsur | Hasil audit |
+|---|---|
+| Kitab | سنن ابن ماجه |
+| Pengarang | Ibn Majah (w. 273 H) |
+| Hadis | No. 1782, باب فيمن قام في ليلتي العيدين |
+| Edisi yang dijadikan rujukan utama | تحقيق محمد فؤاد عبد الباقي |
+| Lokasi cetak | Jilid 1, halaman 567 |
+| Halaman digital | https://shamela.ws/book/1198/2354 |
+| Status | Terverifikasi langsung |
 
-## B. Kitab pembanding
+Teks sanad dan matan:
 
-| Sumber | Rujukan digital | Temuan awal | Status |
-|---|---|---|---|
-| Al-Targhib wa al-Tarhib, al-Mundhiri | https://shamela.ws/book/6847/418 | Menyebut perawi jalur Ibn Majah tsiqah kecuali Baqiyyah mudallis dan telah meriwayatkan dengan ‘an‘anah. | Kutipan perlu dicocokkan ulang. |
-| Al-Majmu‘, al-Nawawi | https://shamela.ws/book/2186/2355 | Menyebut sanad-sanad riwayat tersebut lemah; pembahasan fikih tentang menghidupkan malam hari raya perlu dipisahkan dari penilaian sanad. | Periksa konteks halaman berikutnya juga. |
-| Al-Talkhis al-Habir, Ibn Hajar | https://shamela.ws/book/1581/910 dan https://shamela.ws/book/1581/911 | Menghimpun beberapa jalur dan kritik terhadap klaim penguatan al-Bushiri; ada pembahasan jalur Makhul, Ubadah, Mu‘adz, dan lainnya. | Wajib dibaca ulang halaman penuh. |
-| Al-Muhadhdhab fi Ikhtishar al-Sunan al-Kabir, al-Dhahabi | https://shamela.ws/book/146127/1269 | Catatan awal menyebut riwayat Abu al-Darda mauquf dan terputus dua kali, serta terdapat Ibrahim dalam sanad. | Belum dianggap final; baca langsung. |
-| Syu‘ab al-Iman, al-Bayhaqi | https://shamela.ws/book/748/1423 | Diidentifikasi sebagai sumber jalur mauquf Abu al-Darda melalui Ibrahim bin Muhammad. | Belum dibaca dan diverifikasi tuntas. |
+~~~arabic
+١٧٨٢ - حَدَّثَنَا أَبُو أَحْمَدَ الْمَرَّارُ بْنُ حَمُّويَةَ قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى قَالَ: حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ ﷺ قَالَ: «مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ»
+~~~
 
-## C. Catatan penting dari pemeriksaan awal
+**Hasil penting:**
+- Nama pada teks adalah أبو أحمد المرار بن حمويه. Bacaan ini sudah terkonfirmasi pada edisi Ibn Majah yang ditashih Muhammad Fu’ad ‘Abd al-Baqi.
+- Catatan “في الزوائد إسناده ضعيف لتدليس بقية” berada di luar matan dan merupakan catatan/komentar pada edisi, bukan perkataan Ibn Majah.
+- Kata “موضوع” yang tampak pada halaman digital juga bukan bagian dari sanad atau matan Ibn Majah. Jangan mengutipnya sebagai penilaian Ibn Majah.
+- Ejaan nama perawi sudah terverifikasi sebagai bacaan teks; identifikasi biografi dan status rijalnya tetap pekerjaan tersendiri pada tahap penelusuran rijal.
 
-1. Dalam riwayat Ibn Majah, titik yang dibahas al-Mundhiri dan al-Bushiri adalah tadlis Baqiyyah serta ‘an‘anah-nya.
-2. Dalam pembahasan al-Albani, identifikasi Umar bin Harun muncul sebagai kemungkinan perawi yang mungkin digugurkan Baqiyyah. Kata-kata kemungkinan tersebut harus dibaca dalam konteks argumentasi lengkap.
-3. Ibn Hajar mengutip pembahasan al-Bushiri tentang jalur tambahan, tetapi juga menyatakan bahwa perkataan al-Bushiri perlu ditinjau. Perlu diperiksa apakah kritik Ibn Hajar mengenai sanad tertentu, seluruh penguatan, atau aspek tertentu saja.
-4. Status mauquf tidak otomatis menjadikan suatu riwayat tidak berguna sebagai syahid; tetapi fungsi penguatannya harus diuji berdasarkan kesesuaian makna, asal periwayatan, dan keadaan sanad.
-5. Artikel takhrij lama mengandung sejumlah kutipan dan referensi yang harus diaudit ulang sebelum dijadikan landasan artikel baru. Jangan menyalin klaimnya tanpa pemeriksaan sumber.
+### Perbedaan edisi Ibn Majah
 
-## D. Referensi yang belum masuk audit lengkap
+Halaman https://shamela.ws/book/1194/379 juga memuat hadis yang sama pada edisi lain, dengan lokasi cetak halaman 384. Teks sanad dan matannya pada pokoknya sama. Untuk konsistensi naskah penelitian, gunakan edisi ‘Abd al-Baqi (jilid 1, halaman 567) sebagai rujukan utama; edisi lain dapat disebut sebagai pembanding, bukan dicampur nomor halamannya.
 
-- ‘Ilal al-Daraquthni: jalur Tsaur dari Makhul dari Abu Umamah dan penjelasan tentang yang mahfuz/mauquf.
-- Kitab rijal: biografi Umar bin Harun al-Balkhi, Baqiyyah bin al-Walid, Tsaur bin Yazid, serta seluruh perawi jalur lain.
-- Sumber asli jalur Umar bin Harun dan sumber asli jalur Ubadah serta Mu‘adz.
-- Kitab-kitab tentang tingkatan mudallis dan penerimaan ‘an‘anah Baqiyyah.
+## B. Penilaian al-Albani
+
+### 1. Silsilah al-Ahadits al-Dha‘ifah no. 521
+
+- **Kitab:** سلسلة الأحاديث الضعيفة والموضوعة وأثرها السيئ في الأمة.
+- **Pengarang:** al-Albani.
+- **Lokasi:** jilid 2, halaman 11; halaman digital 837.
+- **Tautan:** https://shamela.ws/book/12762/837
+- **Status:** teks dan konteks entri dibaca langsung.
+
+Redaksi penilaian dan argumentasi:
+
+~~~arabic
+ضعيف جدا.
+...
+قلت: بقية سيء التدليس، فإنه يروي عن الكذابين عن الثقات ثم يسقطهم من بينه وبين الثقات ويدلس عنهم! فلا يبعد أن يكون شيخه الذي أسقطه في هذا الحديث من أولئك الكذابين
+...
+ثم رأيت الحديث من رواية عمر بن هارون الكذاب، والمذكور في الحديث السابق، يرويه عن ثور بن يزيد به.
+فلا أستبعد أن يكون هو الذي تلقاه بقية عنه ثم دلسه وأسقطه.
+~~~
+
+**Audit makna:** al-Albani menilai riwayat Ibn Majah sangat lemah. Ketika menghubungkan Umar bin Harun dengan kemungkinan guru Baqiyyah yang digugurkan, ia memakai redaksi kemungkinan: «فلا يبعد» dan «فلا أستبعد». Ini bukan pernyataan bahwa ia memiliki sanad eksplisit yang membuktikan Baqiyyah mengambil hadis tersebut dari Umar.
+
+### 2. Silsilah al-Ahadits al-Dha‘ifah no. 5163
+
+- **Lokasi:** jilid 11, halaman 268; halaman digital 7108.
+- **Tautan:** https://shamela.ws/book/12762/7108
+- **Status:** teks dan konteks entri dibaca langsung.
+
+Kutipan kunci:
+
+~~~arabic
+موضوع
+أخرجه الأصفهاني في "الترغيب" (ص ١٠١ - مصورة الجامعة) من طريق عمر بن هارون البلخي عن ثور بن يزيد عن خالد بن معدان عن أبي أمامة الباهلي مرفوعاً.
+...
+فقد تعين الآن الكذاب الذي يمكن أن يكون بقية تلقاه عنه ثم دلسه، ألا وهو البلخي هذا.
+~~~
+
+**Audit makna:** al-Albani menetapkan label maudhu‘ pada riwayat yang ia bahas melalui jalur Umar bin Harun. Pada hubungan Umar dengan Baqiyyah, ia menulis «الذي يمكن أن يكون» (yang mungkin menjadi orang yang diterima riwayatnya oleh Baqiyyah lalu ditadliskan). Maka identifikasi Umar sebagai guru Baqiyyah pada sanad Ibn Majah masih dinyatakan sebagai kemungkinan, bukan sanad langsung yang ditampilkan.
+
+Entri ini juga menyebut jalur Ibrahim bin Muhammad dari Tsaur, dari Khalid, dari Abu al-Darda secara mauquf, lalu menilainya melalui kritik terhadap Ibrahim.
+
+### 3. Da‘if al-Targhib wa al-Tarhib no. 666
+
+- **Lokasi:** jilid 1, halaman 334; halaman digital 332.
+- **Tautan:** https://shamela.ws/book/179/332
+- **Status:** teks, catatan kaki, dan konteks halaman dibaca langsung.
+
+Al-Albani menampilkan:
+- Hadis Abu Umamah melalui Ibn Majah, dengan label [موضوع].
+- Teks penilaian al-Mundhiri: «ورواته ثقات إلا أن بقية مدلس وقد عنعنه».
+- Catatan kaki al-Albani yang menghubungkan jalur Umar bin Harun dari Tsaur dan menyebut kemungkinan Baqiyyah meriwayatkan darinya lalu melakukan tadlis.
+- Riwayat Ubadah bin al-Shamit yang dinisbatkan kepada al-Tabarani, disertai catatan bahwa al-Albani meragukan atribusi ke al-Awsat karena tidak menemukannya dalam sebagian indeks/kompilasi yang ia periksa, meski ia menemukannya dalam kumpulan manuskripnya.
+
+**Catatan:** label [موضوع] adalah penilaian al-Albani pada kitabnya, bukan bagian dari matan hadis atau teks Ibn Majah.
+
+## C. Sumber-sumber ulama pembanding
+
+### 1. Al-Mundhiri, al-Targhib wa al-Tarhib
+
+- **Edisi:** ط العلمية.
+- **Lokasi:** jilid 2, halaman 98; halaman digital 418.
+- **Tautan:** https://shamela.ws/book/6847/418
+- **Status:** terverifikasi langsung.
+
+Redaksi:
+
+~~~arabic
+رَوَاهُ ابْنُ مَاجَه وَرُوَاته ثِقَات إِلَّا أَن بَقِيَّة مُدَلّس وَقد عنعنه
+~~~
+
+Makna: Ibn Majah meriwayatkannya; para perawinya tsiqah kecuali Baqiyyah seorang mudallis dan ia meriwayatkannya dengan ‘an‘anah.
+
+Halaman yang sama memuat riwayat Mu‘adz dan Ubadah secara terpisah. Jangan menggabungkan penilaian al-Mundhiri atas sanad Ibn Majah dengan sanad-sanad tersebut.
+
+**Perbedaan nomor halaman:** edisi ini menunjukkan 2/98. Nomor halaman 2/158 yang muncul pada sebagian indeks daring berasal dari penomoran/edisi berbeda dan tidak boleh dicampur tanpa identifikasi edisi.
+
+### 2. Al-Nawawi, al-Majmu‘
+
+- **Edisi:** al-Majmu‘ Syarh al-Muhadzdhab, ط المنيرية.
+- **Lokasi:** jilid 5, halaman 42–43; halaman digital 2355–2356.
+- **Tautan:** https://shamela.ws/book/2186/2355
+- **Status:** terverifikasi langsung, termasuk halaman lanjutan.
+
+Konteks halaman 5/42:
+- Al-Nawawi menyebut anjuran menghidupkan dua malam hari raya menurut mazhab Syafi‘i.
+- Ia mengutip riwayat Abu Umamah dan bentuk riwayat al-Syafi‘i/Ibn Majah.
+- Ia menyebut riwayat Abu al-Darda secara mauquf dan riwayat Abu Umamah dalam bentuk mauquf maupun marfu‘.
+- Redaksinya: «وَأَسَانِيدُ الْجَمِيعِ ضَعِيفَةٌ» (sanad-sanad seluruh riwayat tersebut lemah).
+
+Konteks halaman 5/43:
+- Al-Nawawi menjelaskan bahwa al-Syafi‘i dan para ulama mazhab tetap menganjurkan menghidupkan malam tersebut meskipun hadisnya lemah, dengan menyebut kelonggaran dalam hadis fadha’il.
+- Ini pembahasan hukum anjuran fikih, bukan pengesahan sanad hadis menjadi sahih.
+
+### 3. Ibn Hajar, al-Talkhis al-Habir
+
+- **Edisi:** ط العلمية.
+- **Lokasi:** jilid 2, halaman 190–191; halaman digital 910–911.
+- **Tautan:** https://shamela.ws/book/1581/910 dan https://shamela.ws/book/1581/911
+- **Status:** dua halaman dibaca langsung.
+
+Konteks:
+- Pada 2/190, Ibn Hajar menyebut hadis Ibn Majah melalui Tsaur, Khalid bin Ma‘dan, dan Abu Umamah.
+- Ia menyebut pembahasan al-Daraquthni tentang jalur Tsaur dari Makhul dan bahwa yang sahih/mahfuz adalah mauquf pada Makhul.
+- Ia mengutip uraian al-Bushiri: sanad Ibn Majah lemah karena tadlis Baqiyyah; kemudian menyebut jalur Umar bin Harun, jalur Ubadah, dan jalur Mu‘adz sebagai argumen penguatan al-Bushiri.
+- Ibn Hajar menulis: «وكلام البوصيري فيه نظر وسيأتي بيانه» (perkataan al-Bushiri perlu ditinjau; penjelasannya akan datang).
+- Pada 2/191, ia menyebut jalur al-Syafi‘i yang mauquf pada Abu al-Darda; jalur Ubadah melalui Bisyr bin Rafi‘ dan menyebut Bisyr tertuduh memalsukan hadis; jalur Mu‘adz dalam Musnad al-Firdaws; serta riwayat lain yang mengandung Marwan bin Salim dan dinilai sangat buruk.
+
+**Catatan:** Ibn Hajar tidak sekadar mengumpulkan jalur; ia juga mengkritisi klaim penguatan al-Bushiri. Kutipan harus selalu menyertakan halaman 2/191 bila membahas rincian jalur Ubadah, Mu‘adz, dan Marwan bin Salim.
+
+### 4. Al-Dhahabi, al-Muhadhdhab fi Ikhtisar al-Sunan al-Kabir
+
+- **Lokasi:** jilid 3, halaman 1246; halaman digital 1269.
+- **Tautan:** https://shamela.ws/book/146127/1269
+- **Status:** terverifikasi langsung.
+
+Pada riwayat no. 5593, al-Dhahabi mengutip jalur al-Syafi‘i melalui Ibrahim bin Muhammad, dari Tsaur, dari Khalid bin Ma‘dan, dari Abu al-Darda, dengan matan mauquf. Komentar al-Dhahabi sendiri:
+
+~~~arabic
+قلت: موقوف منقطع مرتين وفيه إِبراهيم.
+~~~
+
+Makna: “Menurutku, riwayat ini mauquf, terputus dua kali, dan di dalam sanadnya terdapat Ibrahim.”
+
+Ini komentar al-Dhahabi pada jalur Abu al-Darda, bukan penilaian langsung atas sanad Ibn Majah.
+
+### 5. Al-Bayhaqi, Syu‘ab al-Iman, edisi Zaghlul
+
+- **Lokasi:** jilid 3, halaman 341; halaman digital 1423.
+- **Tautan:** https://shamela.ws/book/748/1423
+- **Status:** terverifikasi langsung.
+
+Riwayat no. 3711:
+
+~~~arabic
+أخبرنا أبو سعيد محمد بن موسى نا أبو العباس الأصم أنا الربيع أنا الشافعي أنا إبراهيم بن محمد قال: قال ثور بن يزيد عن خالد بن معدان عن أبي الدرداء قال: من قام ليلتي العيدين لله محتسبا لم يمت قلبه حين تموت القلوب.
+~~~
+
+Ini sanad mauquf Abu al-Darda melalui al-Syafi‘i dan Ibrahim bin Muhammad. Edisi ini menampilkan teks riwayat dan catatan varian naskah; tidak boleh dicampur dengan komentar tahqiq edisi lain.
+
+### 6. Al-Bayhaqi, Syu‘ab al-Iman, edisi al-Rushd
+
+- **Lokasi:** jilid 5, halaman 287; halaman digital 2556; no. 3438.
+- **Tautan:** https://shamela.ws/book/10660/2556
+- **Status:** halaman dan catatan tahqiq dibaca langsung.
+
+Edisi ini memuat jalur Abu al-Darda beserta komentar/rujukan tahqiq yang tidak sama dengan tampilan edisi Zaghlul. Catatan kaki yang menyebut jalur Ubadah dan Umar bin Harun adalah komentar penyunting, bukan otomatis perkataan al-Bayhaqi. Rujukan tersebut harus dilacak kembali ke kitab asal.
+
+## D. Sumber primer tambahan yang telah masuk audit
+
+### 1. Al-Daraquthni, al-‘Ilal
+
+- **Lokasi:** jilid 12, halaman 269, no. 2703; halaman digital 4520.
+- **Tautan:** https://shamela.ws/book/9082/4520
+- **Status:** terverifikasi langsung.
+
+Al-Daraquthni menyebut jalur Jarir dari Tsaur, dari Makhul, dari Abu Umamah; kemudian varian Umar bin Harun dari Jarir, dari Tsaur, dari Makhul yang menyandarkannya kepada Mu‘adz dari Nabi ﷺ. Kesimpulannya: «وَالْمَحْفُوظُ أنه موقوف عن مكحول». Ini pembahasan jalur Makhul, bukan sanad Ibn Majah yang melalui Khalid bin Ma‘dan.
+
+### 2. Al-Isfahani, al-Targhib wa al-Tarhib
+
+- **Pengarang:** Isma‘il al-Taymi al-Isfahani (w. 535 H).
+- **Edisi:** ط اللؤلؤة.
+- **Lokasi:** jilid 1, halaman 314, no. 373; halaman digital 313.
+- **Tautan:** https://shamela.ws/book/1501/313
+- **Status:** terverifikasi langsung; ini sumber primer yang disebut al-Albani pada no. 5163.
+
+Sanad yang tercantum:
+
+~~~arabic
+أخبرنا محمد بن أحمد بن هارون، أخبرنا أبو بكر بن مردويه، حدثنا أحمد بن محمد عثمان الصيدلاني الكوفي، حدثنا المنذر بن محمد بن المنذر، حدثنا أحمد بن موسى الأسدي، حدثنا عمر بن هارون البلخي، عن ثور بن يزيد، عن خالد بن معدان، عن أبي أمامة الباهلي قال: قال رسول الله ﷺ: «مَنْ أَحْيَا لَيْلَتَيِ الْعِيدِ إِيمَانًا وَاحْتِسَابًا لَمْ يَمُتْ قَلْبُهُ حِينَ تَمُوتُ الْقُلُوبُ».
+~~~
+
+Catatan edisi menyebut sanad sangat lemah karena al-Mundhir bin Muhammad bin al-Mundhir lemah dan Umar bin Harun matruk. Catatan itu juga menyebut Ibn Majah no. 1782 melalui Baqiyyah dari Tsaur. **Temuan kunci:** sumber ini membuktikan jalur Umar bin Harun dari Tsaur memang ada, tetapi tidak membuktikan bahwa Baqiyyah menerima hadis dari Umar. Pada jalur Isfahani, Umar meriwayatkan langsung dari Tsaur; pada sanad Ibn Majah, Baqiyyah juga meriwayatkan dari Tsaur. Kesamaan guru Tsaur tidak otomatis membuktikan hubungan Baqiyyah ← Umar.
+
+Edisi lain, ط شعبان, memuat riwayat no. 373 pada jilid 1 halaman 248: https://shamela.ws/book/26884/194. Redaksi matannya sedikit berbeda dan halaman sesudahnya meneruskan riwayat no. 374. Gunakan satu edisi secara konsisten.
+
+## E. Koreksi referensi dan aturan kutipan
+
+1. Rujukan Ibn Majah utama dalam handoff awal, https://shamela.ws/book/1198/2354, benar untuk edisi Muhammad Fu’ad ‘Abd al-Baqi, jilid 1 halaman 567. Rujukan https://shamela.ws/book/1194/379 adalah edisi lain dengan nomor halaman cetak berbeda. Jangan mencampur keduanya tanpa menyebut edisi.
+2. Rujukan al-Mundhiri yang telah dibaca pada edisi al-‘Ilmiyyah adalah 2/98, bukan 2/158. Nomor berbeda dapat berasal dari edisi lain.
+3. Al-Bayhaqi, Syu‘ab al-Iman memiliki dua edisi yang dipakai dalam audit ini: Zaghlul 3/341 (riwayat no. 3711) dan al-Rushd 5/287 (riwayat no. 3438). Teks riwayat sama pokoknya, tetapi penomoran dan catatan edisi berbeda.
+4. Label “موضوع” pada tampilan Sunan Ibn Majah bukan bagian dari teks pengarang. Atribusikan vonis itu kepada ulama/edisi yang benar.
+5. Bedakan matan, sanad, komentar pengarang, kutipan ulama terdahulu, tahqiq, dan catatan kaki. Jangan mengatribusikan catatan kaki kepada pengarang kitab.
+6. Setiap kutipan artikel harus menyertakan edisi, jilid/halaman, nomor hadis/atsar bila ada, serta tautan langsung ke halaman.
+7. Ketersediaan halaman digital tidak selalu memuat data lengkap penerbit, tahun cetak, atau editor. Jangan mengarang data bibliografis yang tidak tercatat; cantumkan hanya metadata yang dapat diverifikasi.
+
+## F. Batas audit yang masih tersisa
+
+Audit data dan referensi awal selesai untuk sumber-sumber yang tercantum di atas: teks dan konteks halaman telah dibaca, edisi/halaman digital dicatat, dan kekeliruan atribusi yang tampak telah dipisahkan.
+
+Yang belum selesai adalah pekerjaan tahap berikutnya, bukan kekurangan audit daftar ini:
+- Identifikasi biografi dan status seluruh perawi, terutama Abu Ahmad al-Marrar bin Hamuwiyah.
+- Penelusuran lengkap jalur Ubadah dan Mu‘adz pada sumber asal.
+- Kajian tingkatan tadlis Baqiyyah dan data sama‘-nya dari Tsaur.
+- Pengujian independensi dan kekuatan seluruh jalur.
