@@ -160,3 +160,17 @@ Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membu
 **Status tahapan:** Tahap 1 audit referensi selesai; tahap 2 sumber primer dan rijal masih berjalan; tahap 3 matriks dan tahap 4 analisis diperbarui sebagian; tahap 5 kesimpulan sementara belum; tahap 6 penulisan artikel belum; tahap 7 audit dan publikasi belum.
 
 **Pekerjaan berikutnya:** lanjutkan pencarian sumber primer dan rijal untuk varian Makhul/Mu‘adz, serta cari bukti spesifik yang mengonfirmasi atau menolak hubungan Baqiyyah menerima hadis ini dari Umar. Jangan menyimpulkan Umar pasti guru yang digugurkan hanya berdasarkan jalur paralel.
+
+
+## Pembaruan sesi 2026-12-27: audit Ahmad bin Yahya dan relasi Baqiyyah–Umar
+
+- [x] Menelusuri nama Ahmad bin Yahya bin Khalid bin Hayyan dalam *Tahdhib al-Kamal*, *al-Jarh wa al-Ta‘dil*, *Tahdhib al-Tahdhib*, sejumlah kitab *al-Thiqat*, dan *Tarikh Baghdad*.
+- [x] Membaca langsung beberapa halaman *Tarikh Baghdad* yang memuat sanad melalui Ahmad, antara lain 5/32, 5/77, 6/76, dan 9/445.
+- [x] Membaca langsung biografi Umar bin Harun dalam *Tahdhib al-Kamal* 21/521–530, termasuk daftar guru dan perawi darinya.
+- [x] Memeriksa daftar perawi dari Umar dalam *Tahdhib al-Kamal* 21/521–522; nama Baqiyyah tidak tampak pada daftar yang diperiksa.
+- [ ] Menemukan penilaian jarh wa ta‘dil khusus Ahmad bin Yahya.
+- [ ] Menemukan bukti eksplisit Baqiyyah menerima hadis ini dari Umar atau bukti sanad spesifik yang menolak hubungan tersebut.
+
+**Catatan:** Ibn Makula, *al-Ikmal* 2/186 (https://shamela.ws/book/843/841), menguatkan identitas nasab Ahmad dan menyebut ia berada di Mesir, tetapi bukan memberi penilaian rijal. Kemunculan Ahmad dalam *Tahdhib al-Kamal* dan *Tarikh Baghdad* yang diperiksa menunjukkan aktivitas periwayatan, bukan ta‘dil. Tidak tercantumnya Baqiyyah dalam daftar perawi dari Umar pada *Tahdhib al-Kamal* bukan bukti mutlak ketiadaan hubungan. Sampai sekarang tidak ditemukan sanad eksplisit Baqiyyah menerima hadis malam dua hari raya dari Umar. Hipotesis al-Albani tetap berstatus kemungkinan; jangan ditulis sebagai fakta. Rincian dan tautan halaman dicatat dalam [06-audit-ahmad-bin-yahya-dan-relasi-baqiyyah-umar.md](06-audit-ahmad-bin-yahya-dan-relasi-baqiyyah-umar.md).
+
+**Status tahapan tidak berubah:** Tahap 1 selesai; Tahap 2 masih berjalan; Tahap 3 dan 4 diperbarui sebagian; Tahap 5–7 belum selesai.
