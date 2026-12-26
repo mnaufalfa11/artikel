@@ -263,3 +263,12 @@ Ibn Hajar membandingkan jalur Ubadah melalui Umar bin Harun dengan jalur Ibn Maj
 Al-Albani menduga Umar mungkin guru Baqiyyah yang digugurkan. Redaksinya «فلا أستبعد» dan «يمكن أن يكون» menandakan kemungkinan. Penelusuran sesi ini belum menemukan sanad eksplisit bahwa Baqiyyah menerima hadis khusus ini dari Umar. Dugaan tersebut belum boleh ditulis sebagai fakta.
 
 Batas kesimpulan: jalur Umar dari Tsaur terbukti secara mandiri; jalur Ibn Majah memakai ‘an‘anah; identitas guru yang digugurkan belum terbukti; kritik ‘an‘anah Baqiyyah dan identitas guru yang digugurkan adalah dua persoalan terpisah. Tahap 2 masih berjalan; tahap 3 dan 4 diperbarui sebagian; tahap 5–7 belum dimulai.
+
+
+## 2026-12-27 — Audit Ahmad bin Yahya dan daftar perawi Umar bin Harun
+
+Penelusuran tambahan melalui MCP Shamela pada *Tahdhib al-Kamal*, *al-Jarh wa al-Ta‘dil*, *Tahdhib al-Tahdhib*, kitab-kitab *al-Thiqat*, dan *Tarikh Baghdad* belum menemukan penilaian jarh wa ta‘dil khusus bagi Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi. Ibn Makula, *al-Ikmal* 2/186, halaman digital 841 (https://shamela.ws/book/843/841), menguatkan nasabnya dan menyebut ia berada di Mesir. Namanya muncul sebagai perawi dalam beberapa sanad *Tarikh Baghdad* 5/32, 5/77, 6/76, dan 9/445 serta dalam daftar perawi pada *Tahdhib al-Kamal* 18/330 dan 24/430. Kemunculan tersebut tidak sama dengan penilaian tsiqah.
+
+Biografi Umar bin Harun dibaca langsung pada *Tahdhib al-Kamal* 21/521–530 (https://shamela.ws/book/3722/11169). Daftar perawi yang meriwayatkan darinya pada halaman digital 11169–11170 tidak menyebut Baqiyyah bin al-Walid. Ini hanya temuan dari daftar yang dihimpun al-Mizzi, bukan bukti mutlak bahwa Baqiyyah tidak pernah meriwayatkan darinya. Sampai sekarang belum ditemukan sanad eksplisit yang menyatakan Baqiyyah menerima hadis dua malam hari raya dari Umar.
+
+**Batas inferensi:** hipotesis al-Albani bahwa Umar mungkin guru yang digugurkan Baqiyyah tetap berstatus kemungkinan. Tidak boleh diubah menjadi fakta. Kritik ‘an‘anah Baqiyyah pada sanad Ibn Majah tetap merupakan persoalan terpisah. Rincian halaman, hasil pencarian, dan status checklist dicatat dalam 06-audit-ahmad-bin-yahya-dan-relasi-baqiyyah-umar.md.
