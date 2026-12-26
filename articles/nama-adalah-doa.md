@@ -67,7 +67,7 @@ An-Nawawi dalam *Raudhah ath-Thalibin* (3/232) menyebutkan anjuran memberi nama 
 
 > قَالَ أَصْحَابُنَا يُكْرَهُ التَّسْمِيَةُ بِهَذِهِ الْأَسْمَاءِ الْمَذْكُورَةِ فِي الْحَدِيثِ وَمَا فِي مَعْنَاهَا وَلَا تَخْتَصُّ الْكَرَاهَةُ بِهَا وَحْدَهَا وَهِيَ كَرَاهَةُ تَنْزِيهٍ لاتحريم
 
-Alasannya, jika ditanya “Apakah Yasar (kemudahan) ada?” lalu dijawab “Tidak”, jawabannya terdengar kurang baik.
+Alasannya, jika seseorang ditanya, “Apakah Yasar (kemudahan) ada?” lalu dijawab, “Tidak”, jawaban tersebut terdengar kurang baik.
 
 > وَالْعِلَّةُ فِي الْكَرَاهَةِ مَا بَيَّنَهُ ﷺ فِي قَوْلِهِ فَإِنَّكَ تَقُولُ أَثِمَ هو فيقول لافكره لبشاعة الجواب
 
@@ -98,7 +98,7 @@ Boleh, bahkan dianjurkan jika nama lama bermakna buruk. Nabi ﷺ mengganti nama 
 1. Periksa artinya dalam kamus tepercaya, jangan hanya mengandalkan daftar nama di internet.
 2. Pastikan susunan dan ejaan bahasa Arabnya benar.
 3. Hindari makna kesombongan, maksiat, atau pujian diri yang berlebihan.
-4. Pertimbangkan apakah anak akan nyaman menyandangnya hingga dewasa.
+4. Pertimbangkan apakah anak akan nyaman menggunakan nama tersebut hingga dewasa.
 5. Jika ragu, tanyakan kepada orang yang memahami bahasa Arab dan ilmu agama.
 
 ## Penutup
