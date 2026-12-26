@@ -19,6 +19,8 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbaru
 - [x] Membuat dropdown Kategori yang dibangun otomatis dari `articles/index.json`.
 - [x] Membatasi tinggi dropdown dan menyediakan scroll untuk daftar kategori panjang.
 - [x] Menyediakan struktur navigasi responsif untuk perangkat seluler.
+- [x] Menambahkan transisi fade + slide ringan antarhalaman dan antarartikel.
+- [x] Menghormati preferensi `prefers-reduced-motion`.
 - [x] Mempertahankan tautan artikel langsung melalui hash ID artikel.
 - [ ] Validasi langsung pada desktop dan perangkat seluler.
 
