@@ -15,7 +15,7 @@ Pada 2026-12-26, Tahap 1 dan implementasi awal Tahap 2 mulai dikerjakan langsung
 Perubahan yang sudah masuk:
 - `index.html`: header minimal, landing page root, pencarian dipindahkan ke sidebar pembaca.
 - `app.js`: render beranda, halaman kategori, halaman Tentang, dropdown kategori dinamis dari `articles/index.json`, routing hash, serta teks fallback yang diselaraskan dengan katalog Artikel.
-- `style.css`: gaya landing page, navigasi, dropdown yang dapat di-scroll, dan responsivitas.
+- `style.css`: gaya landing page, navigasi, dropdown yang dapat di-scroll, responsivitas, serta animasi transisi halaman.
 - `articles/index.json`: tidak diubah.
 - Konten Markdown: tidak diubah.
 
@@ -43,7 +43,8 @@ Landing page menampilkan pengenalan situs, satu artikel pilihan berdasarkan tang
 
 ## Catatan teknis
 
-- Query aset dinaikkan menjadi `style.css?v=2` dan `app.js?v=2`.
+- Query aset kini `style.css?v=3` dan `app.js?v=3`.
+- Transisi halaman menggunakan fade + slide vertikal 10 px selama 220 ms pada landing page dan pembaca artikel. Animasi menghormati `prefers-reduced-motion`.
 - Jalur indeks fallback di JavaScript kini konsisten memakai `articles/index.json`; nama situs default juga `Artikel`.
 - Pemeriksaan ulang indeks terbaru menunjukkan delapan entri artikel; seluruh delapan jalur berkas Markdown ditemukan pada tree repository.
 - Pencarian masih menggunakan mekanisme lama dan berada pada sidebar pembaca; pencarian beranda belum dibuat.
