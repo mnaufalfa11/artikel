@@ -14,7 +14,7 @@ Pada 2026-12-26, Tahap 1 dan implementasi awal Tahap 2 mulai dikerjakan langsung
 
 Perubahan yang sudah masuk:
 - `index.html`: header minimal, landing page root, pencarian dipindahkan ke sidebar pembaca.
-- `app.js`: render beranda, halaman kategori, halaman Tentang, dropdown kategori dinamis dari `articles/index.json`, dan routing hash.
+- `app.js`: render beranda, halaman kategori, halaman Tentang, dropdown kategori dinamis dari `articles/index.json`, routing hash, serta teks fallback yang diselaraskan dengan katalog Artikel.
 - `style.css`: gaya landing page, navigasi, dropdown yang dapat di-scroll, dan responsivitas.
 - `articles/index.json`: tidak diubah.
 - Konten Markdown: tidak diubah.
