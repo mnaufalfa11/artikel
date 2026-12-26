@@ -97,3 +97,21 @@ Lanjutkan Tahap 2: baca sumber asal jalur Ubadah dalam al-Tabarani, telusuri bio
 
 ### Status
 Penelusuran tadlis Baqiyyah kini memiliki dasar rijal yang lebih jelas, tetapi butir Tahap 2 tentang pemeriksaan khusus sama‘ dan kemungkinan perantara dalam sanad ini tetap terbuka. Tahap 2 belum selesai.
+
+
+## 2026-12-27 — Rijal tambahan pada sanad Ibn Majah dan catatan sambungan jalur Ubadah
+
+### Temuan baru
+1. **Muhammad bin al-Mushaffa** — Ibn Hajar, Taqrib al-Tahdhib no. 6304, 507: https://shamela.ws/book/8609/433. Redaksi: «صدوق له أوهام وكان يدلس». Al-Dhahabi, Mizan al-I‘tidal no. 8181, 4/43: https://shamela.ws/book/1692/2073, menyebutnya «صدوق مشهور» dan menukil Abu Hatim: «صدوق». Pada sanad Ibn Majah ia menyebut «حدثنا بقية», jadi sambungan ini dinyatakan dengan sighat tahdith.
+2. **Khalid bin Ma‘dan** — Ibn Hajar, Taqrib al-Tahdhib no. 1678, 190: https://shamela.ws/book/8609/116. Redaksi: «ثقة عابد يرسل كثيرا». Al-Mizzi, Tahdhib al-Kamal no. 1653, 8/167–169: https://shamela.ws/book/3722/3879. Guru yang dicantumkan meliputi Abu Umamah dan Ubadah bin al-Shamit; pada Ubadah terdapat catatan «ولم يذكر سماعا منه». Muridnya yang disebut termasuk Tsaur bin Yazid.
+3. **Abu Umamah al-Bahili** — Ibn Hajar, Taqrib al-Tahdhib no. 2923, 276: https://shamela.ws/book/8609/202. Ia diidentifikasi sebagai sahabat.
+4. **Abu Ahmad al-Marrar bin Hamuwiyah** — Ibn Hajar, Taqrib al-Tahdhib 617: https://shamela.ws/book/8609/542, menyebut identifikasi Abu Ahmad dalam riwayat al-Bukhari dari Muhammad bin Yahya sebagai al-Marrar bin Hamuwiyah. Al-Mizzi, Tahdhib al-Kamal 24/587: https://shamela.ws/book/3722/13098, menyebutnya dalam daftar murid Muhammad bin Ja‘far al-Kufi. Namun, ini belum merupakan biografi lengkap atau penilaian rijal atas al-Marrar. Statusnya masih perlu ditelusuri.
+
+### Catatan analisis penting
+- Pada sanad Ibn Majah, sambungan Muhammad bin al-Mushaffa → Baqiyyah menggunakan «حدثنا», bukan ‘an‘anah.
+- Sambungan yang menjadi titik pemeriksaan tadlis adalah Baqiyyah → Tsaur, karena menggunakan «عن»; Baqiyyah memang tercatat sebagai murid Tsaur, tetapi Ibn Hajar menggolongkannya pada tingkat keempat mudallis.
+- Pada jalur Ubadah dalam al-Tabarani, al-Mizzi mencantumkan Khalid bin Ma‘dan meriwayatkan dari Ubadah, tetapi memberi catatan «ولم يذكر سماعا منه». Ini menimbulkan pertanyaan tentang sama‘ Khalid dari Ubadah. Belum boleh langsung diputuskan bahwa sanad terputus tanpa pemeriksaan tambahan.
+- Jalur Ibn Majah dari Abu Umamah tidak boleh otomatis disamakan dengan jalur al-Tabarani dari Ubadah. Catatan sama‘ Khalid dari Ubadah khusus terkait jalur Ubadah.
+
+### Status rijal sementara
+Data awal sudah diperoleh untuk Baqiyyah, Tsaur, Khalid, Umar bin Harun, Muhammad bin al-Mushaffa, dan Abu Umamah. Namun, penelusuran belum selesai karena status Abu Ahmad al-Marrar belum teridentifikasi secara memadai, dan masalah sama‘ pada jalur Ubadah masih perlu diteliti.
