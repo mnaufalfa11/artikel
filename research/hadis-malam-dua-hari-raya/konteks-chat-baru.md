@@ -1,55 +1,68 @@
 # Konteks untuk Melanjutkan Penelitian di Chat Baru
 
-Salin seluruh isi dokumen ini atau berikan tautan folder riset kepada ChatGPT pada percakapan baru.
-
-## Instruksi inti
-
 Lanjutkan penelitian ilmiah berjudul **Menguji Penilaian al-Albani terhadap Hadis Menghidupkan Dua Malam Hari Raya: Telaah Berdasarkan Kaidah Ilmu Musthalah Hadis**.
 
-Jangan langsung menulis artikel final. Baca dahulu seluruh dokumentasi di folder:
+Baca dokumentasi dalam folder riset sebelum melanjutkan:
 https://github.com/mnaufalfa11/artikel/tree/main/research/hadis-malam-dua-hari-raya
 
-Utamakan Maktabah Syamilah melalui MCP Shamela sebagai sumber kitab. Baca halaman sumber secara langsung. Setiap kutipan Arab harus akurat, diberi terjemahan, dan tautan halaman. Pisahkan teks pengarang dari tahqiq/catatan kaki.
+Gunakan MCP Maktabah Syamilah sebagai sumber utama penelitian kitab. Baca halaman sumber langsung, catat teks Arab persis, terjemahan, edisi, jilid/halaman cetak, tautan digital, dan pisahkan teks pengarang dari tahqiq/catatan kaki. Jangan menulis artikel final sebelum riset dan matriks memadai.
 
-## Fokus masalah
+## Fokus penelitian
 
-Hadis:
+Hadis Ibn Majah no. 1782:
 
-> مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+~~~arabic
+مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+~~~
 
-Sunan Ibn Majah no. 1782.
+Sanad edisi ‘Abd al-Baqi, Sunan Ibn Majah 1/567:
+Abu Ahmad al-Marrar bin Hamuwiyah → Muhammad bin al-Mushaffa → Baqiyyah bin al-Walid → Tsaur bin Yazid → Khalid bin Ma‘dan → Abu Umamah → Nabi ﷺ.
+Sumber: https://shamela.ws/book/1198/2354.
 
-Pertanyaan pusat: apakah Umar bin Harun al-Balkhi benar-benar perawi yang digugurkan Baqiyyah bin al-Walid, atau hanya kemungkinan yang diajukan al-Albani? Apakah dasar tersebut cukup untuk menetapkan hadis sebagai maudhu‘? Uji dengan kaidah tadlis, ‘an‘anah, mutaba‘at, syawahid, independensi jalur, dan perbedaan antara kelemahan sanad dengan kepalsuan hadis.
+Pertanyaan utama: apakah Umar bin Harun benar-benar perawi yang digugurkan Baqiyyah, atau hanya kemungkinan yang diajukan al-Albani? Apakah bukti yang tersedia cukup untuk menyimpulkan hadis maudhu‘?
 
-## Temuan primer terbaru (2026-12-27)
+## Temuan kunci yang sudah diverifikasi
 
-1. **‘Ilal al-Daraquthni no. 2703, 12/269:** https://shamela.ws/book/9082/4520. Al-Daraquthni menyebut Jarir dari Tsaur dari Makhul dari Abu Umamah; varian Umar bin Harun dari Jarir dari Tsaur dari Makhul yang menyandarkannya kepada Mu‘adz dari Nabi ﷺ; dan menyatakan bentuk mahfuz mauquf pada Makhul. Teks ini tidak menyebut Baqiyyah, sehingga belum membuktikan Baqiyyah menggugurkan Umar.
-2. **Sunan Ibn Majah no. 1782:** https://shamela.ws/book/1194/379. Sanad yang terbaca: Abu Ahmad al-Marrar bin Hamuwiyah → Muhammad bin al-Mushaffa → Baqiyyah → Tsaur → Khalid bin Ma‘dan → Abu Umamah → Nabi ﷺ.
-3. **Al-Bayhaqi, al-Sunan al-Kubra 6/627, no. 6365:** https://shamela.ws/book/148486/3710. Jalur Ibrahim bin Muhammad → Tsaur → Khalid → Abu al-Darda, berhenti pada Abu al-Darda (mauquf). Catatan kaki edisi mengutip al-Dhahabi: «موقوف منقطع مرتين وفيه إبراهيم».
-4. **Al-Bayhaqi, Syu‘ab al-Iman 5/287, no. 3438:** https://shamela.ws/book/10660/2556. Memuat jalur Abu al-Darda dan catatan tahqiq yang menyebut jalur Ubadah serta Umar bin Harun; catatan ini harus dilacak ke sumber aslinya.
-5. **Al-Nasa’i, al-Du‘afa’ wa al-Matrukun, hlm. 84:** https://shamela.ws/book/10805/74. Al-Nasa’i menyebut Umar bin Harun al-Balkhi «متروك الحديث».
-6. **Ibn ‘Adi, al-Kamil fi Du‘afa’ al-Rijal 6/57–58:** https://shamela.ws/book/12579/2731. Menghimpun sejumlah kritik terhadap Umar bin Harun.
+1. **Tahap 1 selesai.** Audit sumber awal, edisi, halaman, dan atribusi telah diselesaikan. Lihat 01-audit-referensi.md.
+2. **Jalur Ubadah ditemukan langsung** dalam al-Tabarani, al-Mu‘jam al-Awsat 1/57, no. 159: https://shamela.ws/book/28171/160. Sanadnya melewati Jarir → Umar bin Harun → Tsaur → Khalid → Ubadah. Al-Haythami menisbatkan riwayat ini kepada al-Kabir dan al-Awsat, tetapi teks al-Kabir belum diverifikasi langsung.
+3. **Al-Marrar teridentifikasi dan dinilai tsiqah** dalam nukilan Salih bin Ahmad yang dikutip al-Dhahabi, Siyar A‘lam al-Nubala’ 10/30, no. 2081: https://shamela.ws/book/22669/5510. Al-Dhahabi secara eksplisit menyebut Ibn Majah meriwayatkan dari al-Marrar melalui Muhammad bin al-Mushaffa.
+4. **Baqiyyah adalah mudallis tingkat keempat** menurut Ibn Hajar. Definisi tingkat keempat: riwayat mereka tidak dijadikan hujah kecuali jika sama‘ dinyatakan secara eksplisit pada riwayat yang dinilai, karena banyak tadlis dari perawi lemah dan majhul. Tabaqat al-Mudallisin, hlm. 14: https://shamela.ws/book/1186/10.
+5. **Baqiyyah terbukti mendengar langsung dari Tsaur pada dua riwayat lain**:
+   - Al-Bayhaqi, Syu‘ab al-Iman 6/489: https://shamela.ws/book/10660/3270.
+   - Ibn ‘Abd al-Barr, al-Tamhid 6/552: https://shamela.ws/book/236/3709.
+   Keduanya memakai lafaz «حدثني ثور بن يزيد», tetapi bukan hadis dua malam hari raya.
+6. **Implikasi penting:** sanad Ibn Majah tetap memakai «عن ثور بن يزيد». Karena kaidah tingkat keempat mensyaratkan sama‘ eksplisit pada hadis yang dinilai, bukti sama‘ pada riwayat lain tidak menghapus cacat ‘an‘anah pada sanad ini. Bukti itu hanya menunjukkan bahwa hubungan langsung Baqiyyah–Tsaur memang terjadi pada sebagian riwayat.
+7. **Jalur Umar dari Abu Umamah** ditemukan pada al-Isfahani, al-Targhib wa al-Tarhib 1/314, no. 373: https://shamela.ws/book/1501/313. Umar → Tsaur → Khalid → Abu Umamah. Catatan edisi menyebut sanad sangat lemah karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk.
+8. **Jalur Makhul** dalam ‘Ilal al-Daraquthni no. 2703, 12/269: https://shamela.ws/book/9082/4520. Al-Daraquthni menyebut varian Umar bin Harun dari Jarir → Tsaur → Makhul yang menyandarkannya kepada Mu‘adz, sedangkan bentuk mahfuz menurutnya mauquf pada Makhul.
+9. **Jalur Abu al-Darda** melalui Ibrahim bin Muhammad → Tsaur → Khalid, mauquf pada Abu al-Darda. Al-Dhahabi mengomentari: «موقوف منقطع مرتين وفيه إبراهيم». Lihat al-Bayhaqi, al-Sunan al-Kubra 6/627: https://shamela.ws/book/148486/3710.
+10. **Umar bin Harun dinilai matruk** oleh al-Nasa’i, al-Du‘afa’ wa al-Matrukun, hlm. 84: https://shamela.ws/book/10805/74; dan dikritik oleh sejumlah imam dalam Ibn ‘Adi, al-Kamil 6/57–58: https://shamela.ws/book/12579/2731.
 
-## Status saat handoff
+## Batas inferensi yang wajib dipertahankan
 
-Tahap 2 telah berjalan dan beberapa sumber primer dibaca langsung, tetapi belum selesai. Tahap 1 tetap audit awal, belum selesai. Matriks sanad dan analisis musthalah telah diperbarui sebagian, belum final. Tahap 5–7 belum selesai.
+- Sanad Ibn Majah bermasalah karena ‘an‘anah Baqiyyah, seorang mudallis tingkat keempat. Ini didukung oleh rumusan Ibn Hajar.
+- Belum terbukti bahwa Baqiyyah mendengar hadis ini langsung dari Tsaur.
+- Belum terbukti bahwa Umar bin Harun adalah perawi yang digugurkan Baqiyyah. Jalur Umar yang ada tidak menunjukkan hubungan Baqiyyah ← Umar.
+- Dua contoh sama‘ Baqiyyah dari Tsaur pada riwayat lain tidak menghapus cacat ‘an‘anah pada hadis Ibn Majah.
+- Jalur Ubadah berbeda sahabat dan redaksi dari jalur Abu Umamah; selain Umar bin Harun matruk, al-Mizzi menyebut sama‘ Khalid dari Ubadah tidak tercatat.
+- Jalur mauquf Abu al-Darda dan jalur Makhul tidak boleh otomatis dihitung sebagai penguat marfu‘ Ibn Majah.
+- Pisahkan penilaian satu sanad, penilaian keseluruhan matan, dan vonis maudhu‘. Jangan menyamakan kelemahan sanad dengan kepalsuan tanpa argumen tambahan.
 
-**Batas inferensi yang wajib dipertahankan:** temuan al-Daraquthni tentang varian Umar dari Jarir tidak membuktikan bahwa Baqiyyah mengambil hadis Ibn Majah dari Umar. Jalur Makhul tidak boleh disamakan dengan jalur Ibn Majah yang melalui Khalid bin Ma‘dan. Jalur Abu al-Darda adalah mauquf dan sanadnya dikritik.
+## Status tahapan
 
-## Tugas paling dekat
+- Tahap 1 audit referensi: **selesai**.
+- Tahap 2 sumber primer dan rijal: **berjalan**.
+- Tahap 3 matriks sanad: **diperbarui sebagian**.
+- Tahap 4 analisis musthalah: **diperbarui sebagian**.
+- Tahap 5 kesimpulan sementara: belum.
+- Tahap 6 penulisan artikel: belum.
+- Tahap 7 audit dan publikasi: belum.
 
-1. Temukan dan baca langsung jalur Ubadah bin al-Shamit dalam al-Tabarani.
-2. Periksa sumber primer yang menjadi dasar pernyataan al-Albani tentang kemungkinan Baqiyyah menggugurkan Umar bin Harun.
-3. Telusuri biografi Baqiyyah, Tsaur, Khalid, Makhul, Jarir, Abu Ahmad al-Marrar bin Hamuwiyah, dan Ibrahim bin Muhammad dari kitab rijal.
-4. Telusuri data tadlis Baqiyyah dan periwayatannya dari Tsaur secara khusus.
-5. Lengkapi matriks dan analisis hanya berdasarkan bukti yang sudah dibaca.
+## Tugas berikutnya
 
-Setiap hasil baru harus masuk ke:
-- `01-audit-referensi.md` bila mengoreksi atau melengkapi rujukan;
-- `02-penelusuran-sumber-primer.md` untuk kutipan dan konteks sumber;
-- `03-matriks-sanad.md` untuk jalur dan perawi;
-- `04-analisis-musthalah.md` untuk analisis kaidah;
-- `05-kesimpulan-sementara.md` jika kesimpulan berubah;
-- `catatan-perkembangan.md` dan dokumen ini untuk handoff.
+1. Lengkapi rijal para perawi jalur Ubadah, terutama Ahmad bin Yahya bin Khalid bin Hayyan, Hamid bin Yahya al-Balkhi, Jarir bin ‘Abd al-Hamid, serta perawi jalur Mu‘adz dan Makhul.
+2. Periksa teks primer al-Mu‘jam al-Kabir untuk jalur Ubadah; atribusi al-Haythami sudah tercatat, tetapi teks primer belum dibaca.
+3. Telusuri sumber primer jalur Mu‘adz dan varian-varian yang berkaitan.
+4. Periksa apakah ada bukti khusus tentang sama‘ Baqiyyah pada hadis Ibn Majah no. 1782 atau jalur lain dengan matan yang sama.
+5. Lanjutkan pengisian 03-matriks-sanad.md dan 04-analisis-musthalah.md; jangan menulis kesimpulan final dulu.
 
-Setelah setiap sesi, perbarui dokumen di GitHub dan laporkan perubahan yang benar-benar berhasil dilakukan. Jangan menandai tahapan selesai tanpa memenuhi kriterianya.
+Setiap sesi, perbarui dokumen riset dan catatan-perkembangan.md. Verifikasi ulang file GitHub setelah commit. Jangan menandai tahap selesai sebelum semua kriterianya terpenuhi.
