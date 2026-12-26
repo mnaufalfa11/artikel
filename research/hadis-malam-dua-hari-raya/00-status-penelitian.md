@@ -148,3 +148,15 @@ Pencarian nama 'أحمد بن يحيى بن خالد' secara frasa dalam kitab-k
 - *Tarikh Asma’ al-Thiqat* Ibn Shahin (book_id 5818).
 
 Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membuktikan bahwa perawi tersebut tidak tercantum dalam seluruh sumber rijal. Kesimpulan tetap: identitas nasabnya dikenal; penilaian jarh wa ta‘dil khusus belum ditemukan dalam sumber-sumber yang telah diperiksa.
+
+## Pembaruan status 2026-12-27
+
+- [x] Membaca langsung al-Daraqutni, al-‘Ilal no. 2703 (12/269): jalur Makhul, Abu Umamah, dan varian Mu‘adz dipetakan; bentuk mahfuz menurut al-Daraqutni mauquf dari Makhul.
+- [x] Membaca langsung Ibn Hajar, Nata'ij al-Afkar 5/77: perbandingan jalur Ubadah melalui Umar dengan jalur Ibn Majah melalui Baqiyyah.
+- [x] Membaca langsung al-Isfahani, al-Targhib wa al-Tarhib no. 373: jalur Umar → Tsaur → Khalid → Abu Umamah.
+- [x] Membaca langsung al-Albani no. 521 dan 5163: dugaan Umar sebagai guru Baqiyyah yang digugurkan tetap dinyatakan sebagai kemungkinan.
+- [x] Membaca langsung al-Zabidi, Takhrij Ahadith Ihya' ‘Ulum al-Din 2/896 sebagai pembanding sekunder.
+
+**Status tahapan:** Tahap 1 audit referensi selesai; tahap 2 sumber primer dan rijal masih berjalan; tahap 3 matriks dan tahap 4 analisis diperbarui sebagian; tahap 5 kesimpulan sementara belum; tahap 6 penulisan artikel belum; tahap 7 audit dan publikasi belum.
+
+**Pekerjaan berikutnya:** lanjutkan pencarian sumber primer dan rijal untuk varian Makhul/Mu‘adz, serta cari bukti spesifik yang mengonfirmasi atau menolak hubungan Baqiyyah menerima hadis ini dari Umar. Jangan menyimpulkan Umar pasti guru yang digugurkan hanya berdasarkan jalur paralel.
