@@ -1,0 +1,924 @@
+/**
+ * Arsip Tutorial - Pembaca Artikel Markdown Offline / Statis
+ * Murni Vanilla JS tanpa pustaka eksternal.
+ * Palet warna: #215d3e & #0a2e27
+ */
+
+(function () {
+  'use strict';
+
+  // State Aplikasi
+  const state = {
+    articles: [],
+    currentArticle: null,
+    tocItems: [],
+    siteConfig: {
+      siteTitle: 'Arsip Tutorial',
+      siteDescription: ''
+    }
+  };
+
+  // Elemen DOM
+  const dom = {
+    sidebar: document.getElementById('sidebar'),
+    sidebarToggle: document.getElementById('sidebar-toggle'),
+    sidebarBackdrop: document.getElementById('sidebar-backdrop'),
+    articleList: document.getElementById('article-list'),
+    articleCount: document.getElementById('article-count'),
+    searchInput: document.getElementById('search-input'),
+    clearSearch: document.getElementById('clear-search'),
+    articleWrapper: document.getElementById('article-wrapper'),
+    articleHeader: document.getElementById('article-header'),
+    articleCategory: document.getElementById('article-category'),
+    articleTitle: document.getElementById('article-title'),
+    articleDescription: document.getElementById('article-description'),
+    dateValue: document.getElementById('date-value'),
+    authorValue: document.getElementById('author-value'),
+    readingTimeValue: document.getElementById('reading-time-value'),
+    articleTags: document.getElementById('article-tags'),
+    tableOfContents: document.getElementById('table-of-contents'),
+    tocList: document.getElementById('toc-list'),
+    markdownBody: document.getElementById('markdown-body'),
+    articleFooter: document.getElementById('article-footer'),
+    navPrev: document.getElementById('nav-prev-container'),
+    navNext: document.getElementById('nav-next-container'),
+    toast: document.getElementById('toast'),
+    brandLink: document.getElementById('brand-link')
+  };
+
+  // =========================================================================
+  // Utilitas & Helper
+  // =========================================================================
+
+  function escapeHtml(str) {
+    if (!str) return '';
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  function slugify(text) {
+    return text
+      .toLowerCase()
+      .replace(/[^\w\s-]/g, '')
+      .trim()
+      .replace(/\s+/g, '-');
+  }
+
+  function showToast(message = 'Teks disalin ke papan klip!') {
+    if (!dom.toast) return;
+    dom.toast.textContent = message;
+    dom.toast.classList.add('show');
+    clearTimeout(dom.toast._timer);
+    dom.toast._timer = setTimeout(() => {
+      dom.toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /**
+   * Menyelaraskan URL aset gambar relatif
+   * Mendukung gambar dari direktori docs/assets/
+   */
+  function resolveAssetUrl(url) {
+    if (!url) return '';
+    const clean = url.trim();
+    if (/^(https?:|data:|\/\/)/i.test(clean)) {
+      return clean;
+    }
+    // Jika gambar merujuk ke assets/... atau ./assets/...
+    if (clean.startsWith('assets/')) {
+      return 'docs/' + clean;
+    }
+    if (clean.startsWith('./assets/')) {
+      return 'docs/' + clean.slice(2);
+    }
+    // Jika sudah docs/assets/...
+    if (clean.startsWith('docs/assets/')) {
+      return clean;
+    }
+    if (clean.startsWith('./docs/assets/')) {
+      return clean.slice(2);
+    }
+    // Jika hanya nama file (misal logo.svg)
+    if (!clean.includes('/')) {
+      return 'docs/assets/' + clean;
+    }
+    // Jika relatif ./
+    if (clean.startsWith('./')) {
+      return clean.slice(2);
+    }
+    return clean;
+  }
+
+  // =========================================================================
+  // Parser Frontmatter (YAML-like)
+  // =========================================================================
+
+  function parseFrontmatter(rawText) {
+    const trimmed = rawText.trimStart();
+    if (!trimmed.startsWith('---')) {
+      return { meta: {}, content: rawText };
+    }
+
+    const match = trimmed.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+    if (!match) {
+      return { meta: {}, content: rawText };
+    }
+
+    const yamlBlock = match[1];
+    const content = match[2];
+    const meta = {};
+
+    const lines = yamlBlock.split(/\r?\n/);
+    let currentKey = null;
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (!line.trim() || line.trim().startsWith('#')) continue;
+
+      // Cek list multiline: "  - nilai"
+      if (/^\s*-\s+/.test(line) && currentKey) {
+        const val = line.replace(/^\s*-\s+/, '').trim().replace(/^['"]|['"]$/g, '');
+        if (!Array.isArray(meta[currentKey])) {
+          meta[currentKey] = [];
+        }
+        meta[currentKey].push(val);
+        continue;
+      }
+
+      const colonIdx = line.indexOf(':');
+      if (colonIdx !== -1) {
+        const key = line.slice(0, colonIdx).trim();
+        let value = line.slice(colonIdx + 1).trim();
+        currentKey = key;
+
+        // Cek inline array: [a, b, c]
+        if (value.startsWith('[') && value.endsWith(']')) {
+          const items = value
+            .slice(1, -1)
+            .split(',')
+            .map(s => s.trim().replace(/^['"]|['"]$/g, ''))
+            .filter(Boolean);
+          meta[key] = items;
+        } else if (value === '') {
+          meta[key] = [];
+        } else {
+          // Bersihkan tanda petik
+          value = value.replace(/^['"]|['"]$/g, '');
+          meta[key] = value;
+        }
+      }
+    }
+
+    // Normalisasi tags jika berbentuk string koma
+    if (typeof meta.tags === 'string') {
+      meta.tags = meta.tags.split(',').map(t => t.trim()).filter(Boolean);
+    }
+
+    return { meta, content };
+  }
+
+  // =========================================================================
+  // Parser Markdown Ringan Tanpa Framework
+  // =========================================================================
+
+  function parseMarkdown(text) {
+    state.tocItems = [];
+    const codeBlocks = [];
+    const tables = [];
+
+    // 1. Ekstrak Fenced Code Blocks (```lang ... ```)
+    let processed = text.replace(/```([a-zA-Z0-9_-]*)\r?\n([\s\S]*?)```/g, (match, lang, code) => {
+      const id = codeBlocks.length;
+      const cleanLang = (lang || 'code').toLowerCase().trim();
+      codeBlocks.push({ lang: cleanLang, code: code.replace(/\r?\n$/, '') });
+      return `%%CODEBLOCK_${id}%%`;
+    });
+
+    // 2. Ekstrak Tabel Markdown
+    // Deteksi baris yang berisi tanda pipa (|)
+    const lines = processed.split(/\r?\n/);
+    const newLines = [];
+    let inTable = false;
+    let tableLines = [];
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      const isTableRow = /^\|(.+)\|$/.test(line.trim());
+
+      if (isTableRow) {
+        inTable = true;
+        tableLines.push(line.trim());
+      } else {
+        if (inTable) {
+          if (tableLines.length >= 2) {
+            const id = tables.length;
+            tables.push(parseTable(tableLines));
+            newLines.push(`%%TABLE_${id}%%`);
+          } else {
+            newLines.push(...tableLines);
+          }
+          inTable = false;
+          tableLines = [];
+        }
+        newLines.push(line);
+      }
+    }
+
+    if (inTable) {
+      if (tableLines.length >= 2) {
+        const id = tables.length;
+        tables.push(parseTable(tableLines));
+        newLines.push(`%%TABLE_${id}%%`);
+      } else {
+        newLines.push(...tableLines);
+      }
+    }
+
+    processed = newLines.join('\n');
+
+    // 3. Proses Baris Demi Baris untuk Blok (Headings, Quotes, Lists, HR)
+    const blocks = [];
+    const docLines = processed.split(/\r?\n/);
+    let currentBlock = [];
+    let currentType = null; // 'p', 'ul', 'ol', 'blockquote'
+
+    function flushBlock() {
+      if (!currentBlock.length) return;
+
+      if (currentType === 'blockquote') {
+        const quoteContent = currentBlock.map(l => l.replace(/^>\s?/, '')).join('\n');
+        const isArabicQuote = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(quoteContent);
+        const quoteClass = isArabicQuote ? ' class="arabic-quote" lang="ar" dir="rtl"' : '';
+        blocks.push(`<blockquote${quoteClass}>${parseInline(quoteContent).split('\n\n').map(p => `<p>${p.trim()}</p>`).join('')}</blockquote>`);
+      } else if (currentType === 'ul' || currentType === 'task-list') {
+        const isTask = currentType === 'task-list';
+        const listItems = currentBlock.map(item => {
+          if (isTask && item.isTask) {
+            return `<li class="task-list-item"><input type="checkbox" class="task-checkbox" ${item.checked ? 'checked' : ''} disabled> <span>${parseInline(item.text)}</span></li>`;
+          }
+          return `<li>${parseInline(item.text || item)}</li>`;
+        }).join('');
+        blocks.push(`<ul class="${isTask ? 'task-list' : ''}">${listItems}</ul>`);
+      } else if (currentType === 'ol') {
+        const listItems = currentBlock.map(item => `<li>${parseInline(item)}</li>`).join('');
+        blocks.push(`<ol>${listItems}</ol>`);
+      } else if (currentType === 'p') {
+        const textBlock = currentBlock.join('\n').trim();
+        if (textBlock) {
+          blocks.push(`<p>${parseInline(textBlock)}</p>`);
+        }
+      }
+
+      currentBlock = [];
+      currentType = null;
+    }
+
+    for (let i = 0; i < docLines.length; i++) {
+      const line = docLines[i];
+      const trimmed = line.trim();
+
+      // Placeholder Token (Code block atau Table)
+      if (/^%%CODEBLOCK_\d+%%$/.test(trimmed) || /^%%TABLE_\d+%%$/.test(trimmed)) {
+        flushBlock();
+        blocks.push(trimmed);
+        continue;
+      }
+
+      // Baris Kosong -> Pemisah Paragraf
+      if (trimmed === '') {
+        flushBlock();
+        continue;
+      }
+
+      // Horizontal Rule
+      if (/^(?:---|\*\*\*|___)\s*$/.test(trimmed)) {
+        flushBlock();
+        blocks.push('<hr>');
+        continue;
+      }
+
+      // Headings: # hingga ######
+      const headingMatch = line.match(/^(#{1,6})\s+(.+)$/);
+      if (headingMatch) {
+        flushBlock();
+        const level = headingMatch[1].length;
+        const text = headingMatch[2].trim();
+        const id = slugify(text);
+
+        // Simpan untuk Daftar Isi (TOC)
+        if (level === 2 || level === 3) {
+          state.tocItems.push({ level, text, id });
+        }
+
+        blocks.push(`<h${level} id="${id}">${parseInline(text)} <a href="#${id}" class="heading-anchor" aria-hidden="true" title="Tautan langsung">#</a></h${level}>`);
+        continue;
+      }
+
+      // Blockquotes
+      if (/^>\s?/.test(line)) {
+        if (currentType !== 'blockquote') {
+          flushBlock();
+          currentType = 'blockquote';
+        }
+        currentBlock.push(line);
+        continue;
+      }
+
+      // Task List: - [ ] atau - [x]
+      const taskMatch = line.match(/^\s*[-*+]\s+\[([ xX])\]\s+(.+)$/);
+      if (taskMatch) {
+        if (currentType !== 'task-list' && currentType !== 'ul') {
+          flushBlock();
+          currentType = 'task-list';
+        }
+        currentBlock.push({
+          isTask: true,
+          checked: taskMatch[1].toLowerCase() === 'x',
+          text: taskMatch[2]
+        });
+        continue;
+      }
+
+      // Unordered List: -, *, +
+      const ulMatch = line.match(/^\s*[-*+]\s+(.+)$/);
+      if (ulMatch) {
+        if (currentType !== 'ul' && currentType !== 'task-list') {
+          flushBlock();
+          currentType = 'ul';
+        }
+        currentBlock.push({ isTask: false, text: ulMatch[1] });
+        continue;
+      }
+
+      // Ordered List: 1. , 2.
+      const olMatch = line.match(/^\s*\d+\.\s+(.+)$/);
+      if (olMatch) {
+        if (currentType !== 'ol') {
+          flushBlock();
+          currentType = 'ol';
+        }
+        currentBlock.push(olMatch[1]);
+        continue;
+      }
+
+      // Paragraf biasa
+      if (currentType !== 'p') {
+        flushBlock();
+        currentType = 'p';
+      }
+      currentBlock.push(line);
+    }
+
+    flushBlock();
+
+    // 4. Gabungkan HTML dan Kembalikan Token
+    let html = blocks.join('\n');
+
+    // Kembalikan Code Blocks
+    html = html.replace(/%%CODEBLOCK_(\d+)%%/g, (m, id) => {
+      const block = codeBlocks[Number(id)];
+      if (!block) return '';
+      const safeCode = escapeHtml(block.code);
+      return `
+        <div class="code-block-wrapper">
+          <div class="code-block-header">
+            <span>${escapeHtml(block.lang)}</span>
+            <button class="copy-code-button" type="button" data-code="${encodeURIComponent(block.code)}">Salin Kode</button>
+          </div>
+          <pre><code class="language-${escapeHtml(block.lang)}">${safeCode}</code></pre>
+        </div>
+      `;
+    });
+
+    // Kembalikan Tabel
+    html = html.replace(/%%TABLE_(\d+)%%/g, (m, id) => {
+      return tables[Number(id)] || '';
+    });
+
+    return html;
+  }
+
+  /**
+   * Parser Inline Markdown (Bold, Italic, Link, Inline Code, Gambar)
+   */
+  function parseInline(text) {
+    if (!text) return '';
+
+    // Amankan inline code terlebih dahulu agar isinya tidak terformat
+    const inlineCodes = [];
+    let str = text.replace(/`([^`]+)`/g, (m, code) => {
+      const id = inlineCodes.length;
+      inlineCodes.push(`<code>${escapeHtml(code)}</code>`);
+      return `%%INLINECODE_${id}%%`;
+    });
+
+    // Gambar: ![alt](url)
+    str = str.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, alt, url) => {
+      const cleanUrl = resolveAssetUrl(url);
+      const safeAlt = escapeHtml(alt);
+      return `<figure><img src="${escapeHtml(cleanUrl)}" alt="${safeAlt}" loading="lazy"><figcaption>${safeAlt}</figcaption></figure>`;
+    });
+
+    // Tautan: [label](url)
+    str = str.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, label, url) => {
+      const cleanUrl = url.trim();
+      const safeLabel = parseInline(label);
+      // Jika merujuk ke dokumen .md lokal, arahkan ke hash router
+      if (/\.md($|#)/i.test(cleanUrl) && !/^(https?:|\/\/)/i.test(cleanUrl)) {
+        const hashTarget = cleanUrl.replace(/^docs\//, '').replace(/\.md$/, '');
+        return `<a href="#${hashTarget}">${safeLabel}</a>`;
+      }
+      const isExternal = /^(https?:|\/\/)/i.test(cleanUrl);
+      return `<a href="${escapeHtml(cleanUrl)}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''}>${safeLabel}</a>`;
+    });
+
+    // Tebal & Miring
+    str = str.replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>');
+    str = str.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    str = str.replace(/__([^_]+)__/g, '<strong>$1</strong>');
+    str = str.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    str = str.replace(/_([^_]+)_/g, '<em>$1</em>');
+    str = str.replace(/~~([^~]+)~~/g, '<del>$1</del>');
+
+    // Kembalikan inline code
+    str = str.replace(/%%INLINECODE_(\d+)%%/g, (m, id) => {
+      return inlineCodes[Number(id)] || '';
+    });
+
+    return str;
+  }
+
+  /**
+   * Parser Tabel Markdown
+   */
+  function parseTable(lines) {
+    if (lines.length < 2) return '';
+
+    const headerCells = lines[0]
+      .replace(/^\||\|$/g, '')
+      .split('|')
+      .map(c => c.trim());
+
+    const alignCells = lines[1]
+      .replace(/^\||\|$/g, '')
+      .split('|')
+      .map(c => c.trim());
+
+    const alignments = alignCells.map(c => {
+      const left = c.startsWith(':');
+      const right = c.endsWith(':');
+      if (left && right) return 'center';
+      if (right) return 'right';
+      return 'left';
+    });
+
+    let thead = '<thead><tr>';
+    headerCells.forEach((cell, idx) => {
+      const align = alignments[idx] || 'left';
+      thead += `<th style="text-align: ${align}">${parseInline(cell)}</th>`;
+    });
+    thead += '</tr></thead>';
+
+    let tbody = '<tbody>';
+    for (let r = 2; r < lines.length; r++) {
+      const rowLine = lines[r].trim();
+      if (!rowLine) continue;
+      const cells = rowLine.replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+      tbody += '<tr>';
+      headerCells.forEach((_, idx) => {
+        const cell = cells[idx] !== undefined ? cells[idx] : '';
+        const align = alignments[idx] || 'left';
+        tbody += `<td style="text-align: ${align}">${parseInline(cell)}</td>`;
+      });
+      tbody += '</tr>';
+    }
+    tbody += '</tbody>';
+
+    return `<div class="table-responsive-wrapper"><table>${thead}${tbody}</table></div>`;
+  }
+
+  // =========================================================================
+  // Manajemen Data & Navigasi Artikel
+  // =========================================================================
+
+  async function loadIndexData() {
+    try {
+      // Muat katalog relatif agar halaman tetap berjalan di subpath hosting.
+      const indexPath = document.body.dataset.index || 'docs/index.json';
+      const res = await fetch(indexPath.replace(/^\/+/, ''));
+      if (!res.ok) {
+        throw new Error(`Gagal membaca docs/index.json (${res.status} ${res.statusText})`);
+      }
+      const data = await res.json();
+      state.articles = data.articles || [];
+      state.siteConfig = {
+        siteTitle: data.siteTitle || 'Arsip Tutorial',
+        siteDescription: data.siteDescription || ''
+      };
+
+      if (dom.articleCount) {
+        dom.articleCount.textContent = `${state.articles.length} artikel`;
+      }
+
+      renderSidebar();
+      handleRoute();
+    } catch (err) {
+      console.error(err);
+      renderError(`Gagal Menginisialisasi Dokumen`, `Tidak dapat memuat berkas index artikel: ${err.message}. Pastikan berkas docs/index.json tersedia.`);
+    }
+  }
+
+  function renderSidebar(filteredArticles = null) {
+    if (!dom.articleList) return;
+    const articlesToRender = filteredArticles || state.articles;
+
+    if (!articlesToRender.length) {
+      dom.articleList.innerHTML = `
+        <div class="empty-state">
+          <p>Tidak ada tutorial yang cocok.</p>
+        </div>
+      `;
+      return;
+    }
+
+    // Kelompokkan artikel menurut koleksi, lalu kategori topikal.
+    const grouped = {};
+    articlesToRender.forEach(art => {
+      const section = art.section || 'Artikel Tutorial';
+      const cat = art.category || 'Umum';
+      if (!grouped[section]) grouped[section] = {};
+      if (!grouped[section][cat]) grouped[section][cat] = [];
+      grouped[section][cat].push(art);
+    });
+
+    let html = '';
+    for (const [section, categories] of Object.entries(grouped)) {
+      html += `<div class="collection-group">`;
+      html += `<div class="collection-title">${escapeHtml(section)}</div>`;
+      for (const [category, items] of Object.entries(categories)) {
+        html += `<div class="category-group">`;
+        html += `<div class="category-title">${escapeHtml(category)}</div>`;
+        items.forEach(item => {
+          const isActive = state.currentArticle && state.currentArticle.id === item.id;
+          html += `
+            <a href="#${escapeHtml(item.id)}" class="article-link ${isActive ? 'active' : ''}" data-id="${escapeHtml(item.id)}">
+              <div>${escapeHtml(item.title)}</div>
+              ${item.date ? `<span class="article-link-meta">${escapeHtml(item.date)}</span>` : ''}
+            </a>
+          `;
+        });
+        html += `</div>`;
+      }
+      html += `</div>`;
+    }
+
+    dom.articleList.innerHTML = html;
+
+    // Tambahkan event klik untuk otomatis menutup sidebar di perangkat mobile
+    dom.articleList.querySelectorAll('.article-link').forEach(link => {
+      link.addEventListener('click', () => {
+        closeMobileSidebar();
+      });
+    });
+  }
+
+  async function loadArticleById(id, allowFirstArticleFallback = true) {
+    let article = state.articles.find(a => a.id === id);
+    
+    // Fallback: pencarian berdasarkan file name atau id
+    if (!article) {
+      article = state.articles.find(a => {
+        const f = a.file.replace(/^docs\//, '').replace(/\.md$/, '');
+        return f === id || a.file === id;
+      });
+    }
+
+    // Jika masih belum ditemukan namun ada artikel tersedia, pilih yang pertama
+    if (!article && state.articles.length > 0) {
+      article = state.articles[0];
+      window.location.hash = article.id;
+      return;
+    }
+
+    if (!article) {
+      renderError('Artikel Tidak Ditemukan', 'Belum ada dokumen yang terdaftar dalam berkas docs/index.json.');
+      return;
+    }
+
+    state.currentArticle = article;
+    updateActiveSidebarItem();
+
+    // Tampilkan skeleton/loading
+    if (dom.markdownBody) {
+      dom.markdownBody.innerHTML = `
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Memuat ${escapeHtml(article.title)}...</p>
+        </div>
+      `;
+    }
+
+    try {
+      // Relative fetch: 'docs/panduan-memulai.md' tanpa slash di awal
+      const filePath = article.file.replace(/^\/+/, '');
+
+      const res = await fetch(filePath);
+      if (!res.ok) {
+        throw new Error(`Gagal mengambil berkas ${filePath} (${res.status} ${res.statusText})`);
+      }
+
+      const rawMarkdown = await res.text();
+      const { meta, content } = parseFrontmatter(rawMarkdown);
+
+      // Gabungkan metadata dari frontmatter dengan metadata index.json
+      const mergedMeta = {
+        title: meta.title || article.title,
+        date: meta.date || article.date,
+        author: meta.author || article.author || 'Penulis',
+        category: meta.category || article.category || 'Tutorial',
+        section: article.section || 'Artikel Tutorial',
+        description: meta.description || article.description || '',
+        tags: meta.tags || article.tags || []
+      };
+
+      // Estimasi Waktu Baca
+      const wordCount = content.trim().split(/\s+/).length;
+      const readingMinutes = Math.max(1, Math.ceil(wordCount / 180));
+
+      renderArticleView(mergedMeta, content, readingMinutes);
+    } catch (err) {
+      console.error(err);
+      const firstArticle = state.articles[0];
+      if (allowFirstArticleFallback && firstArticle && firstArticle.id !== article.id) {
+        window.location.hash = firstArticle.id;
+        return;
+      }
+      renderError('Gagal Memuat Berkas', `Terjadi kesalahan saat memuat artikel: ${err.message}.`);
+    }
+  }
+
+  function renderArticleView(meta, markdownContent, readingMinutes) {
+    // 1. Update Title Dokumen Browser
+    document.title = `${meta.title} - ${state.siteConfig.siteTitle}`;
+
+    // 2. Render Header & Frontmatter Card
+    if (dom.articleHeader) {
+      dom.articleHeader.classList.remove('hidden');
+      dom.articleTitle.textContent = meta.title;
+      dom.articleCategory.textContent = meta.section ? `${meta.section} · ${meta.category}` : meta.category;
+      
+      if (meta.description) {
+        dom.articleDescription.textContent = meta.description;
+        dom.articleDescription.classList.remove('hidden');
+      } else {
+        dom.articleDescription.classList.add('hidden');
+      }
+
+      dom.dateValue.textContent = meta.date || '-';
+      dom.authorValue.textContent = meta.author || '-';
+      dom.readingTimeValue.textContent = `${readingMinutes} mnt baca`;
+
+      // Render Tags
+      if (Array.isArray(meta.tags) && meta.tags.length) {
+        dom.articleTags.innerHTML = meta.tags
+          .map(tag => `<span class="tag-badge">#${escapeHtml(tag)}</span>`)
+          .join('');
+        dom.articleTags.classList.remove('hidden');
+      } else {
+        dom.articleTags.classList.add('hidden');
+      }
+    }
+
+    // 3. Render Markdown Body
+    const renderedHtml = parseMarkdown(markdownContent);
+    dom.markdownBody.innerHTML = renderedHtml;
+
+    // 4. Render Table of Contents jika ada H2/H3
+    if (dom.tableOfContents && dom.tocList) {
+      if (state.tocItems.length >= 2) {
+        dom.tocList.innerHTML = state.tocItems
+          .map(item => `
+            <li class="toc-level-${item.level}">
+              <a href="#${escapeHtml(item.id)}" class="toc-link">${escapeHtml(item.text)}</a>
+            </li>
+          `)
+          .join('');
+        dom.tableOfContents.classList.remove('hidden');
+      } else {
+        dom.tableOfContents.classList.add('hidden');
+      }
+    }
+
+    // 5. Render Next / Previous Navigation
+    renderArticleFooterNav();
+
+    // 6. Pasang Event Listener Salin Kode
+    attachCodeCopyListeners();
+
+    // Scroll ke atas
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderArticleFooterNav() {
+    if (!dom.articleFooter) return;
+    const currentIndex = state.articles.findIndex(a => a.id === state.currentArticle.id);
+
+    const prevArticle = currentIndex > 0 ? state.articles[currentIndex - 1] : null;
+    const nextArticle = currentIndex < state.articles.length - 1 ? state.articles[currentIndex + 1] : null;
+
+    if (!prevArticle && !nextArticle) {
+      dom.articleFooter.classList.add('hidden');
+      return;
+    }
+
+    dom.articleFooter.classList.remove('hidden');
+
+    if (prevArticle) {
+      dom.navPrev.innerHTML = `
+        <a href="#${escapeHtml(prevArticle.id)}" class="article-nav-card">
+          <span class="article-nav-label">&larr; Sebelumnya</span>
+          <span class="article-nav-title">${escapeHtml(prevArticle.title)}</span>
+        </a>
+      `;
+    } else {
+      dom.navPrev.innerHTML = '';
+    }
+
+    if (nextArticle) {
+      dom.navNext.innerHTML = `
+        <a href="#${escapeHtml(nextArticle.id)}" class="article-nav-card" style="text-align: right;">
+          <span class="article-nav-label">Selanjutnya &rarr;</span>
+          <span class="article-nav-title">${escapeHtml(nextArticle.title)}</span>
+        </a>
+      `;
+    } else {
+      dom.navNext.innerHTML = '';
+    }
+  }
+
+  function renderError(title, message) {
+    if (dom.articleHeader) dom.articleHeader.classList.add('hidden');
+    if (dom.tableOfContents) dom.tableOfContents.classList.add('hidden');
+    if (dom.articleFooter) dom.articleFooter.classList.add('hidden');
+
+    if (dom.markdownBody) {
+      dom.markdownBody.innerHTML = `
+        <div class="error-state">
+          <div class="error-title">${escapeHtml(title)}</div>
+          <p>${escapeHtml(message)}</p>
+        </div>
+      `;
+    }
+  }
+
+  function updateActiveSidebarItem() {
+    if (!dom.articleList || !state.currentArticle) return;
+    dom.articleList.querySelectorAll('.article-link').forEach(link => {
+      if (link.getAttribute('data-id') === state.currentArticle.id) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+  }
+
+  // =========================================================================
+  // Interaksi & Event Listeners
+  // =========================================================================
+
+  function attachCodeCopyListeners() {
+    const copyButtons = dom.markdownBody.querySelectorAll('.copy-code-button');
+    copyButtons.forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const rawCode = decodeURIComponent(btn.getAttribute('data-code') || '');
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(rawCode);
+          } else {
+            // Fallback manual
+            const textarea = document.createElement('textarea');
+            textarea.value = rawCode;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+          }
+
+          btn.textContent = 'Disalin!';
+          btn.classList.add('copied');
+          showToast('Kode berhasil disalin ke papan klip');
+
+          setTimeout(() => {
+            btn.textContent = 'Salin Kode';
+            btn.classList.remove('copied');
+          }, 2000);
+        } catch (err) {
+          console.error('Gagal menyalin:', err);
+          showToast('Gagal menyalin kode.');
+        }
+      });
+    });
+  }
+
+  function setupSearch() {
+    if (!dom.searchInput) return;
+
+    dom.searchInput.addEventListener('input', e => {
+      const q = e.target.value.toLowerCase().trim();
+      if (dom.clearSearch) {
+        dom.clearSearch.classList.toggle('hidden', q === '');
+      }
+
+      if (!q) {
+        renderSidebar();
+        return;
+      }
+
+      const filtered = state.articles.filter(item => {
+        const matchTitle = (item.title || '').toLowerCase().includes(q);
+        const matchDesc = (item.description || '').toLowerCase().includes(q);
+        const matchTags = Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes(q));
+        const matchCat = (item.category || '').toLowerCase().includes(q);
+        const matchSection = (item.section || '').toLowerCase().includes(q);
+        return matchTitle || matchDesc || matchTags || matchCat || matchSection;
+      });
+
+      renderSidebar(filtered);
+    });
+
+    if (dom.clearSearch) {
+      dom.clearSearch.addEventListener('click', () => {
+        dom.searchInput.value = '';
+        dom.clearSearch.classList.add('hidden');
+        renderSidebar();
+        dom.searchInput.focus();
+      });
+    }
+  }
+
+  function setupMobileSidebar() {
+    if (!dom.sidebarToggle) return;
+
+    dom.sidebarToggle.addEventListener('click', () => {
+      const isOpen = dom.sidebar.classList.toggle('open');
+      dom.sidebarBackdrop.classList.toggle('open', isOpen);
+      dom.sidebarToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    if (dom.sidebarBackdrop) {
+      dom.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+    }
+  }
+
+  function closeMobileSidebar() {
+    if (dom.sidebar) dom.sidebar.classList.remove('open');
+    if (dom.sidebarBackdrop) dom.sidebarBackdrop.classList.remove('open');
+    if (dom.sidebarToggle) dom.sidebarToggle.setAttribute('aria-expanded', 'false');
+  }
+
+  function handleRoute() {
+    const rawHash = window.location.hash.replace(/^#/, '').trim();
+    if (rawHash) {
+      // Cek apakah target hash adalah anchor heading dalam halaman aktif
+      const targetAnchor = document.getElementById(rawHash);
+      if (targetAnchor && state.currentArticle) {
+        targetAnchor.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+      loadArticleById(rawHash);
+    } else if (state.articles.length > 0) {
+      loadArticleById(state.articles[0].id);
+    }
+  }
+
+  // =========================================================================
+  // Inisialisasi
+  // =========================================================================
+
+  function init() {
+    setupMobileSidebar();
+    setupSearch();
+    loadIndexData();
+
+    window.addEventListener('hashchange', () => {
+      const hash = window.location.hash.replace(/^#/, '').trim();
+      // Jika hash merujuk ke elemen id heading dalam artikel saat ini, biarkan browser scroll
+      if (document.getElementById(hash)) {
+        return;
+      }
+      handleRoute();
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
