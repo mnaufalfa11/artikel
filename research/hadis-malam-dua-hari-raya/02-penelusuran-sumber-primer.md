@@ -218,3 +218,21 @@ Kedua contoh membuktikan Baqiyyah pernah menyatakan sama‘ langsung dari Tsaur 
 - **Catatan:** ini adalah nukilan Ibn Hajar dari para kritikus terdahulu, bukan seluruhnya penilaian pribadi Ibn Hajar. Beberapa penilaian independen menyebut Jarir tsiqah; Abu Khaythama secara eksplisit menyatakan ia tidak melakukan tadlis.
 - **Relevansi sanad J-04:** al-Tabarani meriwayatkan Jarir dengan صيغة «عن رجل وهو عمر بن هارون». Penilaian bahwa Jarir bukan mudallis mengurangi persoalan tadlis pada ‘an‘anah Jarir, tetapi tetap perlu dibedakan dari pembuktian sama‘ khusus Jarir dari Umar. Sumber al-Tabarani sendiri adalah bukti periwayatan tersebut; daftar guru Jarir dalam biografi ringkas yang dibaca tidak memuat Umar.
 - **Status:** biografi dan nukilan jarh wa ta‘dil Jarir telah dibaca langsung.
+
+## 12. Biografi Hāmid bin Yahya al-Balkhi dalam al-Jarh wa al-Ta‘dil
+
+- **Kitab:** الجرح والتعديل.
+- **Pengarang:** Ibn Abi Hatim (w. 327 H).
+- **Lokasi:** jilid 3, halaman 301; halaman digital 1259; biografi no. 1338.
+- **Tautan:** https://shamela.ws/book/2170/1259
+- **Kutipan:**
+
+~~~arabic
+١٣٣٨ - حامد بن يحيى البلخي وهو ابن يحيى بن هانئ روى عن ابن عيينة ومروان بن معاوية ومحمد بن معن الغفاري وعبد الله بن الحارث المخزومي سمعت أبي يقول ذلك.
+قال أبو محمد روى عنه أبي وأبو زرعة سئل أبي عنه فقال: صدوق.
+~~~
+
+- **Terjemahan kerja:** Hāmid bin Yahya al-Balkhi, yaitu putra Yahya bin Hani’, meriwayatkan dari Ibn ‘Uyaynah, Marwan bin Mu‘awiyah, Muhammad bin Ma‘n al-Ghifari, dan ‘Abd Allah bin al-Harith al-Makhzumi. Ibn Abi Hatim menyebut bahwa ayahnya dan Abu Zur‘ah meriwayatkan darinya. Ketika ayahnya ditanya tentang Hāmid, ia menjawab: “Shaduq.”
+- **Hasil:** Hāmid memiliki ta‘dil eksplisit dari Abu Hatim: **صدوق**. Ini melengkapi data yang sebelumnya hanya berupa identitas dan daftar guru dalam *Tahdhib al-Kamal*.
+- **Kaitan dengan J-04:** Hāmid bin Yahya al-Balkhi yang disebut al-Tabarani dapat diidentifikasi sebagai Hāmid bin Yahya bin Hani’ al-Balkhi. Identifikasi ini kuat karena nama dan nisbah cocok, serta biografi al-Mizzi dan Ibn Abi Hatim sama-sama memuatnya. Tetap catat bahwa kecocokan nama/nisbah adalah dasar identifikasi, bukan keterangan eksplisit al-Tabarani tentang nasab lengkap.
+- **Status:** biografi dan ta‘dil langsung dari kitab rijal telah dibaca.
