@@ -452,3 +452,72 @@ Tautan: https://shamela.ws/book/8609/202
 - Khalid → Abu Umamah: Abu Umamah tercantum sebagai guru Khalid dalam Tahdhib al-Kamal.
 - Jalur al-Tabarani dari Ubadah memiliki catatan khusus pada sambungan Khalid → Ubadah: al-Mizzi menulis «ولم يذكر سماعا منه». Ini perlu diperiksa sebelum jalur Ubadah dipertimbangkan sebagai penguat.
 
+
+
+## J. Biografi al-Marrar dan bukti sama‘ Baqiyyah dari Tsaur (2026-12-27)
+
+### 1. Identifikasi dan penilaian al-Marrar bin Hamuwiyah
+
+**Al-Dhahabi, Siyar A‘lam al-Nubala’**, jilid 10, halaman 30, biografi no. 2081:
+- Tautan: https://shamela.ws/book/22669/5510
+- Teks biografi menyebut:
+~~~arabic
+٢٠٨١ - المرار بن حمويه ابن منصور، الإمام الفقيه الحافظ، شيخ همذان، أبو أحمد الثقفي الهمذاني.
+...
+حدث عنه: ابن ماجه في "سننه"، وموسى بن هارون، وأبو عروبة الحراني ...
+ورواية ابن ماجة عنه محمد بن مصفي الحمصي.
+...
+قال صالح بن أحمد التميمي: قتل المرار في السنة شهيدًا. وكان ثقة عالمًا فقيهًا سنيًا.
+قلت: كان من أئمة الإسلام.
+~~~
+
+**Hasil penting:**
+- Al-Dhahabi secara eksplisit menyebut Ibn Majah meriwayatkan dari al-Marrar dalam Sunan-nya, dan perawi Ibn Majah dari al-Marrar adalah Muhammad bin al-Mushaffa al-Himshi. Ini cocok tepat dengan sanad Ibn Majah no. 1782 yang berbunyi al-Marrar → Muhammad bin al-Mushaffa.
+- Nama lengkap yang diberikan al-Dhahabi: al-Marrar bin Hamuwiyah bin Mansur, Abu Ahmad al-Tsaqafi al-Hamadzani.
+- Penilaian «ثقة عالم فقيه سني» adalah nukilan al-Dhahabi dari Salih bin Ahmad al-Tamimi. Pernyataan «كان من أئمة الإسلام» adalah komentar al-Dhahabi sendiri.
+- Dengan demikian, identitas dan penilaian awal perawi pertama sanad Ibn Majah tidak lagi terbuka seperti catatan sebelumnya. Al-Marrar dinilai tsiqah dalam nukilan Salih bin Ahmad.
+
+### 2. Catatan kehati-hatian: nama Abu Ahmad dalam sanad al-Bukhari
+
+**Al-Baji, al-Ta‘dil wa al-Tajrih**, jilid 2, halaman 752:
+- Tautan: https://shamela.ws/book/5851/480
+- Al-Baji menyebut identitas Abu Ahmad yang meriwayatkan dari Muhammad bin Yahya dalam Sahih al-Bukhari diperselisihkan: ada yang mengidentifikasikannya sebagai al-Marrar bin Hamuwiyah, ada yang menyebut Muhammad bin Yusuf al-Baykandi, dan ada yang menyebut Muhammad bin ‘Abd al-Wahhab.
+- Perselisihan identitas Abu Ahmad pada sanad al-Bukhari itu **tidak boleh dipindahkan** kepada sanad Ibn Majah, karena Ibn Majah menyebut nama al-Marrar secara eksplisit dan al-Dhahabi secara khusus menyebut bahwa Ibn Majah meriwayatkan darinya melalui Muhammad bin al-Mushaffa.
+
+**Ibn Hajar, Zahr al-Firdaws**, jilid 1, halaman 556:
+- Tautan: https://shamela.ws/book/154/540
+- Catatan kaki mengidentifikasi al-Marrar sebagai «المرار بن حمويه بن منصور أبو أحمد الثقفي الهمذاني» dan menilainya «ثقة حافظ فقيه». Ini catatan tahqiq/penyunting pada edisi yang dibaca, bukan teks matan Ibn Hajar.
+- Keterangan ini sejalan dengan biografi al-Dhahabi di atas.
+
+### 3. Bukti eksplisit Baqiyyah mendengar langsung dari Tsaur dalam riwayat lain
+
+Ditemukan dua contoh sanad dalam kitab-kitab yang memuat lafaz eksplisit Baqiyyah menerima riwayat langsung dari Tsaur:
+
+**a. Al-Bayhaqi, Syu‘ab al-Iman**, edisi al-Rushd, jilid 6, halaman 489:
+- Tautan: https://shamela.ws/book/10660/3270
+- Sanad pada teks:
+~~~arabic
+محمد بن الحارث الصياد، حدثنا هشام بن عبد الملك أبو التقي، حدثنا بقية، حدثني ثور بن يزيد، عن خالد بن معدان، عن معاذ بن جبل قال قال رسول الله ﷺ: «إن أطيب الكسب كسب التجار ...»
+~~~
+- Lafaz penting: «حدثني ثور بن يزيد».
+- Ini membuktikan Baqiyyah pernah menyatakan sama‘ langsung dari Tsaur dalam riwayat lain. Matan ini bukan hadis dua malam hari raya dan sahabatnya Mu‘adz.
+
+**b. Ibn ‘Abd al-Barr, al-Tamhid**, jilid 6, halaman 552:
+- Tautan: https://shamela.ws/book/236/3709
+- Sanad pada teks:
+~~~arabic
+حدثنا موسى بن معاوية، قال: حدثنا بقية، قال: حدثني ثور بن يزيد، عن صالح بن يحيى بن المقدام، عن أبيه، عن جده، عن خالد بن الوليد، قال: نهى رسول الله ﷺ عن لحوم الخيل ...
+~~~
+- Lafaz penting: «حدثني ثور بن يزيد».
+- Ini contoh kedua yang memperlihatkan Baqiyyah menyatakan menerima langsung dari Tsaur. Matan dan rangkaian setelah Tsaur berbeda dari hadis yang sedang diteliti.
+
+**Batas inferensi:** dua contoh ini membuktikan adanya hubungan sama‘ langsung Baqiyyah dari Tsaur secara umum. Keduanya tidak membuktikan bahwa hadis dua malam hari raya yang diriwayatkan Ibn Majah juga didengar Baqiyyah langsung dari Tsaur. Untuk hadis Ibn Majah, lafaz yang tercantum tetap «عن ثور بن يزيد». Namun, bukti ini berarti tidak tepat menyatakan bahwa hubungan langsung Baqiyyah–Tsaur tidak terbukti sama sekali atau bahwa perantara pasti ada pada setiap riwayat mu‘an‘an Baqiyyah dari Tsaur.
+
+### 4. Dampak baru terhadap hipotesis Umar bin Harun
+
+- Al-Marrar sebagai perawi pertama sanad Ibn Majah kini telah teridentifikasi dan dinilai tsiqah dalam sumber yang dibaca; ia bukan titik cacat yang saat ini tampak pada sanad.
+- Hubungan sama‘ langsung Baqiyyah dari Tsaur terbukti pada riwayat-riwayat lain melalui lafaz «حدثني ثور».
+- Hal ini memperkuat kemungkinan bahwa Baqiyyah memang dapat menerima hadis langsung dari Tsaur tanpa perantara. Karena itu, dugaan bahwa Umar bin Harun pasti merupakan perawi yang digugurkan tidak dapat didasarkan hanya pada keberadaan jalur Umar dari Tsaur.
+- Akan tetapi, dua contoh sama‘ tersebut tidak menafikan kemungkinan adanya perantara pada hadis tertentu. Pemeriksaan sanad khusus hadis Ibn Majah tetap diperlukan.
+- Sampai pembacaan ini, belum ditemukan bukti eksplisit Baqiyyah meriwayatkan dari Umar bin Harun. Daftar guru Baqiyyah dan murid Umar yang diperiksa juga belum menampilkan hubungan tersebut; ketidaktercantuman bukan bukti mutlak ketiadaan hubungan.
+
