@@ -19,7 +19,7 @@ Perubahan yang sudah masuk:
 - `articles/index.json`: tidak diubah.
 - Konten Markdown: tidak diubah.
 
-Landing page menampilkan pengenalan situs, satu artikel pilihan berdasarkan tanggal terbaru, lima tulisan terbaru, kategori, koleksi, dan footer. Halaman kategori menampilkan artikel yang sesuai. Pembaca artikel tetap menggunakan mekanisme Markdown yang lama dan dibuka melalui hash ID artikel.
+Beranda kini memiliki tiga bagian utama: pengenalan situs, tautan seluruh kategori, dan daftar semua judul artikel. Kategori dirender dinamis dari `articles/index.json`; judul artikel ditampilkan sebagai tautan langsung dan diurutkan dari tanggal terbaru. Bagian artikel pilihan, daftar tulisan terbaru terbatas, serta indeks koleksi telah dihapus. Halaman kategori menampilkan artikel yang sesuai. Pembaca artikel tetap menggunakan mekanisme Markdown yang lama dan dibuka melalui hash ID artikel.
 
 ## Keputusan yang tetap berlaku
 
@@ -43,7 +43,7 @@ Landing page menampilkan pengenalan situs, satu artikel pilihan berdasarkan tang
 
 ## Catatan teknis
 
-- Query aset kini `style.css?v=3` dan `app.js?v=3`.
+- Query aset kini `style.css?v=4` dan `app.js?v=4`.
 - Transisi halaman menggunakan fade + slide vertikal 10 px selama 220 ms pada landing page dan pembaca artikel. Animasi menghormati `prefers-reduced-motion`.
 - Jalur indeks fallback di JavaScript kini konsisten memakai `articles/index.json`; nama situs default juga `Artikel`.
 - Pemeriksaan ulang indeks terbaru menunjukkan delapan entri artikel; seluruh delapan jalur berkas Markdown ditemukan pada tree repository.
