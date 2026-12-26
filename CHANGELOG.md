@@ -2,6 +2,20 @@
 
 Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
+## 2026-12-27
+
+### Publikasi artikel sanad ambigu
+
+- Menambahkan artikel “Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya” ke koleksi Keislaman.
+- Menempatkan naskah pada `articles/sanad-ambigu-amr-bin-syu-aib.md` dan mendaftarkannya pada `articles/index.json`.
+- Menambahkan tautan langsung ke sumber pada setiap kutipan Arab dari Adz-Dzahabi, dengan rujukan *Tarikh al-Islam*, juz 7, hlm. 255.
+- Menambahkan tautan biografi Amr bin Syu'aib di Maktabah Syamilah.
+- Menjelaskan bahwa dugaan Adz-Dzahabi mengenai wafatnya Muhammad dan pengasuhan Syu'aib ditandai sebagai dugaan, bukan kepastian sejarah.
+
+# Changelog
+
+Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
+
 ## 2026-12-26
 
 ### Perbaikan cache beranda
