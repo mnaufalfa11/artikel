@@ -20,7 +20,8 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ### Validasi
 
-- Struktur HTML dan alur routing diperiksa melalui kode terbaru.
+- Indeks terbaru memuat delapan artikel dan seluruh berkas Markdown yang dirujuk tersedia di repository.
+- Struktur HTML dan sintaks JavaScript diperiksa melalui kode terbaru.
 - Pemeriksaan visual lintas perangkat masih perlu dilakukan.
 - Belum ada klaim bahwa seluruh perilaku sudah lolos pengujian browser.
 
