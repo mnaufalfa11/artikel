@@ -138,3 +138,25 @@ Hasil nihil ini memperluas daftar kitab yang telah diperiksa, tetapi tidak membu
 | I-01 | Baqiyyah → (عن) Tsaur → Khalid → Abu Umamah | Abu Umamah, marfu‘ | Ibn Hajar: Baqiyyah صدوق كثير التدليس dan meriwayatkan dengan ‘an‘anah | Belum ada sanad eksplisit Baqiyyah ← Umar pada hadis ini. |
 
 Jalur Umar dari Tsaur, jalur Makhul/Mu‘adz, dan sanad Ibn Majah harus diperlakukan sebagai jalur berbeda. Kesamaan tema tidak membolehkan penggabungan sanad.
+
+## Pembaruan matriks 2026-12-27: pemisahan riwayat Mu'adz
+
+| Kode | Jalur | Ujung sanad/matan | Sumber dan status | Keterangan |
+|---|---|---|---|---|
+| M-01 | Umar bin Harun → Jarir → Tsaur → Makhul; disandarkan kepada Mu'adz secara marfu' | Hadis malam Id dari Makhul; varian marfu' ke Mu'adz | Al-Daraqutni, al-'Ilal no. 2703: bentuk mahfuz mauquf dari Makhul | Bukan jalur Ibn Majah dan bukan hadis empat malam melalui Wahb. |
+| M-02 | Suwayd → 'Abd al-Rahim bin Zayd → Zayd al-'Ammi → Wahb bin Munabbih → Mu'adz | Hadis empat malam | Ibn al-Jawzi no. 934; Ibn 'Asakir 43/93; Ibn Qudamah no. 15 | 'Abd al-Rahim matruk/ditinggalkan menurut sejumlah kritikus; Zayd juga lemah. Bukan syahid otomatis bagi Ibn Majah. |
+| M-03 | Suwayd → 'Abd al-Rahman bin Zayd → Zayd → Wahb → Mu'adz | Varian lima malam | Al-Isfahani no. 374 | Nama perawi berbeda dari M-02; identitas belum disatukan. Catatan edisi menilai sanad sangat lemah. |
+| M-04 | Entri Mu'adz tanpa sanad lengkap pada halaman yang dibaca | Hadis empat malam | Al-Daylami, al-Firdaws no. 5937 | Hanya matan dan nisbah sahabat tampil; jangan menganggapnya sanad independen tanpa sumber sanad. |
+
+**Catatan pemisahan:** M-01, M-02, M-03 dan sanad Ibn Majah I-01 harus tetap menjadi baris berbeda. Kesamaan tema atau matan umum tidak cukup untuk menyatukan sanad, menetapkan independensi, atau membuatnya saling menguatkan. Perbedaan عبد الرحيم dan عبد الرحمن pada M-02/M-03 dipertahankan sampai ditemukan bukti yang menjelaskan perbedaan tersebut.
+
+### Rijal M-02
+
+| Perawi | Data yang diperiksa | Penilaian |
+|---|---|---|
+| Suwayd bin Sa'id | Ibn Abi Hatim, al-Jarh wa al-Ta'dil 4/240; al-Dhahabi, Mizan al-I'tidal 2/248–249 | Abu Hatim: صدوق كثير التدليس; al-Dhahabi menghimpun perbedaan penilaian dan catatan perubahan hafalan setelah tua/buta. Dalam sanad ini lafaznya «حدثنا/حدثني» dari 'Abd al-Rahim. |
+| 'Abd al-Rahim bin Zayd al-'Ammi | Ibn Abi Hatim, al-Jarh wa al-Ta'dil 5/339–340; al-Mizzi, Tahdhib al-Kamal 18/34–35 | Ibn Ma'in: ليس بشيء; al-Juzajani: غير ثقة; Abu Zur'ah: واهي، ضعيف الحديث; Abu Hatim: ترك حديثه، منكر الحديث. Kritik berat dan menjadi cacat utama. |
+| Zayd al-'Ammi | Al-Mizzi, Tahdhib al-Kamal 10/57–59 | Abu Zur'ah dan al-Nasa'i melemahkannya; Abu Hatim: ضعيف الحديث، يكتب حديثه ولا يحتج به. Ada perbedaan penilaian dari imam lain. |
+| Wahb bin Munabbih | Rijal dikenal; tidak ditemukan kritik khusus yang menjadi cacat utama dalam audit sesi ini | Jangan menyatakan seluruh sanad sehat hanya karena Wahb dikenal; cacat 'Abd al-Rahim tetap ada. |
+
+Sumber halaman dan rincian inferensi terdapat dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riwayat-muadh-dan-hadis-empat-malam.md).
