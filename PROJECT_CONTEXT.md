@@ -1,0 +1,85 @@
+# Konteks Proyek Artikel
+
+Dokumen ini menjadi sumber konteks utama untuk melanjutkan pengembangan proyek di percakapan ChatGPT baru.
+
+## Identitas proyek
+
+- **Nama:** Artikel
+- **Repository:** https://github.com/mnaufalfa11/artikel
+- **Branch utama:** `main`
+- **Situs GitHub Pages:** https://mnaufalfa11.github.io/artikel/
+- **Bahasa utama:** Indonesia
+- **Jenis situs:** situs statis untuk membaca artikel dan tutorial berbasis Markdown.
+- **Build:** saat ini tidak memerlukan proses build.
+
+## Tujuan
+
+Menggabungkan tulisan keislaman dan tutorial teknis dalam satu situs bernama **Artikel**. Situs harus sederhana, nyaman dibaca, mudah dikelola, dan tetap ringan pada perangkat seluler.
+
+Konten artikel disimpan sebagai berkas Markdown. Daftar artikel dan metadata dikelola melalui `articles/index.json`.
+
+## Struktur repository saat ini
+
+- `index.html`: kerangka halaman situs.
+- `style.css`: seluruh gaya tampilan.
+- `app.js`: logika pemuatan artikel, pencarian, navigasi, dan interaksi pembaca.
+- `articles/index.json`: indeks artikel dan metadata.
+- `articles/`: berkas Markdown artikel keislaman.
+- `docs/`: berkas Markdown tutorial dan aset pendukung.
+- `README.md`: pengantar repository.
+
+## Kondisi antarmuka saat dokumentasi dibuat
+
+Antarmuka masih berpusat pada pembaca artikel: header, pencarian, sidebar daftar artikel, dan area isi artikel. Halaman awal belum dirancang ulang menjadi landing page editorial.
+
+Struktur dan fungsi pemuatan Markdown yang sudah ada perlu dipertahankan selama perombakan antarmuka, kecuali ada alasan teknis yang jelas untuk mengubahnya.
+
+## Keputusan desain yang sudah disepakati
+
+1. Halaman awal situs akan menjadi **landing page**.
+2. Header dibuat minimalis dengan tiga menu utama: **Beranda**, **Kategori**, dan **Tentang**.
+3. Menu **Kategori** menggunakan dropdown. Daftar kategori dibuat otomatis dari metadata artikel di `articles/index.json`, bukan ditulis satu per satu di HTML.
+4. Dropdown kategori harus tetap nyaman digunakan jika jumlah kategori bertambah; pada layar sempit atau daftar panjang, menu dapat dibuat scrollable.
+5. Kategori tidak ditampilkan sebagai deretan tab permanen di header.
+6. Koleksi utama saat ini adalah **Keislaman** dan **Tutorial**. Kategori merupakan pengelompokan yang lebih spesifik dan jumlahnya dapat bertambah.
+7. Tampilan keseluruhan harus minimalis, bersih, dan tidak dipenuhi kartu besar atau elemen dekoratif.
+8. Halaman artikel harus mengutamakan keterbacaan, termasuk dukungan teks Arab dengan arah kanan-ke-kiri (RTL).
+9. Perubahan UI tidak boleh menghilangkan artikel atau merusak mekanisme pemuatan Markdown yang sudah berjalan.
+
+## Fitur yang direncanakan
+
+- Landing page dengan pengenalan situs, artikel unggulan, artikel terbaru, dan akses penjelajahan kategori.
+- Halaman atau tampilan daftar artikel berdasarkan kategori.
+- Halaman Tentang.
+- Pembaca artikel yang nyaman, termasuk daftar isi dan navigasi antarartikel.
+- Mode terang dan gelap.
+- Pencarian artikel.
+- Bookmark lokal di browser.
+- Pengaturan ukuran huruf.
+- Fitur berbagi artikel.
+
+Fitur-fitur tersebut merupakan rencana, bukan pernyataan bahwa semuanya sudah tersedia.
+
+## Data artikel
+
+Metadata artikel berada di `articles/index.json`. Setiap entri saat ini menggunakan properti seperti:
+
+- `id`
+- `title`
+- `file`
+- `category`
+- `tags`
+- `date`
+- `author`
+- `description`
+- `section`
+
+Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategori, dan koleksi. Hindari duplikasi daftar kategori secara manual.
+
+## Catatan untuk sesi pengembangan berikutnya
+
+- Periksa kondisi repository terbaru sebelum mengedit.
+- Jangan menganggap rencana sebagai fitur yang sudah selesai.
+- Pertahankan konten Markdown dan metadata yang sudah ada.
+- Setelah perubahan, perbarui `CHANGELOG.md` dan `SESSION_NOTES.md`.
+- Jika keputusan desain berubah, perbarui dokumen ini dan `ROADMAP.md`.
