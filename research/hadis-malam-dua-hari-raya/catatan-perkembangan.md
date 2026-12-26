@@ -159,3 +159,26 @@ Maknanya: riwayat para perawi tingkat keempat tidak dijadikan hujah kecuali yang
 - Bukti sama‘ pada riwayat lain membuktikan hubungan langsung itu mungkin dan pernah terjadi; ia tidak membuktikan bahwa hadis ini didengar langsung.
 - Cacat ‘an‘anah Baqiyyah dapat dinyatakan berdasarkan kaidah yang telah ditemukan. Akan tetapi, identitas perantara yang mungkin digugurkan tidak dapat dipastikan sebagai Umar bin Harun. Hipotesis al-Albani tentang Umar tetap belum terbukti secara spesifik.
 
+## 2026-12-27 — Audit ulang teks primer jalur Ubadah dan koreksi nama Hāmid
+
+### Sumber yang dibaca
+1. **Al-Tabarani, al-Mu‘jam al-Awsat**, 1/57, no. 159, halaman digital 160: https://shamela.ws/book/28171/160.
+2. **Al-Mizzi, Tahdhib al-Kamal**, no. 1063, 5/325–326, halaman digital 2403–2404: https://shamela.ws/book/3722/2403.
+3. **Al-Khatib al-Baghdadi, Tarikh Baghdad**, 12/72, halaman digital 6603: https://shamela.ws/book/736/6603.
+
+### Kutipan sanad primer
+~~~arabic
+١٥٩ - حَدَّثَنَا أَحْمَدُ بْنُ يَحْيَى بْنِ خَالِدِ بْنِ حَيَّانَ قَالَ: نا حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ قَالَ: نا جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ، عَنْ رَجُلٍ وَهُوَ: عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: «مَنْ صَلَّى لَيْلَةَ الْفِطْرِ وَالْأَضْحَى، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ»
+لَمْ يَرْوِ هَذَا الْحَدِيثَ عَنْ ثَوْرٍ إِلَّا عُمَرُ بْنُ هَارُونَ، تَفَرَّدَ بِهِ: جَرِيرٌ
+~~~
+
+### Koreksi dan hasil
+- Nama yang benar dalam teks Arab adalah **حامد بن يحيى البلخي**. Catatan sebelumnya yang menulis حميد bin Yahya perlu dibaca sebagai salah eja Arab; perbarui transliterasi menjadi Hāmid bin Yahya.
+- Teks al-Tabarani secara eksplisit mengidentifikasi perawi mubham: «عن رجل وهو: عمر بن هارون البلخي».
+- Al-Tabarani menambahkan bahwa hadis ini tidak diriwayatkan dari Tsaur kecuali oleh Umar bin Harun, dan Jarir bersendirian dalam meriwayatkannya. Catatan ini harus dipahami bersama sanad yang tertulis: Hāmid → Jarir → Umar → Tsaur.
+- Al-Mizzi, *Tahdhib al-Kamal* no. 1063, 5/325–326, mengidentifikasi Hāmid sebagai Hāmid bin Yahya bin Hani’ al-Balkhi, Abu ‘Abd Allah, penduduk Tarsus. Daftar guru Hāmid mencantumkan Umar bin Harun al-Balkhi. Ini bukan penilaian ta‘dil dan tidak mengubah susunan sanad al-Tabarani.
+- Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi ditemukan dalam sanad al-Tabarani dan disebut dalam sanad lain pada *Tarikh Baghdad* 12/72, tetapi belum ditemukan biografi yang cukup untuk menetapkan statusnya.
+- Biografi lengkap Jarir bin ‘Abd al-Hamid masih perlu ditemukan dan dibaca langsung.
+
+### Dampak penelitian
+Jalur Ubadah sekarang lebih jelas secara tekstual, terutama identifikasi Umar bin Harun yang tercantum di dalam sumber primer. Namun, jalur ini tetap berbeda dari sanad Ibn Majah. Ia tidak membuktikan Baqiyyah menerima hadis Ibn Majah dari Umar. Tahap 2 tetap berjalan; matriks J-04 dan analisis musthalah diperbarui sebagian.
