@@ -196,3 +196,25 @@ Kedua contoh membuktikan Baqiyyah pernah menyatakan sama‘ langsung dari Tsaur 
 - **Catatan redaksi:** al-Tabarani menyebut Umar bin Harun secara eksplisit sebagai «رجل» yang dimaksud dalam sanad. Setelah matan, ia menyatakan bahwa hadis ini tidak diriwayatkan dari Tsaur kecuali oleh Umar bin Harun, dan Jarir bersendirian dalam meriwayatkannya (تفرد به جرير). Makna tepat cakupan tafarrud perlu dibaca bersama susunan sanad; jangan mengubahnya menjadi klaim bahwa Jarir meriwayatkan langsung dari Tsaur tanpa Umar.
 - **Jenis teks:** sanad dan matan pengarang al-Tabarani; bukan sekadar nukilan al-Haythami.
 - **Status:** terverifikasi langsung pada teks al-Mu‘jam al-Awsat.
+
+## 11. Biografi Jarir bin ‘Abd al-Hamid dalam Tahdhib al-Tahdhib
+
+- **Kitab:** تهذيب التهذيب، edisi Dubai.
+- **Pengarang:** Ibn Hajar al-‘Asqalani.
+- **Lokasi:** jilid 2, halaman 583–585; halaman digital 1684–1686; biografi no. 969.
+- **Tautan:** https://shamela.ws/book/1278/1684
+- **Nama:** جرير بن عبد الحميد بن قرط الضبي، أبو عبد الله الرازي القاضي. Lahir di salah satu desa di Ashbahan, tumbuh di Kufah, lalu tinggal di Rayy.
+- **Kutipan penilaian:**
+
+~~~arabic
+قال ابن سعد: "كان ثقة كثير العلم، يرحل إليه"
+وقال ابن عمار الموصلي: "حجة، كانت كتبه صحاحا"
+وقال أبو خيثمة: "لم يكن يدلس"
+وقال العجلي: "كوفي ثقة نزل الري"
+وقال ابن أبي حاتم: ... "جرير ثقة"
+وقال النسائي: "ثقة"
+~~~
+
+- **Catatan:** ini adalah nukilan Ibn Hajar dari para kritikus terdahulu, bukan seluruhnya penilaian pribadi Ibn Hajar. Beberapa penilaian independen menyebut Jarir tsiqah; Abu Khaythama secara eksplisit menyatakan ia tidak melakukan tadlis.
+- **Relevansi sanad J-04:** al-Tabarani meriwayatkan Jarir dengan صيغة «عن رجل وهو عمر بن هارون». Penilaian bahwa Jarir bukan mudallis mengurangi persoalan tadlis pada ‘an‘anah Jarir, tetapi tetap perlu dibedakan dari pembuktian sama‘ khusus Jarir dari Umar. Sumber al-Tabarani sendiri adalah bukti periwayatan tersebut; daftar guru Jarir dalam biografi ringkas yang dibaca tidak memuat Umar.
+- **Status:** biografi dan nukilan jarh wa ta‘dil Jarir telah dibaca langsung.
