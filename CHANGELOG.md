@@ -1,3 +1,15 @@
+## 2026-12-27
+
+### Pembentukan kerangka penelitian bentuk bumi
+
+- Membuat folder riset `research/pandangan-ulama-salaf-bentuk-bumi/`.
+- Menyusun README, status dan checklist sembilan tahap, kerangka metodologi, inventaris hadis dan takhrij, dokumen pernyataan ulama tentang bumi datar/terbentang dan bumi bulat, analisis kritis, sintesis, catatan perkembangan, konteks chat baru, serta panduan perintah.
+- Menetapkan Maktabah Syamilah melalui MCP Shamela sebagai sumber primer utama.
+- Menetapkan kewajiban menampilkan penilaian hadis dengan atribusi kepada ulama yang menilainya.
+- Menetapkan penelitian dua sisi dan larangan menganggap kesimpulan bumi datar atau bulat sebagai hasil sebelum bukti diverifikasi.
+- Menetapkan pengujian khusus terhadap redaksi «بحذاء الكعبة» dan argumen rotasi bumi.
+- Belum melakukan verifikasi substantif atas hadis atau perkataan ulama; seluruh tahap pengumpulan bukti masih terbuka.
+
 # Changelog
 
 Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
