@@ -89,3 +89,22 @@ Untuk setiap isu, gunakan format:
 5. Batas inferensi.
 6. Kesimpulan sementara.
 7. Hal yang belum diketahui.
+
+
+## 7. Bukti sama‘ Baqiyyah dari Tsaur dan batas penerapannya pada hadis ini
+
+Klasifikasi Ibn Hajar atas Baqiyyah sebagai mudallis tingkat keempat tetap relevan. Akan tetapi, sekarang ditemukan dua bukti konkret bahwa Baqiyyah pernah meriwayatkan langsung dari Tsaur bin Yazid dengan lafaz tahdits:
+
+1. **Al-Bayhaqi, Syu‘ab al-Iman**, 6/489: https://shamela.ws/book/10660/3270. Sanadnya memuat «حدثنا بقية، حدثني ثور بن يزيد» dalam riwayat dari Tsaur, dari Khalid bin Ma‘dan, dari Mu‘adz bin Jabal.
+2. **Ibn ‘Abd al-Barr, al-Tamhid**, 6/552: https://shamela.ws/book/236/3709. Sanadnya juga memuat «حدثنا بقية، قال: حدثني ثور بن يزيد» dalam riwayat dari Tsaur tentang larangan daging kuda dan hewan tertentu.
+
+### Apa yang dibuktikan?
+- Baqiyyah memiliki hubungan periwayatan langsung yang terbukti dengan Tsaur, bukan hanya tercantum sebagai muridnya dalam daftar guru.
+- Karena itu, kemungkinan Baqiyyah menerima suatu riwayat langsung dari Tsaur adalah nyata dan didukung contoh eksplisit.
+- Dalam sanad Ibn Majah no. 1782, sambungan Baqiyyah → Tsaur tetap memakai «عن». Dua contoh tahdits pada riwayat lain tidak otomatis mengubah lafaz sanad ini menjadi «حدثني».
+- Dengan demikian, dua contoh tersebut melemahkan anggapan bahwa setiap ‘an‘anah Baqiyyah dari Tsaur pasti menyembunyikan perantara, tetapi tidak membuktikan sama‘ pada hadis khusus dua malam hari raya.
+- Tidak ada bukti positif yang ditemukan bahwa perantara yang diduga digugurkan pada hadis ini adalah Umar bin Harun. Jalur Umar dari Tsaur yang ditemukan pada al-Isfahani dan al-Tabarani tidak menunjukkan bahwa Baqiyyah menerima riwayat melalui Umar.
+
+### Kesimpulan analitis sementara
+Kritik tadlis terhadap Baqiyyah tetap menjadi titik pemeriksaan sanad Ibn Majah. Namun, hipotesis spesifik al-Albani tentang Umar bin Harun sebagai perawi yang digugurkan belum terbukti. Data yang ada sekarang menunjukkan dua kemungkinan yang harus tetap dibedakan: Baqiyyah bisa meriwayatkan langsung dari Tsaur (terbukti dalam riwayat lain), dan Baqiyyah juga dikenal melakukan tadlis dari perawi lemah/mujhul. Penentuan mana yang terjadi pada hadis Ibn Majah memerlukan bukti khusus atas sanad tersebut, bukan semata analogi dari pola umum tadlisnya.
+
