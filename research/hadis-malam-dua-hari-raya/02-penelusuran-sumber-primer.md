@@ -166,3 +166,16 @@ Dua contoh sumber yang dibaca langsung:
 
 Kedua contoh membuktikan Baqiyyah pernah menyatakan sama‘ langsung dari Tsaur dalam riwayat lain. Keduanya tidak membuktikan bahwa sanad Ibn Majah no. 1782 didengar langsung dari Tsaur, sebab sanad khusus itu tetap menggunakan «عن». Dengan demikian, hubungan sama‘ Baqiyyah–Tsaur terbukti secara umum, tetapi status periwayatan hadis ini secara khusus masih perlu diuji.
 
+
+
+## 9. Definisi tingkat keempat dalam Tabaqat al-Mudallisin
+
+**Ibn Hajar, Tabaqat al-Mudallisin**, halaman 14, halaman digital 10:
+- Tautan: https://shamela.ws/book/1186/10
+- Teks:
+~~~arabic
+الرابعة (٠) من اتفق على أنه لا يحتج بشئ من حديثهم الا بما صرحوا فيه بالسماع لكثرة تدليسهم على الضعفاء والمجاهيل كبقية بن الوليد
+~~~
+- Ibn Hajar mendefinisikan tingkat keempat sebagai perawi yang hadisnya tidak dijadikan hujah kecuali pada riwayat yang secara eksplisit menyatakan sama‘, karena banyak melakukan tadlis dari perawi lemah dan majhul. Baqiyyah disebut sebagai contoh.
+- Definisi umum tingkat ini memperjelas mengapa ‘an‘anah Baqiyyah dalam sanad Ibn Majah no. 1782 menjadi masalah. Dua contoh «حدثني ثور بن يزيد» pada riwayat lain membuktikan sama‘ Baqiyyah dari Tsaur secara umum, tetapi tidak menggantikan pernyataan sama‘ pada hadis Ibn Majah itu sendiri.
+
