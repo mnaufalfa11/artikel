@@ -4,13 +4,24 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 ## 2026-12-27
 
+### Audit dan perbaikan artikel Fikih Salat Idul Fitri
+
+- Mengoreksi kutipan hadis malam hari raya berdasarkan redaksi primer *Sunan Ibnu Majah* no. 1782; mengganti redaksi populer yang sebelumnya keliru dinisbatkan kepada Ibnu Majah.
+- Menambahkan sanad lengkap, terjemahan, tautan langsung ke halaman hadis, dan catatan bahwa sanadnya dinilai lemah karena tadlis Baqiyyah.
+- Memisahkan fungsi *Jawahir ad-Durar* sebagai rujukan pendukung pembahasan kualitas hadis, bukan sumber primer redaksi hadis.
+- Memperbaiki uraian takbir muqayyad dengan menyebutkan perbedaan pendapat dalam mazhab Syafi'i mengenai Idul Fitri, berdasarkan *Al-Majmu'*, jilid 5, halaman 32.
+- Menghapus klaim bahwa takbir bersama-sama lebih kuat kesunahannya karena belum didukung rujukan yang diperiksa.
+- Memperbaiki tautan masbuq pada *Al-Minhaj al-Qawim* dari halaman 197 menjadi halaman 193 dan menambahkan rujukan silang *Busyra al-Karim*, halaman 425.
+- Mengalihkan rujukan kesunahan hari raya ke *Busyra al-Karim*, halaman 423, serta tata cara takbir salat ke halaman 424.
+- Menghapus rujukan *Busyra al-Karim* halaman 380 karena ternyata membahas jamak salat sebab sakit, bukan waktu dan tempat salat Id.
+- Menunda uraian waktu/tempat salat Id dan khutbah hari raya sampai rujukan halaman yang tepat dapat diverifikasi.
+- Memperbarui deskripsi artikel di `articles/index.json`.
+
 ### Publikasi artikel Fikih Salat Idul Fitri
 
 - Menambahkan artikel “Fikih Salat Idul Fitri” ke koleksi Keislaman dengan kategori **Fikih**.
 - Menempatkan naskah pada `articles/fikih-salat-idul-fitri.md` dan mendaftarkannya pada `articles/index.json`.
 - Merapikan ejaan, struktur, dan keterbacaan naskah yang bersumber dari Telegraph.
-- Menambahkan tautan langsung ke halaman kitab *Minhajul Qawim* dan *Busyra al-Karim* yang dicantumkan dalam naskah sumber.
-- Mempertahankan catatan penyuntingan bahwa penautan sumber tidak sama dengan takhrij ulang seluruh hadis dan verifikasi seluruh rincian fikih.
 
 ## 2026-12-27 (pembaruan kategori)
 
