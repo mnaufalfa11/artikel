@@ -1,0 +1,134 @@
+{
+  "siteTitle": "Artikel",
+  "siteDescription": "Kumpulan artikel keislaman dan tutorial.",
+  "articles": [
+    {
+      "id": "adab-thalabul-ilmi",
+      "title": "Adab Menuntut Ilmu",
+      "file": "articles/adab-thalabul-ilmi.md",
+      "category": "Adab",
+      "tags": [
+        "ilmu",
+        "adab",
+        "belajar"
+      ],
+      "date": "2026-12-25",
+      "author": "Arsip Tutorial",
+      "description": "Prinsip-prinsip dasar menjaga adab dalam perjalanan menuntut ilmu.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "tawassul-istighathah",
+      "title": "Tawassul dan Istighatsah: Tidak Otomatis Syirik",
+      "file": "articles/tawassul-istighathah.md",
+      "category": "Akidah",
+      "tags": [
+        "tawassul",
+        "istighatsah",
+        "tauhid",
+        "dalil"
+      ],
+      "date": "2026-12-25",
+      "author": "Wawasan Keislaman",
+      "description": "Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan istighatsah.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "nama-adalah-doa",
+      "title": "Nama Adalah Doa: Adab Memberi Nama Anak Menurut Sunnah",
+      "file": "articles/nama-adalah-doa.md",
+      "category": "Keluarga",
+      "tags": [
+        "nama anak",
+        "sunnah",
+        "adab",
+        "keluarga"
+      ],
+      "date": "2026-12-26",
+      "author": "Wawasan Keislaman",
+      "description": "Panduan memberi nama anak menurut sunnah, disertai kutipan ulama dan rujukan Maktabah Syamilah.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "panduan-memulai",
+      "title": "Panduan Memulai Arsip Tutorial",
+      "file": "docs/panduan-memulai.md",
+      "category": "Dasar",
+      "tags": [
+        "panduan",
+        "setup",
+        "offline"
+      ],
+      "date": "2026-12-25",
+      "author": "Tim Pengembang",
+      "description": "Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.",
+      "section": "Artikel Tutorial"
+    },
+    {
+      "id": "contoh-sintaks",
+      "title": "Uji Coba Elemen Markdown",
+      "file": "docs/contoh-sintaks.md",
+      "category": "Referensi",
+      "tags": [
+        "markdown",
+        "tabel",
+        "codeblock",
+        "gambar"
+      ],
+      "date": "2026-12-25",
+      "author": "Dokumentasi",
+      "description": "Demonstrasi lengkap heading, list, blockquote, kode program, tabel, dan gambar dari docs/assets/.",
+      "section": "Artikel Tutorial"
+    },
+    {
+      "id": "gpt-vs-msdos",
+      "title": "GPT vs MS-DOS/MBR",
+      "file": "docs/gpt-vs-msdos.md",
+      "category": "Penyimpanan",
+      "tags": [
+        "gpt",
+        "mbr",
+        "partisi",
+        "uefi"
+      ],
+      "date": "2026-12-25",
+      "author": "Dokumentasi",
+      "description": "Perbandingan skema partisi GPT dan MS-DOS/MBR serta panduan memilihnya.",
+      "section": "Artikel Tutorial"
+    },
+    {
+      "id": "ext4-btrfs-xfs",
+      "title": "Memilih EXT4, Btrfs, atau XFS",
+      "file": "docs/ext4-btrfs-xfs.md",
+      "category": "Penyimpanan",
+      "tags": [
+        "linux",
+        "filesystem",
+        "ext4",
+        "btrfs",
+        "xfs"
+      ],
+      "date": "2026-12-25",
+      "author": "Dokumentasi",
+      "description": "Ringkasan karakteristik dan skenario penggunaan EXT4, Btrfs, dan XFS.",
+      "section": "Artikel Tutorial"
+    },
+    {
+      "id": "mcp-shamela",
+      "title": "MCP Shamela: Membawa Maktabah Syamilah ke Era Kecerdasan Buatan",
+      "file": "docs/mcp-shamela.md",
+      "category": "Artikel Tutorial",
+      "tags": [
+        "MCP",
+        "Shamela Link",
+        "Maktabah Syamilah",
+        "AI",
+        "penelitian kitab"
+      ],
+      "date": "2026-12-25",
+      "author": "Arsip Tutorial",
+      "description": "Cara baru menelusuri, membaca, dan meneliti ribuan kitab turats dengan bantuan AI.",
+      "section": "Artikel Tutorial"
+    }
+  ]
+}
