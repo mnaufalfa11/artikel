@@ -82,3 +82,9 @@ Untuk Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi dan Jarir bin ‘Abd al-Ham
 3. Telusuri teks primer al-Mu‘jam al-Kabir untuk jalur Ubadah.
 4. Lanjutkan jalur Mu‘adz dan pemeriksaan khusus apakah Baqiyyah menerima hadis ini dari Umar.
 5. Perbarui matriks, analisis, status, dan handoff; tahap 2 belum selesai.
+
+## Tambahan temuan terbaru: Jarir bin ‘Abd al-Hamid
+
+Ibn Hajar, *Tahdhib al-Tahdhib* edisi Dubai 2/583–585, no. 969: https://shamela.ws/book/1278/1684. Jarir bin ‘Abd al-Hamid bin Qurt al-Dabbi, Abu ‘Abd Allah al-Razi, dinilai tsiqah oleh Ibn Sa‘d, al-‘Ijli, Ibn Abi Hatim, dan al-Nasa’i; Ibn ‘Ammar menyebutnya hujjah. Abu Khaythama berkata: «لم يكن يدلس». Implikasi: ‘an‘anah Jarir pada sanad al-Tabarani tidak boleh diperlakukan sebagai tadlis tanpa bukti lain. Namun, titik kritik utama J-04 tetap Umar bin Harun yang matruk dan sambungan Khalid dari Ubadah yang sama‘-nya tidak disebut menurut al-Mizzi.
+
+Tugas rijal yang masih terbuka: cari biografi Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi dan penilaian Hāmid bin Yahya al-Balkhi.
