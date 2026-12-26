@@ -72,3 +72,28 @@ Lanjutkan Tahap 2: baca sumber asal jalur Ubadah dalam al-Tabarani, telusuri bio
 - Rijal: data awal Baqiyyah, Tsaur, dan Umar telah ditemukan; seluruh perawi sanad Ibn Majah belum selesai ditelusuri.
 - Tadlis dan sama‘ Baqiyyah dari Tsaur: belum selesai.
 - Tahap 2 tetap berjalan; Tahap 3 dan 4 diperbarui sebagian, tanpa kesimpulan akhir.
+
+
+## 2026-12-27 — Klasifikasi tadlis Baqiyyah dan relasi dengan Tsaur
+
+### Sumber baru yang dibaca
+1. **Ibn Hajar, Tabaqat al-Mudallisin**, halaman 49: https://shamela.ws/book/1186/47. Baqiyyah bin al-Walid ditempatkan pada tingkatan keempat; Ibn Hajar menyebutnya «وكان كثير التدليس عن الضعفاء والمجهولين».
+2. **Al-Mizzi, Tahdhib al-Kamal**, biografi Baqiyyah no. 738, 4/192–195: https://shamela.ws/book/3722/1707. Daftar guru Baqiyyah secara eksplisit mencantumkan Tsaur bin Yazid.
+3. **Al-Mizzi, Tahdhib al-Kamal**, biografi Baqiyyah, 4/196–200: https://shamela.ws/book/3722/1711. Halaman-halaman ini memuat kritik Ibn al-Mubarak, Ahmad bin Hanbal, Yahya bin Ma‘in, al-Nasa’i, dan nukilan penjelasan Ibn Hibban tentang tadlis Baqiyyah.
+
+### Kutipan rijal penting
+- Ibn Hajar tentang tingkat Baqiyyah: «المرتبة الرابعة ... بقية بن الوليد ... وكان كثير التدليس عن الضعفاء والمجهولين».
+- Ahmad bin Hanbal melalui Abdullah bin Ahmad: «بقية أحب إلي، وإذا حدث عن قوم ليسوا بمعروفين فلا تقبلوه».
+- Yahya bin Ma‘in: «إذا حدث عن الثقات ... وأما إذا حدث عن أولئك المجهولين فلا».
+- Al-Nasa’i: «إذا قال: حدثنا وأخبرنا، فهو ثقة. وإذا قال: عن فلان فلا يؤخذ عنه، لأنه لا يدرى عمن أخذه».
+- Dalam nukilan Ibn Hibban, dijelaskan praktik menggugurkan perawi lemah di antara Baqiyyah dan perawi yang lebih dikenal. Ini penjelasan umum tentang pola tadlis yang dinisbatkan kepada Baqiyyah, bukan identifikasi perantara pada sanad hadis yang sedang diuji.
+
+### Dampak terhadap penelitian
+- Relasi Baqiyyah → Tsaur sebagai hubungan guru-murid memang tercatat dalam Tahdhib al-Kamal.
+- Sanad Ibn Majah tetap menggunakan صيغة «عن» dari Baqiyyah kepada Tsaur.
+- Karena Ibn Hajar memasukkan Baqiyyah ke tingkatan keempat dalam طبقات المدلسين dan sumber rijal memuat kritik atas tadlisnya, ‘an‘anah ini memerlukan pemeriksaan serius.
+- Namun, tidak boleh langsung menyimpulkan bahwa Baqiyyah menggugurkan Umar bin Harun. Dalam daftar guru Baqiyyah yang dibaca, Umar tidak tercantum; dalam daftar murid Umar yang dibaca, Baqiyyah juga tidak tercantum. Ketidaktercantuman bukan bukti mutlak ketiadaan hubungan, tetapi sejauh ini tidak ada bukti positif eksplisit Baqiyyah menerima riwayat dari Umar.
+- Bukti bahwa Baqiyyah pernah meriwayatkan dari Tsaur tidak sama dengan bukti bahwa ia mendengar hadis ini dari Tsaur tanpa perantara.
+
+### Status
+Penelusuran tadlis Baqiyyah kini memiliki dasar rijal yang lebih jelas, tetapi butir Tahap 2 tentang pemeriksaan khusus sama‘ dan kemungkinan perantara dalam sanad ini tetap terbuka. Tahap 2 belum selesai.
