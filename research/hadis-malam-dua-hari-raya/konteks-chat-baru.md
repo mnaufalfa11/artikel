@@ -21,25 +21,30 @@ Sunan Ibn Majah no. 1782.
 
 Pertanyaan pusat: apakah Umar bin Harun al-Balkhi benar-benar perawi yang digugurkan Baqiyyah bin al-Walid, atau hanya kemungkinan yang diajukan al-Albani? Apakah dasar tersebut cukup untuk menetapkan hadis sebagai maudhu‘? Uji dengan kaidah tadlis, ‘an‘anah, mutaba‘at, syawahid, independensi jalur, dan perbedaan antara kelemahan sanad dengan kepalsuan hadis.
 
-## Sumber awal
+## Temuan primer terbaru (2026-12-27)
 
-- Ibn Majah no. 1782: https://shamela.ws/book/1198/2354
-- Al-Albani, Silsilah no. 521: https://shamela.ws/book/12762/837
-- Al-Albani, Silsilah no. 5163: https://shamela.ws/book/12762/7108
-- Al-Albani, Da‘if al-Targhib no. 666: https://shamela.ws/book/179/332
-- Al-Mundhiri, al-Targhib wa al-Tarhib: https://shamela.ws/book/6847/418
-- Al-Nawawi, al-Majmu‘: https://shamela.ws/book/2186/2355
-- Ibn Hajar, al-Talkhis al-Habir: https://shamela.ws/book/1581/910 dan https://shamela.ws/book/1581/911
-- Al-Dhahabi, al-Muhadhdhab: https://shamela.ws/book/146127/1269
-- Al-Bayhaqi, Syu‘ab al-Iman: https://shamela.ws/book/748/1423
+1. **‘Ilal al-Daraquthni no. 2703, 12/269:** https://shamela.ws/book/9082/4520. Al-Daraquthni menyebut Jarir dari Tsaur dari Makhul dari Abu Umamah; varian Umar bin Harun dari Jarir dari Tsaur dari Makhul yang menyandarkannya kepada Mu‘adz dari Nabi ﷺ; dan menyatakan bentuk mahfuz mauquf pada Makhul. Teks ini tidak menyebut Baqiyyah, sehingga belum membuktikan Baqiyyah menggugurkan Umar.
+2. **Sunan Ibn Majah no. 1782:** https://shamela.ws/book/1194/379. Sanad yang terbaca: Abu Ahmad al-Marrar bin Hamuwiyah → Muhammad bin al-Mushaffa → Baqiyyah → Tsaur → Khalid bin Ma‘dan → Abu Umamah → Nabi ﷺ.
+3. **Al-Bayhaqi, al-Sunan al-Kubra 6/627, no. 6365:** https://shamela.ws/book/148486/3710. Jalur Ibrahim bin Muhammad → Tsaur → Khalid → Abu al-Darda, berhenti pada Abu al-Darda (mauquf). Catatan kaki edisi mengutip al-Dhahabi: «موقوف منقطع مرتين وفيه إبراهيم».
+4. **Al-Bayhaqi, Syu‘ab al-Iman 5/287, no. 3438:** https://shamela.ws/book/10660/2556. Memuat jalur Abu al-Darda dan catatan tahqiq yang menyebut jalur Ubadah serta Umar bin Harun; catatan ini harus dilacak ke sumber aslinya.
+5. **Al-Nasa’i, al-Du‘afa’ wa al-Matrukun, hlm. 84:** https://shamela.ws/book/10805/74. Al-Nasa’i menyebut Umar bin Harun al-Balkhi «متروك الحديث».
+6. **Ibn ‘Adi, al-Kamil fi Du‘afa’ al-Rijal 6/57–58:** https://shamela.ws/book/12579/2731. Menghimpun sejumlah kritik terhadap Umar bin Harun.
 
 ## Status saat handoff
 
-Tahap 1 baru pemeriksaan awal. Kutipan, edisi, identitas perawi, dan konteks masih perlu diaudit. Tahap 2 sampai 5 belum selesai. Jangan menganggap matriks sanad yang ada sebagai final; sejumlah jalur masih belum lengkap dan identitas rawi awal Ibn Majah perlu diverifikasi.
+Tahap 2 telah berjalan dan beberapa sumber primer dibaca langsung, tetapi belum selesai. Tahap 1 tetap audit awal, belum selesai. Matriks sanad dan analisis musthalah telah diperbarui sebagian, belum final. Tahap 5–7 belum selesai.
+
+**Batas inferensi yang wajib dipertahankan:** temuan al-Daraquthni tentang varian Umar dari Jarir tidak membuktikan bahwa Baqiyyah mengambil hadis Ibn Majah dari Umar. Jalur Makhul tidak boleh disamakan dengan jalur Ibn Majah yang melalui Khalid bin Ma‘dan. Jalur Abu al-Darda adalah mauquf dan sanadnya dikritik.
 
 ## Tugas paling dekat
 
-Mulai dengan membaca ulang sumber yang sudah tercatat, lalu telusuri ‘Ilal al-Daraquthni dan kitab rijal. Lengkapi sumber primer jalur Umar bin Harun. Setiap hasil baru harus masuk ke:
+1. Temukan dan baca langsung jalur Ubadah bin al-Shamit dalam al-Tabarani.
+2. Periksa sumber primer yang menjadi dasar pernyataan al-Albani tentang kemungkinan Baqiyyah menggugurkan Umar bin Harun.
+3. Telusuri biografi Baqiyyah, Tsaur, Khalid, Makhul, Jarir, Abu Ahmad al-Marrar bin Hamuwiyah, dan Ibrahim bin Muhammad dari kitab rijal.
+4. Telusuri data tadlis Baqiyyah dan periwayatannya dari Tsaur secara khusus.
+5. Lengkapi matriks dan analisis hanya berdasarkan bukti yang sudah dibaca.
+
+Setiap hasil baru harus masuk ke:
 - `01-audit-referensi.md` bila mengoreksi atau melengkapi rujukan;
 - `02-penelusuran-sumber-primer.md` untuk kutipan dan konteks sumber;
 - `03-matriks-sanad.md` untuk jalur dan perawi;
