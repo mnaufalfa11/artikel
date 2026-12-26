@@ -44,3 +44,10 @@ Apakah identifikasi Umar bin Harun al-Balkhi sebagai perawi yang mungkin digugur
 ## Status
 
 Penelitian masih pada tahap audit awal. Temuan yang sudah tercatat belum boleh dianggap sebagai hasil akhir sebelum kutipan, sanad, identitas perawi, dan rujukan halaman diverifikasi ulang.
+
+
+- [Audit riwayat Mu'adz dan hadis empat malam](07-audit-riwayat-muadh-dan-hadis-empat-malam.md)
+
+## Pembaruan penelitian 2026-12-27
+
+Penelusuran sumber primer telah memisahkan varian al-Daraqutni tentang Makhul yang disandarkan kepada Mu'adz dari hadis empat malam melalui 'Abd al-Rahim bin Zayd → ayahnya → Wahb → Mu'adz. Keduanya bukan sanad yang sama dengan hadis Ibn Majah no. 1782. Rincian sumber dan audit rijal dicatat dalam dokumen nomor 07; tahap 2 masih berjalan.
