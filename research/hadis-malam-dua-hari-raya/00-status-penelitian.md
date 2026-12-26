@@ -17,16 +17,19 @@
 - [ ] Memastikan perbedaan nomor halaman cetak dan digital.
 - [ ] Memisahkan teks pengarang dari catatan kaki/tahqiq.
 - [ ] Menilai kelengkapan dan ketepatan seluruh tautan.
-**Status:** pemeriksaan awal; belum selesai.
+**Status:** pemeriksaan awal; belum selesai. Pembacaan halaman Ibn Majah kini mengonfirmasi bacaan nama perawi pertama sebagai أبو أحمد المرار بن حمويه; audit identitas rijalnya masih terbuka.
 
 ### Tahap 2. Penelusuran sumber primer tambahan
-- [ ] Menelusuri ‘Ilal al-Daraquthni secara langsung.
+- [x] Menelusuri ‘Ilal al-Daraquthni secara langsung, khususnya nomor 2703 (12/269).
 - [ ] Menelusuri kitab rijal untuk seluruh perawi yang dipersoalkan.
-- [ ] Menelusuri sumber primer jalur Umar bin Harun.
-- [ ] Menelusuri sumber primer jalur Ubadah, Mu‘adz, Makhul, dan Abu al-Darda.
-- [ ] Menelusuri pembahasan tadlis Baqiyyah dan hubungan periwayatannya dari Tsaur.
-- [ ] Mencatat seluruh sumber, teks, konteks, dan tautan.
-**Status:** belum dikerjakan secara menyeluruh.
+- [x] Menelusuri sumber primer jalur Umar bin Harun: varian Umar dari Jarir dalam ‘Ilal al-Daraquthni telah dibaca langsung.
+- [ ] Menelusuri sumber primer jalur Ubadah bin al-Shamit melalui al-Tabarani.
+- [x] Menelusuri sumber primer jalur Makhul: pembahasan langsung al-Daraquthni telah dibaca.
+- [x] Menelusuri sumber primer jalur Mu‘adz: penyandaran dalam varian Umar tercatat langsung pada ‘Ilal al-Daraquthni.
+- [x] Menelusuri sumber primer jalur Abu al-Darda: al-Bayhaqi, *al-Sunan al-Kubra* dan *Syu‘ab al-Iman*, telah dibaca langsung.
+- [ ] Menelusuri pembahasan tadlis Baqiyyah dan hubungan periwayatannya dari Tsaur secara khusus.
+- [x] Mencatat sumber, teks, konteks, dan tautan untuk temuan yang sudah dibaca.
+**Status:** sebagian dikerjakan. Temuan penting: al-Daraquthni menyatakan bentuk mahfuz riwayat Makhul adalah mauquf pada Makhul; varian Umar bin Harun menyandarkannya kepada Mu‘adz secara marfu‘. Temuan ini belum membuktikan bahwa Baqiyyah menggugurkan Umar dari sanad Ibn Majah.
 
 ### Tahap 3. Matriks seluruh jalur sanad
 - [ ] Menginventarisasi setiap jalur secara terpisah.
@@ -35,7 +38,7 @@
 - [ ] Menandai marfu‘, mauquf, mursal, munqathi‘, atau bentuk lainnya.
 - [ ] Menilai independensi jalur dan titik temu sanad.
 - [ ] Menentukan apakah jalur berpotensi menjadi mutaba‘at atau syawahid.
-**Status:** kerangka awal; belum selesai.
+**Status:** diperbarui sebagian berdasarkan pembacaan primer; belum selesai.
 
 ### Tahap 4. Analisis kaidah musthalah
 - [ ] Menelaah tadlis dan ‘an‘anah Baqiyyah.
@@ -45,7 +48,7 @@
 - [ ] Menguji syarat penguatan sanad lemah.
 - [ ] Membedakan hukum atas satu jalur dan hukum atas keseluruhan hadis.
 - [ ] Menganalisis apakah vonis maudhu‘ memiliki dasar yang mencukupi.
-**Status:** pertanyaan analitis telah dirumuskan; belum menjadi kesimpulan.
+**Status:** temuan awal ditambahkan; belum menjadi kesimpulan.
 
 ### Tahap 5. Kesimpulan sementara
 - [ ] Merumuskan hasil yang didukung bukti.
