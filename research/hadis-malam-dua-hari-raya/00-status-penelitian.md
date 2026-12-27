@@ -386,3 +386,21 @@ Dibaca langsung *Tahdhib al-Kamal* al-Mizzi:
 **Hasil:** belum ditemukan bukti positif eksplisit Baqiyyah meriwayatkan dari Umar. Tidak tercantumnya keduanya dalam daftar guru/murid masing-masing merupakan indikasi negatif terbatas, bukan bukti mutlak karena daftar rijal tidak mesti lengkap. Hipotesis al-Albani bahwa Umar mungkin perantara yang digugurkan tetap berstatus kemungkinan belum terbukti. Rincian ada di [14-audit-hubungan-baqiyyah-dan-umar-dalam-kitab-rijal.md](14-audit-hubungan-baqiyyah-dan-umar-dalam-kitab-rijal.md).
 
 Status tahap tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum selesai.
+
+
+## 9. Pemeriksaan hasil pencarian sanad Baqiyyah dari perawi bernama Umar
+
+Pencarian lanjutan dalam korpus Shamela dengan kombinasi «بقية عمر هارون»، «حدثنا بقية عمر»، «بقية عن عمر»، dan «بقية حدثني عمر» menghasilkan banyak halaman yang kata-katanya berdekatan. Pembacaan langsung beberapa hasil memperlihatkan bahwa sebagian besar merupakan **perawi Umar yang berbeda**, sehingga tidak boleh disatukan dengan Umar bin Harun al-Balkhi:
+
+1. *Al-Kamil fi Du'afa' al-Rijal* Ibn 'Adi 6/14 (https://shamela.ws/book/12579/2688) memuat Baqiyyah «أخبرني عمر بن موسى» dan «عن عمر بن موسى». Ini Umar bin Musa bin Wajih, bukan Umar bin Harun.
+2. *Tarikh Dimashq* Ibn 'Asakir 45/345 (https://shamela.ws/book/71/20969) memuat Baqiyyah «حدثني عمر بن موسى» dan «أخبرني عمر الدمشقي». Keduanya bukan Umar bin Harun.
+3. *Tarikh Dimashq* 45/311 (https://shamela.ws/book/71/20935) memuat Baqiyyah «حدثني عمر الدمشقي»; judul biografi pada halaman itu ialah Umar bin Abi 'Umar Abu Muhammad al-Kala'i. Bukan Umar bin Harun al-Balkhi.
+4. *Al-Faqih wa al-Mutafaqqih* al-Khatib 1/412 (https://shamela.ws/book/13048/521) memuat Baqiyyah «نا عمر بن جعثم», bukan Umar bin Harun.
+
+Hasil ini menunjukkan bahwa Baqiyyah memang meriwayatkan dari beberapa perawi bernama Umar, tetapi contoh yang dibaca tidak membuktikan ia meriwayatkan dari **Umar bin Harun**. Kemiripan nama dalam hasil pencarian bukan bukti relasi guru-murid.
+
+Pencarian eksplisit yang telah dilakukan belum menemukan sanad Baqiyyah → Umar bin Harun. Hasil negatif ini terbatas pada redaksi dan korpus digital yang dicari; tidak boleh dirumuskan sebagai bukti mutlak bahwa sanad semacam itu tidak pernah ada.
+
+### Pembaruan checklist
+- [x] Memeriksa beberapa hasil pencarian «بقية + عمر» yang berpotensi ambigu dan mengidentifikasi Umar bin Musa, Umar al-Dimashqi, serta Umar bin Ja'tham sebagai perawi berbeda.
+- [ ] Menemukan sanad eksplisit Baqiyyah dari Umar bin Harun.
