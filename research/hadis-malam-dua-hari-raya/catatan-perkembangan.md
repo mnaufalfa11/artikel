@@ -335,3 +335,28 @@ Dibaca langsung al-Dhahabi, *Mizan al-I'tidal* 3/229. Al-Dhahabi menukil kritik 
 Pencarian «أبو حميد» pada salinan Syamilah *ما لم ينشر من الأمالي الشجرية* tidak menghasilkan hasil. Salinan tersebut bukan *Tartib al-Amali al-Khamisiyyah* yang memuat sanad no. 1617. Karena itu, identitas Abu Humayd tetap belum terpecahkan; hasil pencarian nihil tidak boleh dianggap bukti bahwa ia tidak dikenal atau tidak ada dalam kitab sumber.
 
 Rincian, batas inferensi, dan tugas berikutnya dicatat di [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md).
+
+
+## 2026-12-27 — Rekap jejak penelusuran sesi lanjutan (audit kelengkapan)
+
+Bagian ini melengkapi ringkasan temuan di atas dengan mencatat langkah penelusuran sesi lanjutan, termasuk pencarian yang belum menghasilkan bukti.
+
+### Pencarian dan pembacaan
+1. Pencarian teks Arab «عمر بن هارون», «بقية عن عمر بن هارون», «بقية حدثني عمر بن هارون», dan «أبو حميد» melalui indeks Shamela. Pencarian frasa langsung belum menghasilkan sanad eksplisit Baqiyyah → Umar.
+2. Pencarian nama Umar dalam *Taqrib al-Tahdhib* dan *Tahdhib al-Kamal*. Hasil pencarian awal tidak cukup untuk menetapkan entri *Taqrib*; jangan mengutipnya sebagai bukti penilaian Ibn Hajar.
+3. Pembacaan langsung *al-Sunan al-Kubra* al-Bayhaqi 19/469, no. 19474–19475. Ditemukan lafaz «حدثنا بقية، حدثني ثور بن يزيد» pada riwayat lain. Ini membuktikan Baqiyyah pernah mendengar langsung dari Tsaur pada riwayat tersebut, bukan pada hadis Ibn Majah no. 1782.
+4. Pembacaan langsung *Mizan al-I'tidal* al-Dhahabi 3/229. Bagian biografi Umar bin Harun memuat keterangan Hāmid bin Yahya al-Balkhi mendengar darinya («سمعه حامد ابن يحيى البلخي منه»), serta beberapa kritik terhadap Umar. Kesimpulan al-Dhahabi: «وكان من أوعية العلم على ضعفه وكثرة مناكيره، وما أظنه ممن يتعمد الباطل». Kutipan ini tidak boleh dipotong sehingga seolah-olah al-Dhahabi menilainya tsiqah; ia menyatakan Umar lemah dan banyak meriwayatkan kemungkaran, tetapi tidak menganggapnya sengaja membuat kebatilan.
+5. Pencarian «هارون البلخي» pada *Tahdhib al-Kamal* dan pembacaan bagian biografi terkait dilakukan untuk memperjelas identitas. Tidak diperoleh bukti baru yang menghubungkan Baqiyyah sebagai murid Umar.
+6. Pencarian «أبو حميد» dilakukan pada salinan *ما لم ينشر من الأمالي الشجرية* (book_id 5354), tetapi tidak menghasilkan kecocokan. **Koreksi ruang lingkup:** ini bukan sumber yang sama dengan *Tartib al-Amali al-Khamisiyyah* al-Syajari 2/69, no. 1617. Karena itu, pencarian tersebut tidak menyelesaikan identitas Abu Humayd pada sanad al-Syajari.
+7. Pencarian katalog untuk judul *al-Amali al-Syajariyyah*, *Taqrib al-Tahdhib*, *Tahdhib al-Kamal*, dan *Mizan al-I'tidal* dilakukan untuk memperoleh kitab/entri yang tepat. Hasil katalog yang tidak cocok tidak diperlakukan sebagai bukti rijal.
+
+### Temuan yang harus dipisahkan
+- **Fakta:** Baqiyyah pernah menyatakan sama‘ dari Tsaur dalam riwayat lain.
+- **Fakta:** Umar bin Harun meriwayatkan dari Tsaur, termasuk pada jalur paralel hadis malam Id yang dicatat di dokumen 11.
+- **Fakta:** Hāmid bin Yahya al-Balkhi disebut mendengar dari Umar dalam teks *Mizan al-I'tidal* yang dibaca.
+- **Belum terbukti:** Baqiyyah meriwayatkan dari Umar bin Harun.
+- **Belum terbukti:** Umar adalah perantara yang digugurkan Baqiyyah pada sanad Ibn Majah no. 1782.
+- **Belum selesai:** identitas Abu Humayd dalam jalur al-Syajari no. 1617.
+
+### Batas dokumentasi
+Pencarian yang tidak menemukan hasil dicatat sebagai hasil pencarian terbatas, bukan bukti ketiadaan. Hasil katalog yang tidak mengidentifikasi entri kitab tidak boleh dipakai sebagai sumber penilaian perawi. Rincian temuan substantif juga dicatat dalam dokumen 12-audit-umar-baqiyyah-dan-abu-humayd.md.
