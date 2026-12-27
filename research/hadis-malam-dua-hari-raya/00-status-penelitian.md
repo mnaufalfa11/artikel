@@ -474,6 +474,6 @@ Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) me
 - [x] Membaca *Lisan al-Mizan* 8/153–154; Ibn Hajar menganggap al-Qabusi kemungkinan orang yang sama dengan al-Mundhir bin Muhammad bin al-Mundhir: https://shamela.ws/book/36357/4335.
 - [x] Menemukan sanad lain untuk Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi dalam *al-Tawalat* 2/656 no. 179: https://shamela.ws/book/30195/640.
 - [ ] Menemukan penilaian rijal khusus Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi.
-- [ ] Memastikan identitas Ahmad bin Musa al-Asadi pada sanad no. 373.
+- [x] Mengidentifikasi Ahmad bin Musa al-Asadi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi; al-Daraqutni menilainya «صدوق».
 
 **Status J-06:** al-Mundhir sangat mungkin al-Qabusi yang dinilai matruk; Umar bin Harun juga matruk. Jalur ini sangat lemah dan tidak layak diperlakukan sebagai penguat kuat bagi jalur Ibn Majah. Kesimpulan akhir seluruh hadis belum diputuskan.
