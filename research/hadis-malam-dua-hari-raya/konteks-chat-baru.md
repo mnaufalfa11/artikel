@@ -151,3 +151,13 @@ Tugas selanjutnya: identifikasi Abu Humayd dari teks sanad al-Syajari dan biogra
 ## Audit kelengkapan dokumentasi 2026-12-27
 
 Seluruh berkas dalam folder riset telah dicocokkan. Hasil dan koreksi sinkronisasi dicatat dalam [13-audit-kelengkapan-dokumentasi.md](13-audit-kelengkapan-dokumentasi.md). Status resmi tetap: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum selesai. Jangan memakai klaim sama‘ dari *Syu‘ab al-Iman* 6/489 sebagai bukti mapan karena telah dikoreksi berdasarkan *al-‘Ilal* Ibn Abi Hatim no. 1151.
+
+
+## Pembaruan sesi 2026-12-27
+
+- Sumber al-Syajari no. 1617 telah dibaca ulang langsung: Ja'far bin Ahmad → Abu Humayd → Umar bin Harun → Tsaur → Khalid → Abu Umamah.
+- Identifikasi kontekstual paling kuat untuk Ja'far ialah Ja'far bin Ahmad bin Faris (w. 289 H), berdasarkan biografi no. 401 dan sanad-sanad setelahnya dalam *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346. Rumuskan sebagai identifikasi kuat, bukan kepastian mutlak dari redaksi ringkas.
+- Nama Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj yang ditemukan pada sumber lain bukan lagi kandidat utama.
+- Abu Humayd belum teridentifikasi. Beberapa tokoh lain berkunyah Abu Humayd telah ditemukan, tetapi belum ada bukti yang menghubungkan mereka dengan Umar bin Harun.
+- Jumlah berkas direktori riset telah diverifikasi: 18 berkas.
+- Tahap: 1 selesai; 2 berjalan; 3–4 sebagian; 5–7 belum dimulai.
