@@ -286,3 +286,62 @@ Tugas berikutnya:
 - [ ] Cari sumber lain yang menyebut guru-guru Ahmad al-Mughira atau sanad langsung darinya untuk menguji hubungan dengan Umar bin Harun.
 - [ ] Telusuri sumber awal bagi Ja'far bin Ahmad bin Faris dan jaringan guru-muridnya; jangan mengasumsikan Ahmad al-Mughira sebagai gurunya.
 - [ ] Lanjutkan pencarian sanad eksplisit Baqiyyah → Umar bin Harun pada hadis ini.
+
+
+
+## 2026-12-27 — Penelusuran jaringan Ja'far bin Ahmad bin Faris
+
+### 1. Pembacaan biografi Ja'far
+
+Dibaca langsung *Tabaqat al-Muhaddithin bi-Asbahan wa al-Waridin 'Alayha* karya Abu al-Shaykh, jilid 3, halaman 346, no. 401 (Shamela book_id 4182, page_id 1231):
+
+~~~arabic
+٤٠١ - جَعْفَرُ بْنُ أَحْمَدَ بْنِ فَارِسٍ
+تُوُفِّيَ بِالْكَرْخِ سَنَةَ تِسْعٍ وَثَمَانِينَ وَمِائَتَيْنِ، كَانَ عِنْدَهُ الْمُوَطَّؤُ عَنِ ابْنِ مُصْعَبٍ، وَكَتَبَ الْكَثِيرَ بِمَكَّةَ، وَالْبَصْرَةَ، وَالرَّيِّ، وَأَصْبَهَانَ، لَهُ مُصَنَّفَاتٌ حِسَانٌ.
+~~~
+
+Informasi yang dapat dipastikan dari teks:
+- Ja'far bin Ahmad bin Faris wafat di al-Karkh pada 289 H.
+- Ia memiliki riwayat *al-Muwatta’* dari Ibn Mus'ab.
+- Ia banyak menulis hadis ketika berada di Makkah, Basrah, Rayy, dan Asbahan.
+- Abu al-Shaykh meriwayatkan beberapa berita melalui «جعفر بن أحمد» tepat setelah biografinya, pada halaman 1232–1233. Ini memperkuat identifikasi kontekstual bahwa Ja'far dalam sanad al-Syajari no. 1617 adalah Ja'far bin Ahmad bin Faris, tetapi belum memberi daftar guru lengkapnya.
+
+Sumber: https://shamela.ws/book/4182/1231.
+
+### 2. Keterangan jaringan perjalanan
+
+Pada jilid 3, halaman 621, biografi no. 522, Abu al-Shaykh menyebut Ahmad bin Muhammad bin Sa'id al-Mu'ayyan sebagai perawi tsiqah dan menyatakan bahwa ia melakukan perjalanan bersama Ja'far bin Ahmad bin Faris; Ja'far menuliskan hadis untuknya dalam kitab-kitabnya. Teksnya:
+
+~~~arabic
+كَانَ مَعَ جَعْفَرِ بْنِ أَحْمَدَ بْنِ فَارِسٍ فِي الرِّحْلَةِ، وَكَانَ جَعْفَرٌ يَكْتُبُ لَهُ فِي كُتُبِهِ
+~~~
+
+Ini menunjukkan adanya jaringan perjalanan dan penulisan hadis Ja'far, tetapi tidak mengidentifikasi Abu Humayd dan tidak menyebut Ahmad bin Muhammad bin al-Mughira sebagai guru Ja'far. Sumber: https://shamela.ws/book/4182/1588.
+
+### 3. Hasil pencarian hubungan Ja'far–Abu Humayd dan Abu Humayd–Umar
+
+Pencarian terarah dalam *Tabaqat al-Muhaddithin* (book_id 4182) untuk kombinasi «جعفر المغيرة» dan «جعفر عمر هارون» tidak menemukan sanad Ja'far bin Ahmad bin Faris dari Ahmad bin Muhammad al-Mughira atau bukti lain yang menghubungkan keduanya. Hasil «جعفر المغيرة» yang muncul membahas tokoh lain, Ja'far bin Abi al-Mughira al-Qummi, bukan Ja'far bin Ahmad bin Faris.
+
+Pencarian terarah dalam *Tahdhib al-Kamal* (book_id 3722) untuk kombinasi «أحمد المغيرة هارون» juga tidak menemukan sanad Ahmad bin Muhammad al-Mughira → Umar bin Harun. Hasil yang muncul membahas perawi lain, khususnya Harun bin al-Mughira al-Razi, sehingga tidak relevan dengan Umar bin Harun al-Balkhi.
+
+Pencarian frasa «أبو حميد حدثنا عمر بن هارون» pada korpus terunduh juga tidak menghasilkan halaman yang cocok. Hasil nihil ini hanya melaporkan korpus dan redaksi yang dicari, bukan bukti bahwa jalur tersebut tidak ada di semua sumber atau naskah.
+
+### 4. Temuan tambahan yang bukan penghubung
+
+Dalam *Tabaqat al-Muhaddithin* jilid 4, halaman 237, biografi Abdullah bin Ja'far bin Ahmad bin Faris menyebut sejumlah gurunya, antara lain Abu Mas'ud, Harun bin Sulayman, dan Ahmad bin Yunus al-Mutanabbi. Ini biografi putra Ja'far, bukan daftar guru Ja'far sendiri; jangan dipakai untuk menyimpulkan guru Ja'far. Sumber: https://shamela.ws/book/4182/1929.
+
+### 5. Kesimpulan sesi
+
+- Identifikasi Ja'far pada sanad al-Syajari no. 1617 sebagai Ja'far bin Ahmad bin Faris tetap merupakan identifikasi kontekstual yang kuat.
+- Biografi Ja'far yang ditemukan belum menyebut Abu Humayd sebagai muridnya secara eksplisit, dan belum menyebut Ahmad al-Mughira sebagai guru Ja'far.
+- Belum ada bukti bahwa Abu Humayd no. 1617 adalah Ahmad bin Muhammad al-Mughira.
+- Belum ditemukan hubungan periwayatan eksplisit Ahmad al-Mughira → Umar bin Harun.
+- Dengan demikian, identitas Abu Humayd no. 1617 tetap belum terpecahkan. Jangan memindahkan ta'dil Ahmad al-Mughira kepada perawi tersebut.
+
+### 6. Tugas lanjutan
+
+- [ ] Cari sumber lain yang mencantumkan guru-guru Ja'far bin Ahmad bin Faris atau sanad Ja'far dari Ahmad al-Mughira.
+- [ ] Cari jalur lain dari Umar bin Harun yang menyebut Abu Humayd dengan nama atau nisbah lengkap.
+- [ ] Cari sumber rijal lebih awal yang menyebut hubungan Ahmad al-Mughira dengan Umar bin Harun.
+- [ ] Lanjutkan pencarian bukti spesifik Baqiyyah → Umar bin Harun untuk hadis malam dua hari raya.
+- [ ] Pertahankan status Tahap 2 berjalan sampai mata rantai yang relevan dan penilaian rijalnya cukup terverifikasi.
