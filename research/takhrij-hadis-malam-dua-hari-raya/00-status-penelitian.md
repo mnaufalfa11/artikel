@@ -69,11 +69,13 @@
 - [x] Membaca sumber rijal awal untuk 'Abd al-Rahim bin Zayd dan Zayd al-'Ammi pada varian empat malam.
 - [x] Membaca sumber rijal awal untuk Hāmid bin Yahya al-Balkhi pada jalur 'Ubadah.
 - [x] Mencatat perbedaan identitas 'Abd al-Rahim dan 'Abd al-Rahman bin Zayd.
-- [ ] Melengkapi profil seluruh perawi pada A-01 sampai A-04.
-- [ ] Memeriksa seluruh sambungan, liqa', sama', tadlis, dan perawi mubham.
-- [ ] Menggabungkan data rijal bersama dari arsip proyek B dengan rujukan asal.
+- [x] Melengkapi audit awal seluruh perawi dan sambungan A-01: al-Marrar, Muhammad al-Mushaffa, Baqiyyah, Thawr, Khalid, dan Abu Umamah.
+- [x] Memeriksa lafaz periwayatan dan bukti sama' pada sambungan A-01; titik yang masih menjadi masalah ialah an'anah Baqiyyah dari Thawr.
+- [ ] Melengkapi profil rijal seluruh perawi A-02 sampai A-04.
+- [ ] Menuntaskan pemeriksaan seluruh sambungan, liqa', sama', tadlis, dan perawi mubham pada A-02 sampai A-04.
+- [x] Menggabungkan data rijal bersama dari arsip Proyek B setelah verifikasi ulang sumber asal untuk Muhammad al-Mushaffa dan Baqiyyah.
 
-**Status Tahap 3:** audit awal A-04 dan jalur empat malam telah terdokumentasi; guru Ja'far pada A-03 teridentifikasi kuat; Abu Humayd masih belum pasti; audit seluruh perawi A-01–A-04 belum selesai.
+**Status Tahap 3:** audit awal A-01 selesai; A-04 dan jalur empat malam telah diaudit sebagian; guru Ja'far pada A-03 teridentifikasi kuat; Abu Humayd masih mubham; identitas A-02 belum terkonfirmasi; audit keseluruhan A-02 sampai A-04 belum selesai.
 
 
 ### Pembaruan Tahap 3 — 2026-12-27
