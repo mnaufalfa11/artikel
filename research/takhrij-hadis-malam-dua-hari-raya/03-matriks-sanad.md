@@ -413,3 +413,15 @@ Identifikasi al-Mundhir pada A-02 memiliki bukti kuat, tetapi sumber rijal menam
 | Umar bin Harun al-Balkhi | Identitas tercatat dalam sumber rijal Proyek B | Kritik sangat keras dari sejumlah kritikus, termasuk «متروك الحديث» | Perlu tetap dicatat sebagai titik jarh utama A-02 |
 
 **Batas:** identitas perawi yang berhasil ditetapkan tidak otomatis menyelesaikan penilaian sanad. A-02 tetap memerlukan audit semua perawi, termasuk Ahmad bin Muhammad Uthman al-Sayd al-Kufi, dan pemeriksaan keseluruhan sanad.
+
+### 12.4 Bukti nasab tambahan untuk al-Mundhir A-02
+
+Pembacaan langsung *Tahdhib al-Kamal* al-Mizzi 31/521, [book 3722, page 17070](https://shamela.ws/book/3722/17070), pada biografi Yahya bin Muhammad bin 'Abbad mencatat salah satu muridnya:
+
+```arabic
+مُحَمَّدُ بْنُ الْمُنْذِرِ بْنِ سَعِيدِ بْنِ أَبِي الْجَهْمِ الْقَابُوسِيُّ، وَالِدُ الْمُنْذِرِ بْنِ مُحَمَّدٍ
+```
+
+Keterangan ini menguatkan nasab bahwa Muhammad bin al-Mundhir bin Sa'id al-Qabusi adalah ayah al-Mundhir bin Muhammad. Ini cocok dengan bentuk ringkas sanad A-02 «المنذر بن محمد بن المنذر» dan mendukung identifikasi perawi itu sebagai al-Mundhir al-Qabusi. Bukti ini berasal dari daftar perawi Yahya bin Muhammad bin 'Abbad, bukan dari suatu penilaian jarh/ta'dil atas al-Mundhir.
+
+Al-Mizzi pada halaman yang sama menukil Abu Hatim menilai Yahya bin Muhammad bin 'Abbad «ضعيف الحديث». Penilaian tersebut berlaku atas Yahya, bukan al-Mundhir, dan tidak boleh dipindahkan kepada al-Mundhir. Identitas al-Qabusi kini didukung oleh jalur nasab di *Tahdhib al-Kamal* dan penghubungan Ibn Hajar di *Lisan al-Mizan*; sedangkan variasi jarh al-Daraqutni tetap dicatat menurut sumbernya.
