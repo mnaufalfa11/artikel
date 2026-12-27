@@ -129,3 +129,20 @@ Pencarian lanjutan pada *Sunan al-Kubra* al-Bayhaqi dan *al-Asma' al-Mubhamah* a
 4. Status identitas Abu Humayd no. 1617 tetap **belum terverifikasi**.
 
 **Batas pencarian:** hasil pencarian negatif berlaku untuk redaksi dan korpus Shamela yang diperiksa, bukan bukti mutlak bahwa riwayat tersebut tidak pernah tercatat di sumber lain.
+
+
+## 8. Penelusuran sumber Asbahani awal: *Tarikh Asbahan*
+
+Ditemukan kitab *Tarikh Asbahan = Akhbar Asbahan* karya Abu Nu'aym al-Asbahani (book_id 1714). Pada 1/74, page_id 141, Abu Nu'aym meriwayatkan:
+
+~~~arabic
+حَدَّثَنَاهُ عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ جَعْفَرٍ، قَالَ: سَمِعْتُ جَعْفَرَ بْنَ أَحْمَدَ بْنِ فَارِسَ، قَالَ: سَمِعْتُ الْعَبَّاسَ بْنَ يَزِيدَ...
+~~~
+
+Sumber: https://shamela.ws/book/1714/141.
+
+Ini merupakan bukti awal yang kuat bahwa Ja'far bin Ahmad bin Faris adalah guru Abdullah bin Muhammad bin Ja'far (yang muncul sebagai guru Ja'far pada jalur al-Syajari). Dengan demikian, kesamaan nama dan hubungan periwayatan keluarga/guru pada al-Syajari bukan sekadar kemiripan nama; tetapi halaman ini tetap tidak menyebut Abu Humayd sebagai guru Ja'far.
+
+Pencarian frasa «أبو حميد» dalam *Tarikh Asbahan* menghasilkan satu halaman (1/285, page_id 1388) dengan «أبو حميد من أهل الطائف» meriwayatkan dari al-Mas'udi. Tidak ada hubungan yang ditunjukkan dengan Ja'far bin Ahmad bin Faris atau Umar bin Harun; hasil ini adalah homonim yang tidak relevan untuk identifikasi sanad no. 1617.
+
+**Kesimpulan:** sumber Asbahani awal menguatkan identitas Ja'far bin Ahmad bin Faris dan relasinya dengan Abdullah bin Muhammad bin Ja'far, tetapi belum mengidentifikasi Abu Humayd. Status Abu Humayd no. 1617 tetap belum terverifikasi.
