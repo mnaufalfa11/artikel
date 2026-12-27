@@ -362,3 +362,11 @@ Dokumentasi rinci dan teks Arab ada di [12-audit-umar-baqiyyah-dan-abu-humayd.md
 Namun, hal itu **belum membuktikan** Abu Humayd pada al-Syajari no. 1617 adalah orang yang sama. No. 1617 hanya menyebut kunyah dan menghubungkannya kepada Umar bin Harun. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* 1/472–473 memuat Musa bin Ayyub tetapi tidak menyebut Umar bin Harun (https://shamela.ws/book/3722/431). Ketiadaan ini indikasi negatif, bukan bukti pasti tidak pernah bertemu. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Ja'far bin Ahmad bin Faris wafat 289 H menurut *Tabaqat al-Muhaddithin* 3/346 no. 401 (https://shamela.ws/book/4182/1231); kronologi pertemuan mungkin, tetapi sumber itu tidak menyebut Ahmad al-Mughira sebagai gurunya.
 
 Dokumentasi lengkap: [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md). Matriks sanad juga diperbarui. Status tahap tetap Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
+
+
+
+## Pembaruan 2026-12-27 — Penelusuran jaringan Ja'far bin Ahmad bin Faris
+
+Biografi Ja'far bin Ahmad bin Faris dalam *Tabaqat al-Muhaddithin* 3/346 no. 401 menyebut wafat 289 H dan aktivitasnya menulis hadis di beberapa kota (https://shamela.ws/book/4182/1231). Abu al-Shaykh 3/621 no. 522 menyebut Ahmad bin Muhammad bin Sa'id al-Mu'ayyan pernah melakukan perjalanan bersama Ja'far dan Ja'far menuliskan hadis untuknya (https://shamela.ws/book/4182/1588). Data ini mendukung konteks identifikasi Ja'far, tetapi tidak menghubungkannya secara eksplisit dengan Abu Humayd atau Ahmad bin Muhammad al-Mughira.
+
+Pencarian terarah dalam *Tabaqat al-Muhaddithin* dan *Tahdhib al-Kamal* belum menemukan sanad Ja'far bin Ahmad bin Faris dari Ahmad al-Mughira atau sanad Ahmad al-Mughira dari Umar bin Harun. Ini hasil nihil pada korpus dan redaksi yang dicari, bukan bukti mutlak ketiadaan hubungan. Identitas Abu Humayd pada al-Syajari no. 1617 tetap belum terpecahkan. Status tahap tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum dimulai.
