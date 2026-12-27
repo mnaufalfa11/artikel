@@ -292,3 +292,14 @@ Ia menyebut variasi lain: Muhammad bin Humayr dari Tsaur dengan bentuk Tsaur dar
 - [ ] Mengidentifikasi Abu Humayd dalam jalur al-Syajari dan memeriksa rijalnya.
 
 Sumber al-Syajari (w. 499 H) lebih awal daripada al-Isfahani (w. 535 H) dan memuat jalur Umar yang sama dengan perantara sebelum Umar yang berbeda. Ini menguatkan dokumentasi bahwa Umar meriwayatkan hadis tersebut dari Tsaur. Namun, tidak membuktikan Baqiyyah menerima darinya. Rincian ditambahkan pada dokumen 11.
+
+
+## Pembaruan sesi 2026-12-27: audit tambahan Umar dan Baqiyyah
+
+- [x] Membaca langsung al-Bayhaqi, *al-Sunan al-Kubra* 19/469, no. 19474–19475: bukti Baqiyyah menyatakan «حدثني ثور بن يزيد» pada hadis lain; jalur Umar bin Harun dari Tsaur juga tercantum pada hadis lain.
+- [x] Membaca langsung al-Dhahabi, *Mizan al-I'tidal* 3/229: mencatat kritik terhadap Umar bin Harun sekaligus kesimpulan bahwa ia lemah dan banyak meriwayatkan kemungkaran, tetapi tidak dianggap sengaja membuat kebatilan.
+- [x] Mencoba pencarian «أبو حميد» dalam salinan *ما لم ينشر من الأمالي الشجرية*; tidak ditemukan hasil. Salinan ini bukan *Tartib al-Amali al-Khamisiyyah* yang menjadi sumber sanad.
+- [ ] Mengidentifikasi Abu Humayd pada sanad al-Syajari no. 1617 melalui teks lengkap dan penelusuran guru Ja'far bin Ahmad.
+- [ ] Menemukan bukti eksplisit Baqiyyah menerima hadis malam Id dari Umar atau sanad spesifik yang menolak kemungkinan itu.
+
+**Batas kesimpulan:** bukti sama‘ Baqiyyah dari Tsaur pada hadis lain tidak menghapus ‘an‘anah pada sanad Ibn Majah no. 1782. Jalur Umar dari Tsaur juga tidak membuktikan Baqiyyah mengambil hadis tersebut melalui Umar. Tahap 2 tetap berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum selesai. Rincian pada [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md).
