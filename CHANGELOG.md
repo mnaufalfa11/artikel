@@ -147,3 +147,8 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Pemeriksaan *Tarikh Asbahan* Abu Nu'aym 1/74 menguatkan hubungan Ja'far bin Ahmad bin Faris sebagai guru Abdullah bin Muhammad bin Ja'far pada sanad al-Syajari.
 - Pencarian Abu Humayd dalam kitab yang sama hanya menemukan perawi dari Thaif yang tidak terkait dengan sanad yang diteliti.
 - Memperbarui dokumen 15, status penelitian, catatan perkembangan, dan SESSION_NOTES.md. Identitas Abu Humayd no. 1617 tetap belum terverifikasi.
+
+- Membaca *Syu'ab al-Iman* 3/264, *Tahdhib al-Kamal* 1/472–473, dan *Tabaqat al-Muhaddithin* 4/208 untuk menguji kandidat Abu Humayd al-Himsi.
+- Catatan tahqiq *Syu'ab al-Iman* mengidentifikasi Abu Humayd dalam sanad lain sebagai Ahmad bin Muhammad bin al-Mughira bin Sinan al-Himsi/al-'Awahi.
+- Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun. Penyamaan kandidat ini dengan Abu Humayd no. 1617 belum terbukti.
+- Dokumen 15, status penelitian, catatan perkembangan, dan SESSION_NOTES.md diperbarui.
