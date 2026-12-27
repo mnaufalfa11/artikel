@@ -387,3 +387,14 @@ Pencarian «أبو حميد عمر بن هارون» dengan mode near (jarak lim
 
 ### Koreksi jumlah berkas audit
 Pemeriksaan ulang direktori GitHub secara langsung menunjukkan **18 berkas**, bukan 17 seperti yang tertulis pada rekap audit sebelumnya. Daftar lengkap terdiri dari 00–13 (14 berkas) ditambah README, catatan-perkembangan, konteks-chat-baru, dan panduan-perintah-chat (4 berkas). Angka pada audit dan rekap sebelumnya dikoreksi.
+
+
+## 2026-12-27 — Identifikasi kontekstual Ja'far bin Ahmad dan audit kunyah Abu Humayd
+
+Dibaca langsung *Tabaqat al-Muhaddithin bi-Asbahan wa al-Waridin 'Alayha* karya Abu al-Shaykh, 3/346, no. 401 (https://shamela.ws/book/4182/1231). Kitab itu menyebut Ja'far bin Ahmad bin Faris, wafat di al-Karkh tahun 289 H. Tepat setelah biografinya, Abu al-Shaykh meriwayatkan beberapa berita dengan lafaz «حدثنا جعفر بن أحمد». Karena perawi sebelum Ja'far dalam sanad al-Syajari no. 1617 adalah Abu al-Shaykh sendiri (Abdullah bin Muhammad bin Ja'far bin Hayyan), identifikasi kontekstual paling kuat untuk «جعفر بن أحمد» pada sanad itu ialah **Ja'far bin Ahmad bin Faris**. Al-Syajari no. 1621 dalam kitab yang sama juga menyebut nama lengkap Ja'far bin Ahmad bin Faris dalam sanad berbeda. Tetap pertahankan kehati-hatian karena sanad no. 1617 sendiri menuliskan nama secara ringkas.
+
+Koreksi kandidat sebelumnya: Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj memang ditemukan dalam *al-Muttafiq wa al-Muftariq* dan karya al-Salafi, tetapi tidak ada bukti bahwa ia adalah Ja'far pada sanad no. 1617. Ia bukan identifikasi utama.
+
+Pencarian «أبو حميد» dalam *Tabaqat al-Muhaddithin* Abu al-Shaykh menemukan Abu Humayd al-Himsi pada jilid 4 halaman 208 (https://shamela.ws/book/4182/1894), tetapi ia muncul dalam sanad lain dari Musa bin Ayyub dan Damrah, bukan jalur Umar bin Harun. *Al-Kuna wa al-Asma* al-Dulabi juga menyebut beberapa tokoh lain dengan kunyah Abu Humayd, antara lain Abu Humayd al-Sa'idi, Ahmad bin Muhammad bin al-Mughira al-Himsi, Qatadah bin al-Fudayl, dan 'Isam bin 'Amr. Belum ada dasar untuk menyamakan salah satu dari mereka dengan Abu Humayd pada sanad al-Syajari.
+
+Pencarian «أبو حميد عمر بن هارون» menghasilkan 12 halaman, tetapi belum mengungkap nama lengkap perawi tersebut. Kesimpulan tentang dugaan Baqiyyah menerima hadis dari Umar tidak berubah: belum ada sanad eksplisit Baqiyyah → Umar → Tsaur pada hadis ini.
