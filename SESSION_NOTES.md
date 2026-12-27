@@ -1,3 +1,10 @@
+## Lanjutan audit pencarian Baqiyyah dari perawi bernama Umar — 2026-12-27
+
+- Menelusuri hasil pencarian «بقية + عمر» dan membaca langsung beberapa halaman yang memuat Baqiyyah meriwayatkan dari Umar bin Musa, Umar al-Dimashqi, serta Umar bin Ja'tham.
+- Memastikan perawi-perawi tersebut berbeda dari Umar bin Harun al-Balkhi.
+- Belum ditemukan sanad eksplisit Baqiyyah dari Umar bin Harun. Hasil pencarian yang hanya mempertemukan kata «بقية» dan «عمر» tidak boleh diperlakukan sebagai bukti hubungan guru-murid.
+- Rincian dicatat pada dokumen 14 dan status penelitian.
+
 ## Lanjutan penelitian hadis malam dua hari raya — 2026-12-27
 
 - Penelitian berlanjut pada `research/hadis-malam-dua-hari-raya/`.
