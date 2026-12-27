@@ -73,7 +73,23 @@
 - [ ] Memeriksa seluruh sambungan, liqa', sama', tadlis, dan perawi mubham.
 - [ ] Menggabungkan data rijal bersama dari arsip proyek B dengan rujukan asal.
 
-**Status Tahap 3:** sebagian perawi telah diaudit; matriks lengkap belum selesai.
+**Status Tahap 3:** audit awal A-04 dan jalur empat malam sudah terdokumentasi; audit seluruh perawi A-01–A-04 belum selesai.
+
+
+### Pembaruan Tahap 3 — 2026-12-27
+
+- [x] Membaca langsung *al-Mu'jam al-Awsat* al-Tabarani 1/57 no.159 dan memastikan teks sanad, matan, serta keterangan tafarrud.
+- [x] Membaca langsung *al-Marasīl* Ibn Abi Hatim hlm.52 no.183 mengenai sama' Khalid bin Ma'dan dari 'Ubadah.
+- [x] Membaca ulang biografi Khalid pada *Tahdhib al-Kamal* 8/168–169 dan biografi 'Ubadah pada 14/184.
+- [x] Mengumpulkan jarh Umar bin Harun dari *al-Jarh wa al-Ta'dil* 6/140–141, *Tahdhib al-Kamal* 21/526–531, dan *al-Du'afa' wa al-Matrukun* al-Nasa'i hlm.84.
+- [x] Memeriksa penilaian Jarir bin 'Abd al-Hamid dan Hāmid bin Yahya al-Balkhi dari sumber rijal langsung.
+- [ ] Mengidentifikasi Abu Humayd pada A-03 secara pasti.
+- [ ] Menuntaskan identitas/penilaian Ahmad bin Muhammad Uthman pada A-02.
+- [ ] Mengimpor serta memverifikasi semua data rijal A-01 dari arsip Proyek B, khususnya Muhammad bin al-Mushaffa dan Baqiyyah.
+
+**Hasil khusus A-04:** riwayat al-Tabarani marfu' secara eksplisit, tetapi Umar bin Harun mendapat jarh berat dan sama' Khalid dari 'Ubadah tidak terkonfirmasi menurut Abu Hatim. Jangan mengubah redaksi «لم يصح سماعه» menjadi kepastian «لم يسمع». Status A-04 belum layak sebagai penguat kuat bagi A-01.
+
+
 
 ### Tahap 4 — Analisis keseluruhan jalur
 - [x] Mengoreksi klaim sama' yang tidak terjaga dari Syu'ab al-Iman 6/489 berdasarkan *al-'Ilal* Ibn Abi Hatim no. 1151.
