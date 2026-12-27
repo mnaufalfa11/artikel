@@ -71,3 +71,21 @@ Kesimpulan yang sah saat ini:
 - [ ] Cari riwayat Baqiyyah dari Tsaur yang lafaz tahditsnya berasal dari sumber primer yang tidak terkena kritik serupa.
 - [ ] Tetap pisahkan bukti umum hubungan Baqiyyah–Tsaur dari bukti sama‘ pada hadis Ibn Majah no. 1782.
 - [ ] Jangan mengubah status hipotesis Umar tanpa sanad atau qarīnah khusus yang lebih kuat.
+
+
+## Hasil audit lanjutan: jalur al-Tamhid dan al-Bayhaqi
+
+Pembacaan langsung *al-Sunan al-Kubra* al-Bayhaqi, edisi al-Turki, 19/469, no. 19474 (https://shamela.ws/book/148486/11147), mengonfirmasi jalur berikut:
+«حدثنا يعقوب بن سفيان، حدثنا محمد بن المصفى، حدثنا بقية، حدثني ثور بن يزيد، عن صالح بن يحيى بن المقدام...».
+
+Ini adalah riwayat larangan memakan daging kuda, bagal, keledai, dan hewan buas bertaring, bukan hadis dua malam Id. Jalur ini menyampaikan lafaz «حدثني ثور» melalui murid Baqiyyah yang berbeda dari jalur Ibn ‘Abd al-Barr. Dalam *al-Tamhid* 6/552, jalur melalui Musa bin Mu‘awiyah juga memuat «حدثنا بقية، قال: حدثني ثور بن يزيد» (https://shamela.ws/book/236/3709). Dengan demikian, klaim sama‘ pada riwayat daging kuda tidak hanya muncul dalam satu transmisi murid.
+
+Namun, al-Bayhaqi langsung memberi catatan setelah membandingkan beberapa versi sanad:
+«فهذا إسناد مضطرب، ومع اضطرابه مخالف لحديث الثقات».
+Ia menyebut variasi lain: Muhammad bin Humayr dari Tsaur dengan bentuk Tsaur dari Salih yang mendengar dari kakeknya; serta Umar bin Harun dari Tsaur melalui Yahya bin al-Miqdam, dari ayahnya, dari Khalid. Jadi, al-Bayhaqi menilai sanad riwayat larangan daging kuda ini mudtarib dan menyebut adanya perbedaan versi. Catatan ini harus ikut disertakan ketika memakai jalur tersebut sebagai bukti.
+
+### Penilaian yang diperbarui
+- Riwayat *Syu‘ab al-Iman* 6/489 tentang hadis perdagangan tetap dikeluarkan dari bukti sama‘ yang mapan karena kritik Abu Hatim terhadap kesalahan Abu Taqi.
+- Riwayat larangan daging kuda dalam *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* al-Bayhaqi 19/469 tetap menjadi bukti tekstual yang lebih kuat bahwa Baqiyyah pernah menyatakan menerima langsung dari Tsaur pada riwayat lain; lafaz itu disampaikan melalui dua murid/jalur transmisi berbeda.
+- Akan tetapi, bukti tersebut tetap bukan sama‘ pada hadis dua malam Id. Selain itu, al-Bayhaqi menilai sanad riwayat daging kuda tersebut mudtarib. Bukti hubungan langsung Baqiyyah–Tsaur harus dibedakan dari penilaian kualitas riwayat daging kuda dan dari status sanad Ibn Majah no. 1782.
+- Kesimpulan yang seimbang: hubungan langsung Baqiyyah–Tsaur mempunyai dukungan tekstual yang nyata pada riwayat lain, tetapi sanad hadis Ibn Majah tetap mu‘an‘an. Tidak ada bukti bahwa Umar bin Harun menjadi perantara pada hadis malam Id.
