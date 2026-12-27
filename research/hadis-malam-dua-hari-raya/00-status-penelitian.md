@@ -319,3 +319,12 @@ Koreksi yang wajib dibawa ke sesi berikutnya:
 - *Syu‘ab al-Iman* 6/489 tidak lagi dihitung sebagai bukti sama‘ Baqiyyah dari Tsaur yang mapan setelah kritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151.
 - Bukti tekstual yang masih dicatat pada *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 19/469 berasal dari riwayat lain dan sanadnya dinilai mudtarib oleh al-Bayhaqi.
 - Al-Syajari no. 1617 telah memenuhi tugas pencarian sumber lebih awal jalur Umar; identitas Abu Humayd tetap belum selesai.
+
+
+## Pembaruan 2026-12-27 — Pembacaan ulang sanad al-Syajari
+
+*Tartib al-Amali al-Khamisiyyah* 2/69 no. 1617 dibaca ulang langsung (https://shamela.ws/book/9392/445). Sanadnya menyebut «جعفر بن أحمد» → «أبو حميد» → Umar bin Harun. Abu Humayd tetap hanya disebut dengan kunyah.
+
+Penelusuran sumber lain menemukan nama lengkap Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj dalam *al-Muttafiq wa al-Muftariq* 1/614 dan *Juz' bi-Intikhab Abi Tahir al-Salafi* halaman 2. Ia merupakan kandidat untuk Ja'far dalam sanad al-Syajari, tetapi belum terbukti sebagai orang yang sama karena hubungan periwayatannya dari Abdullah bin Muhammad bin Ja'far bin Hayyan belum ditemukan. Jangan menyamakan dengan Ja'far bin Ahmad bin Faris pada sanad no. 1621 yang berbeda.
+
+Pencarian «أبو حميد عمر بن هارون» di korpus Shamela menghasilkan 12 halaman, tetapi belum memberikan identitas lengkap Abu Humayd. Status Tahap 2 tetap berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
