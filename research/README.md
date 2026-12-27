@@ -26,3 +26,7 @@ Pertanyaan utama: apakah argumentasi al-Albani, khususnya dugaan Baqiyyah meneri
 
 ## Status pemisahan
 Struktur dua proyek telah ditetapkan. **Migrasi dan penguraian isi dokumen lama belum selesai.** Sampai audit migrasi selesai, dokumen di direktori proyek B tetap menjadi arsip sumber campuran dan tidak boleh diperlakukan sebagai dokumentasi lengkap proyek A.
+
+## Hubungan antarproyek
+
+Kedua penelitian saling terhubung melalui [dokumen hubungan proyek](HUBUNGAN-PROYEK-HADIS.md). Data sumber dapat dirujuk silang; analisis, checklist, dan kesimpulan tetap mandiri.
