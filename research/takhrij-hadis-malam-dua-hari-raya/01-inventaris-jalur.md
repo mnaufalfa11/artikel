@@ -683,3 +683,45 @@ Catatan tambahan: pada edisi al-Lu'lu'ah, catatan kaki no.373 menyatakan sanad s
 Dibaca langsung al-Sam'ani, *al-Ansab*, edisi al-Hindiyyah, 8/359–360, [book 12317, pages 3220–3221](https://shamela.ws/book/12317/3220). Al-Sam'ani menjelaskan bahwa «الصيدلاني» adalah nisbah bagi orang yang menjual obat-obatan dan bahwa banyak orang dikenal dengan nisbah itu. Pencarian dalam dua edisi *al-Ansab* yang tersedia dengan frasa «الصيدلاني الكوفي» tidak menemukan entri yang dapat dihubungkan secara pasti dengan Ahmad bin Muhammad Uthman pada A-02. Hasil negatif ini terbatas pada dua teks/edisi dan redaksi pencarian tersebut.
 
 **Konsekuensi untuk A-02:** nisbah al-Saydalani tidak dapat diperlakukan sebagai identitas unik. Identifikasi tetap memerlukan padanan nama, guru-murid, tempat tinggal/perjalanan, atau biografi eksplisit.
+
+## J. Audit lanjutan rijal dua perawi A-02: Ahmad bin Musa dan al-Mundhir
+
+### J-01 — Ahmad bin Musa al-Asadi pada no.373
+
+Al-Isfahani no.373 menulis «أحمد بن موسى الأسدي». Identitas yang sangat kuat cocok dengannya ialah **Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi**. Bukti yang dibaca langsung:
+
+1. Al-Daraqutni, *al-Mu'talif wa al-Mukhtalif*, 2/739, [book 12581, page 581](https://shamela.ws/book/12581/581):
+   ```arabic
+   أَحْمَدُ بْنُ مُوسَى الْحَمَّارُ الْأَسَدِيُّ، يُحَدِّثُ عَنْ وَضَّاحِ بْنِ يَحْيَى وَمَخُولِ بْنِ إِبْرَاهِيمَ، وَأَبِي نُعَيْمٍ، وَغَيْرِهِمْ، حَدَّثَنَا عَنْهُ جَمَاعَةٌ مِنْ شُيُوخِنَا
+   ```
+2. Al-Sam'ani, *al-Ansab*, edisi Amin Damj, 4/203, [book 1656, page 1370](https://shamela.ws/book/1656/1370), menyebutnya lebih lengkap: «أحمد بن موسى بن إسحاق الحمار الأسدي الكوفي», dan mengulangi guru-guru Waddah bin Yahya, Makhul bin Ibrahim, dan Abu Nu'aym al-Mala'i.
+3. Al-Sam'ani, *al-Ansab*, edisi al-Jinan wa al-Fikr, 2/253, [book 1660, page 761](https://shamela.ws/book/1660/761), mengulang bentuk identitas yang sama.
+4. Ibn Makula, *al-Ikmal*, 2/542–543, [pages 1197–1198](https://shamela.ws/book/843/1197), menyebut «أحمد بن موسى بن إسحاق الحمار» pada pembahasan al-Himār; di halaman berikutnya mengidentifikasi nisbahnya sebagai al-Asadi al-Kufi, menyebut guru-gurunya, dan menyebut murid yang meriwayatkan darinya.
+5. Ibn al-Khatib, *Tarikh Baghdad*, 4/479, [book 736, page 2099](https://shamela.ws/book/736/2099), memuat sanad lain melalui «أحمد بن موسى الحمار الكوفي» yang meriwayatkan dari Muhammad bin 'Abd Allah al-Razi.
+
+**Kesimpulan identitas:** sangat kuat bahwa Ahmad bin Musa al-Asadi pada A-02 adalah Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi. Nama, nisbah, dan bentuk ringkasannya cocok dengan beberapa sumber rijal/ansab.
+
+**Batas penilaian perawi:** sumber-sumber yang dibaca memberi identitas, guru, murid, serta keberadaan riwayatnya, tetapi belum ditemukan penilaian eksplisit jarh atau ta'dil terhadap Ahmad bin Musa sendiri. Jangan memindahkan kalimat «كُوفِيٌّ صُوَيْلِحٌ» pada *Mizan al-I'tidal* 4/202 (https://shamela.ws/book/1692/2232) sebagai ta'dil Ahmad bin Musa; kalimat itu adalah ucapan Ahmad bin Musa tentang Musa bin Abi Habib dalam biografi Musa, bukan penilaian atas Ahmad al-Himār. Demikian pula, pujian «لا بأس به» pada *Tahdhib al-Tahdhib* 10/366 (https://shamela.ws/book/1278/8116) merujuk kepada 'Awn bin Abi Juhaifah yang sedang dibahas, bukan kepada Ahmad bin Musa yang hanya disebut sebagai salah satu muridnya.
+
+Dalam jalur A-02, teks al-Isfahani secara eksplisit menyebut «حدثنا أحمد بن موسى الأسدي» dari Umar bin Harun. Identifikasi kuat dengan Ahmad al-Himār membuat nisbah itu sangat mungkin tepat; tetapi sumber biografi yang dibaca belum memberi saksi kedua bahwa ia memang meriwayatkan dari Umar bin Harun. Daftar guru al-Sam'ani memuat Waddah, Makhul, Abu Nu'aym, dan «غيرهم», sehingga tidak menyebut Umar secara khusus bukan bukti bahwa hubungan itu mustahil.
+
+### J-02 — al-Mundhir bin Muhammad bin al-Mundhir pada no.373
+
+Teks al-Isfahani no.373 menulis dengan jelas «المنذر بن محمد بن المنذر». Audit silang sumber rijal mengungkap beberapa penyebutan yang tampak terpisah:
+
+1. Al-Dhahabi, *Mizan al-I'tidal*, 4/182, [book 1692, page 2212](https://shamela.ws/book/1692/2212), mencantumkan:
+   - no.8763: «منذر بن محمد بن المنذر. عن أبيه، وعنه ابن عقدة. قال الدارقطني: ليس بالقوي».
+   - no.8764: «منذر بن محمد القابوسي. قال الدارقطني: مجهول».
+2. Ibn Hajar, *Lisan al-Mizan*, edisi Abu Ghuddah, 8/153–154, [pages 4335–4336](https://shamela.ws/book/36357/4335), mencatat no.7915 sebagai «منذر بن محمد بن المنذر» lalu no.7915 مكرر sebagai «منذر بن محمد القابوسي». Pada entri kedua Ibn Hajar menulis «وهو الذي قبله فيما أرى», yaitu menurut penilaiannya kedua penyebutan itu merujuk kepada orang yang sama.
+3. Catatan editor pada *Lisan al-Mizan* 8/154 menguatkan identitas tersebut dengan rujukan *Rijal al-Najashi* yang menyebut nama lengkap: «منذر بن محمد بن المنذر بن سعيد بن أبي الجهم القابوسي، أبو القاسم».
+4. Al-Daraqutni, *Su'alat al-Hakim li al-Daraqutni*, hlm.157, no.234, [book 5950, page 73](https://shamela.ws/book/5950/73), memberi penilaian langsung: «المنذر بن محمد القابوسي متروك».
+5. Ibn Hajar dalam *Lisan al-Mizan* 8/154 juga menukil laporan Ibn al-Muwaqq bahwa al-Barqani bertanya kepada al-Daraqutni tentang orang ini, lalu al-Daraqutni menjawab «متروك الحديث».
+
+**Kesimpulan identitas dan jarh:** identifikasi perawi al-Isfahani no.373 sebagai al-Mundhir al-Qabusi sangat kuat menurut penyatuan yang dilakukan Ibn Hajar, karena bentuk nama A-02 «المنذر بن محمد بن المنذر» cocok dengan nama lengkap al-Qabusi yang disebut dalam catatan editor. Namun, karena Ibn Hajar sendiri menulis «فيما أرى», hubungan identitas ini dipertahankan sebagai tarjih kuat, bukan kepastian tanpa sisa.
+
+**Pembedaan penilaian:** sumber yang dibaca memuat tiga bentuk atribusi kepada al-Daraqutni:
+- «ليس بالقوي» pada Mizan no.8763;
+- «مجهول» pada Mizan no.8764;
+- «متروك» dalam *Su'alat al-Hakim* no.234, dan laporan pertanyaan al-Barqani.
+
+Ibn Hajar menilai dua entri Mizan itu sebagai pengulangan untuk orang yang sama. Karena ada perbedaan nukilan penilaian, semuanya dicatat dengan sumber dan atribusinya; jangan menghapus satu nukilan atau memindahkan satu penilaian tanpa menyebut perbedaan sumber.
