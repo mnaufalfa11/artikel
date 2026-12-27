@@ -189,3 +189,13 @@
 3. Lanjutkan upaya menghubungkan Abu Humayd no.1617 dengan kandidat yang dikenal, tetapi jangan memindahkan ta'dil Abu Humayd no.294.
 4. Lengkapi rijal perawi A-02 lain yang belum tuntas, kemudian perbarui matriks.
 5. Jangan menyimpulkan derajat hadis keseluruhan sebelum audit jalur A-01 sampai A-04 dan pengujian independensi selesai.
+
+
+### Tambahan hasil audit al-Mundhir A-02
+
+- [x] Membaca langsung *Tahdhib al-Kamal* 31/521: al-Mizzi mencantumkan «محمد بن المنذر بن سعيد بن أبي الجهم القابوسي، والد المنذر بن محمد».
+- [x] Bukti nasab langsung ini menguatkan bahwa al-Mundhir bin Muhammad pada sanad A-02 merupakan putra Muhammad bin al-Mundhir bin Sa'id al-Qabusi.
+- [x] Menghubungkan bukti nasab ini dengan penggabungan dua entri oleh Ibn Hajar dalam *Lisan al-Mizan* 8/153–154.
+- [ ] Penilaian al-Daraqutni tetap memiliki beberapa redaksi/nukilan berbeda: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث». Semua harus dipertahankan dengan atribusi dan konteks sumber.
+
+**Status:** identitas genealogis al-Qabusi sekarang didukung langsung oleh *Tahdhib al-Kamal*, selain tarjih Ibn Hajar. Namun sanad A-02 tetap belum selesai karena Ahmad bin Muhammad Uthman al-Sayd al-Kufi belum teridentifikasi dan rijal lain masih perlu diaudit.
