@@ -430,3 +430,15 @@ Pencarian longgar (near) «بقية عن عمر بن هارون» menghasilkan 2
 Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) menyebut jalur Ahmad bin Yahya → Hamid bin Yahya → Jarir → «رجل وهو عمر بن هارون» → Dharr bin Yazid → Khalid bin Ma'dan → 'Ubadah bin al-Samit. Ini jalur Umar bin Harun yang berbeda dari no. 1617: perawi setelah Umar ialah Dharr bin Yazid, bukan Tsaur bin Yazid; sahabatnya 'Ubadah, bukan Abu Umamah. Jalur ini tidak menghubungkan Baqiyyah dengan Umar.
 
 **Hasil terbatas:** pencarian frasa eksplisit tidak menemukan bukti Baqiyyah meriwayatkan dari Umar bin Harun. Hasil nihil hanya berlaku pada korpus Shamela yang tersedia dan bentuk frasa yang dicari; tidak membuktikan ketiadaan mutlak. Hipotesis al-Albani tetap mungkin sebagai dugaan, tetapi belum terbukti.
+
+
+## Pembaruan 2026-12-27: penelusuran sumber paralel Ja'far–Abu Humayd
+
+- [x] Membaca *Juz' min Hadith Ibn Shahin* hlm. 351 no. 17 yang muncul pada pencarian kata «أبو حميد عمر بن هارون»; memastikan bahwa sanad tersebut memuat Muhammad bin Harun bin Humayd → Dawud bin Rusyayd → Baqiyyah, bukan Abu Humayd → Umar bin Harun. Temuan ini bukan bukti hubungan Baqiyyah dengan Umar bin Harun.
+- [x] Membaca *Tarikh Dimashq* 30/333 (book_id 71, page_id 13523); menemukan Ja'far bin Ahmad bin Faris al-Asbahani meriwayatkan dari Ahmad bin Abi Humayd al-Aydhaji.
+- [x] Memisahkan Ahmad bin Abi Humayd al-Aydhaji dari «أبو حميد» yang tidak bernama pada al-Syajari no. 1617; tidak ada dasar untuk menyamakan keduanya.
+- [x] Mencatat hasil pencarian tambahan dalam dokumen 15.
+- [ ] Menemukan sumber yang mengidentifikasi Abu Humayd no. 1617 dengan nama lengkap.
+- [ ] Menemukan sanad eksplisit Abu Humayd no. 1617 → Umar bin Harun.
+
+**Status:** identitas Abu Humayd tetap belum terverifikasi. Penemuan Ja'far → Ahmad bin Abi Humayd al-Aydhaji memperluas daftar guru Ja'far yang diketahui, tetapi tidak mengidentifikasi perawi pada no. 1617. Tahap 2 dan 3 tetap berjalan; tidak ada perubahan pada penilaian akhir hadis.
