@@ -71,3 +71,7 @@ Perawi kedua sanad Ibn Majah, Muhammad bin al-Mushaffa, telah diaudit melalui su
 
 ### Perbandingan jalur Umar dan hipotesis tadlis
 - [11-perbandingan-jalur-umar-dan-dugaan-tadlis.md](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md) — membedakan jalur Umar pada hadis Abu Umamah, jalur Makhul menurut al-Daraqutni, dan jalur Ubadah menurut al-Tabarani; menilai batas bukti hipotesis al-Albani.
+
+
+### Sumber lebih awal jalur Umar
+Al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/book/9392/445), memuat jalur Umar → Tsaur → Khalid → Abu Umamah pada hadis malam Id. Tambahan ini dicatat dalam dokumen 11; ia menguatkan dokumentasi jalur Umar, bukan bukti Baqiyyah menerima dari Umar.
