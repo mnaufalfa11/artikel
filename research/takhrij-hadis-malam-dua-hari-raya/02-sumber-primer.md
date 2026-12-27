@@ -187,6 +187,22 @@ Perawi ini meriwayatkan dari Muhammad bin 'Abd Allah al-Hadrami (Mutayyan), pada
 
 **Batas identifikasi:** kesamaan nama inti, nisbah al-Saydalani, dan nisbah al-Kufi mendukung kemungkinan bahwa keduanya orang yang sama. Namun, bentuk nama pada al-Isfahani kehilangan satu «بن», dan belum ditemukan biografi atau sumber lain yang secara eksplisit menghubungkan perawi al-Isfahani dengan perawi *al-Tawalat*. Karena itu keduanya belum boleh dipastikan satu orang.
 
+#### Kualitas sanad paralel dalam al-Tawalat
+
+Sanad no.179 pada *al-Tawalat* tidak boleh digunakan sebagai jalur penguat hadis malam Id karena ia adalah riwayat lain dari 'Abd Allah bin Abi Awfa. Selain itu, di dalamnya terdapat Thabit bin Hammad al-Basri al-'Adawi. Al-Dhahabi, *Mizan al-I'tidal* 1/363 no.1357, [halaman Shamela](https://shamela.ws/book/1692/363), menyebut:
+
+```arabic
+ثَابِتُ بْنُ حَمَّادٍ، أَبُو زَيْدٍ، بَصْرِيٌّ.
+عَنْ ابْنِ جُدْعَانَ، وَيُونُسَ.
+تَرَكَهُ الْأَزْدِيُّ وَغَيْرُهُ.
+وَقَالَ الدَّارَقُطْنِيُّ: ضَعِيفٌ جِدًّا.
+وَقَالَ ابْنُ عَدِيٍّ: وَلِثَابِتٍ أَحَادِيثُ يُخَالِفُ فِيهَا، وَفِي أَسَانِيدِهَا الثِّقَاتُ، وَهِيَ مَنَاكِيرُ.
+```
+
+Dengan demikian, riwayat paralel *al-Tawalat* memuat perawi yang dinilai sangat lemah oleh al-Daraqutni dan memiliki riwayat munkar menurut Ibn 'Adi. Catatan kaki edisi *al-Tawalat* no.179 juga menukil penilaian ini dan menyatakan al-Bukhari dalam *al-Tarikh al-Awsat* 3 menilai hadis tersebut «لا أصل له». Pencarian langsung pada teks *al-Tarikh al-Awsat* yang tersedia belum berhasil menemukan entri itu; karena itu pernyataan tentang al-Bukhari tetap dicatat sebagai **kutipan catatan editor edisi al-Tawalat yang belum diverifikasi langsung dari kitab al-Bukhari**.
+
+**Implikasi:** sanad *al-Tawalat* hanya membantu mencatat adanya varian nama Ahmad bin Muhammad (bin) Uthman al-Saydalani al-Kufi dalam sanad lain. Ia tidak memperkuat hadis malam Id, dan kualitas sanadnya tidak dapat dipakai untuk memberi ta'dil kepada perawi Ahmad tersebut.
+
 #### Pemeriksaan nisbah al-Saydalani
 
 Al-Sam'ani, *al-Ansab*, 8/359–360, [page 3220](https://shamela.ws/book/12317/3220) dan [page 3221](https://shamela.ws/book/12317/3221), menjelaskan bahwa nisbah «الصيدلاني» digunakan bagi penjual obat dan bahan farmasi, dan dikenal pada banyak orang. Oleh sebab itu nisbah al-Saydalani bukan identitas unik, dan kesamaan nisbah tidak cukup untuk menggabungkan dua nama perawi.
