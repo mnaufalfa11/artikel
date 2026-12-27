@@ -122,3 +122,17 @@ Keterangan ini menguatkan secara langsung bahwa ayah al-Mundhir bin Muhammad ada
 **Status al-Mundhir A-02:** identitas genealogis al-Qabusi kini didukung langsung oleh *Tahdhib al-Kamal*. Nukilan jarh al-Daraqutni tetap bervariasi dan harus dicatat masing-masing: «ليس بالقوي», «مجهول», «متروك/متروك الحديث».
 
 **Tugas aktif berikutnya:** lanjutkan pencarian identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi; audit apakah Ahmad al-Himār mempunyai penilaian jarh/ta'dil eksplisit; kemudian lanjutkan penghubung Abu Humayd no.1617 dan sumber primer tambahan untuk A-01–A-04.
+
+## Pembaruan pekerjaan 2026-12-27 — audit Umar bin Harun
+
+Dibaca langsung:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 6/140–141 no.765: https://shamela.ws/book/2170/2644.
+- Al-Mizzi, *Tahdhib al-Kamal* 21/521–527: https://shamela.ws/book/3722/11169.
+
+Al-Mizzi mencantumkan Thawr bin Yazid di antara guru Umar bin Harun. Ini mendukung relasi periwayatan, tetapi bukan pernyataan sama' eksplisit; jalur A-02/A-03/A-04 tetap menulis «عن ثور».
+
+Ibn Abi Hatim mencatat jarh serius terhadap Umar, antara lain «ليس بشيء» dan «كذاب» dari Ibn Ma'in, serta «ضعيف الحديث» dari Abu Hatim. Ia juga memuat kritik Ibn al-Mubarak atas klaim sama' Umar dari Ja'far bin Muhammad. Kritik khusus mengenai Ja'far tidak boleh digeneralisasi sebagai penafian sama' Umar dari Thawr. Al-Mizzi turut menukil laporan yang lebih ringan/positif dari Abu 'Asim, Ahmad bin Sayyar, dan Qutaybah; pertentangan ini didokumentasikan dengan atribusi.
+
+**Dokumen yang diperbarui:** [02-sumber-primer.md](02-sumber-primer.md), [03-matriks-sanad.md](03-matriks-sanad.md), [catatan-perkembangan.md](catatan-perkembangan.md), dan [00-status-penelitian.md](00-status-penelitian.md).
+
+**Tugas aktif berikutnya:** identifikasi Ahmad bin Muhammad Uthman al-Sayd al-Kufi; cari ta'dil/jarh eksplisit Ahmad al-Himār tanpa memindahkan komentar yang ditujukan kepada perawi lain; lanjutkan penghubung Abu Humayd no.1617; lalu perluas sumber primer A-01–A-04.
