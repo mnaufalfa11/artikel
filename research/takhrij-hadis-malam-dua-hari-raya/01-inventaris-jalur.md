@@ -93,7 +93,15 @@ Sumber: Yahya bin al-Husayn al-Syajari, *Tartib al-Amali al-Khamisiyyah*, 2/69, 
 
 **Catatan status riwayat:** redaksi sumber berbunyi «عن أبي أمامة الباهلي قال» lalu matan, tanpa lafaz «عن النبي» atau «قال رسول الله». Karena itu, pada halaman yang dibaca atribusi marfu' tidak eksplisit; jangan mengubahnya menjadi marfu' tanpa pembanding sumber lain.
 
-**Titik pemeriksaan:** «أبو حميد» hanya disebut dengan kunyah. Identitasnya belum terverifikasi. Identifikasi Ja'far sebagai Ja'far bin Ahmad bin Faris kuat secara kontekstual, tetapi nama lengkap tidak ditulis pada sanad no. 1617. Jangan menganggap Abu Humayd no. 1617 sebagai Ahmad al-Mughira al-Himsi hanya karena ada Abu Humayd al-Himsi pada jalur lain.
+**Titik pemeriksaan dan hasil audit identitas:**
+
+1. **Ja'far bin Ahmad:** Al-Syajari hanya menulis nama ini secara ringkas. Abu Muhammad Ibn Hayyan yang menjadi gurunya di sanad ini disebut dengan nama lengkap «عبد الله بن محمد بن جعفر بن حيان». Abu Nu'aym dalam *Tarikh Asbahan* 2/241 (https://shamela.ws/book/1714/4171) menyebut identitas Abu Muhammad tersebut; pada 1/296 (https://shamela.ws/book/1714/1450), Abu Muhammad Ibn Hayyan meriwayatkan langsung dari «جعفر بن أحمد بن فارس». Biografi Ja'far bin Ahmad bin Faris juga ditemukan di *Tabaqat al-Muhaddithin bi-Asbahan* 3/346 no.401 (https://shamela.ws/book/4182/1231) dan *Tarikh Asbahan* 1/295 no.504 (https://shamela.ws/book/1714/1448). Karena perawi sebelumnya pada sanad A-03 adalah Abu Muhammad Ibn Hayyan yang sama, **identifikasi Ja'far sebagai Ja'far bin Ahmad bin Faris sangat kuat secara kontekstual**, meski lafaz «بن فارس» tidak ditulis eksplisit dalam sanad al-Syajari no.1617.
+
+2. **Abu Humayd:** pada no.1617 ia hanya disebut dengan kunyah. Pada no.294 (1/79), al-Syajari menyebut «أبو حميد الحمصي» dari Musa bin Ayyub; *Tabaqat al-Muhaddithin bi-Asbahan* 4/208 (https://shamela.ws/book/4182/1894) juga mencatat nama dan hubungan guru yang sama. Al-Mizzi, *Tahdhib al-Kamal* 1/472–473 no.99 (https://shamela.ws/book/3722/431), mengidentifikasi Abu Humayd al-'Awhi al-Himsi sebagai Ahmad bin Muhammad bin al-Mughira dengan beberapa varian nama; salah satu guru yang dicantumkan ialah Musa bin Ayyub. Ibn Hajar menilainya «صدوق» dalam *Taqrib al-Tahdhib* no.99 (https://shamela.ws/book/8609/10).
+
+3. **Batas identifikasi:** bukti di atas mengenali Abu Humayd al-Himsi pada no.294 sebagai kandidat Ahmad bin Muhammad bin al-Mughira. Akan tetapi, belum ditemukan penghubung eksplisit bahwa Abu Humayd tanpa nisbah pada no.1617 adalah orang yang sama. Daftar guru kandidat dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun; ketiadaan ini hanya petunjuk negatif terbatas, bukan bukti pasti.
+
+**Status A-03:** Ja'far bin Ahmad teridentifikasi kuat sebagai Ja'far bin Ahmad bin Faris; Abu Humayd no.1617 tetap belum teridentifikasi. Jangan pindahkan ta'dil Ahmad al-Mughira al-Himsi kepada perawi no.1617 sebelum ada bukti penghubung.
 
 ### A-04 — Al-Tabarani, al-Mu'jam al-Awsat no. 159
 
