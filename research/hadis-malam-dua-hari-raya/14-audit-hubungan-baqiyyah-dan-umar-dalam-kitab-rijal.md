@@ -97,3 +97,18 @@ Pencarian eksplisit yang telah dilakukan belum menemukan sanad Baqiyyah → Umar
 ### Pembaruan checklist
 - [x] Memeriksa beberapa hasil pencarian «بقية + عمر» yang berpotensi ambigu dan mengidentifikasi Umar bin Musa, Umar al-Dimashqi, serta Umar bin Ja'tham sebagai perawi berbeda.
 - [ ] Menemukan sanad eksplisit Baqiyyah dari Umar bin Harun.
+
+
+## Pemeriksaan frasa eksplisit Baqiyyah → Umar bin Harun — 2026-12-27
+
+Pencarian Shamela dilakukan dengan frasa berurutan berikut:
+- «بقية عن عمر بن هارون» — tidak ditemukan halaman yang cocok.
+- «بقية حدثنا عمر بن هارون» — tidak ditemukan halaman yang cocok.
+- «بقية حدثني عمر بن هارون» — tidak ditemukan halaman yang cocok.
+- «بقية عمر بن هارون» — tidak ditemukan halaman yang cocok sebagai frasa berurutan.
+
+Pencarian longgar (near) «بقية عن عمر بن هارون» menghasilkan 22 halaman, tetapi contoh yang terbaca tidak menunjukkan Umar bin Harun sebagai guru Baqiyyah. Salah satu hasil *al-Kamil fi Du'afa' al-Rijal* Ibn 'Adi 6/14 (https://shamela.ws/book/12579/2688) menyebut «أخبرني عمر بن موسى»; ini Umar bin Musa, bukan Umar bin Harun. Hasil pencarian berdekatan lainnya mencampurkan nama perawi dan kutipan penjelas, sehingga tidak dapat diperlakukan sebagai sanad langsung.
+
+Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) menyebut jalur Ahmad bin Yahya → Hamid bin Yahya → Jarir → «رجل وهو عمر بن هارون» → Dharr bin Yazid → Khalid bin Ma'dan → 'Ubadah bin al-Samit. Ini jalur Umar bin Harun yang berbeda dari no. 1617: perawi setelah Umar ialah Dharr bin Yazid, bukan Tsaur bin Yazid; sahabatnya 'Ubadah, bukan Abu Umamah. Jalur ini tidak menghubungkan Baqiyyah dengan Umar.
+
+**Hasil terbatas:** pencarian frasa eksplisit tidak menemukan bukti Baqiyyah meriwayatkan dari Umar bin Harun. Hasil nihil hanya berlaku pada korpus Shamela yang tersedia dan bentuk frasa yang dicari; tidak membuktikan ketiadaan mutlak. Hipotesis al-Albani tetap mungkin sebagai dugaan, tetapi belum terbukti.
