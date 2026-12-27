@@ -152,3 +152,42 @@ Sumber-sumber yang dibaca menyebut 'Abd al-Rahim bin Zayd al-'Ammi dengan kritik
 Adapun Zayd al-'Ammi, ayahnya, juga mendapat penilaian lemah dari sejumlah kritikus dalam *Tahdhib al-Kamal* 10/57–59. Al-Mizzi menyebut 'Abd al-Rahman dan 'Abd al-Rahim sebagai dua putranya yang berbeda. Jangan memindahkan jarh salah satu kepada yang lain.
 
 **Batas:** register ini mencatat pembacaan sumber dan atribusi penilaian ulama. Ia tidak menetapkan penilaian mandiri atas hadis secara keseluruhan.
+
+## 6. Pembacaan lanjutan untuk audit identitas perawi A-02 sampai A-04
+
+| Perawi/jalur | Kitab yang dibaca | Lokasi | Hasil dan batas |
+|---|---|---|---|
+| Ahmad bin Muhammad Uthman al-Sayd al-Kufi (A-02) | *al-Tawalat*, Abu Musa al-Madini | 2/656, no. 179; [book 30195, page 640](https://shamela.ws/book/30195/640) | Memuat bentuk nama «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad lain. Ini varian nama yang mungkin sama dengan «أحمد بن محمد عثمان» di al-Isfahani no.373, tetapi belum ada bukti identitas eksplisit. |
+| Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi (A-04) | *al-Mu'jam al-Saghir*, al-Tabarani | 1/48, no. 43; [book 13068, page 46](https://shamela.ws/book/13068/46) | Al-Tabarani menyebut nama lengkap, nisbah al-Raqqi, kunyah Abu al-'Abbas, dan nisbah al-Misri. Ia meriwayatkan pada sanad itu dari Yahya bin Sulayman al-Ju'fi. |
+| Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi (A-04) | *Tarikh al-Islam*, al-Dhahabi, edisi Basyar | 6/904, no. 83; [book 35100, page 6836](https://shamela.ws/book/35100/6836) | Al-Dhahabi menyebutnya «أبو العباس الرقي، ثم المصري الأصغر», meriwayatkan dari Yahya bin Sulayman al-Ju'fi, dan meriwayatkan darinya al-Tabarani serta selainnya. Wafat Rabi' al-Awwal 294 H. Tidak ada ta'dil eksplisit pada entri ini. |
+| Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi (A-04) | *Tarikh al-Islam*, al-Dhahabi, edisi al-Tadmuri | 22/88, no. 82; [book 12397, page 10818](https://shamela.ws/book/12397/10818) | Entri yang sama menegaskan kunyah, nisbah, guru, murid, dan tahun wafat 294 H. Catatan kaki merujuk kepada *al-Mu'jam al-Saghir* dan *Tabaqat al-Hanabilah*. |
+| Ahmad bin Yahya bin Hayyan al-Raqqi (A-04) | *Tabaqat al-Hanabilah*, Ibn Abi Ya'la, edisi al-Fiqi | 1/84, no. 81; [book 9543, page 86](https://shamela.ws/book/9543/86) | Disebut sebagai salah seorang yang meriwayatkan dari Imam Ahmad. Nama di sini lebih ringkas, tanpa penyebutan «بن خالد»; konsisten dengan nisbah al-Raqqi tetapi tidak memberi penilaian jarh wa ta'dil. |
+| Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi (A-04) | *al-Ikmal*, Ibn Makula | 2/186; [book 843, page 841](https://shamela.ws/book/843/841) | Menyebut Khalid bin Hayyan Abu Yazid al-Khazzaz al-Raqqi sebagai kakek Ahmad dan menyatakan Ahmad berada di Mesir. Ini keterangan nasab/tempat, bukan ta'dil. |
+| Abu Humayd (A-03) | *Tartib al-Amali al-Khamisiyyah*, al-Syajari | 1/79, no. 294; [book 9392, page 69](https://shamela.ws/book/9392/69) | Menyebut «أبو حميد الحمصي» dari Musa bin Ayyub. Pada no.1617, 2/69, kunyah Abu Humayd muncul tanpa nisbah dan meriwayatkan dari Umar bin Harun. Kedua kemunculan belum terbukti berasal dari orang yang sama. |
+
+### 6.1 Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02
+
+Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». Dalam *al-Tawalat* 2/656 no.179, Abu Musa al-Madini menulis «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad yang berbeda, dari 'Abd Allah bin Abi Awfa. Kesamaan nama inti dan nisbah membuatnya menjadi paralel yang patut dicatat, tetapi tambahan «بن» dan tidak adanya biografi/penghubung eksplisit mencegah penetapan bahwa keduanya pasti orang yang sama.
+
+Catatan kaki *al-Tawalat* pada halaman itu mengkritik Thabit bin Hammad pada sanad tersebut; kritik itu bukan jarh terhadap Ahmad bin Muhammad bin Uthman. Pencarian nama persis dan varian nama dalam sejumlah kitab rijal yang tersedia (termasuk *Tahdhib al-Kamal*, *Tahdhib al-Tahdhib*, *al-Jarh wa al-Ta'dil*, *Mizan al-I'tidal*, dan *Taqrib al-Tahdhib*) belum menemukan entri atau penilaian eksplisit untuk perawi ini. Pencarian frasa di *Tarikh Baghdad* juga belum menemukan entri khusus yang cocok. **Status: identitas rijal belum terverifikasi; tidak ditemukan jarh atau ta'dil eksplisit dalam sumber yang diperiksa.**
+
+Nama Muhammad bin Uthman bin Thabit al-Saydalani yang ditemukan dalam *Tarikh Baghdad* 4/78 adalah tokoh lain yang namanya berbeda. Tidak ada bukti bahwa Ahmad yang sedang diteliti adalah putra atau kerabatnya; karena itu ta'dil Muhammad bin Uthman tidak boleh dipindahkan kepada Ahmad.
+
+### 6.2 Abu Humayd pada A-03
+
+Pencarian frasa persis «أبو حميد» dalam *Tartib al-Amali al-Khamisiyyah* hanya menghasilkan dua halaman:
+- 1/79 no.294: «أبو حميد الحمصي» meriwayatkan dari Musa bin Ayyub.
+- 2/69 no.1617: «أبو حميد» tanpa nisbah meriwayatkan dari Umar bin Harun.
+
+Ini menunjukkan adanya dua kemunculan kunyah dalam kitab yang sama, tetapi bukan bukti bahwa orangnya sama. Identifikasi Abu Humayd al-Himsi pada no.294 dengan Ahmad bin Muhammad bin al-Mughira al-Himsi didukung sumber lain; namun belum ditemukan penghubung Ja'far bin Ahmad bin Faris → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* yang telah diperiksa mencantumkan Musa bin Ayyub tetapi tidak menyebut Umar bin Harun. Ketidakmunculan itu hanya indikasi negatif terbatas, bukan penafian mutlak.
+
+**Status A-03:** Abu Humayd no.1617 tetap belum teridentifikasi. Jangan pindahkan kunyah/nisbah dan ta'dil kandidat Abu Humayd al-Himsi no.294 kepada perawi no.1617.
+
+### 6.3 Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi pada A-04
+
+Pembacaan langsung *al-Mu'jam al-Saghir* no.43 menyebut bentuk nama lengkap dan kunyah «أبو العباس». *Tarikh al-Islam* al-Dhahabi 6/904 dan edisi al-Tadmuri 22/88 memberi keterangan «الرقي ثم المصري الأصغر», guru Yahya bin Sulayman al-Ju'fi, perawi darinya al-Tabarani dan selainnya, serta wafat pada Rabi' al-Awwal 294 H. *Tabaqat al-Hanabilah* 1/84 juga menyebut Ahmad bin Yahya bin Hayyan al-Raqqi sebagai salah seorang yang meriwayatkan dari Imam Ahmad. Ibn Makula menguatkan hubungan nasabnya dengan Khalid bin Hayyan.
+
+Keterangan-keterangan ini menguatkan identitas dan aktivitas periwayatannya. Namun, tidak satu pun dari halaman yang dibaca memberi penilaian eksplisit «ثقة», «صدوق», atau jarh lain terhadap Ahmad bin Yahya. **Status: identitas, kunyah, nisbah, sebagian guru/murid, dan tahun wafat telah teridentifikasi; jarh wa ta'dil khusus belum ditemukan dalam sumber yang diperiksa.**
+
+Periwayatan A-04 dari Hāmid bin Yahya tidak boleh disamakan dengan rute lain yang menyebut Yahya bin Sulayman. Banyaknya murid al-Tabarani atau jumlah riwayat seorang guru tidak dengan sendirinya menjadi ta'dil eksplisit.
+
