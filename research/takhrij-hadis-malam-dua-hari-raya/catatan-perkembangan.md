@@ -235,7 +235,7 @@ Sumber langsung:
 - Ibn Hajar, *Taqrib al-Tahdhib* hlm.507 no.6304: https://shamela.ws/book/8609/433.
 - Ibn Hibban, *al-Majruhin* 1/88: https://shamela.ws/book/151099/81.
 
-Nama lengkap: Muhammad bin Musaffa bin Bahlul al-Qurashi, Abu 'Abd Allah al-Himsi. Al-Mizzi dan Ibn Hajar mencantumkan Baqiyyah sebagai gurunya serta Abu Ahmad al-Marrar bin Hamuwiyah sebagai muridnya.
+Nama lengkap: Muhammad bin Musaffa bin Bahlul al-Qurashi, Abu 'Abd Allah al-Himsi. Al-Mizzi mencantumkan Baqiyyah sebagai salah satu gurunya. Hubungan al-Marrar → Muhammad pada sanad Ibn Majah dinyatakan eksplisit oleh Ibn Hajar, *Tahdhib al-Tahdhib* 12/331: «وروى ابن ماجه أيضًا عن أبي أحمد المرار ابن حمويه عنه».
 
 Penilaian:
 - Abu Hatim: «صدوق».
@@ -259,13 +259,27 @@ Ibn Hajar memasukkannya ke tingkat keempat mudallis. Definisi tingkat keempat: r
 
 **Penerapan pada A-01:** sanad Ibn Majah menyebut Muhammad → Baqiyyah dengan «حدثنا», tetapi Baqiyyah → Thawr dengan «عن». Terdaftarnya Thawr sebagai guru Baqiyyah membuktikan hubungan periwayatan umum yang tercatat dalam kitab rijal; hal itu tidak mengubah lafaz mu'an'an pada hadis Ibn Majah menjadi pernyataan sama' eksplisit.
 
-### Status A-01 setelah audit dua perawi
+### Pembaruan 2026-12-27 — Audit al-Marrar, Thawr, dan Khalid pada A-01
 
-- Identitas, hubungan guru-murid, dan penilaian ulama atas Muhammad bin al-Mushaffa telah dicatat.
-- Profil rijal Baqiyyah dan klasifikasi tadlisnya telah diverifikasi langsung.
-- Sambungan Muhammad → Baqiyyah memakai «حدثنا».
-- Sambungan Baqiyyah → Thawr pada hadis yang diteliti tetap «عن».
-- Audit Abu Ahmad al-Marrar, Thawr, Khalid bin Ma'dan, dan Abu Umamah serta kesinambungan sambungan berikutnya belum selesai.
-- Tidak ada penetapan derajat akhir hadis pada tahap ini.
+Sumber yang dibaca langsung:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 8/443 no.2024, [page 3690](https://shamela.ws/book/2170/3690): mencatat al-Marrar bin Hamuwiya Abu Ahmad dan menyatakan Abu Hatim mendengar darinya di Hamadhan.
+- Al-Dhahabi, *Tarikh al-Islam* 6/213–214 no.541, [pages 6149–6150](https://shamela.ws/book/35100/6149): menyebut Ibn Majah meriwayatkan dari al-Marrar dari Muhammad bin al-Mushaffa; al-Marrar «وكان من كبار الأئمة». Al-Dhahabi menukil dari Shirawayh: «وكان المرار ثقة عالما فقيها سنيا».
+- Al-Mizzi, *Tahdhib al-Kamal* 27/353–355, [pages 14743–14745](https://shamela.ws/book/3722/14743), mengutip riwayat pujian yang sama.
+- Ibn Hajar, *Tahdhib al-Tahdhib* 12/331 no.6685, [page 9631](https://shamela.ws/book/1278/9631): menyatakan Ibn Majah meriwayatkan dari Abu Ahmad al-Marrar bin Hamuwiya dari Muhammad bin al-Mushaffa.
+- Al-Bukhari, *al-Tarikh al-Kabir* 2/656 no.2113, [page 1411](https://shamela.ws/book/113/1411): Thawr bin Yazid «سمع خالد بن معدان».
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 2/468–469 no.1904, [pages 873–874](https://shamela.ws/book/2170/873): Ibn Ma'in «ثور بن يزيد ثقة»; Abu Hatim «ثور بن يزيد صدوق حافظ»; Ahmad «ليس به بأس»; dan Ibn Ishaq «وكان ثقة». Sufyan al-Thawri memberi peringatan karena Qadari, bukan karena menolak ketelitian periwayatan secara eksplisit.
+- Abu Ahmad al-Hakim, *al-Asami wa al-Kuna* 3/112 no.2130, [page 2174](https://shamela.ws/book/625/2174), juga menegaskan Thawr mendengar Khalid.
+- Al-Bukhari, *al-Tarikh al-Kabir* 3/603–605 no.3479, [pages 2085–2087](https://shamela.ws/book/113/2085), dan al-Kalabadhi, *Rijal Sahih al-Bukhari* 1/228 no.302, [page 204](https://shamela.ws/book/10902/204), mencatat Khalid bin Ma'dan mendengar Abu Umamah.
+- Al-Mizzi, *Tahdhib al-Kamal* 8/167–170 no.1653, [pages 3879–3882](https://shamela.ws/book/3722/3879), menghimpun penilaian terhadap Khalid; al-'Ijli menilainya «شامي تابعي ثقة».
 
-**Tugas berikutnya:** lengkapi rijal dan kesinambungan perawi A-01 yang tersisa, lalu kembalikan perhatian ke perawi A-02 yang identitasnya belum pasti.
+**Ringkasan sambungan A-01:**
+1. Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa: dinyatakan eksplisit oleh Ibn Hajar dan al-Dhahabi dalam pembahasan sanad Ibn Majah.
+2. Muhammad → Baqiyyah: «حدثنا بقية».
+3. Baqiyyah → Thawr: «عن ثور»; sama' pada riwayat Ibn Majah ini belum dinyatakan.
+4. Thawr → Khalid: sama' eksplisit menurut al-Bukhari dan Abu Ahmad al-Hakim.
+5. Khalid → Abu Umamah: sama' eksplisit menurut al-Bukhari dan al-Kalabadhi.
+6. Abu Umamah → Nabi ﷺ: Ibn Majah menulis «عن أبي أمامة عن النبي»; Abu Umamah adalah sahabat.
+
+**Status A-01:** audit awal semua perawi dalam sanad dan kesinambungan telah dilakukan. Masalah yang tersisa untuk analisis A-01 adalah an'anah Baqiyyah dari Thawr, bukan hubungan Thawr–Khalid atau Khalid–Abu Umamah. Ini belum menjadi keputusan akhir derajat hadis.
+
+**Tugas berikutnya:** lanjutkan audit identitas A-02 dan Abu Humayd pada A-03, lalu perluas inventaris sumber primer bagi hadis dua malam Id.
