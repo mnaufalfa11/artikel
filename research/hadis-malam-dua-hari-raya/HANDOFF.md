@@ -26,3 +26,7 @@ Sebelum melanjutkan riset substansi, selesaikan audit pemisahan dokumen lama:
 
 ## Larangan
 Jangan menyatakan hipotesis al-Albani terbukti hanya karena ada jalur Umar dari Tsaur. Jangan menggabungkan jalur Makhul/Mu'adz, Ubadah, dan Ibn Majah tanpa pemetaan sanad yang jelas. Jangan memindahkan kesimpulan proyek B ke proyek takhrij.
+
+## Hubungan antarproyek
+
+Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan penggunaan data bersama, rujukan silang, pencatatan dampak, dan pemisahan kesimpulan. Proyek ini tetap bertanggung jawab atas analisis dan status penelitiannya sendiri.
