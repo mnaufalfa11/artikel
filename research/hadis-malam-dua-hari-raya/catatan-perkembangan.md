@@ -544,3 +544,18 @@ Sumber yang dibaca:
 Al-Mizzi menyebut sejumlah guru Ahmad al-Mughira, tetapi tidak mencantumkan Umar bin Harun. *Tabaqat al-Muhaddithin* juga memuat Abu Humayd al-Himsi dalam sanad dari Musa bin Ayyub. Namun, semua ini belum membuktikan bahwa Abu Humayd pada al-Syajari no. 1617 adalah Ahmad al-Mughira, sebab belum ditemukan sanad Ja'far → Ahmad al-Mughira, atau Ahmad al-Mughira → Umar bin Harun.
 
 Kesimpulan: kandidat al-Himsi diperkuat sebagai identitas perawi nyata, tetapi tidak boleh dipastikan sebagai Abu Humayd no. 1617. Tidak ada perubahan status akhir hadis.
+
+
+## 2026-12-27 — Audit lanjutan kandidat Abu Humayd al-Himsi
+
+Sumber yang dibaca:
+
+1. *Syu'ab al-Iman* al-Bayhaqi, edisi al-Rushd, 3/264 (book_id 10660, page_id 1421): https://shamela.ws/book/10660/1421.
+2. *Tahdhib al-Kamal* al-Mizzi, 1/472–473 no. 99 (book_id 3722, page_id 431–432): https://shamela.ws/book/3722/431.
+3. *Tabaqat al-Muhaddithin bi-Asbahan* Abu al-Syaikh, 4/208 (book_id 4182, page_id 1894): https://shamela.ws/book/4182/1894.
+
+*Syu'ab al-Iman* menyebut Abu Humayd dalam sanad dan catatan tahqiq mengidentifikasikannya sebagai Ahmad bin Muhammad bin al-Mughira bin Sinan, dengan beberapa variasi nama dan nisbah, serta wafat 264 H. Ini mengonfirmasi bahwa Abu Humayd al-Himsi adalah perawi yang dikenal dan bernama lengkap.
+
+Al-Mizzi menyebut sejumlah guru Ahmad al-Mughira, tetapi tidak mencantumkan Umar bin Harun. *Tabaqat al-Muhaddithin* juga memuat Abu Humayd al-Himsi dalam sanad dari Musa bin Ayyub. Namun, semua ini belum membuktikan bahwa Abu Humayd pada al-Syajari no. 1617 adalah Ahmad al-Mughira, sebab belum ditemukan sanad Ja'far → Ahmad al-Mughira, atau Ahmad al-Mughira → Umar bin Harun.
+
+Kesimpulan: kandidat al-Himsi diperkuat sebagai identitas perawi nyata, tetapi tidak boleh dipastikan sebagai Abu Humayd no. 1617. Tidak ada perubahan status akhir hadis.
