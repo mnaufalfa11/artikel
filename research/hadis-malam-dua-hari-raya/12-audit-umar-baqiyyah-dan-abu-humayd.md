@@ -345,3 +345,14 @@ Dalam *Tabaqat al-Muhaddithin* jilid 4, halaman 237, biografi Abdullah bin Ja'fa
 - [ ] Cari sumber rijal lebih awal yang menyebut hubungan Ahmad al-Mughira dengan Umar bin Harun.
 - [ ] Lanjutkan pencarian bukti spesifik Baqiyyah → Umar bin Harun untuk hadis malam dua hari raya.
 - [ ] Pertahankan status Tahap 2 berjalan sampai mata rantai yang relevan dan penilaian rijalnya cukup terverifikasi.
+
+
+### 7. Penguat identifikasi Ja'far dari *Tarikh Baghdad*
+
+Penelusuran tambahan dalam *Tarikh Baghdad* al-Khatib al-Baghdadi menemukan beberapa penyebutan Ja'far bin Ahmad bin Faris al-Asbahani:
+
+- *Tarikh Baghdad* 3/119, biografi no. 739, menyebut Muhammad bin Hamkan bin Yusuf Abu Muslim al-Qattan al-Karji datang ke Baghdad dan meriwayatkan dari «جعفر بن أحمد بن فارس الأصبهاني». Sumber: https://shamela.ws/book/736/1033.
+- *Tarikh Baghdad* 4/31 memuat sanad: Muhammad bin Ahmad bin Ya'qub → Muhammad bin Nu'aym al-Dabbi → Abu 'Abd Allah Ibn Battah → «سمعت جعفر بن أحمد بن فارس يقول». Sumber: https://shamela.ws/book/736/1653.
+- *Tarikh Baghdad* 1/506 dan 1/509 memuat beberapa jalur melalui putranya, Abdullah bin Ja'far bin Ahmad bin Faris. Contoh: https://shamela.ws/book/736/216 dan https://shamela.ws/book/736/219.
+
+Data ini menguatkan bahwa Ja'far bin Ahmad bin Faris adalah perawi Asbahani yang dikenal dan menjadi sumber periwayatan bagi sejumlah murid. Namun, contoh-contoh yang terbaca belum menghubungkan Ja'far dengan Abu Humayd atau Ahmad bin Muhammad al-Mughira. Karena itu, hasil ini menguatkan identitas Ja'far, bukan identitas Abu Humayd pada no. 1617.
