@@ -629,3 +629,53 @@ Catatan varian naskah pada halaman yang sama menerangkan bahwa sebagian naskah m
 | Abu Umamah → Nabi ﷺ | Ibn Majah: «عن أبي أمامة عن النبي» | Sahabat; marfu' eksplisit |
 
 **Kesimpulan status A-01:** setelah pemeriksaan ini, empat sambungan selain Baqiyyah → Thawr memiliki bukti eksplisit atau relasi sanad yang dinyatakan langsung sumber. Titik yang masih perlu dianalisis pada jalur A-01 adalah mu'an'an Baqiyyah dari Thawr menurut klasifikasi tadlis tingkat keempat Ibn Hajar. Ini deskripsi struktur sanad, bukan kesimpulan akhir derajat hadis.
+
+## 10. Pembacaan tambahan hasil perluasan pencarian (2026-12-27)
+
+| Materi | Sumber | Lokasi | Status |
+|---|---|---|---|
+| Riwayat Ibn Kurdus: dua malam Id dan pertengahan Sya'ban | *Mu'jam Shuyukh Ibn al-A'rabi*, Ibn al-A'rabi | 3/1047, no.2252; [page 2201](https://shamela.ws/book/21494/2201) | Dibaca langsung; sanad melalui Mufaddal bin Fadalah, Isa bin Ibrahim, Salamah bin Sulayman, Marwan bin Salim, Ibn Kurdus, ayahnya |
+| Riwayat Ibn Kurdus | *Ma'rifat al-Sahabah*, Abu Nu'aym | 5/2414, no.5908; [page 8112](https://shamela.ws/book/10490/8112) | Dibaca langsung; sanad bagian atas berbeda lalu bertemu pada Mufaddal |
+| Jarh Marwan dan penilaian hadis Ibn Kurdus | *Mizan al-I'tidal*, al-Dhahabi | 3/308–309; [pages 1659–1660](https://shamela.ws/book/1692/1659) | Dibaca langsung; al-Dhahabi: «وهذا حديث منكر مرسل» |
+| Biografi Marwan bin Salim al-Jazari | *Mizan al-I'tidal*, al-Dhahabi | 4/90–91; [pages 2120–2121](https://shamela.ws/book/1692/2120) | Dibaca langsung; memuat jarh dari Ahmad, al-Daraqutni, al-Bukhari, Muslim, Abu Hatim, Abu 'Urubah, dan Ibn 'Adi |
+| Penilaian Marwan pada riwayat Ibn Kurdus | *al-Isabah*, Ibn Hajar | 5/434; [page 2816](https://shamela.ws/book/9767/2816) | Dibaca langsung; Ibn Hajar: «متروك متهم بالكذب» |
+| Penilaian hadis Ibn Kurdus dan jalur Abu al-Darda | *al-Talkhis al-Habir*, Ibn Hajar | 2/190–191; [pages 910–911](https://shamela.ws/book/1581/910) | Dibaca langsung; menguraikan variasi riwayat dan menyebut Marwan «تالف» |
+| Riwayat lima malam dari Khalid bin Ma'dan | *Fada'il Shahr Rajab*, al-Khallal | hlm.75, no.17; [page 22](https://shamela.ws/book/12744/22) | Dibaca langsung; berakhir pada perkataan Khalid, bukan marfu' |
+| Penyebutan ulang atsar lima malam | *al-Talkhis al-Habir*, Ibn Hajar | 2/161; [book 21601, page 663](https://shamela.ws/book/21601/663) | Dibaca langsung; menukil al-Khallal |
+| Penyebutan ulang atsar lima malam | *al-Badr al-Munir*, Ibn al-Mulaqqin | 5/40; [book 5922, page 2549](https://shamela.ws/book/5922/2549) | Dibaca langsung; menukil al-Khallal |
+| Riwayat Abu al-Darda edisi al-Turki | *al-Sunan al-Kubra*, al-Bayhaqi | 6/627, no.6365; [page 3710](https://shamela.ws/book/148486/3710) | Dibaca langsung; sanad melalui al-Syafi'i dan Ibrahim bin Muhammad, mauquf pada Abu al-Darda |
+| Riwayat Abu al-Darda edisi al-Rushd | *Shu'ab al-Iman*, al-Bayhaqi | 5/287, no.3438; [page 2556](https://shamela.ws/book/10660/2556) | Dibaca langsung; catatan editor menyebut Ibrahim bin Muhammad bin Abi Yahya matruk |
+| Riwayat Abu al-Darda edisi Zaghlul | *Shu'ab al-Iman*, al-Bayhaqi | 3/341, no.3711; [page 1423](https://shamela.ws/book/748/1423) | Dibaca langsung; sanad inti sama, bukan jalur baru |
+| Kritik al-Haythami atas riwayat 'Ubadah | *Majma' al-Zawa'id*, al-Haythami | 2/198, no.3203; [page 528](https://shamela.ws/book/61/528) | Dibaca langsung; Umar bin Harun disebut, dan «الغالب عليه الضعف» |
+| Penilaian al-Albani atas riwayat 'Ubadah | *Silsilah al-Ahadith al-Da'ifah*, al-Albani | 2/11, no.520; [page 836](https://shamela.ws/book/12762/836) | Dibaca langsung; al-Albani menilai riwayat tersebut «موضوع»; dicatat sebagai pendapatnya, bukan kesimpulan Proyek A |
+
+### 10.1 B-05 — riwayat Ibn Kurdus
+
+Ibn al-A'rabi, *Mu'jam Shuyukh Ibn al-A'rabi* 3/1047 no.2252 dan Abu Nu'aym, *Ma'rifat al-Sahabah* 5/2414 no.5908, memuat redaksi:
+
+```arabic
+مَنْ أَحْيَا لَيْلَتَيِ الْعِيدِ وَلَيْلَةَ النِّصْفِ مِنْ شَعْبَانَ، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+```
+
+Dalam *Mizan al-I'tidal* 3/308, al-Dhahabi setelah mengutip sanadnya menyatakan «وهذا حديث منكر مرسل». Pada biografi Marwan bin Salim al-Jazari, 4/90, al-Dhahabi menukil antara lain:
+- Ahmad dan selainnya: «ليس بثقة».
+- Al-Daraqutni: «متروك».
+- Al-Bukhari, Muslim, dan Abu Hatim: «منكر الحديث».
+- Abu 'Urubah: «يضع الحديث».
+- Ibn 'Adi: «عامة أحاديثه لا يتابعه الثقات عليه».
+
+Ibn Hajar dalam *al-Isabah* 5/434 juga menyebut Marwan: «متروك متهم بالكذب». Tidak ada identifikasi yang dibuktikan untuk ayah Ibn Kurdus; jangan menetapkan namanya atau status sahabatnya dari redaksi yang tidak menyebut nama.
+
+### 10.2 B-06 — riwayat lima malam dari Khalid bin Ma'dan
+
+*Fada'il Shahr Rajab* al-Khallal no.17 memuat sanad yang berakhir pada Khalid bin Ma'dan dan perkataan tentang lima malam: awal Rajab, pertengahan Sya'ban, Fitri, Adha, dan Asyura. Ini adalah perkataan yang dinisbatkan kepada Khalid, bukan sabda Nabi ﷺ. Pencantuman ulang oleh Ibn Hajar dan Ibn al-Mulaqqin dalam kitab takhrij tidak mengubah status redaksi asalnya menjadi marfu'.
+
+### 10.3 B-02 — riwayat mauquf Abu al-Darda
+
+Al-Bayhaqi memuat satu inti sanad pada *al-Sunan al-Kubra* edisi al-Turki 6/627 no.6365 dan dua edisi *Shu'ab al-Iman*: al-Rushd 5/287 no.3438 serta Zaghlul 3/341 no.3711. Ketiganya berporos pada al-Syafi'i → Ibrahim bin Muhammad → Thawr → Khalid → Abu al-Darda. Matan berhenti pada Abu al-Darda. Jangan menghitung penempatan/edisi berbeda sebagai jalur independen.
+
+Catatan editor edisi al-Rushd menyebut Ibrahim bin Muhammad bin Abi Yahya al-Aslami sebagai «متروك». Catatan editor ini bukan kalimat al-Bayhaqi. Ibn Hajar dalam *al-Talkhis al-Habir* 2/191 mengidentifikasi riwayat al-Syafi'i itu sebagai mauquf pada Abu al-Darda.
+
+### 10.4 Penilaian jalur 'Ubadah dari al-Haythami dan al-Albani
+
+Al-Haythami dalam *Majma' al-Zawa'id* 2/198 no.3203 mencatat riwayat 'Ubadah dari al-Tabarani dalam *al-Kabir* dan *al-Awsat*, lalu menyebut Umar bin Harun al-Balkhi dan berkata «والغالب عليه الضعف». Al-Albani dalam *Silsilah al-Ahadith al-Da'ifah* 2/11 no.520 menilainya «موضوع» dengan alasan jarh Umar bin Harun. Ini dicatat sebagai penilaian masing-masing ulama atas riwayat 'Ubadah; tidak otomatis menjadi kesimpulan Proyek A atas hadis Ibn Majah atau semua jalur yang terkait.
