@@ -192,3 +192,16 @@ Ini membuktikan bahwa Baqiyyah pernah menerima riwayat langsung dari Tsaur pada 
 Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), juga mencatat riwayat Ibn Musaffa → Baqiyyah → Tsaur → Aban → Anas. Ibn Musaffa adalah murid Baqiyyah yang sama pada sanad Ibn Majah no. 1782, tetapi matannya berbeda. Ibn ‘Adi menyebut varian lain «عن بقية عن ثور عمن حدثه عن أنس»; perantara yang tidak disebut berada setelah Tsaur, bukan antara Baqiyyah dan Tsaur.
 
 **Implikasi matriks:** hubungan Baqiyyah–Tsaur secara umum terbukti dan bukan sekadar asumsi. Akan tetapi, sanad Ibn Majah no. 1782 tetap mu‘an‘an («عن ثور»), bukan «حدثني ثور». Sama‘ pada riwayat lain tidak otomatis menghapus persoalan ‘an‘anah pada hadis ini. Tidak ada bukti dari temuan ini bahwa Umar bin Harun adalah guru yang digugurkan Baqiyyah dalam hadis dua malam Id.
+
+
+## Pembaruan rijal J-01: Muhammad bin al-Mushaffa
+
+Nama lengkap: محمد بن مصفى بن بهلول القرشي أبو عبد الله الحمصي. Ibn Hajar menyebut Baqiyyah sebagai gurunya dan Abu Ahmad al-Marrar sebagai muridnya (*Tahdhib al-Tahdhib* 12/331–332; https://shamela.ws/book/1278/9631).
+
+- Abu Hatim: «صدوق» (*al-Jarh wa al-Ta‘dil* 8/104; https://shamela.ws/book/2170/3351).
+- Al-Nasa'i: «صالح» (dinukil al-Mizzi, *Tahdhib al-Kamal* 26/468).
+- Salih bin Muhammad: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير» (*Tahdhib al-Tahdhib* 12/332; https://shamela.ws/book/1278/9632).
+- Ibn Hajar: «صدوق له أوهام وكان يدلس» (*Taqrib al-Tahdhib* no. 6304; https://shamela.ws/book/8609/433).
+- Abu Zur‘ah al-Dimashqi, melalui Ibn Jusha dalam kutipan Ibn Hibban: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث» (*al-Majruhin* 1/88; https://shamela.ws/book/151099/81). Makna teknisnya belum ditetapkan.
+
+Sighat «حدثنا بقية» dalam sanad Ibn Majah secara eksplisit menyatakan penerimaan Muhammad dari Baqiyyah. Tadlis Muhammad bukan masalah tekstual pada sambungan tersebut; penilaian tentang awham dan kritik terhadap ketelitian periwayatannya tetap dicatat untuk evaluasi keseluruhan.
