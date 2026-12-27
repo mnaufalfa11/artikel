@@ -78,3 +78,8 @@ Dengan demikian:
 ## Kesimpulan kerja
 
 Sumber-sumber yang diperiksa memperkuat bukti bahwa Baqiyyah pernah menerima hadis langsung dari Tsaur. Namun, status sanad Ibn Majah no. 1782 tetap perlu diuji berdasarkan bentuk periwayatan pada hadis itu sendiri dan kaidah tadlis Baqiyyah. Temuan ini membatasi klaim tentang Umar bin Harun: ia adalah kandidat yang diajukan al-Albani melalui perbandingan jalur, bukan perantara yang telah dibuktikan secara eksplisit.
+
+
+## Koreksi 2026-12-27: kualitas bukti sama‘ pada riwayat Syu‘ab
+
+Riwayat *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270) yang sebelumnya dicatat sebagai bukti «حدثني ثور بن يزيد» ternyata merupakan hadis «إن أطيب الكسب كسب التجار» yang sama dengan pertanyaan no. 1151 dalam *al-‘Ilal* Ibn Abi Hatim 3/636–637 (https://shamela.ws/book/1350/1874; https://shamela.ws/book/1350/1875). Abu Hatim menilai riwayat itu batil dan menyatakan Abu Taqi tidak ضبط riwayat dari Baqiyyah; catatan kaki edisi menjelaskan bahwa Baqiyyah sebenarnya meriwayatkannya secara mu‘an‘an, sedangkan lafaz sama‘ dari Tsaur keliru dinisbatkan oleh Abu Taqi. Karena itu, contoh *Syu‘ab* ini tidak lagi dihitung sebagai bukti sama‘ yang mapan. Contoh *al-Tamhid* 6/552 tetap berbeda dan perlu audit tersendiri. Rincian lengkap ada di [10-audit-klaim-sama-baqiyyah-dari-tsaur.md](10-audit-klaim-sama-baqiyyah-dari-tsaur.md).
