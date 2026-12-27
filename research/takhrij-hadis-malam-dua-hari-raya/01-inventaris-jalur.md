@@ -462,3 +462,127 @@ Catatan ini tidak boleh disajikan sebagai bukti bersih tanpa menilai lebih lanju
 
 **Ringkasan kesinambungan A-01:** sambungan al-Marrar → Muhammad ditunjukkan langsung oleh Ibn Hajar dan al-Dhahabi; Muhammad → Baqiyyah memakai «حدثنا»; Thawr → Khalid dan Khalid → Abu Umamah dinyatakan dengan sama' eksplisit oleh sumber rijal awal. Sambungan yang masih memerlukan pembahasan khusus adalah Baqiyyah → Thawr yang memakai «عن ثور».
 
+## H. Riwayat tambahan yang ditemukan pada perluasan pencarian
+
+### B-05 — Riwayat Ibn Kurdus: dua malam Id dan malam pertengahan Sya'ban
+
+Redaksi yang ditemukan:
+
+```arabic
+مَنْ أَحْيَا لَيْلَتَيِ الْعِيدِ وَلَيْلَةَ النِّصْفِ مِنْ شَعْبَانَ، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+```
+
+Riwayat ini bukan redaksi identik dengan hadis Ibn Majah no.1782. Ia menambahkan malam pertengahan Sya'ban dan datang melalui sanad lain.
+
+#### Sumber-sumber yang dibaca langsung
+
+1. Ibn al-A'rabi, *Mu'jam Shuyukh Ibn al-A'rabi*, edisi Ibn al-Jawzi, 3/1047, no.2252, [book 21494, page 2201](https://shamela.ws/book/21494/2201). Sanad:
+   ```arabic
+   عَلِيٌّ
+   ← يَحْيَى بْنُ عَبْدِ اللَّهِ بْنِ بُكَيْرٍ
+   ← الْمُفَضَّلُ بْنُ فَضَالَةَ
+   ← عِيسَى بْنُ إِبْرَاهِيمَ
+   ← سَلَمَةُ بْنُ سُلَيْمَانَ الْجَزَرِيُّ
+   ← مَرْوَانُ بْنُ سَالِمٍ
+   ← ابْنُ كُرْدُوسٍ
+   ← أَبُوهُ
+   ← النَّبِيُّ ﷺ
+   ```
+2. Abu Nu'aym, *Ma'rifat al-Sahabah*, 5/2414, no.5908, [book 10490, page 8112](https://shamela.ws/book/10490/8112). Sanad di atas Mufaddal berbeda, lalu bertemu pada:
+   ```arabic
+   أَحْمَدُ بْنُ سَيَّارٍ
+   ← أَبُو عَبَّادٍ الْمِصْرِيُّ ابْنُ أُخْتِ حَمَّادِ بْنِ سَلَمَةَ
+   ← الْمُفَضَّلُ بْنُ فَضَالَةَ الْقِتْبَانِيُّ
+   ← عِيسَى بْنُ إِبْرَاهِيمَ الْقُرَشِيُّ
+   ← سَلَمَةُ بْنُ سُلَيْمَانَ الْجَزَرِيُّ
+   ← مَرْوَانُ بْنُ سَالِمٍ
+   ← ابْنُ كُرْدُوسٍ
+   ← أَبُوهُ
+   ```
+3. Ibn Hajar, *al-Isabah fi Tamyiz al-Sahabah*, 5/434, [book 9767, page 2816](https://shamela.ws/book/9767/2816), pada entri «كردوس» yang tidak dinisbatkan, menyebut riwayat tersebut dari Marwan bin Salim, dari Ibn Kurdus, dari ayahnya. Ibn Hajar menulis tentang Marwan: «ومروان هذا متروك متهم بالكذب».
+4. Al-Dhahabi, *Mizan al-I'tidal*, 3/308, [book 1692, page 1659](https://shamela.ws/book/1692/1659), setelah menyebut sanad yang sama, menilai:
+   ```arabic
+   وَهَذَا حَدِيثٌ مُنْكَرٌ مُرْسَلٌ
+   ```
+5. Al-Dhahabi, *Mizan al-I'tidal*, 4/90–91, [pages 2120–2121](https://shamela.ws/book/1692/2120), pada biografi Marwan bin Salim al-Jazari, menukil:
+   - Ahmad dan selainnya: «ليس بثقة».
+   - Al-Daraqutni: «متروك».
+   - Al-Bukhari, Muslim, dan Abu Hatim: «منكر الحديث».
+   - Abu 'Urubah: «يضع الحديث».
+   - Ibn 'Adi: kebanyakan hadisnya tidak diikuti oleh perawi tsiqah.
+
+#### Catatan perbedaan teks dan sanad
+
+- *Mu'jam Ibn al-A'rabi* menulis «من أحيا ليلة العيد وليلة النصف من شعبان», sedangkan Abu Nu'aym menulis «من أحيا ليلتي العيد وليلة النصف من شعبان». Perbedaan redaksi «ليلة» dan «ليلتي» perlu dipertahankan dalam transkripsi masing-masing sumber.
+- Kedua sanad bertemu pada Mufaddal bin Fadalah dan semua perawi setelahnya sama. Karena itu, dua pencantuman tersebut tidak boleh dihitung sebagai dua jalur independen sampai ke Nabi.
+- Identitas ayah Ibn Kurdus tidak dijelaskan dalam teks yang dibaca. Ibn Hajar juga menempatkan Kurdus sebagai «غير منسوب» pada entri yang relevan. Jangan mengidentifikasi ayahnya sebagai sahabat tertentu tanpa bukti.
+- Penilaian «حديث منكر مرسل» adalah penilaian al-Dhahabi atas riwayat ini. Penilaian Marwan bin Salim di atas adalah kutipan jarh para kritikus sebagaimana dihimpun al-Dhahabi dan Ibn Hajar.
+
+**Batas hubungan dengan A-01:** riwayat B-05 memuat malam Id, tetapi matannya menambahkan malam pertengahan Sya'ban, sanadnya berbeda, dan al-Dhahabi menilainya munkar mursal. Ia tidak boleh dihitung sebagai syahid yang menguatkan hadis Ibn Majah no.1782.
+
+### B-06 — Perkataan Khalid bin Ma'dan tentang lima malam
+
+Al-Khallal, *Fada'il Shahr Rajab*, hlm.75, no.17, [book 12744, page 22](https://shamela.ws/book/12744/22), memuat sanad:
+
+```arabic
+عُمَرُ بْنُ أَحْمَدَ بْنِ هَارُونَ الْمُقْرِئُ
+← أَحْمَدُ بْنُ الْحَسَنِ الْفَقِيهُ
+← الْحَسَنُ بْنُ عَلِيٍّ
+← سُوَيْدُ بْنُ سَعِيدٍ
+← سَلَمَةُ بْنُ مُوسَى الْأَنْصَارِيُّ بِالشَّامِ
+← أَبُو مُوسَى الْهِلالِيُّ
+← خَالِدُ بْنُ مَعْدَانَ
+```
+
+Teks yang dinisbatkan kepada Khalid bin Ma'dan:
+
+```arabic
+خَمْسُ لَيَالٍ فِي السَّنَةِ مَنْ وَاظَبَ عَلَيْهِنَّ رَجَاءَ ثَوَابِهِنَّ وَتَصْدِيقًا بِوَعْدِهِنَّ أَدْخَلَهُ اللَّهُ الْجَنَّةَ
+أَوَّلُ لَيْلَةٍ مِنْ رَجَبٍ يَقُومُ لَيْلَهَا وَيَصُومُ نَهَارَهَا
+وَلَيْلَةُ النِّصْفِ مِنْ شَعْبَانَ يَقُومُ لَيْلَهَا وَيَصُومُ نَهَارَهَا
+وَلَيْلَةُ الْفِطْرِ يَقُومُ لَيْلَهَا وَيَصُومُ نَهَارَهَا
+وَلَيْلَةُ الْأَضْحَى يَقُومُ لَيْلَهَا وَيَصُومُ نَهَارَهَا
+وَلَيْلَةُ عَاشُورَاءَ يَقُومُ لَيْلَهَا وَيَصُومُ نَهَارَهَا
+```
+
+Ibn Hajar, *al-Talkhis al-Habir*, edisi Qurtubah, 2/161, [book 21601, page 663](https://shamela.ws/book/21601/663), juga mengutip riwayat al-Khallal melalui Khalid dengan redaksi lima malam tersebut. Ibn al-Mulaqqin, *al-Badr al-Munir*, 5/40, [book 5922, page 2549](https://shamela.ws/book/5922/2549), juga mencatatnya.
+
+**Penting:** riwayat ini berhenti pada Khalid bin Ma'dan, seorang tabi'i. Teks tidak menisbatkan perkataan tersebut kepada Nabi ﷺ dan tidak menyebut sanad marfu'. Karena itu, ia adalah atsar/perkataan yang dinisbatkan kepada Khalid, bukan hadis marfu' yang dapat menjadi syahid bagi A-01. Sanad atsar ini sendiri masih memerlukan audit khusus terhadap Salamah bin Musa dan Abu Musa al-Hilali bila kelak dipakai untuk penelitian atsar.
+
+### B-02 — Pembacaan silang jalur Abu al-Darda dalam tiga edisi/sumber
+
+Untuk melengkapi B-02, dibaca langsung:
+
+1. Al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-Turki, 6/627, no.6365, [book 148486, page 3710](https://shamela.ws/book/148486/3710).
+2. Al-Bayhaqi, *Shu'ab al-Iman*, edisi al-Rushd, 5/287, no.3438, [book 10660, page 2556](https://shamela.ws/book/10660/2556).
+3. Al-Bayhaqi, *Shu'ab al-Iman*, edisi Zaghlul, 3/341, no.3711, [book 748, page 1423](https://shamela.ws/book/748/1423).
+4. Ibn Hajar, *al-Talkhis al-Habir*, edisi al-'Ilmiyyah, 2/191, [book 1581, page 911](https://shamela.ws/book/1581/911).
+
+Ketiga penempatan al-Bayhaqi memuat inti sanad yang sama:
+
+```arabic
+الشَّافِعِيُّ
+← إِبْرَاهِيمُ بْنُ مُحَمَّدٍ
+← ثَوْرُ بْنُ يَزِيدَ
+← خَالِدُ بْنُ مَعْدَانَ
+← أَبُو الدَّرْدَاءِ
+```
+
+Matan berhenti pada Abu al-Darda:
+
+```arabic
+مَنْ قَامَ لَيْلَتَيِ الْعِيدِ لِلَّهِ مُحْتَسِبًا لَمْ يَمُتْ قَلْبُهُ حِينَ تَمُوتُ الْقُلُوبُ
+```
+
+Dalam edisi al-Rushd, setelah hadis tersebut al-Bayhaqi menampilkan perkataan al-Syafi'i «وبلغنا أنه كان يقال» tentang lima malam yang diharapkan doa dikabulkan. Perkataan «بلغنا» tersebut adalah balagh al-Syafi'i, bukan sanad marfu'.
+
+Catatan editor edisi al-Rushd menyebut sanad no.3438 lemah karena Ibrahim bin Muhammad bin Abi Yahya al-Aslami dinilai «متروك» oleh sejumlah kritikus. Catatan ini adalah komentar editor, bukan perkataan al-Bayhaqi. Pada *al-Talkhis al-Habir* 2/191, Ibn Hajar menyebut al-Syafi'i meriwayatkannya mauquf pada Abu al-Darda dan pada catatan edisi al-Turki terdapat rujukan kepada penilaian al-Dhahabi bahwa riwayat itu «موقوف منقطع مرتين وفيه إبراهيم».
+
+**Batas hubungan dengan A-01:** B-02 tetap riwayat mauquf pada Abu al-Darda, bukan jalur marfu'. Tiga penempatan al-Bayhaqi tidak menjadi tiga jalur independen karena inti sanadnya sama. Ia dapat dicatat sebagai riwayat sahabat yang terkait tema malam Id, tetapi tidak otomatis menguatkan atribusi marfu' pada A-01.
+
+### Kesimpulan tambahan pencarian
+
+1. B-05 adalah riwayat dengan matan berbeda yang menambahkan malam pertengahan Sya'ban; al-Dhahabi menyebutnya «منكر مرسل» dan Marwan bin Salim mendapat jarh sangat berat.
+2. B-06 adalah perkataan Khalid bin Ma'dan tentang lima malam; bukan hadis marfu'.
+3. B-02 adalah riwayat mauquf dari Abu al-Darda melalui jalur al-Syafi'i–Ibrahim bin Muhammad–Thawr–Khalid. Penempatan berulang dalam kitab/edisi al-Bayhaqi tidak memperbanyak jalur independen.
+4. Tidak satu pun dari B-05, B-06, atau B-02 boleh digabung dengan A-01 hanya karena ada kesamaan malam Id dalam matannya.
