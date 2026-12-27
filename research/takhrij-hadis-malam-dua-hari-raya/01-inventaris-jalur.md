@@ -105,7 +105,7 @@ Sumber: Yahya bin al-Husayn al-Syajari, *Tartib al-Amali al-Khamisiyyah*, 2/69, 
 أَحْمَدُ بْنُ يَحْيَى بْنِ خَالِدِ بْنِ حَيَّانَ
 ← حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ
 ← جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ
-← عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ
+← عَنْ رَجُلٍ وَهُوَ عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ
 ← ثَوْرُ بْنُ يَزِيدَ
 ← خَالِدُ بْنِ مَعْدَانَ
 ← عُبَادَةُ بْنُ الصَّامِتِ
@@ -127,7 +127,15 @@ Setelah matan, al-Tabarani menulis:
 Sumber: al-Tabarani, *al-Mu'jam al-Awsat*, 1/57, no. 159. [Halaman Shamela](https://shamela.ws/book/28171/160).
 
 **Koreksi teks:** nama perawi kedua adalah حامد بن يحيى البلخي (Hāmid), bukan حميد.  
-**Titik pemeriksaan:** Umar bin Harun dinyatakan secara eksplisit sebagai perawi mubham dalam teks. Jalur ini berbeda dari A-01 pada sahabat dan perawi setelah Khalid. Masalah sama' Khalid dari Ubadah perlu diperiksa tersendiri.
+**Keterangan sanad yang tepat:** al-Tabarani menulis «عن رجل وهو عمر بن هارون البلخي», kemudian menyebut Umar satu-satunya perawi hadis ini dari Tsaur dan Jarir bertafarrud dengannya. Matan secara eksplisit marfu' kepada Nabi ﷺ.
+
+**Koreksi penting setelah audit rijal:**
+- Umar bin Harun al-Balkhi mendapat jarh berat: al-Nasa'i menyebutnya «متروك الحديث»; Yahya bin Ma'in menukil «ليس بشيء» dan «كذاب»; Abu Hatim menyebut «ضعيف الحديث». Rujukan langsung dikumpulkan pada [02-sumber-primer.md](02-sumber-primer.md), bagian 7.4.
+- Ibn Abi Hatim, *al-Marasīl* no.183, menyebut «خالد بن معدان لم يصح سماعه من عبادة بن الصامت». Artinya sama' Khalid dari 'Ubadah tidak terbukti terkonfirmasi; jangan mengubahnya menjadi pernyataan pasti «لم يسمع».
+- Al-Mizzi, *Tahdhib al-Kamal* 8/168 dan 14/184, menukil bahwa sama' tidak dicantumkan dan ada pendapat bahwa Khalid tidak mendengar dari 'Ubadah.
+- Jarir dan Hāmid mendapat penilaian baik dalam sumber rijal, tetapi itu tidak menghapus jarh berat pada Umar atau masalah kesinambungan Khalid–'Ubadah.
+
+**Status awal A-04:** bukan penguat kuat bagi A-01. Penilaian seluruh hadis tetap menunggu audit semua jalur.
 
 ## B. Varian dan riwayat terkait yang tidak boleh digabung otomatis
 
