@@ -214,3 +214,15 @@ Identitas perawi pada varian lima malam al-Isfahani no. 374 kini terbaca sebagai
 - [ ] Menemukan sanad eksplisit Baqiyyah → Umar bin Harun → Tsaur untuk hadis dua malam Id.
 
 **Hasil sementara:** dugaan al-Albani mempunyai dasar komparatif dari jalur paralel Umar dan karakter tadlis Baqiyyah, tetapi hubungan khusus Baqiyyah menerima hadis ini dari Umar belum terbukti secara eksplisit. Tahap 2 dan Tahap 4 tetap berjalan.
+
+
+## Pembaruan checklist 2026-12-27: bukti relasi Baqiyyah–Tsaur
+
+- [x] Membaca langsung *Syu‘ab al-Iman* 6/489: Baqiyyah menyatakan «حدثني ثور بن يزيد» pada hadis lain.
+- [x] Membaca langsung *al-Kamil* Ibn ‘Adi 2/313–314: Ibn Musaffa meriwayatkan dari Baqiyyah dari Tsaur pada hadis lain.
+- [x] Memisahkan posisi perawi yang tidak disebut dalam varian Ibn ‘Adi: «عن بقية عن ثور عمن حدثه عن أنس»; perawi yang tidak disebut berada setelah Tsaur.
+- [x] Membaca contoh lain *al-Kamil* 5/517 yang menampilkan Baqiyyah dari Tsaur pada hadis berbeda.
+- [ ] Menemukan pernyataan sama‘ Baqiyyah dari Tsaur pada hadis dua malam Id itu sendiri.
+- [ ] Menemukan bukti eksplisit Baqiyyah menerima hadis dua malam Id dari Umar bin Harun.
+
+**Hasil:** hubungan langsung Baqiyyah–Tsaur pada riwayat lain terverifikasi. Namun, sanad Ibn Majah tetap mu‘an‘an. Dugaan Umar sebagai perantara yang digugurkan belum terbukti.
