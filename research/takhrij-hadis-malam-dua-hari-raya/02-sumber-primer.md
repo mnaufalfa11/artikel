@@ -167,11 +167,42 @@ Adapun Zayd al-'Ammi, ayahnya, juga mendapat penilaian lemah dari sejumlah kriti
 
 ### 6.1 Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02
 
-Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». Dalam *al-Tawalat* 2/656 no.179, Abu Musa al-Madini menulis «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad yang berbeda, dari 'Abd Allah bin Abi Awfa. Kesamaan nama inti dan nisbah membuatnya menjadi paralel yang patut dicatat, tetapi tambahan «بن» dan tidak adanya biografi/penghubung eksplisit mencegah penetapan bahwa keduanya pasti orang yang sama.
+#### Teks sumber dan paralel nama
 
-Catatan kaki *al-Tawalat* pada halaman itu mengkritik Thabit bin Hammad pada sanad tersebut; kritik itu bukan jarh terhadap Ahmad bin Muhammad bin Uthman. Pencarian nama persis dan varian nama dalam sejumlah kitab rijal yang tersedia (termasuk *Tahdhib al-Kamal*, *Tahdhib al-Tahdhib*, *al-Jarh wa al-Ta'dil*, *Mizan al-I'tidal*, dan *Taqrib al-Tahdhib*) belum menemukan entri atau penilaian eksplisit untuk perawi ini. Pencarian frasa di *Tarikh Baghdad* juga belum menemukan entri khusus yang cocok. **Status: identitas rijal belum terverifikasi; tidak ditemukan jarh atau ta'dil eksplisit dalam sumber yang diperiksa.**
+Al-Isfahani no.373 dalam *al-Targhib wa al-Tarhib*, edisi al-Lu'lu'ah, 1/314, [book 1501, page 313](https://shamela.ws/book/1501/313), menulis:
 
-Nama Muhammad bin Uthman bin Thabit al-Saydalani yang ditemukan dalam *Tarikh Baghdad* 4/78 adalah tokoh lain yang namanya berbeda. Tidak ada bukti bahwa Ahmad yang sedang diteliti adalah putra atau kerabatnya; karena itu ta'dil Muhammad bin Uthman tidak boleh dipindahkan kepada Ahmad.
+```arabic
+ثنا أحمد بن محمد عثمان الصيدلاني الكوفي
+```
+
+Edisi Ta'liq Sya'ban pada 1/248, [book 26884, page 194](https://shamela.ws/book/26884/194), memuat redaksi nama yang sama tanpa «بن» di antara محمد dan عثمان.
+
+Dalam *al-Tawalat* Abu Musa al-Madini, 2/656 no.179, [book 30195, page 640](https://shamela.ws/book/30195/640), ditemukan nama:
+
+```arabic
+حدثنا أحمد بن محمد بن عثمان الصيدلاني الكوفي
+```
+
+Perawi ini meriwayatkan dari Muhammad bin 'Abd Allah al-Hadrami (Mutayyan), pada sanad riwayat dari 'Abd Allah bin Abi Awfa melalui Thabit bin Ya'qub dan Thabit bin Hammad. Ini merupakan paralel nama yang sangat dekat dengan perawi al-Isfahani no.373, tetapi berasal dari sanad dan riwayat berbeda.
+
+**Batas identifikasi:** kesamaan nama inti, nisbah al-Saydalani, dan nisbah al-Kufi mendukung kemungkinan bahwa keduanya orang yang sama. Namun, bentuk nama pada al-Isfahani kehilangan satu «بن», dan belum ditemukan biografi atau sumber lain yang secara eksplisit menghubungkan perawi al-Isfahani dengan perawi *al-Tawalat*. Karena itu keduanya belum boleh dipastikan satu orang.
+
+#### Pemeriksaan nisbah al-Saydalani
+
+Al-Sam'ani, *al-Ansab*, 8/359–360, [page 3220](https://shamela.ws/book/12317/3220) dan [page 3221](https://shamela.ws/book/12317/3221), menjelaskan bahwa nisbah «الصيدلاني» digunakan bagi penjual obat dan bahan farmasi, dan dikenal pada banyak orang. Oleh sebab itu nisbah al-Saydalani bukan identitas unik, dan kesamaan nisbah tidak cukup untuk menggabungkan dua nama perawi.
+
+#### Tokoh bernama dekat yang harus dibedakan
+
+1. **Muhammad bin Uthman bin Thabit bin Isma'il bin Aban, Abu Bakr al-Saydalani.** Al-Khatib, *Tarikh Baghdad*, 4/78, no.1247, [book 736, page 1700](https://shamela.ws/book/736/1700), menyebutnya sebagai perawi yang mendengar dari Muhammad bin Ribah dan 'Ubayd bin Sharik; diriwayatkan darinya Ibn Rizquwayh, Ibn al-Fadl al-Qattan, dan Ibn Hasanun. Al-Khatib menyebutnya «وكان ثقة» dan wafat 344 H. Al-Sam'ani, *al-Ansab*, 1/200, [page 236](https://shamela.ws/book/12317/236), juga menyebut Muhammad bin Uthman bin Thabit al-Saydalani serta putranya Nu'aym dalam daftar orang yang meriwayatkan dari Abu Nu'aym al-Astarabadi. Tidak ada bukti bahwa Ahmad pada A-02 adalah putra atau kerabat Muhammad tersebut; ta'dil Muhammad bin Uthman tidak boleh dipindahkan kepada Ahmad.
+2. **Muhammad bin Ahmad bin Abi al-'Ala, Abu Mansur al-Sadusi al-Saydalani al-Kufi.** Al-Dhahabi, *Tarikh al-Islam*, edisi Basyar, 10/122, [book 35100, page 9612](https://shamela.ws/book/35100/9612), mencatat orang ini. Namanya diawali Muhammad, bukan Ahmad, dan nasabnya berbeda; dia tidak boleh disamakan dengan «أحمد بن محمد عثمان» pada A-02.
+
+#### Hasil pencarian rijal
+
+Pencarian nama persis dan varian nama dilakukan dalam sejumlah kitab rijal yang tersedia, termasuk *Tahdhib al-Kamal*, *Tahdhib al-Tahdhib*, *al-Jarh wa al-Ta'dil*, *Mizan al-I'tidal*, *Taqrib al-Tahdhib*, *Tarikh Baghdad*, dan *al-Ansab*. Belum ditemukan biografi atau penilaian jarh wa ta'dil yang dapat dipastikan merujuk kepada Ahmad bin Muhammad Uthman al-Saydalani al-Kufi pada A-02.
+
+Hasil negatif ini terbatas pada redaksi dan kitab yang diperiksa; ini bukan bukti bahwa biografinya tidak ada dalam seluruh literatur.
+
+**Status A-02:** nama perawi jelas tertulis dalam sanad al-Isfahani no.373; varian paralel dengan tambahan «بن» muncul dalam *al-Tawalat* no.179; identitas dua penyebutan belum terkonfirmasi; jarh wa ta'dil khusus belum ditemukan. Jangan menerapkan ta'dil tokoh-tokoh lain yang sama-sama bernisbah al-Saydalani.
 
 ### 6.2 Abu Humayd dan Ja'far bin Ahmad pada A-03
 
