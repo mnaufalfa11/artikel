@@ -283,3 +283,46 @@ Sumber yang dibaca langsung:
 **Status A-01:** audit awal semua perawi dalam sanad dan kesinambungan telah dilakukan. Masalah yang tersisa untuk analisis A-01 adalah an'anah Baqiyyah dari Thawr, bukan hubungan Thawr–Khalid atau Khalid–Abu Umamah. Ini belum menjadi keputusan akhir derajat hadis.
 
 **Tugas berikutnya:** lanjutkan audit identitas A-02 dan Abu Humayd pada A-03, lalu perluas inventaris sumber primer bagi hadis dua malam Id.
+
+
+## 2026-12-27 — Perluasan pencarian riwayat terkait
+
+### B-05 — Ibn Kurdus dan malam pertengahan Sya'ban
+
+Dibaca langsung:
+- Ibn al-A'rabi, *Mu'jam Shuyukh Ibn al-A'rabi*, edisi Ibn al-Jawzi, 3/1047 no.2252: https://shamela.ws/book/21494/2201.
+- Abu Nu'aym, *Ma'rifat al-Sahabah*, 5/2414 no.5908: https://shamela.ws/book/10490/8112.
+- Al-Dhahabi, *Mizan al-I'tidal*, 3/308–309 dan 4/90–91: https://shamela.ws/book/1692/1659 dan https://shamela.ws/book/1692/2120.
+- Ibn Hajar, *al-Isabah*, 5/434: https://shamela.ws/book/9767/2816.
+
+Redaksi menyebut menghidupkan dua malam Id dan malam pertengahan Sya'ban. Kedua sanad Ibn al-A'rabi dan Abu Nu'aym bertemu pada Mufaddal bin Fadalah dan berlanjut melalui Isa bin Ibrahim, Salamah bin Sulayman, Marwan bin Salim, Ibn Kurdus, dan ayahnya. Al-Dhahabi menyatakan «وهذا حديث منكر مرسل». Ibn Hajar menyebut Marwan bin Salim «متروك متهم بالكذب». Ayah Ibn Kurdus tidak teridentifikasi dalam sumber yang dibaca.
+
+### B-06 — Atsar lima malam dari Khalid bin Ma'dan
+
+Dibaca langsung al-Khallal, *Fada'il Shahr Rajab*, hlm.75 no.17: https://shamela.ws/book/12744/22. Teks melalui Salamah bin Musa al-Ansari → Abu Musa al-Hilali → Khalid bin Ma'dan dan berakhir pada perkataan Khalid tentang lima malam. Ini bukan hadis marfu'. Ibn Hajar dan Ibn al-Mulaqqin juga menyebut atsar tersebut dalam kitab takhrij, tetapi pengutipan ulang tidak mengubah status matan asalnya.
+
+### B-02 — Perbandingan jalur Abu al-Darda lintas edisi
+
+Dibaca langsung:
+- Al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-Turki, 6/627 no.6365: https://shamela.ws/book/148486/3710.
+- Al-Bayhaqi, *Shu'ab al-Iman*, edisi al-Rushd, 5/287 no.3438: https://shamela.ws/book/10660/2556.
+- Al-Bayhaqi, *Shu'ab al-Iman*, edisi Zaghlul, 3/341 no.3711: https://shamela.ws/book/748/1423.
+- Ibn Hajar, *al-Talkhis al-Habir*, edisi al-'Ilmiyyah, 2/191: https://shamela.ws/book/1581/911.
+
+Ketiganya menunjukkan inti sanad al-Syafi'i → Ibrahim bin Muhammad → Thawr → Khalid → Abu al-Darda. Matan berhenti pada Abu al-Darda. Catatan editor edisi al-Rushd menyebut Ibrahim bin Muhammad bin Abi Yahya matruk. Ini satu inti sanad yang ditampilkan dalam beberapa kitab/edisi, bukan tiga jalur independen.
+
+### Hasil tambahan untuk jalur 'Ubadah A-04
+
+Dibaca langsung *Majma' al-Zawa'id* al-Haythami 2/198 no.3203: https://shamela.ws/book/61/528. Al-Haythami menyebut riwayat 'Ubadah melalui al-Tabarani dalam *al-Kabir* dan *al-Awsat*, serta menulis bahwa dalam sanad ada Umar bin Harun al-Balkhi dan «الغالب عليه الضعف». Dibaca pula *Silsilah al-Ahadith al-Da'ifah* al-Albani 2/11 no.520: https://shamela.ws/book/12762/836; al-Albani menilai riwayat 'Ubadah «موضوع». Penilaian al-Haythami dan al-Albani dicatat sebagai pendapat masing-masing, bukan sebagai kesimpulan Proyek A.
+
+## Status pekerjaan setelah perluasan pencarian
+
+- [x] B-05 dicatat sebagai riwayat terkait yang berbeda matan dan sanad; tidak dijadikan syahid otomatis.
+- [x] B-06 dicatat sebagai perkataan Khalid, bukan marfu'.
+- [x] B-02 dibandingkan pada tiga penempatan al-Bayhaqi; inti sanad sama dan statusnya mauquf.
+- [x] Penilaian al-Haythami dan al-Albani atas riwayat 'Ubadah dicatat dengan atribusi.
+- [ ] Inventaris sumber primer A-01–A-04 masih perlu diperluas.
+- [ ] Identitas Ahmad bin Muhammad Uthman A-02 dan Abu Humayd A-03 masih belum terpecahkan.
+- [ ] Pengujian mutaba'ah/syawahid secara keseluruhan belum dimulai.
+
+**Tugas berikutnya:** lanjutkan identifikasi perawi A-02 dan Abu Humayd A-03, kemudian cari sumber primer tambahan bagi A-01–A-04. Jangan mengulang sumber B-05/B-06/B-02 yang sudah dibaca, kecuali diperlukan untuk membandingkan varian tertentu.
