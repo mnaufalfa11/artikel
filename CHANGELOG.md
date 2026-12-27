@@ -155,6 +155,6 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 - Membuat dokumen 16 untuk audit jalur al-Isfahani no. 373.
 - Memeriksa *Mizan al-I'tidal* 4/182, *Su'alat al-Hakim li al-Daraqutni* hlm. 157, dan *Lisan al-Mizan* 8/153–154. Ditemukan kritik «متروك» terhadap al-Mundhir al-Qabusi; Ibn Hajar menganggapnya kemungkinan orang yang sama dengan al-Mundhir bin Muhammad bin al-Mundhir pada sanad no. 373.
-- Menemukan varian nama «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam *al-Tawalat* 2/656; al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sehingga identitas belum dipastikan dan status rijalnya belum ditemukan. Ahmad bin Musa al-Asadi belum teridentifikasi.
+- Menemukan varian nama «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam *al-Tawalat* 2/656; al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sehingga identitas belum dipastikan dan status rijalnya belum ditemukan. Mengidentifikasi Ahmad bin Musa al-Asadi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi melalui *al-Ansab*, *Syu'ab al-Iman*, dan *Su'alat al-Hakim*; al-Daraqutni menilainya «صدوق».
 - Kesimpulan J-06: sangat lemah sebagai jalur mandiri karena al-Mundhir dan Umar bin Harun memiliki kritik sangat keras. Tidak menjadi penguat kuat bagi jalur Ibn Majah.
 - Memperbarui README penelitian, matriks sanad, status, catatan perkembangan, SESSION_NOTES.md, dan CHANGELOG.md.
