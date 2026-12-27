@@ -67,3 +67,7 @@ Perawi kedua sanad Ibn Majah, Muhammad bin al-Mushaffa, telah diaudit melalui su
 
 ### Audit lanjutan Baqiyyah–Tsaur
 - [10-audit-klaim-sama-baqiyyah-dari-tsaur.md](10-audit-klaim-sama-baqiyyah-dari-tsaur.md) — kritik Abu Hatim terhadap klaim sama‘ Baqiyyah dalam riwayat perdagangan dan koreksi atas bukti yang sebelumnya dipakai.
+
+
+### Perbandingan jalur Umar dan hipotesis tadlis
+- [11-perbandingan-jalur-umar-dan-dugaan-tadlis.md](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md) — membedakan jalur Umar pada hadis Abu Umamah, jalur Makhul menurut al-Daraqutni, dan jalur Ubadah menurut al-Tabarani; menilai batas bukti hipotesis al-Albani.
