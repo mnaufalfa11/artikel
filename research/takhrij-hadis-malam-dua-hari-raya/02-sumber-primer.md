@@ -369,11 +369,11 @@ Nama lengkapnya: **محمد بن مصفى بن بهلول القرشي، أبو 
 
 Sumber:
 1. Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 8/104, no.446, [halaman Shamela](https://shamela.ws/book/2170/3351).
-2. Al-Mizzi, *Tahdhib al-Kamal*, 26/465–468, no.5613, [halaman 465](https://shamela.ws/book/3722/14214), [466](https://shamela.ws/book/3722/14215), [467](https://shamela.ws/book/3722/14216), [468](https://shamela.ws/book/3722/14217).
+2. Al-Mizzi, *Tahdhib al-Kamal*, 26/465–468, no.5613, [halaman 465](https://shamela.ws/book/3722/14214), [466](https://shamela.ws/book/3722/14215), [467](https://shamela.ws/book/3722/14216), [468](https://shamela.ws/book/3722/14217). Catatan teknis: metadata jalur halaman Shamela pada p.468 menunjukkan judul perawi berikutnya, sedangkan teks p.468 meneruskan daftar murid Muhammad bin al-Mushaffa dari p.467 dan diakhiri penilaian Abu Hatim/al-Nasa'i. Kutipan p.468 di sini dipakai berdasarkan kesinambungan teks cetak, bukan label jalur halaman.
 3. Ibn Hajar, *Tahdhib al-Tahdhib*, 12/331–332, no.6685, [halaman 331](https://shamela.ws/book/1278/9631), [332](https://shamela.ws/book/1278/9632).
 4. Ibn Hajar, *Taqrib al-Tahdhib*, hlm.507, no.6304, [halaman Shamela](https://shamela.ws/book/8609/433).
 
-Al-Mizzi dan Ibn Hajar mencatat Baqiyyah bin al-Walid di antara guru Muhammad bin al-Mushaffa. Keduanya juga mencantumkan Abu Ahmad al-Marrar bin Hamuwiyah di antara muridnya. Dengan demikian, dua sambungan awal sanad Ibn Majah—al-Marrar → Muhammad bin al-Mushaffa dan Muhammad bin al-Mushaffa → Baqiyyah—sesuai dengan hubungan guru-murid yang tercatat pada biografi rijal.
+Al-Mizzi mencantumkan Baqiyyah bin al-Walid di antara guru Muhammad bin al-Mushaffa. Adapun hubungan murid Muhammad dengan Abu Ahmad al-Marrar ditegaskan secara eksplisit oleh Ibn Hajar dalam *Tahdhib al-Tahdhib* 12/331: «وروى ابن ماجه أيضًا عن أبي أحمد المَرَّار ابن حمويه عنه». Dengan demikian, sambungan Muhammad → Baqiyyah tercatat sebagai hubungan guru-murid pada biografi rijal, dan sambungan Abu Ahmad al-Marrar → Muhammad dinyatakan langsung oleh Ibn Hajar terkait riwayat Ibn Majah.
 
 ### 8.3 Penilaian ulama atas Muhammad bin al-Mushaffa
 
@@ -490,3 +490,116 @@ Dengan demikian, menurut klasifikasi Ibn Hajar sendiri, riwayat Baqiyyah pada ti
 5. Sama' Baqiyyah dari Thawr pada riwayat lain tidak otomatis mengubah 'an'anah pada hadis Ibn Majah.
 6. Bagian ini hanya audit dua perawi dan dua sambungan sanad; belum menjadi kesimpulan akhir atas seluruh jalur atau derajat hadis.
 
+## 9. Audit perawi tersisa pada jalur A-01: al-Marrar, Thawr, Khalid, dan Abu Umamah
+
+### 9.1 Abu Ahmad al-Marrar bin Hamuwiya al-Hamadhani
+
+Sumber primer yang dibaca langsung:
+1. Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 8/443, no.2024, [halaman Shamela](https://shamela.ws/book/2170/3690):
+
+```arabic
+مَرَّارُ بْنُ حَمُّويَه أَبُو أَحْمَدَ الْهَمَذَانِيُّ، رَوَى عَنْ إِبْرَاهِيمَ بْنِ الْمُنْذِرِ وَعَبْدِ اللَّهِ بْنِ سَالِمٍ الْقَزَّازِ وَأَحْمَدَ بْنِ أَبِي الْحَوَارِيِّ، سَمِعَ مِنْهُ أَبِي بِهَمَذَانَ
+```
+
+Ibn Abi Hatim mencatat bahwa Abu Hatim sendiri mendengar darinya di Hamadhan. Entri ini tidak memuat penilaian eksplisit Abu Hatim terhadap al-Marrar.
+
+2. Al-Dhahabi, *Tarikh al-Islam*, edisi Basyar, 6/213–214, no.541, [halaman 213](https://shamela.ws/book/35100/6149), [halaman 214](https://shamela.ws/book/35100/6150), menyebut:
+
+```arabic
+الْمَرَّارُ بْنُ حَمُّويَه بْنِ مَنْصُورٍ، أَبُو أَحْمَدَ الثَّقَفِيُّ الْفَقِيهُ الْهَمَذَانِيُّ
+```
+
+Al-Dhahabi secara eksplisit menulis bahwa Ibn Majah meriwayatkan darinya dari Muhammad bin al-Mushaffa al-Himsi:
+
+```arabic
+وَرَوَى ابْنُ مَاجَهْ عَنْهُ، عَنْ مُحَمَّدِ بْنِ مُصَفَّى الْحِمْصِيِّ، وَكَانَ مِنْ كِبَارِ الْأَئِمَّةِ
+```
+
+Pada halaman berikutnya, al-Dhahabi menukil:
+- Abu Zur'ah ditanya siapa yang lebih hafiz, ia atau al-Marrar; Abu Zur'ah menjawab: «أنا أحفظ والمرار أفقه».
+- Abu Ja'far berkata: «ما أخرجت همذان أفقه من المرار».
+- Abu Shuja' Shirawayh menyatakan al-Marrar memiliki ilmu luas, hafalan, ketelitian, dan agama.
+- Riwayat dari Shirawayh menyebut: «وكان المرار ثقة عالما فقيها سنيا». Ini adalah penilaian yang dinukil al-Dhahabi dari Shirawayh, bukan kalimat penilaian pribadi al-Dhahabi.
+
+3. Al-Mizzi, *Tahdhib al-Kamal*, 27/353–355, [halaman 353](https://shamela.ws/book/3722/14743), [354](https://shamela.ws/book/3722/14744), [355](https://shamela.ws/book/3722/14745), menukil riwayat yang sama dari Abu Shuja' Shirawayh. Pada 27/354 tercantum secara eksplisit:
+
+```arabic
+وَكَانَ الْمَرَّارُ ثِقَةً عَالِمًا فَقِيهًا سُنِّيًّا
+```
+
+4. Ibn Hajar, *Tahdhib al-Tahdhib*, 12/331, no.6685, [halaman Shamela](https://shamela.ws/book/1278/9631), mengidentifikasi peran al-Marrar dalam sanad Ibn Majah:
+
+```arabic
+وَرَوَى ابْنُ مَاجَهْ أَيْضًا عَنْ أَبِي أَحْمَدَ الْمَرَّارِ ابْنِ حَمْوَيْهِ عَنْهُ
+```
+
+Kata «عنه» kembali kepada Muhammad bin al-Mushaffa yang sedang dibahas. Jadi, Ibn Hajar menegaskan jalur Ibn Majah melalui Abu Ahmad al-Marrar bin Hamuwiya dari Muhammad bin al-Mushaffa.
+
+5. Al-Dhahabi menyebut al-Marrar wafat pada tahun 254 H, berusia 54 tahun, pada *Tarikh al-Islam* 6/214; al-Mizzi menukil informasi itu di *Tahdhib al-Kamal* 27/355.
+
+**Batas identitas:** pada sanad Ibn Majah no.1782, nama ditulis lengkap «أبو أحمد المرار بن حمويه». Ini tidak bergantung pada perdebatan identitas «أبو أحمد» dalam sanad lain pada *Sahih al-Bukhari*. Perdebatan al-Marrar atau Muhammad bin Abd al-Wahhab al-Farra atau Muhammad bin Yusuf al-Baykandi dalam salah satu riwayat Bukhari adalah konteks berbeda. Tidak boleh membawa ambiguitas sanad Bukhari ke sanad Ibn Majah yang menyebut al-Marrar secara eksplisit.
+
+**Status hubungan:** Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa dalam sanad Ibn Majah terkonfirmasi eksplisit oleh Ibn Hajar dan al-Dhahabi.
+
+### 9.2 Thawr bin Yazid al-Kala'i al-Rahbi
+
+Sumber:
+1. Al-Bukhari, *al-Tarikh al-Kabir*, 2/656, no.2113, [halaman Shamela](https://shamela.ws/book/113/1411), menulis:
+
+```arabic
+ثَوْرُ بْنُ يَزِيدَ، أَبُو خَالِدٍ الْكَلَاعِيُّ، الشَّامِيُّ ... سَمِعَ خَالِدَ بْنَ مَعْدَانَ، وَرَاشِدَ بْنَ سَعْدٍ
+```
+
+2. Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 2/468–469, no.1904, [halaman 468](https://shamela.ws/book/2170/873), [469](https://shamela.ws/book/2170/874), menyebut guru dan murid Thawr. Dalam penilaian:
+- Ibn Ma'in: «ثور بن يزيد ثقة».
+- Abu Hatim: «ثور بن يزيد صدوق حافظ».
+- Ahmad bin Hanbal: «ثور بن يزيد الكلاعي ليس به بأس».
+- Muhammad bin Ishaq menyebutnya «وكان ثقة».
+- Sufyan al-Thawri berkata: «خذوا عنه واتقوا قرنيه», yang dijelaskan oleh sumber sebagai peringatan karena ia berpaham Qadari; catatan ini adalah kritik terkait keyakinannya, bukan penolakan eksplisit terhadap ketelitian periwayatannya.
+
+3. Abu Ahmad al-Hakim, *al-Asami wa al-Kuna*, 3/112, no.2130, [halaman Shamela](https://shamela.ws/book/625/2174), menulis:
+
+```arabic
+أَبُو خَالِدٍ ثَوْرُ بْنُ يَزِيدَ الرَّحَبِيُّ الْكَلَاعِيُّ الشَّامِيُّ:
+سَمِعَ أَبَا عَبْدِ اللَّهِ خَالِدَ بْنَ مَعْدَانَ الْكَلَاعِيَّ
+```
+
+Ini keterangan eksplisit sama' Thawr dari Khalid.
+
+4. Al-Mizzi, *Tahdhib al-Kamal*, 4/421 dan biografi Khalid 8/169, mencantumkan hubungan Thawr dan Khalid; [halaman 1935](https://shamela.ws/book/3722/1935) dan [3881](https://shamela.ws/book/3722/3881).
+
+**Status hubungan:** Thawr → Khalid bukan hanya hubungan guru-murid dalam daftar rijal; al-Bukhari dan Abu Ahmad al-Hakim menyebut sama' secara eksplisit.
+
+### 9.3 Khalid bin Ma'dan al-Kala'i
+
+Sumber:
+1. Al-Bukhari, *al-Tarikh al-Kabir*, 3/603–605, no.3479, [halaman 603](https://shamela.ws/book/113/2085), [604](https://shamela.ws/book/113/2086), [605](https://shamela.ws/book/113/2087). Pada halaman 604 teks menyebut:
+
+```arabic
+سَمِعَ أَبَا أُمَامَةَ، وَنُمَيْرَ بْنَ الْأَسْوَدِ، وَجُبَيْرَ بْنَ نُفَيْرٍ، وَالْمِقْدَامَ
+```
+
+Catatan varian naskah pada halaman yang sama menerangkan bahwa sebagian naskah mengganti nama «نمير بن الأسود» dengan «عمير بن الأسود». Penyebutan Abu Umamah tetap ada pada teks edisi yang dibaca.
+
+2. Al-Kalabadhi, *Rijal Sahih al-Bukhari*, 1/228, no.302, [halaman Shamela](https://shamela.ws/book/10902/204), menyebut:
+
+```arabic
+خَالِدُ بْنُ مَعْدَانَ أَبُو عَبْدِ اللَّهِ الْكُلَاعِيُّ الشَّامِيُّ سَمِعَ أَبَا أُمَامَةَ وَالْمِقْدَامَ بْنَ مَعْدِي كَرِبَ وَعُمَيْرَ بْنَ الْأَسْوَدِ الْعَنْسِيَّ
+```
+
+3. Al-Mizzi, *Tahdhib al-Kamal*, 8/167–170, no.1653, [halaman 167](https://shamela.ws/book/3722/3879), [168](https://shamela.ws/book/3722/3880), [169](https://shamela.ws/book/3722/3881), [170](https://shamela.ws/book/3722/3882), menyebut Khalid meriwayatkan dari Abu Umamah dan Thawr bin Yazid meriwayatkan darinya. Al-Mizzi juga menyebut sejumlah kritikus menilainya tsiqah; di antaranya al-'Ijli: «شامي تابعي ثقة», serta nukilan Ibn Sa'd «كان ثقة كثير العلم يرحل إليه» dan al-Nasa'i «ثقة».
+
+**Status hubungan:** Khalid → Abu Umamah disebut sebagai sama' eksplisit oleh al-Bukhari dan al-Kalabadhi. Abu Umamah adalah sahabat dan pada sanad Ibn Majah disebut langsung dari Nabi ﷺ.
+
+### 9.4 Penilaian sambungan sanad A-01 setelah audit
+
+| Sambungan | Lafaz / bukti sumber | Status pemeriksaan |
+|---|---|---|
+| Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa | Ibn Hajar: «وروى ابن ماجه أيضًا عن أبي أحمد المرار ابن حمويه عنه»; al-Dhahabi juga menyebut Ibn Majah meriwayatkan dari al-Marrar dari Muhammad | Hubungan eksplisit dan identitas terkonfirmasi |
+| Muhammad bin al-Mushaffa → Baqiyyah | Ibn Majah: «حدثنا بقية» | Tahdits eksplisit |
+| Baqiyyah → Thawr | Ibn Majah: «عن ثور» | Mu'an'an; sama' eksplisit pada hadis ini belum dinyatakan. Baqiyyah termasuk tingkat keempat mudallis menurut Ibn Hajar |
+| Thawr → Khalid | Al-Bukhari: «سمع خالد بن معدان»; Abu Ahmad al-Hakim: «سمع ... خالد بن معدان» | Sama' eksplisit |
+| Khalid → Abu Umamah | Al-Bukhari dan al-Kalabadhi: «سمع أبا أمامة» | Sama' eksplisit |
+| Abu Umamah → Nabi ﷺ | Ibn Majah: «عن أبي أمامة عن النبي» | Sahabat; marfu' eksplisit |
+
+**Kesimpulan status A-01:** setelah pemeriksaan ini, empat sambungan selain Baqiyyah → Thawr memiliki bukti eksplisit atau relasi sanad yang dinyatakan langsung sumber. Titik yang masih perlu dianalisis pada jalur A-01 adalah mu'an'an Baqiyyah dari Thawr menurut klasifikasi tadlis tingkat keempat Ibn Hajar. Ini deskripsi struktur sanad, bukan kesimpulan akhir derajat hadis.
