@@ -88,11 +88,11 @@
 - [x] Memeriksa paralel nama A-02 pada *al-Tawalat* 2/656 no.179 serta memisahkan beberapa tokoh lain yang sama-sama bernisbah al-Saydalani.
 - [ ] Memastikan apakah Ahmad bin Muhammad Uthman pada al-Isfahani no.373 sama dengan varian «Ahmad bin Muhammad bin Uthman» pada *al-Tawalat*. Biografi dan jarh wa ta'dil khusus belum ditemukan.
 - [x] Memindahkan dan memverifikasi ulang sumber rijal utama Muhammad bin al-Mushaffa dan Baqiyyah dari arsip Proyek B melalui pembacaan langsung kitab rijal.
-- [ ] Melengkapi audit seluruh perawi A-01 lainnya: Abu Ahmad al-Marrar, Thawr bin Yazid, Khalid bin Ma'dan, dan Abu Umamah, termasuk kesinambungan setiap sambungan.
+- [x] Menuntaskan audit awal perawi A-01: Abu Ahmad al-Marrar, Muhammad bin al-Mushaffa, Baqiyyah, Thawr, Khalid, dan Abu Umamah; memeriksa bukti sama' pada sambungan selain Baqiyyah → Thawr.
 
 **Hasil khusus A-04:** riwayat al-Tabarani marfu' secara eksplisit, tetapi Umar bin Harun mendapat jarh berat dan sama' Khalid dari 'Ubadah tidak terkonfirmasi menurut Abu Hatim. Jangan mengubah redaksi «لم يصح سماعه» menjadi kepastian «لم يسمع». Status A-04 belum layak sebagai penguat kuat bagi A-01.
 
-**Hasil sementara A-01:** Muhammad bin al-Mushaffa memiliki ta'dil Abu Hatim («صدوق») dan al-Nasa'i («صالح»), disertai kritik Salih bin Muhammad tentang kekeliruan/riwayat munkar dan penilaian Ibn Hajar «صدوق له أوهام وكان يدلس». Pada sanad Ibn Majah, Muhammad menyatakan «حدثنا بقية». Baqiyyah tercatat menerima dari Thawr secara umum, tetapi pada hadis ini ia meriwayatkan dengan «عن ثور»; Ibn Hajar memasukkannya ke tingkat keempat mudallis. Rincian dan sumber langsung ada pada [02-sumber-primer.md](02-sumber-primer.md) bagian 8 dan [03-matriks-sanad.md](03-matriks-sanad.md) bagian 8.
+**Hasil A-01 setelah audit awal:** Abu Ahmad al-Marrar teridentifikasi sebagai al-Marrar bin Hamuwiya dan disebut Ibn Hajar serta al-Dhahabi sebagai perantara sanad Ibn Majah dari Muhammad. Abu Hatim mendengar al-Marrar; Shirawayh menilainya «ثقة عالما فقيها سنيا». Muhammad bin al-Mushaffa dinilai Abu Hatim «صدوق» dan al-Nasa'i «صالح», dengan kritik tambahan tentang awham/tadlis. Muhammad → Baqiyyah memakai «حدثنا». Thawr → Khalid dinyatakan sama' oleh al-Bukhari dan Abu Ahmad al-Hakim; Khalid → Abu Umamah dinyatakan sama' oleh al-Bukhari dan al-Kalabadhi. Baqiyyah → Thawr tetap «عن ثور» dan menjadi titik yang memerlukan analisis khusus menurut klasifikasi tadlis Ibn Hajar. Rincian ada pada [02-sumber-primer.md](02-sumber-primer.md) bagian 8–9 dan [03-matriks-sanad.md](03-matriks-sanad.md) bagian 8–9.
 
 **Hasil sementara A-02:** al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad berbeda. Identitas keduanya mungkin sama, tetapi belum ada penghubung eksplisit. Nisbah «الصيدلاني» dipakai banyak orang; beberapa tokoh yang mirip namanya telah dipisahkan. Belum ditemukan jarh atau ta'dil khusus bagi perawi A-02.
 
@@ -114,4 +114,4 @@
 - [audit-migrasi.md](audit-migrasi.md)
 - [HANDOFF.md](HANDOFF.md)
 
-**Pekerjaan berikutnya:** lengkapi audit rijal jalur A-01 sampai A-04, dengan memprioritaskan perawi yang belum terverifikasi dan sambungan yang menjadi titik kritik. Jangan menyusun kesimpulan derajat sebelum jalur tambahan dan syarat penguatan selesai diperiksa.
+**Pekerjaan berikutnya:** lanjutkan audit A-02 dan A-03, khususnya status identitas perawi A-02 dan Abu Humayd pada A-03; kemudian perluas inventaris jalur primer. Jangan menyusun kesimpulan derajat sebelum jalur tambahan dan syarat penguatan selesai diperiksa.
