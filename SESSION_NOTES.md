@@ -131,4 +131,6 @@ Berkas yang diperbarui:
 - Temuan penting: *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234 menyebut al-Mundhir bin Muhammad al-Qabusi «متروك»; *Lisan al-Mizan* 8/153–154 menganggap al-Qabusi kemungkinan orang yang sama dengan «منذر بن محمد بن المنذر» pada sanad no. 373. *Mizan al-I'tidal* 4/182 juga menukil «ليس بالقوي» untuk nama tersebut.
 - Umar bin Harun juga matruk dalam audit terdahulu. Maka jalur al-Isfahani no. 373 sangat lemah dan tidak layak dijadikan penguat kuat bagi jalur Ibn Majah. J-06 bertemu J-01 pada Thawr dan sesudahnya.
 - Nama perawi sebelum al-Mundhir pada al-Targhib no. 373 tertulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* 2/656 menulis «أحمد بن محمد بن عثمان»; kemungkinan varian nama, tetapi identitas belum dipastikan dan penilaian rijal khusus belum ditemukan. Ahmad bin Musa al-Asadi sangat kuat teridentifikasi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi; al-Daraqutni menilainya «صدوق» (*Su'alat al-Hakim* hlm. 90 no. 19).
-- Commit dokumen 16: e2bd0f297ad38e7c0b1dba2b38ab89356f1477f6.
+- Commit terbaru dokumen 16 setelah koreksi identitas Ahmad bin Musa: f57841d5c57cbf3106314285d0839262395aa607.
+
+- Penguatan identitas Ahmad bin Musa al-Asadi pada J-06: *al-Ansab* 4/226 menyebut Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi; *Syu'ab al-Iman* 3/534 no. 2073 menyebut Ahmad bin Musa bin Ishaq al-Tamimi, Abu Ja'far, al-Kufi, al-Himar, dan menukil al-Daraqutni «صدوق»; *Su'alat al-Hakim* hlm. 90 no. 19 juga menilai «صدوق». Perbedaan nisbah al-Tamimi/al-Asadi dicatat sebagai variasi sumber.
