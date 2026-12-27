@@ -143,3 +143,38 @@ Jarir bin 'Abd al-Hamid dinilai tsiqah/hujjah oleh sejumlah kritikus dalam *Tahd
 - Analisis syawahid/mutaba'at dan kesimpulan derajat: belum dimulai.
 
 **Tugas aktif berikutnya:** tuntaskan identitas Abu Humayd no.1617 pada A-03 dengan mencari bukti yang menghubungkannya secara eksplisit kepada perawi yang dikenal. Jangan samakan dengan Abu Humayd al-Himsi hanya karena sama kunyah atau nisbah serupa.
+
+## 2026-12-27 — Audit identitas perawi A-03 pada al-Syajari no.1617
+
+Sumber yang dibaca langsung melalui MCP Shamela:
+
+1. Abu Nu'aym, *Tarikh Asbahan*, 1/295 no.504, [page 1448](https://shamela.ws/book/1714/1448), dan 1/296, [page 1450](https://shamela.ws/book/1714/1450).
+2. Abu Nu'aym, *Tarikh Asbahan*, 2/241 no.1565, [page 4170](https://shamela.ws/book/1714/4170), dan halaman berikutnya [page 4171](https://shamela.ws/book/1714/4171).
+3. Abu al-Syaykh, *Tabaqat al-Muhaddithin bi-Asbahan*, 3/346 no.401, [page 1231](https://shamela.ws/book/4182/1231), serta 4/208, [page 1894](https://shamela.ws/book/4182/1894).
+4. Al-Mizzi, *Tahdhib al-Kamal*, 1/472–473 no.99, [page 431](https://shamela.ws/book/3722/431) dan [page 432](https://shamela.ws/book/3722/432).
+5. 'Abd al-Ghani al-Maqdisi, *al-Kamal fi Asma' al-Rijal*, 3/95 no.1383, [page 1039](https://shamela.ws/book/90/1039).
+6. Ibn Hajar, *Taqrib al-Tahdhib*, hlm.84 no.99, [page 10](https://shamela.ws/book/8609/10).
+
+### Identifikasi Ja'far bin Ahmad
+
+Al-Syajari no.1617 menyebut «أبو محمد عبد الله بن محمد بن جعفر بن حيان» lalu «جعفر بن أحمد». Abu Nu'aym mencatat nama lengkap Abu Muhammad Ibn Hayyan pada *Tarikh Asbahan* 2/241, dan pada *Tarikh Asbahan* 1/296 meriwayatkan melalui sanad «أبو محمد بن حيان → جعفر بن أحمد بن فارس». Abu al-Syaykh juga mempunyai entri Ja'far bin Ahmad bin Faris no.401 yang menyebut wafat 289 H serta aktivitas penulisan dan perjalanan.
+
+**Hasil:** Ja'far bin Ahmad dalam sanad al-Syajari no.1617 sangat kuat secara kontekstual teridentifikasi sebagai Ja'far bin Ahmad bin Faris. Namun al-Syajari tidak menulis nasab «بن فارس» secara eksplisit; identifikasi ini merupakan pencocokan dua sumber yang menyebut guru dan murid yang sama.
+
+### Audit Abu Humayd
+
+Pada al-Syajari no.1617 hanya tertulis «أبو حميد» tanpa nisbah. Pada no.294 (1/79) dalam kitab yang sama tertulis «أبو حميد الحمصي» dari Musa bin Ayyub. Abu al-Syaykh dalam *Tabaqat al-Muhaddithin bi-Asbahan* 4/208 juga mencatat Abu Humayd al-Himsi dari Musa bin Ayyub.
+
+Al-Mizzi dalam *Tahdhib al-Kamal* 1/472–473 mengidentifikasi Abu Humayd al-'Awhi al-Himsi sebagai Ahmad bin Muhammad bin al-Mughira, dengan beberapa varian nasab. Daftar guru kandidat ini mencakup Musa bin Ayyub, tetapi tidak menyebut Umar bin Harun. Ibn Hajar menilainya «صدوق».
+
+**Batas hasil:** Abu Humayd al-Himsi no.294 sangat mungkin adalah Ahmad bin Muhammad bin al-Mughira. Tetapi belum ada penghubung langsung bahwa Abu Humayd tanpa nisbah pada no.1617 adalah orang yang sama. Tidak tercantumnya Umar bin Harun dalam daftar guru adalah petunjuk negatif terbatas, bukan bukti pasti. Karena itu status Abu Humayd no.1617 tetap mubham dan tidak boleh diberi ta'dil kandidat al-Himsi.
+
+### Status setelah sesi ini
+
+- Identitas guru Ja'far pada A-03: teridentifikasi kuat sebagai Ja'far bin Ahmad bin Faris.
+- Identitas Abu Humayd no.1617: belum tuntas.
+- A-03 masih tidak eksplisit marfu' pada teks al-Syajari no.1617; redaksi berhenti pada ucapan Abu Umamah.
+- A-04 sudah diaudit awal: Umar bin Harun mendapat jarh berat dan sama' Khalid dari 'Ubadah tidak terkonfirmasi.
+- Audit A-01 dan A-02 serta seluruh jalur tambahan masih berjalan.
+
+**Tugas berikutnya:** telusuri identitas Abu Humayd no.1617 melalui sumber primer lain dan sanad paralel Ja'far bin Ahmad bin Faris. Jika tidak ditemukan penghubung, catat perawi tetap mubham. Setelah itu tuntaskan identitas A-02 dan audit perawi A-01.
