@@ -436,3 +436,16 @@ Status tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; T
 
 
 Tambahan pencarian *Tarikh Baghdad*: 3/119 no. 739 menyebut Muhammad bin Hamkan meriwayatkan dari Ja'far bin Ahmad bin Faris al-Asbahani (https://shamela.ws/book/736/1033); 4/31 memuat sanad Ibn Battah yang mendengar langsung dari Ja'far (https://shamela.ws/book/736/1653). Ini menguatkan identifikasi Ja'far, tetapi tidak menjawab identitas Abu Humayd atau hubungan Ja'far dengan Ahmad al-Mughira.
+
+
+## Pembaruan sesi 2026-12-27: audit silang rijal Baqiyyah dan Umar bin Harun
+
+Dibaca langsung *Tahdhib al-Kamal* al-Mizzi:
+- Biografi Baqiyyah bin al-Walid no. 738, 4/192–195 (https://shamela.ws/book/3722/1707): Tsaur bin Yazid tercantum dalam daftar guru; Umar bin Harun tidak tampak pada daftar yang dibaca.
+- Biografi Umar bin Harun no. 4317, 21/520–529 (https://shamela.ws/book/3722/11168): daftar murid yang dibaca tidak mencantumkan Baqiyyah.
+- Pada 4/198 (https://shamela.ws/book/3722/1713), al-Mizzi menukil al-Nasa'i: «إذا قال: حدثنا وأخبرنا، فهو ثقة. وإذا قال: عن فلان، فلا يؤخذ عنه، لأنه لا يدرى عمن أخذه». Ini relevan langsung dengan sanad Ibn Majah yang memakai «عن ثور».
+- Pada 21/527–529, sejumlah kritikus memberi jarh keras terhadap Umar: Yahya bin Ma'in menukil «كذاب»، «ليس بشيء»، «ليس هو ثقة»، dan «ضعيف»; Abu Hatim menyebut «ضعيف الحديث»; al-Nasa'i, Salih bin Muhammad, dan Abu 'Ali al-Hafiz menyebut «متروك الحديث»; al-Daraqutni menyebut «ضعيف». Terdapat pula nukilan sikap Ahmad bin Hanbal yang beragam, sehingga perbedaan riwayat penilaian tetap dicatat.
+
+**Hasil:** belum ditemukan bukti positif eksplisit Baqiyyah meriwayatkan dari Umar. Tidak tercantumnya keduanya dalam daftar guru/murid masing-masing merupakan indikasi negatif terbatas, bukan bukti mutlak karena daftar rijal tidak mesti lengkap. Hipotesis al-Albani bahwa Umar mungkin perantara yang digugurkan tetap berstatus kemungkinan belum terbukti. Rincian ada di [14-audit-hubungan-baqiyyah-dan-umar-dalam-kitab-rijal.md](14-audit-hubungan-baqiyyah-dan-umar-dalam-kitab-rijal.md).
+
+Status tahap tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum selesai.
