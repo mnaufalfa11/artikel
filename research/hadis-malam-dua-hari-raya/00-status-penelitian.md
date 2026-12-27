@@ -240,3 +240,14 @@ Penilaian:
 - Ibn Hibban menukil dari Ibn Jusha, dari Abu Zur‘ah al-Dimashqi: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث» (*al-Majruhin* 1/88; https://shamela.ws/book/151099/81). Frasa «يسويان الحديث» dicatat tanpa memberi terjemahan teknis yang lebih tegas sebelum maknanya dikaji.
 
 Dalam sanad Ibn Majah, Muhammad bin al-Mushaffa berkata «حدثنا بقية», sehingga sambungan dirinya kepada Baqiyyah dinyatakan dengan sighat sama‘. Tadlisnya tidak menjadi cacat tekstual pada sambungan itu, tetapi catatan kekeliruan dan kritik rijalnya tetap perlu diperhitungkan. Rincian lengkap dalam dokumen 09.
+
+
+## Pembaruan sesi 2026-12-27: koreksi bukti sama‘ Baqiyyah dari Tsaur
+
+- [x] Membaca langsung *al-‘Ilal* Ibn Abi Hatim no. 1151, 3/636–637 (https://shamela.ws/book/1350/1874; https://shamela.ws/book/1350/1875).
+- [x] Mencocokkan riwayat no. 1151 dengan riwayat *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270): keduanya adalah hadis perdagangan «إن أطيب الكسب كسب التجار».
+- [x] Mencatat kritik Abu Hatim bahwa Abu Taqi tidak ضبط riwayat Baqiyyah dan pernyataan sama‘ yang dinisbatkan kepadanya tidak terjaga; penjelasan bahwa Baqiyyah meriwayatkannya secara mu‘an‘an terdapat dalam catatan kaki editor.
+- [x] Mengoreksi dokumentasi sebelumnya: *Syu‘ab al-Iman* 6/489 tidak lagi dihitung sebagai bukti mapan sama‘ Baqiyyah dari Tsaur.
+- [ ] Mengaudit secara tersendiri contoh *al-Tamhid* 6/552 yang memuat lafaz «حدثني ثور» pada riwayat berbeda.
+
+**Implikasi:** satu bukti yang sebelumnya dipakai untuk menguatkan sama‘ Baqiyyah–Tsaur ternyata terkena kritik khusus. Ini memperkuat kehati-hatian terhadap ‘an‘anah Baqiyyah, tetapi tidak membuktikan bahwa perantara pada hadis Ibn Majah adalah Umar bin Harun. Hadis perdagangan yang dibahas Ibn Abi Hatim berbeda dari hadis dua malam Id. Rincian ada dalam [10-audit-klaim-sama-baqiyyah-dari-tsaur.md](10-audit-klaim-sama-baqiyyah-dari-tsaur.md).
