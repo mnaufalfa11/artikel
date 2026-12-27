@@ -198,3 +198,8 @@ Dibaca langsung *Tahdhib al-Kamal* no. 738, 4/192–195 (https://shamela.ws/book
 Perbedaan nama: sumber empat malam (Ibn al-Jawzi, Ibn 'Asakir, Ibn Qudamah) menulis عبد الرحيم بن زيد; al-Isfahani pada varian lima malam menulis عبد الرحمن بن زيد. Tahdhib al-Kamal 10/57 menyebut keduanya sebagai dua putra Zayd. Jangan satukan tanpa bukti.
 
 Rincian ada dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riwayat-muadh-dan-hadis-empat-malam.md). Tahap 2 masih berjalan; tahap 3 dan 4 diperbarui sebagian; tahap 5–7 belum selesai.
+
+
+## Catatan koreksi 2026-12-27: rijal varian lima malam
+
+Identitas perawi pada varian lima malam al-Isfahani no. 374 kini terbaca sebagai 'Abd al-Rahman bin Zayd bin al-Hawari al-'Ammi al-Basri (berdasarkan catatan edisi pada https://shamela.ws/book/1501/313). Namun, penilaian rijal khusus terhadapnya belum terverifikasi. Ia berbeda dari 'Abd al-Rahim bin Zayd yang menjadi objek jarh sangat keras pada sejumlah sumber. Jangan memindahkan penilaian 'Abd al-Rahim kepada 'Abd al-Rahman. Butir checklist identitas/rijal M-03 tetap terbuka sampai ditemukan sumber rijal yang tepat. Rincian dicatat dalam 07-audit-riwayat-muadh-dan-hadis-empat-malam.md dan matriks 03.
