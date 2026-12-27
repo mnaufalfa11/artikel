@@ -172,7 +172,7 @@ Audit berikut mengurai fungsi bagian berdasarkan isi dan heading dokumen, bukan 
 - [ ] Buat inventaris jalur mandiri Proyek A dan matriks sanad mandiri.
 - [ ] Audit ulang semua tautan dan metadata edisi saat migrasi.
 
-**Tugas aktif berikutnya:** audit catatan-perkembangan.md secara kronologis, tandai entri yang mengulang, mengoreksi, atau menggantikan temuan terdahulu, lalu susun daftar migrasi data sumber/rijal prioritas. Jangan melakukan pemindahan massal sebelum tahap ini selesai.
+**Tugas aktif berikutnya:** verifikasi ulang sumber primer jalur Abu al-Darda, lalu susun dokumen sumber primer bersama. Jangan melakukan pemindahan massal sebelum kutipan dan metadata diverifikasi.
 ## Audit kronologi catatan-perkembangan.md (2026-12-27)
 
 File kronologi memuat 569 baris dengan entri bertanggal yang saling menumpuk. Karena seluruh entri bertanggal sama, urutan dan koreksi internal lebih penting daripada tanggal saja. Berikut pemetaan fungsi dan supersesi yang harus dipertahankan saat migrasi.
@@ -235,7 +235,7 @@ File kronologi memuat 569 baris dengan entri bertanggal yang saling menumpuk. Ka
 
 - [x] Audit tingkat bagian dokumen 01–16.
 - [x] Audit entri kronologis catatan-perkembangan.md dan tandai koreksi/supersesi utama.
-- [ ] Buat daftar data sumber primer yang siap dimigrasikan ke Proyek A.
+- [x] Buat daftar awal data sumber primer yang siap dimigrasikan ke Proyek A (`01-inventaris-jalur.md`); jalur Abu al-Darda masih menunggu pembacaan ulang.
 - [ ] Buat daftar data rijal bersama yang siap dirujuk silang.
 - [ ] Verifikasi ulang teks Arab dan metadata sumber untuk setiap data yang benar-benar dimigrasikan.
-- [ ] Susun inventaris jalur Proyek A secara mandiri.
+- [x] Susun inventaris awal jalur Proyek A secara mandiri (`01-inventaris-jalur.md`); inventarisasi seluruh jalur masih terbuka.
