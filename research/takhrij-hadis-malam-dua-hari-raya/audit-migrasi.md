@@ -239,3 +239,14 @@ File kronologi memuat 569 baris dengan entri bertanggal yang saling menumpuk. Ka
 - [ ] Buat daftar data rijal bersama yang siap dirujuk silang.
 - [ ] Verifikasi ulang teks Arab dan metadata sumber untuk setiap data yang benar-benar dimigrasikan.
 - [x] Susun inventaris awal jalur Proyek A secara mandiri (`01-inventaris-jalur.md`); inventarisasi seluruh jalur masih terbuka.
+
+### Pembaruan migrasi setelah pembacaan sumber Abu al-Darda
+
+- [x] Buat register sumber primer awal (`02-sumber-primer.md`) dengan metadata dan status pembacaan.
+- [x] Verifikasi langsung jalur Abu al-Darda pada al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-'Ilmiyyah 3/445 no. 6293.
+- [ ] Rekonsiliasi rujukan lama al-Bayhaqi 6/627 no. 6365 dan *Syu'ab al-Iman* 5/287 no. 3438 dengan edisi yang baru dibaca.
+- [ ] Baca ulang langsung sumber hadis empat malam dari Mu'adz.
+- [ ] Baca ulang langsung sumber riwayat sama' Baqiyyah dari Tsaur dan dokumentasikan kritik yang menyertainya.
+- [ ] Lengkapi daftar data rijal bersama yang siap dirujuk silang.
+
+**Tugas aktif:** lanjutkan pembacaan primer untuk varian empat malam dari Mu'adz, kemudian sumber pembanding sama' Baqiyyah dari Tsaur. Data dari Proyek B hanya dipindahkan setelah sumber, kutipan, dan batas inferensinya diperiksa.
