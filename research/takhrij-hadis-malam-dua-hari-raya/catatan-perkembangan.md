@@ -178,3 +178,19 @@ Al-Mizzi dalam *Tahdhib al-Kamal* 1/472–473 mengidentifikasi Abu Humayd al-'Aw
 - Audit A-01 dan A-02 serta seluruh jalur tambahan masih berjalan.
 
 **Tugas berikutnya:** telusuri identitas Abu Humayd no.1617 melalui sumber primer lain dan sanad paralel Ja'far bin Ahmad bin Faris. Jika tidak ditemukan penghubung, catat perawi tetap mubham. Setelah itu tuntaskan identitas A-02 dan audit perawi A-01.
+
+## 2026-12-27 — Pemeriksaan silang daftar guru/murid untuk Abu Humayd A-03
+
+Dilakukan pembacaan langsung tambahan pada *Tahdhib al-Kamal* al-Mizzi:
+- Biografi Umar bin Harun al-Balkhi, 21/521–523, no.4317: [page 521](https://shamela.ws/book/3722/11169), [page 522](https://shamela.ws/book/3722/11170), [page 523](https://shamela.ws/book/3722/11171).
+- Biografi Ahmad bin Muhammad bin al-Mughira, 1/472–473 no.99: [page 431](https://shamela.ws/book/3722/431), [page 432](https://shamela.ws/book/3722/432).
+
+Hasil:
+1. Daftar guru Ahmad al-Mughira mencantumkan Musa bin Ayyub, tetapi tidak menyebut Umar bin Harun.
+2. Daftar murid Umar bin Harun pada halaman 21/522–523 tidak menyebut Abu Humayd atau Ahmad al-Mughira.
+3. Kedua ketidakhadiran itu merupakan petunjuk negatif terbatas karena daftar biografi tidak harus mencakup semua guru/murid. Keduanya bukan bukti pasti bahwa transmisi tidak pernah terjadi, dan bukan alasan untuk mengubah teks al-Syajari yang eksplisit menyebut «أبو حميد عن عمر بن هارون».
+4. Jika dibandingkan dengan kandidat Abu Humayd al-Himsi, bukti yang tersedia tidak mendukung penyamaan dengan Abu Humayd no.1617. Identitas no.1617 tetap mubham.
+
+**Status A-03:** Ja'far bin Ahmad sangat kuat diidentifikasi sebagai Ja'far bin Ahmad bin Faris; Abu Humayd sesudahnya belum diketahui. Sanad dan penilaian perawi tetap harus dipisahkan dari hipotesis identitas.
+
+**Tugas lanjutan:** selesaikan A-02 (Ahmad bin Muhammad Uthman al-Sayd al-Kufi), lalu audit rijal A-01 yang belum dimigrasi dari Proyek B.
