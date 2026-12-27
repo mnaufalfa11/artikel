@@ -249,3 +249,14 @@ Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 2/434–435, biografi no. 1728, halaman 
 Keterangan ini menguatkan perlunya pemeriksaan khusus terhadap guru yang disembunyikan atau tidak dinamai dalam periwayatan Baqiyyah. Akan tetapi, penilaian umum tentang kebiasaan Baqiyyah tidak mengidentifikasi guru pada hadis ini. Tidak boleh menyimpulkan bahwa guru yang dihapus pasti Umar hanya karena Umar memiliki jalur paralel yang sama.
 
 **Rumusan sementara:** ‘an‘anah Baqiyyah pada sanad Ibn Majah adalah cacat yang nyata menurut kaidah yang telah dicatat; Umar bin Harun merupakan kandidat perantara yang diajukan al-Albani berdasarkan jalur paralel. Identitas kandidat dan bukti bahwa ia benar-benar menjadi perantara adalah dua klaim berbeda. Klaim kedua belum terverifikasi.
+
+
+## 3. Bukti sama‘ Baqiyyah dari Tsaur dan batas penerapannya
+
+Al-Bayhaqi, *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270), meriwayatkan melalui Baqiyyah dengan lafaz «حدثني ثور بن يزيد». Ini adalah sama‘ eksplisit pada riwayat lain.
+
+Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), mencatat riwayat lain melalui Ibn Musaffa → Baqiyyah → Tsaur. Ibn Musaffa adalah murid Baqiyyah yang juga terdapat dalam sanad Ibn Majah no. 1782. Namun, kedua riwayat itu berbeda matan. Keterangan Ibn ‘Adi tentang varian «عن بقية عن ثور عمن حدثه عن أنس» menempatkan perawi yang tidak disebut setelah Tsaur, bukan di antara Baqiyyah dan Tsaur.
+
+Temuan ini menguatkan bahwa Baqiyyah memang mempunyai hubungan periwayatan langsung dengan Tsaur. Tetapi sanad Ibn Majah no. 1782 masih menggunakan «عن ثور», dan tidak ditemukan pernyataan «حدثني ثور» untuk hadis itu sendiri. Karena itu, sama‘ pada riwayat lain tidak otomatis menyelesaikan persoalan ‘an‘anah pada hadis yang sedang diuji.
+
+Temuan ini juga tidak membuktikan Umar bin Harun sebagai guru yang digugurkan Baqiyyah pada hadis Ibn Majah. Umar tetap kandidat yang disimpulkan al-Albani dari perbandingan jalur, bukan fakta sanad eksplisit.
