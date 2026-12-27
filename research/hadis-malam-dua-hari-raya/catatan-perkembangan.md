@@ -414,3 +414,12 @@ Dibaca langsung *Tabaqat al-Muhaddithin bi-Asbahan wa al-Waridin 'Alayha* karya 
 Temuan ini mengonfirmasi bahwa Abu Humayd al-Himsi muncul dalam jalur tersebut, bukan sekadar kecocokan hasil pencarian. Namun, sanad ini berbeda dari no. 1617 yang menghubungkan Abu Humayd kepada Umar bin Harun. Belum terbukti keduanya orang yang sama. Ahmad bin Muhammad bin al-Mughira al-Himsi masih kandidat berdasarkan kunyah dan nisbah, belum terkonfirmasi. Nama lengkap Abu Talib juga belum teridentifikasi. Karena itu, ta'dil Ahmad al-Mughira «صدوق ثقة» tidak boleh dipindahkan kepada Abu Humayd no. 1617.
 
 GitHub: dokumen 12 diperbarui dan dibaca ulang untuk verifikasi. Status riset tetap Tahap 2 berjalan, Tahap 3–4 sebagian, Tahap 5–7 belum dimulai.
+
+
+## 2026-12-27 — Identifikasi Abu Humayd pada no. 294 dan batasnya terhadap no. 1617
+
+Bukti identifikasi: *al-Kamal* 3/95–97 no. 1383 menyebut Ahmad bin Muhammad bin al-Mughira bin Sinan al-Himsi sebagai Abu Humayd al-'Awhi (https://shamela.ws/book/3722/431). *Mustakhraj Abi 'Awanah* 1/370 no. 223 menyebut Abu Humayd al-'Awhi al-Azdi al-Himsi, dan catatan editor mengidentifikasikannya sebagai Ahmad bin Muhammad bin Sayyar (https://shamela.ws/book/18144/681). *Syu'ab al-Iman* 3/264 menyebut secara eksplisit «أبو حميد هو أحمد بن محمد بن المغيرة بن سنان» (https://shamela.ws/book/10660/1421). *Mustakhraj Abi 'Awanah* 18/123 no. 10163 memuat Abu Humayd al-'Awhi → Musa bin Ayyub (https://shamela.ws/book/18144/11910), sama dengan jalur Abu Humayd al-Himsi pada al-Syajari no. 294 dan Abu al-Shaykh 4/208 (https://shamela.ws/book/4182/1894). Maka identitas Abu Humayd no. 294 sebagai Ahmad al-Mughira kuat.
+
+Tetapi no. 1617 hanya menyebut «أبو حميد» yang meriwayatkan dari Umar bin Harun. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* mencantumkan Musa bin Ayyub tetapi tidak mencantumkan Umar bin Harun (https://shamela.ws/book/3722/431). Ini indikasi negatif yang perlu dicatat, bukan bukti konklusif. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Ja'far bin Ahmad bin Faris wafat 289 H (https://shamela.ws/book/4182/1231), tetapi sumber yang dibaca belum menghubungkannya secara eksplisit dengan Ahmad al-Mughira sebagai guru.
+
+Dokumen 12 dan matriks 03 diperbarui dan diverifikasi. Status: Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
