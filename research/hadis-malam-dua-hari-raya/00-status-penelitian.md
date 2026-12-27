@@ -337,3 +337,10 @@ Pembacaan *Tabaqat al-Muhaddithin bi-Asbahan* karya Abu al-Shaykh (3/346, no. 40
 Nama Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj yang ditemukan pada sumber lain bukan lagi kandidat utama; belum ada bukti penghubung ke sanad no. 1617.
 
 Identitas Abu Humayd belum ditemukan. Beberapa tokoh lain dengan kunyah Abu Humayd terdaftar dalam *al-Kuna wa al-Asma* al-Dulabi, termasuk Ahmad bin Muhammad bin al-Mughira al-Himsi dan Qatadah bin al-Fudayl. Tidak ada dasar menyamakan mereka dengan Abu Humayd dalam sanad ini. Status Tahap 2 tetap berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
+
+
+## Pembaruan 2026-12-27 — Kandidat Abu Humayd al-Himsi
+
+*Al-Kuna wa al-Asma* al-Dulabi 1/401 dan 1/439 secara eksplisit menyebut Abu Humayd sebagai Ahmad bin Muhammad bin al-Mughira (dalam satu redaksi: bin Sinan). *Al-Kamal fi Asma' al-Rijal* 3/95–96, no. 1383, menyebut beberapa variasi nama dan daftar guru yang diketahui, tanpa mencantumkan Umar bin Harun.
+
+Dalam *Tartib al-Amali* al-Syajari 1/79 no. 294 terdapat perawi «أبو حميد الحمصي» pada sanad lain. Ini membuat Ahmad bin Muhammad al-Mughira al-Himsi menjadi kandidat yang perlu diuji untuk Abu Humayd no. 1617, tetapi belum membuktikan keduanya orang yang sama. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Dengan demikian, identitas Abu Humayd no. 1617 masih belum dapat dipastikan; jangan menisbatkan ta'dil Ahmad al-Mughira kepadanya sebelum identitasnya terbukti.
