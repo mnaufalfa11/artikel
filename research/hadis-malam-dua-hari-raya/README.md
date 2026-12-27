@@ -94,3 +94,6 @@ Pembacaan *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401 menguatkan identi
 
 ### Audit tambahan
 - [15 — Audit identitas Abu Humayd pada jalur al-Syajari no. 1617](15-audit-identitas-abu-humayd-pada-jalur-al-syajari-1617.md)
+
+
+- [16. Audit jalur al-Isfahani no. 373](16-audit-jalur-al-isfahani-no-373.md) — identifikasi al-Mundhir al-Qabusi, kritik al-Daraqutni, dan pemeriksaan dua perawi sebelumnya.
