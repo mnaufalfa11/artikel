@@ -146,3 +146,58 @@ Ini merupakan bukti awal yang kuat bahwa Ja'far bin Ahmad bin Faris adalah guru 
 Pencarian frasa «أبو حميد» dalam *Tarikh Asbahan* menghasilkan satu halaman (1/285, page_id 1388) dengan «أبو حميد من أهل الطائف» meriwayatkan dari al-Mas'udi. Tidak ada hubungan yang ditunjukkan dengan Ja'far bin Ahmad bin Faris atau Umar bin Harun; hasil ini adalah homonim yang tidak relevan untuk identifikasi sanad no. 1617.
 
 **Kesimpulan:** sumber Asbahani awal menguatkan identitas Ja'far bin Ahmad bin Faris dan relasinya dengan Abdullah bin Muhammad bin Ja'far, tetapi belum mengidentifikasi Abu Humayd. Status Abu Humayd no. 1617 tetap belum terverifikasi.
+
+
+## 9. Menguji kandidat Abu Humayd al-Himsi melalui sumber rijal tambahan
+
+### 9.1 Identifikasi eksplisit dalam *Syu'ab al-Iman*
+
+Dalam *Syu'ab al-Iman* al-Bayhaqi, edisi al-Rushd, 3/264 (book_id 10660, page_id 1421), terdapat sanad:
+
+~~~arabic
+عَمْرُو بْنُ سَهْلٍ الْبَغْدَادِيُّ ... حَدَّثَنَا عَبْدُ الْغَافِرِ بْنُ سَلَامَةَ الْحِمْصِيُّ، حَدَّثَنَا أَبُو حُمَيْدٍ، حَدَّثَنَا أَبُو حَيْوَةَ...
+~~~
+
+Catatan tahqiq pada halaman yang sama menyebut:
+
+~~~arabic
+أبو حميد هو أحمد بن محمد بن المغيرة بن سنان، وقيل: أحمد بن محمد بن معروف بن سنان، وقيل: أحمد بن محمد بن سيار الأزدي، العوهي (م ٢٦٤ هـ). صدوق.
+~~~
+
+Sumber: https://shamela.ws/book/10660/1421.
+
+Dengan demikian, Ahmad bin Muhammad bin al-Mughira bin Sinan al-Himsi, Abu Humayd al-'Awahi, memang merupakan identitas seorang perawi yang dikenal dengan kunyah Abu Humayd. Catatan ini menguatkan identitas kandidat tersebut, tetapi **tidak** mengidentifikasi Abu Humayd pada sanad al-Syajari no. 1617.
+
+### 9.2 Pemeriksaan daftar guru dalam *Tahdhib al-Kamal*
+
+Al-Mizzi, *Tahdhib al-Kamal* 1/472–473, no. 99, menyebut guru-guru Ahmad bin Muhammad bin al-Mughira, di antaranya Ahmad bin Salih al-Misri, Bisyr bin Syu'aib, Haywah bin Syuraih, Sulaim bin 'Utsman, Abu Haywah Syuraih bin Yazid, 'Abd al-Salam bin Muhammad al-Hadhrami, 'Abd al-Quddus bin al-Hajjaj, 'Utsman bin Sa'id bin Katsir bin Dinar, Muhammad bin al-Mubarak al-Shuri, Muhammad bin al-Mutawakkil, al-Mu'afa bin 'Imran, Mu'awiyah bin Hafsh, Musa bin Ayyub, dan lainnya. **Umar bin Harun tidak tercantum** dalam daftar guru yang ditampilkan al-Mizzi.
+
+Sumber: https://shamela.ws/book/3722/431 dan https://shamela.ws/book/3722/432.
+
+Daftar guru yang tidak menyebut Umar bin Harun adalah indikasi negatif terbatas, bukan bukti pasti bahwa pertemuan atau periwayatan tidak pernah terjadi. Namun, sejauh sumber rijal yang diperiksa, belum ada dukungan positif untuk hubungan Abu Humayd al-Himsi → Umar bin Harun.
+
+### 9.3 Bukti keberadaan Abu Humayd al-Himsi dalam *Tabaqat al-Muhaddithin*
+
+Abu al-Syaikh al-Asbahani, *Tabaqat al-Muhaddithin bi-Asbahan* 4/208 (book_id 4182, page_id 1894), memuat sanad:
+
+~~~arabic
+أَبُو طَالِبٍ، قَالَ: ثَنَا أَبُو حُمَيْدٍ الْحِمْصِيُّ، قَالَ: ثَنَا مُوسَى بْنُ أَيُّوبَ...
+~~~
+
+Sumber: https://shamela.ws/book/4182/1894.
+
+Ini menunjukkan bahwa kunyah «أبو حميد الحمصي» memang muncul dalam sanad lain, tetapi sanad tersebut tidak menyebut nama lengkapnya dan tidak berkaitan dengan Ja'far atau Umar bin Harun. Identifikasi nama lengkap pada bagian 9.1 bersumber dari catatan tahqiq *Syu'ab al-Iman*, yang mengutip *Tahdhib al-Kamal*.
+
+### 9.4 Hasil pencarian hubungan dengan Umar bin Harun
+
+Pencarian redaksi yang menggabungkan «أبو حميد» dengan «عمر بن هارون», serta pencarian nama lengkap Ahmad bin Muhammad bin al-Mughira bersama Umar bin Harun, belum menemukan sanad eksplisit yang menghubungkan keduanya. Hasil-hasil yang muncul dari pencarian kata berdekatan banyak berupa kecocokan semu karena kata «عمر» dan «هارون» muncul dalam konteks lain.
+
+### 9.5 Kesimpulan yang diperbarui
+
+1. Ahmad bin Muhammad bin al-Mughira bin Sinan al-Himsi, Abu Humayd al-'Awahi, adalah perawi nyata yang dikenal dengan kunyah Abu Humayd; hal ini didukung catatan *Syu'ab al-Iman* dan *Tahdhib al-Kamal*.
+2. Abu Humayd al-Himsi tersebut meriwayatkan dari sejumlah guru yang disebut al-Mizzi. Umar bin Harun tidak terdapat dalam daftar guru yang ditampilkan.
+3. Belum ada bukti bahwa Ja'far bin Ahmad bin Faris meriwayatkan dari Ahmad bin Muhammad bin al-Mughira.
+4. Belum ada bukti bahwa Ahmad bin Muhammad bin al-Mughira meriwayatkan dari Umar bin Harun.
+5. Oleh karena itu, menyamakan Abu Humayd pada al-Syajari no. 1617 dengan Ahmad bin Muhammad bin al-Mughira masih merupakan **hipotesis yang belum terbukti**. Identitas Abu Humayd pada sanad no. 1617 tetap belum terverifikasi.
+
+**Batas metodologis:** ketidakmunculan nama dalam daftar guru atau hasil pencarian tidak sama dengan bukti kemustahilan periwayatan. Kesimpulan harus tetap dibatasi pada sumber dan redaksi yang diperiksa.
