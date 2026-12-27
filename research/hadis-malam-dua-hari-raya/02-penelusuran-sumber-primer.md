@@ -419,3 +419,17 @@ Tautan: https://shamela.ws/book/12579/2633
 Terdapat pula sanad «عبد الرحمن بن الحارث، حدثنا بقية، حدثنا ثور بن يزيد عن خالد بن معدان عن معاذ بن جبل» pada hadis lain tentang الحلبة. Ibn ‘Adi sedang mengkritik ‘Abd al-Rahman bin al-Harith; karena itu riwayat ini hanya dicatat sebagai contoh sanad lain yang menampilkan Baqiyyah dari Tsaur, bukan sebagai jalur penguat hadis malam Id.
 
 **Kesimpulan:** sama‘ Baqiyyah dari Tsaur pada riwayat lain terbukti secara eksplisit melalui redaksi «حدثني ثور». Namun, sanad Ibn Majah no. 1782 sendiri tetap menggunakan «عن ثور». Bukti sama‘ pada riwayat lain tidak membuktikan sama‘ pada hadis yang sedang diteliti dan tidak mengidentifikasi Umar bin Harun sebagai guru Baqiyyah pada hadis ini. Rincian audit dibuat dalam dokumen 08.
+
+
+## Catatan J-01: Muhammad bin al-Mushaffa
+
+Perawi kedua sanad Ibn Majah adalah Muhammad bin Musaffa bin Bahlul al-Qurasyi al-Himshi. Ibn Hajar, *Tahdhib al-Tahdhib* 12/331–332 (https://shamela.ws/book/1278/9631), mencantumkan Baqiyyah sebagai gurunya dan Abu Ahmad al-Marrar sebagai salah seorang muridnya.
+
+Penilaian yang dinukil:
+- Abu Hatim: «صدوق».
+- Al-Nasa'i: «صالح».
+- Salih bin Muhammad: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير».
+- Ibn Hajar, *Taqrib al-Tahdhib* no. 6304: «صدوق له أوهام وكان يدلس» (https://shamela.ws/book/8609/433).
+- Ibn Hibban menukil dari Abu Zur‘ah al-Dimashqi: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث» (*al-Majruhin* 1/88; https://shamela.ws/book/151099/81). Makna teknis ungkapan ini belum diputuskan dalam catatan.
+
+Dalam sanad Ibn Majah, lafaz sambungan Muhammad kepada Baqiyyah adalah «حدثنا بقية». Maka tadlis Muhammad tidak menjadi masalah tekstual pada sambungan ini, walau catatan awham dan kritik terhadap ketelitian periwayatannya tetap relevan. Rincian di dokumen 09.
