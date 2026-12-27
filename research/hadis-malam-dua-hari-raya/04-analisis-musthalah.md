@@ -260,3 +260,17 @@ Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), mencatat
 Temuan ini menguatkan bahwa Baqiyyah memang mempunyai hubungan periwayatan langsung dengan Tsaur. Tetapi sanad Ibn Majah no. 1782 masih menggunakan «عن ثور», dan tidak ditemukan pernyataan «حدثني ثور» untuk hadis itu sendiri. Karena itu, sama‘ pada riwayat lain tidak otomatis menyelesaikan persoalan ‘an‘anah pada hadis yang sedang diuji.
 
 Temuan ini juga tidak membuktikan Umar bin Harun sebagai guru yang digugurkan Baqiyyah pada hadis Ibn Majah. Umar tetap kandidat yang disimpulkan al-Albani dari perbandingan jalur, bukan fakta sanad eksplisit.
+
+
+## Pembaruan Tahap 2: rijal Muhammad bin al-Mushaffa
+
+- [x] Memastikan nama lengkap dan guru-murid Muhammad bin al-Mushaffa dari *Tahdhib al-Tahdhib* dan *Tahdhib al-Kamal*.
+- [x] Membaca penilaian Abu Hatim: «صدوق».
+- [x] Mencatat penilaian al-Nasa'i: «صالح».
+- [x] Mencatat kritik Salih bin Muhammad tentang ikhtilat/kekeliruan dan hadis-hadis munkar.
+- [x] Memeriksa penilaian Ibn Hajar dalam *Taqrib*: «صدوق له أوهام وكان يدلس».
+- [x] Mencatat nukilan Abu Zur‘ah melalui Ibn Jusha: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث», tanpa memaksakan tafsir teknis.
+- [x] Memastikan lafaz sanad Ibn Majah untuk sambungan Muhammad → Baqiyyah adalah «حدثنا بقية».
+- [ ] Menuntaskan audit rijal perawi lain pada sanad utama, khususnya Abu Ahmad al-Marrar dan Khalid bin Ma‘dan.
+
+Rincian: 09-audit-muhammad-bin-al-mushaffa.md.
