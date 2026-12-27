@@ -126,3 +126,8 @@ Berkas yang diperbarui:
 - *Tahdhib al-Kamal* 1/472–473 (https://shamela.ws/book/3722/431) menyebut guru-guru Ahmad al-Mughira, tetapi tidak mencantumkan Umar bin Harun. Ini petunjuk negatif terbatas saja.
 - *Tabaqat al-Muhaddithin bi-Asbahan* 4/208 (https://shamela.ws/book/4182/1894) menyebut Abu Humayd al-Himsi dalam sanad dari Musa bin Ayyub.
 - Belum ada bukti bahwa Abu Humayd pada al-Syajari no. 1617 adalah Ahmad al-Mughira; belum ditemukan Ja'far → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun. Dokumen 15 dan checklist status sudah diperbarui. Commit doc 15: c087ce9878c831e20767b3276607043b01fad7f3.
+
+- Tambahan audit 2026-12-27: *Syu'ab al-Iman* 3/264 (https://shamela.ws/book/10660/1421) mengidentifikasi Abu Humayd dalam sanad terpisah sebagai Ahmad bin Muhammad bin al-Mughira bin Sinan al-Himsi/al-'Awahi (variasi nama disebut dalam tahqiq).
+- *Tahdhib al-Kamal* 1/472–473 (https://shamela.ws/book/3722/431) menyebut guru-guru Ahmad al-Mughira, tetapi tidak mencantumkan Umar bin Harun. Ini petunjuk negatif terbatas saja.
+- *Tabaqat al-Muhaddithin bi-Asbahan* 4/208 (https://shamela.ws/book/4182/1894) menyebut Abu Humayd al-Himsi dalam sanad dari Musa bin Ayyub.
+- Belum ada bukti bahwa Abu Humayd pada al-Syajari no. 1617 adalah Ahmad al-Mughira; belum ditemukan Ja'far → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun. Dokumen 15, matriks sanad, dan checklist status sudah diperbarui.
