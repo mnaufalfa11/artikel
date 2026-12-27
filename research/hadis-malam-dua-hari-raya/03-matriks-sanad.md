@@ -249,3 +249,14 @@ Pencarian terarah dalam *Tabaqat al-Muhaddithin* dan *Tahdhib al-Kamal* belum me
 
 
 Tambahan penguat identitas Ja'far: *Tarikh Baghdad* 3/119 no. 739 menyebut Muhammad bin Hamkan meriwayatkan dari Ja'far bin Ahmad bin Faris al-Asbahani (https://shamela.ws/book/736/1033); *Tarikh Baghdad* 4/31 juga memuat sanad melalui Ibn Battah yang mendengar langsung dari Ja'far (https://shamela.ws/book/736/1653). Ini mendukung keberadaan dan identitas Ja'far sebagai perawi Asbahani, tetapi tidak mengidentifikasi Abu Humayd sebagai muridnya atau Ahmad al-Mughira sebagai gurunya. Status Abu Humayd pada no. 1617 tetap belum terkonfirmasi.
+
+
+## Pembaruan 2026-12-27 — audit identitas Abu Humayd pada al-Syajari no. 1617
+
+Pembacaan ulang *Tartib al-Amali al-Khamisiyyah* 2/69 no. 1617 (https://shamela.ws/book/9392/445) menunjukkan sanad «جعفر بن أحمد، حدثنا أبو حميد، حدثنا عمر بن هارون». Dengan membandingkan no. 1621 pada halaman yang sama dan no. 1635 pada 2/73 (https://shamela.ws/book/9392/449), identifikasi Ja'far sebagai Ja'far bin Ahmad bin Faris al-Asbahani semakin kuat secara kontekstual: sanad-sanad tersebut memakai guru langsung yang sama, Abdullah bin Muhammad bin Ja'far bin Hayyan.
+
+Kandidat Abu Humayd al-Himsi, Ahmad bin Muhammad bin al-Mughira bin Sinan/al-Sayyar, terkonfirmasi melalui *Tahdhib al-Kamal* 1/472–473 (https://shamela.ws/book/3722/431), *Tafsir al-Tabari* 4/516 (https://shamela.ws/book/7798/2926), *Tahdhib al-Athar* Musnad Umar no. 204 (https://shamela.ws/book/13092/186), dan beberapa sumber lain. Namun, daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun. Ini indikasi negatif terbatas, bukan penafian mutlak. Riwayat al-Syajari no. 294 yang menyebut Abu Humayd al-Himsi dari Musa bin Ayyub juga tidak membuktikan bahwa Abu Humayd no. 1617 orang yang sama.
+
+Pencarian menemukan Abu Humayd al-Khurasani dalam *al-Ibanah al-Kubra* 4/294 (https://shamela.ws/book/8206/2151), tetapi tokoh tersebut digambarkan sebagai muadzin masjid Simak dan belum memiliki hubungan yang terbukti dengan Ja'far atau Umar bin Harun. Ia dicatat sebagai homonim/kandidat lain, bukan identifikasi sanad.
+
+**Kesimpulan:** Ja'far pada no. 1617 kuat teridentifikasi sebagai Ja'far bin Ahmad bin Faris; identitas Abu Humayd tetap belum terverifikasi. Jangan memindahkan ta'dil Ahmad al-Mughira kepada Abu Humayd no. 1617. Hipotesis bahwa Baqiyyah menggugurkan Umar bin Harun tetap belum terbukti. Rincian lengkap ada pada dokumen [15-audit-identitas-abu-humayd-pada-jalur-al-syajari-1617.md](15-audit-identitas-abu-humayd-pada-jalur-al-syajari-1617.md).
