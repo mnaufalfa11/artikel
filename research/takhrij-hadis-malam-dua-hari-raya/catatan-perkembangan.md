@@ -326,3 +326,51 @@ Dibaca langsung *Majma' al-Zawa'id* al-Haythami 2/198 no.3203: https://shamela.w
 - [ ] Pengujian mutaba'ah/syawahid secara keseluruhan belum dimulai.
 
 **Tugas berikutnya:** lanjutkan identifikasi perawi A-02 dan Abu Humayd A-03, kemudian cari sumber primer tambahan bagi A-01–A-04. Jangan mengulang sumber B-05/B-06/B-02 yang sudah dibaca, kecuali diperlukan untuk membandingkan varian tertentu.
+
+
+## 2026-12-27 — Klarifikasi identitas Abu Humayd dan nama senama A-02
+
+### Abu Humayd al-Himsi pada al-Syajari no.294
+
+Dibaca langsung:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 2/72 no.135: https://shamela.ws/book/2170/477.
+- Al-Mizzi, *Tahdhib al-Kamal*, 1/472–473 no.99: https://shamela.ws/book/3722/431.
+- Al-Mizzi, *Tahdhib al-Kamal*, 33/265: https://shamela.ws/book/3722/17937.
+- Al-Dulabi, *al-Kuna wa al-Asma'*, 1/401 no.714, 1/439 no.785, 2/601 no.1075, 2/722 no.1262: https://shamela.ws/book/13056/1134, https://shamela.ws/book/13056/1218, https://shamela.ws/book/13056/1593, https://shamela.ws/book/13056/1832.
+- Al-Syajari, *Tartib al-Amali al-Khamisiyyah*, 1/79 no.294: https://shamela.ws/book/9392/69.
+
+Ibn Abi Hatim menyebut «أحمد بن محمد بن سيار الحمصي أبو حميد» dan menilai «صدوق ثقة». Al-Mizzi menyatukan beberapa varian nama dalam biografi Abu Humayd al-'Awahi al-Himsi: Ahmad bin Muhammad bin al-Mughira bin Sinan, Ahmad bin Muhammad bin Ma'ruf bin Sinan, dan Ahmad bin Muhammad bin Sayyar. Daftar gurunya mencantumkan Musa bin Ayyub al-Nusaybi, selaras dengan al-Syajari no.294 yang menyebut Abu Humayd al-Himsi meriwayatkan dari Musa bin Ayyub.
+
+**Kesimpulan terbatas:** identitas Abu Humayd al-Himsi pada no.294 sangat kuat sebagai Ahmad bin Muhammad bin al-Mughira/al-Sayyar. Penilaian Ibn Abi Hatim berlaku pada perawi ini.
+
+### Abu Humayd tanpa nisbah pada no.1617
+
+Al-Syajari no.1617 (2/69) hanya menyebut «أبو حميد», dengan sanad Ja'far bin Ahmad → Abu Humayd → Umar bin Harun. Tidak ada nisbah atau nama lengkap. Pencarian global frasa sekitar «أبو حميد عمر بن هارون» menghasilkan satu kecocokan relevan untuk sanad hadis ini, yakni al-Syajari no.1617. Daftar guru dan murid Abu Humayd al-'Awahi al-Himsi dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun atau Ja'far bin Ahmad bin Faris. Ini hasil pencarian terbatas, bukan bukti mutlak bahwa hubungan tersebut tidak mungkin.
+
+**Status:** no.1617 tetap mubham. Jangan memindahkan ta'dil no.294 kepada no.1617 sebelum ditemukan penghubung.
+
+### A-02 — nama senama
+
+Dibaca langsung:
+- *Tarikh Baghdad*, al-Khatib, 5/272 no.2758: https://shamela.ws/book/23764/2086.
+- *al-Jarh wa al-Ta'dil*, Ibn Abi Hatim, 2/72 no.137: https://shamela.ws/book/2170/477.
+- *Tartib al-Amali al-Khamisiyyah*, al-Syajari, 1/67 no.240 dan 2/135 no.1864: https://shamela.ws/book/9392/57 dan https://shamela.ws/book/9392/511.
+- *Tarikh al-Islam*, al-Dhahabi, edisi al-Tawfiqiyyah, 30/342: https://shamela.ws/book/22771/10313.
+
+Nama-nama senama yang ditemukan:
+- Ahmad bin Muhammad bin Uthman al-Nahrawani.
+- Ahmad bin Muhammad bin Uthman al-Dimashqi.
+- Ahmad bin Muhammad bin Uthman al-Thaqafi.
+- Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi al-Saydalani al-Kufi.
+
+Nisbah atau susunan nama masing-masing berbeda dari perawi A-02. Tidak ada penilaian rijal mereka yang boleh dipindahkan kepada Ahmad bin Muhammad Uthman al-Sayd al-Kufi. Bentuk yang paling dekat masih varian pada *al-Tawalat* 2/656 no.179: «أحمد بن محمد بن عثمان الصيدلاني الكوفي», tetapi hubungan dengan perawi al-Isfahani no.373 belum terkonfirmasi.
+
+## Status setelah klarifikasi
+
+- [x] Identitas perawi al-Himsi pada al-Syajari no.294 sangat kuat; jarh/ta'dil Ibn Abi Hatim didapat langsung.
+- [ ] Abu Humayd no.1617 masih mubham.
+- [ ] Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02 masih belum teridentifikasi.
+- [ ] Pelacakan sumber primer tambahan bagi A-01–A-04 tetap berjalan.
+- [ ] Analisis keseluruhan syawahid/mutaba'at belum dilakukan.
+
+**Pekerjaan berikutnya:** cari bukti penghubung antara Ja'far bin Ahmad bin Faris dan Ahmad bin Muhammad bin al-Mughira al-Himsi, atau bukti identitas lain untuk Abu Humayd no.1617. Secara terpisah, lanjutkan pencarian biografi khusus A-02. Tidak ada keputusan derajat akhir hadis yang dibuat.
