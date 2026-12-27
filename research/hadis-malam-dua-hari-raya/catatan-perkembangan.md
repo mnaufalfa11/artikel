@@ -555,12 +555,14 @@ Sumber yang dibaca langsung melalui Shamela:
 3. *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234: https://shamela.ws/book/5950/73.
 4. *Lisan al-Mizan* Ibn Hajar 8/153–154: https://shamela.ws/book/36357/4335.
 5. *Al-Tawalat* Abu Musa al-Madini 2/656 no. 179: https://shamela.ws/book/30195/640.
-6. *Al-Ansab* al-Sam'ani 4/203: https://shamela.ws/book/1656/1370.
+6. *Al-Ansab* al-Sam'ani 4/226: https://shamela.ws/book/12317/1554.
+7. *Syu'ab al-Iman* 3/534 no. 2073: https://shamela.ws/book/10660/1691.
+8. *Su'alat al-Hakim li al-Daraqutni* hlm. 90 no. 19: https://shamela.ws/book/5950/7.
 
 Sanad no. 373 memuat al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa al-Asadi → Umar bin Harun al-Balkhi → Thawr → Khalid bin Ma'dan → Abu Umamah. Al-Dhahabi menukil dari al-Daraqutni bahwa al-Mundhir bin Muhammad bin al-Mundhir «ليس بالقوي». Dalam *Su'alat al-Hakim*, al-Daraqutni menyebut al-Mundhir bin Muhammad al-Qabusi «متروك». Ibn Hajar dalam *Lisan al-Mizan* menganggap al-Qabusi adalah orang yang sama dengan entri al-Mundhir bin Muhammad bin al-Mundhir sebelumnya («وهو الذي قبله فيما أرى»), dan mengutip nama lengkapnya dari *Rijal al-Najashi*. Ini memberi dasar kuat mengaitkan perawi pada no. 373 dengan al-Qabusi, dengan tetap mencatat ungkapan tarjih Ibn Hajar.
 
 Umar bin Harun juga matruk menurut audit terdahulu. Karena terdapat dua perawi yang mendapat kritik sangat keras, J-06 sangat lemah sebagai jalur mandiri dan tidak layak menjadi penguat kuat bagi jalur Ibn Majah. J-06 bertemu J-01 pada Thawr dan rangkaian setelahnya; ini tidak membuktikan Baqiyyah meriwayatkan dari Umar.
 
-Al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* 2/656 menulis «أحمد بن محمد بن عثمان». Ini varian nama yang mungkin merujuk orang sama, tetapi belum cukup untuk memastikan identitas. Penilaian rijal khusus belum ditemukan. Ahmad bin Musa al-Asadi belum teridentifikasi secara pasti; jangan disamakan dengan Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi tanpa bukti.
+Al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* 2/656 menulis «أحمد بن محمد بن عثمان». Ini varian nama yang mungkin merujuk orang sama, tetapi belum cukup untuk memastikan identitas. Penilaian rijal khusus belum ditemukan. Ahmad bin Musa al-Asadi sangat kuat teridentifikasi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi. *Al-Ansab* 4/226 menyebut nasab dan nisbah al-Asadi; *Syu'ab al-Iman* 3/534 no. 2073 menyebut nama lengkap dan laqab al-Himar; *Su'alat al-Hakim* hlm. 90 no. 19 menukil penilaian al-Daraqutni «صدوق». Catatan *Syu'ab* menyebut nisbah al-Tamimi, sedangkan *al-Ansab* menyebut al-Asadi, sehingga variasi nisbah tetap dicatat.
 
 Rincian lengkap dimasukkan dalam dokumen 16. Status akhir seluruh hadis belum diputuskan.
