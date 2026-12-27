@@ -150,13 +150,19 @@ Sumber: al-Daraqutni, *al-'Ilal al-Waridah fi al-Ahadith al-Nabawiyyah*, 12/269,
 
 ### B-02 — Al-Bayhaqi, jalur Abu al-Darda
 
-**Status sumber:** telah dicatat sebagai pembacaan langsung dalam arsip Proyek B; pembacaan ulang untuk migrasi Proyek A masih diperlukan.  
+**Status sumber:** dibaca langsung pada sesi penyusunan inventaris.  
 **Sahabat:** Abu al-Darda.  
-**Sanad ringkas yang tercatat:** Muhammad bin Musa bin al-Fadl → Abu al-'Abbas al-Ashamm → al-Rabi' → al-Syafi'i → Ibrahim bin Muhammad bin Abi Yahya → Tsaur bin Yazid → Khalid bin Ma'dan → Abu al-Darda.
+**Sanad sebagaimana teks edisi al-'Ilmiyyah:** Muhammad bin Musa bin al-Fadl → Abu al-'Abbas al-Ashamm → al-Rabi' → al-Syafi'i → Ibrahim bin Muhammad → Tsaur bin Yazid → Khalid bin Ma'dan → Abu al-Darda.
 
-Rujukan yang tercatat: al-Bayhaqi, *al-Sunan al-Kubra* 6/627, no. 6365; *Syu'ab al-Iman*, edisi al-Rushd, 5/287, no. 3438. [Halaman Syu'ab al-Iman](https://shamela.ws/book/10660/2556).
+Matan mauquf:
 
-**Catatan:** al-Dhahabi dinukil menilai riwayat ini mauquf, terputus dua kali, dan mengandung Ibrahim. Teks primer dan atribusi komentar perlu dicocokkan kembali sebelum data dipakai sebagai bukti final.
+```arabic
+مَنْ قَامَ لَيْلَتَيِ الْعِيدِ لِلَّهِ مُحْتَسِبًا فَلَمْ يَمُتْ قَلْبُهُ حِينَ تَمُوتُ الْقُلُوبُ
+```
+
+Sumber yang diverifikasi langsung: al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-'Ilmiyyah, 3/445, no. 6293. [Halaman Shamela](https://shamela.ws/book/7861/7233).
+
+**Catatan:** al-Bayhaqi sesudahnya mengutip perkataan al-Syafi'i dengan صيغة «وبلغنا» mengenai lima malam, lalu menyebut praktik Ibn Umar. Bagian itu bukan sanad marfu' Abu al-Darda. Arsip lama juga mencatat rujukan 6/627 no. 6365 dan *Syu'ab al-Iman* 5/287 no. 3438; hubungan nomor/edisi tersebut belum direkonsiliasi dan harus dipertahankan sebagai rujukan terpisah sampai dibaca ulang. Atribusi komentar al-Dhahabi bahwa sanad mauquf, terputus dua kali, dan mengandung Ibrahim masih perlu ditautkan ke halaman sumber yang tepat.
 
 ### B-03 — Al-Isfahani no. 374: varian lima malam
 
