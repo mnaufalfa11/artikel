@@ -63,9 +63,9 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 
 ## Tugas aktif berikutnya
 
-1. Tuntaskan identitas Abu Humayd pada A-03. Guru sebelumnya «Ja'far bin Ahmad» sudah sangat kuat diidentifikasi sebagai Ja'far bin Ahmad bin Faris melalui *Tarikh Asbahan*. Namun Abu Humayd tanpa nisbah pada no.1617 belum terbukti sebagai Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira. Cari penghubung sanad eksplisit; jangan samakan hanya berdasarkan kunyah.
+1. Untuk A-03, Ja'far bin Ahmad telah sangat kuat diidentifikasi sebagai Ja'far bin Ahmad bin Faris melalui hubungan guru-murid dengan Abu Muhammad Ibn Hayyan dalam *Tarikh Asbahan*. Abu Humayd no.1617 tetap mubham. Pemeriksaan silang *Tahdhib al-Kamal* menunjukkan Umar bin Harun tidak tercantum pada daftar guru Ahmad al-Mughira dan Abu Humayd/Ahmad al-Mughira tidak tercantum pada daftar murid Umar; kedua hasil negatif ini terbatas, bukan bantahan sanad.
 2. Tuntaskan identitas dan jarh wa ta'dil Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02; bedakan kemungkinan paralel «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dari identitas yang belum terbukti.
 3. Selesaikan audit perawi A-01, khususnya Muhammad bin al-Mushaffa dan Baqiyyah, dengan merujuk kembali data Proyek B dan memeriksa ulang sumber asal.
-4. Periksa kesinambungan A-02 dan A-03 pada Umar bin Harun, serta identitas Abu Humayd dan Ahmad bin Yahya pada A-03/A-04.
+4. Periksa kesinambungan A-02 dan A-03 pada Umar bin Harun. Jangan menyamakan Abu Humayd no.1617 dengan Ahmad al-Mughira tanpa penghubung eksplisit; status identitasnya untuk sementara mubham.
 5. Lacak sumber primer tambahan yang memuat hadis dua malam Id, lalu perbarui matriks sebelum analisis syawahid/mutaba'at.
 
