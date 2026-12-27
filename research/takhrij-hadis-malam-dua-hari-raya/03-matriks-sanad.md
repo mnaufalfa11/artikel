@@ -81,3 +81,40 @@ Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-j
 - [ ] Susun analisis derajat tiap sanad dan keseluruhan hadis setelah seluruh jalur relevan terkumpul.
 
 **Kesimpulan status:** matriks ini adalah pemetaan awal, bukan keputusan derajat. Jalur sangat lemah tidak dapat otomatis menjadi penguat; jalur yang bertemu pada perawi atau bertema sama perlu diperiksa kesamaan riwayat, independensi, dan keadaan perawinya terlebih dahulu.
+
+## 6. Pembaruan audit identitas perawi A-02 sampai A-04 (2026-12-27)
+
+### A-02 — Ahmad bin Muhammad Uthman al-Sayd al-Kufi
+
+- Teks al-Isfahani no.373: «أحمد بن محمد عثمان الصيدلاني الكوفي».
+- Paralel *al-Tawalat* 2/656 no.179: «أحمد بن محمد بن عثمان الصيدلاني الكوفي».
+- Kesamaan nama dan nisbah membuat keduanya mungkin satu perawi, tetapi perbedaan bentuk nama dan belum adanya penghubung eksplisit menghalangi kepastian.
+- Pencarian pada sejumlah kitab rijal yang diperiksa belum menemukan biografi atau penilaian eksplisit atas perawi ini.
+- **Status matriks:** nama pada sanad diketahui; identitas rijal dan jarh wa ta'dil belum terverifikasi.
+
+### A-03 — Abu Humayd
+
+- Pada al-Syajari no.1617 (2/69), hanya tertulis «أبو حميد» tanpa nisbah.
+- Pada al-Syajari no.294 (1/79), tertulis «أبو حميد الحمصي» yang meriwayatkan dari Musa bin Ayyub.
+- Dua kemunculan dalam kitab yang sama belum membuktikan bahwa perawinya satu orang.
+- Kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi diketahui sebagai Abu Humayd pada jalur lain, tetapi belum terbukti menjadi Abu Humayd no.1617; belum ada sanad penghubung Ja'far → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun.
+- **Status matriks:** perawi mubham; identitas belum terverifikasi. Jangan pindahkan ta'dil kandidat al-Himsi kepada perawi no.1617.
+
+### A-04 — Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi
+
+- Al-Tabarani, *al-Mu'jam al-Saghir* 1/48 no.43 menyebut nama lengkap, kunyah Abu al-'Abbas, nisbah al-Raqqi dan al-Misri.
+- Al-Dhahabi, *Tarikh al-Islam* 6/904 no.83, menyebutnya «أبو العباس الرقي ثم المصري الأصغر», guru Yahya bin Sulayman al-Ju'fi, perawi darinya al-Tabarani dan selainnya, serta wafat 294 H.
+- Ibn Abi Ya'la, *Tabaqat al-Hanabilah* 1/84 no.81, menyebut Ahmad bin Yahya bin Hayyan al-Raqqi sebagai salah seorang yang meriwayatkan dari Imam Ahmad. Nama di sini lebih ringkas dan tidak menyertakan «بن خالد».
+- Ibn Makula, *al-Ikmal* 2/186, mengidentifikasi Khalid bin Hayyan sebagai kakeknya dan menyebut Ahmad berada di Mesir.
+- Data tersebut menguatkan identitas dan jaringan periwayatan, tetapi tidak memberikan ta'dil eksplisit terhadap Ahmad.
+- **Status matriks:** identitas dan aktivitas periwayatan terkonfirmasi; jarh wa ta'dil khusus belum ditemukan dalam sumber yang diperiksa.
+
+### Status rijal setelah pembaruan
+
+| Jalur | Perawi | Status identitas | Status jarh wa ta'dil |
+|---|---|---|---|
+| A-02 | Ahmad bin Muhammad Uthman al-Sayd al-Kufi | Nama tertulis pada sumber; paralel dengan varian «بن عثمان» belum pasti orang yang sama | Belum ditemukan penilaian eksplisit |
+| A-03 | Abu Humayd | Mubham; kunyah tanpa nisbah | Belum dapat dinilai sebelum identitas dipastikan |
+| A-04 | Ahmad bin Yahya bin Khalid bin Hayyan al-Raqqi | Teridentifikasi sebagai Abu al-'Abbas al-Raqqi kemudian al-Misri al-Asghar; wafat 294 H | Belum ditemukan ta'dil/jarh eksplisit |
+
+**Batas:** kemunculan seorang perawi dalam beberapa sanad, jumlah riwayatnya, atau keterhubungannya dengan guru besar tidak otomatis menjadi ta'dil. Sampai ada penilaian eksplisit dari kritikus atau bukti rijal lain yang dapat dinisbatkan dengan jelas, statusnya harus tetap dinyatakan belum ditemukan.
