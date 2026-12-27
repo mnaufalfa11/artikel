@@ -96,3 +96,43 @@ Pencarian Shamela dengan kata «أبو حميد عمر بن هارون» (near, 
 - [ ] Telusuri guru-guru Ja'far al-Sarraj melalui sumber tarikh dan rijal.
 - [ ] Telusuri apakah Abu Humayd disebut dengan nama lengkap pada jalur lain dari Umar bin Harun.
 - [ ] Jangan menyimpulkan identitas Abu Humayd atau Ja'far sebelum ada bukti penghubung.
+
+
+## 2026-12-27 — Identifikasi lebih kuat atas Ja'far dan pembatasan kandidat Abu Humayd
+
+### 1. Ja'far bin Ahmad pada sanad no. 1617
+
+Ditemukan sumber yang jauh lebih relevan daripada kandidat Ja'far al-Sarraj sebelumnya: *Tabaqat al-Muhaddithin bi-Asbahan wa al-Waridin 'Alayha* karya Abu al-Shaykh al-Asbahani (book_id 4182). Pada jilid 3, halaman 346, biografi no. 401 disebut:
+
+```arabic
+٤٠١ - جَعْفَرُ بْنُ أَحْمَدَ بْنِ فَارِسٍ
+تُوُفِّيَ بِالْكَرْخِ سَنَةَ تِسْعٍ وَثَمَانِينَ وَمِائَتَيْنِ، كَانَ عِنْدَهُ الْمُوَطَّؤُ عَنِ ابْنِ مُصْعَبٍ، وَكَتَبَ الْكَثِيرَ بِمَكَّةَ، وَالْبَصْرَةَ، وَالرَّيِّ، وَأَصْبَهَانَ، لَهُ مُصَنَّفَاتٌ حِسَانٌ.
+```
+
+Tepat setelah biografi itu, pada halaman yang sama dan halaman berikutnya, Abu al-Shaykh meriwayatkan beberapa berita dengan sanad «حدثنا جعفر بن أحمد». Ini menunjukkan bahwa Abu al-Shaykh memang meriwayatkan dari seorang Ja'far bin Ahmad yang memiliki biografi di kitabnya. Teks dapat dibaca pada https://shamela.ws/book/4182/1231.
+
+Kecocokan ini sangat relevan karena guru Ja'far dalam sanad al-Syajari no. 1617 ialah Abu Muhammad Abdullah bin Muhammad bin Ja'far bin Hayyan, yaitu Abu al-Shaykh sendiri. Selain itu, al-Syajari no. 1621 pada kitab yang sama menyebut nama lengkap «جعفر بن أحمد بن فارس» dalam sanad lain. Dengan gabungan bukti internal ini, **identifikasi paling kuat saat ini ialah Ja'far bin Ahmad bin Faris**, wafat di al-Karkh tahun 289 H. Namun, karena no. 1617 sendiri hanya menulis «جعفر بن أحمد», rumuskan sebagai identifikasi kontekstual yang sangat kuat, bukan kepastian paleografis dari sanad no. 1617 secara terpisah.
+
+### 2. Koreksi atas kandidat Ja'far al-Sarraj
+
+Sumber lain memang mengenal Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj, antara lain *al-Muttafiq wa al-Muftariq* 1/614 dan *Juz' bi-Intikhab Abi Tahir al-Salafi* halaman 2. Akan tetapi, belum ada bukti bahwa orang itu adalah Ja'far dalam sanad al-Syajari no. 1617. Kandidat al-Sarraj tidak boleh lagi ditempatkan sebagai identifikasi utama; bukti dari *Tabaqat al-Muhaddithin* Abu al-Shaykh lebih langsung mengarah kepada Ja'far bin Ahmad bin Faris.
+
+### 3. Abu Humayd: beberapa nama yang tidak boleh dicampur
+
+Pencarian «أبو حميد» pada *Tabaqat al-Muhaddithin* Abu al-Shaykh (book_id 4182) menghasilkan 35 halaman. Salah satu hasil memuat «أبو حميد الحمصي» dalam sanad lain, melalui Musa bin Ayyub dan Damrah (jilid 4, halaman 208; https://shamela.ws/book/4182/1894). Tidak ada bukti bahwa tokoh itu adalah Abu Humayd yang meriwayatkan dari Umar bin Harun pada sanad al-Syajari no. 1617.
+
+Pemeriksaan *al-Kuna wa al-Asma* al-Dulabi (book_id 13056) menunjukkan beberapa orang berbeda yang memiliki kunyah Abu Humayd, antara lain:
+- Abu Humayd al-Sa'idi, yaitu Abd al-Rahman bin Sa'd bin al-Mundhir.
+- Abu Humayd Ahmad bin Muhammad bin al-Mughira al-Himsi (1/401; https://shamela.ws/book/13056/1134).
+- Qatadah bin al-Fudayl, yang berkunyah Abu Humayd.
+- 'Isam bin 'Amr al-Baghdadi, yang juga berkunyah Abu Humayd (2/494; https://shamela.ws/book/13056/1349).
+
+Tak satu pun dapat disamakan dengan perawi sanad al-Syajari hanya berdasarkan kunyah. Pencarian «أبو حميد عمر بن هارون» dalam korpus Shamela menghasilkan 12 halaman, tetapi belum menemukan nama lengkap yang menghubungkan Abu Humayd itu dengan Umar bin Harun.
+
+**Kesimpulan:** identitas Ja'far kini dapat dipersempit secara kuat kepada Ja'far bin Ahmad bin Faris. Identitas Abu Humayd tetap belum diketahui. Tidak ada perubahan pada hipotesis al-Albani mengenai Baqiyyah: belum ditemukan bukti bahwa Baqiyyah menerima hadis ini dari Umar bin Harun.
+
+### 4. Tugas lanjutan
+- [ ] Cari sumber lain yang menghubungkan Ja'far bin Ahmad bin Faris dengan sanad al-Syajari no. 1617 secara langsung.
+- [ ] Telusuri guru-guru Ja'far bin Ahmad bin Faris dan hubungan periwayatannya dengan Abu Humayd.
+- [ ] Cari identitas Abu Humayd melalui jalur lain dari Umar bin Harun, bukan dengan menyamakan kunyah.
+- [ ] Periksa apakah nama Abu Humayd atau kunyahnya memiliki varian naskah/penyalinan.
