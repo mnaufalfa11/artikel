@@ -221,3 +221,51 @@ Al-Isfahani no.373 dalam kedua edisi menulis «أحمد بن محمد عثمان
 **Status A-02:** identitas belum terkonfirmasi; nama varian *al-Tawalat* merupakan paralel yang patut dicatat, bukan bukti bahwa keduanya pasti satu orang. Belum ditemukan jarh atau ta'dil eksplisit. Hasil negatif ini dibatasi pada kitab/redaksi yang diperiksa.
 
 **Tugas berikutnya:** lanjutkan pencarian penghubung A-02 pada sanad paralel atau biografi guru dan muridnya. Setelah itu, audit dan migrasikan bukti rijal A-01, terutama Muhammad bin al-Mushaffa dan Baqiyyah, dari arsip Proyek B dengan verifikasi ulang sumber asal.
+
+## 2026-12-27 — Audit rijal A-01: Muhammad bin al-Mushaffa dan Baqiyyah
+
+Arsip Proyek B pada file `09-audit-muhammad-bin-al-mushaffa.md` dan `08-audit-riwayat-baqiyyah-dari-tsaur.md` dipakai sebagai peta awal sumber, kemudian rujukannya dibaca langsung kembali melalui MCP Shamela.
+
+### Muhammad bin al-Mushaffa
+
+Sumber langsung:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 8/104 no.446: https://shamela.ws/book/2170/3351.
+- Al-Mizzi, *Tahdhib al-Kamal* 26/465–468 no.5613: https://shamela.ws/book/3722/14214.
+- Ibn Hajar, *Tahdhib al-Tahdhib* 12/331–332 no.6685: https://shamela.ws/book/1278/9631.
+- Ibn Hajar, *Taqrib al-Tahdhib* hlm.507 no.6304: https://shamela.ws/book/8609/433.
+- Ibn Hibban, *al-Majruhin* 1/88: https://shamela.ws/book/151099/81.
+
+Nama lengkap: Muhammad bin Musaffa bin Bahlul al-Qurashi, Abu 'Abd Allah al-Himsi. Al-Mizzi dan Ibn Hajar mencantumkan Baqiyyah sebagai gurunya serta Abu Ahmad al-Marrar bin Hamuwiyah sebagai muridnya.
+
+Penilaian:
+- Abu Hatim: «صدوق».
+- Al-Nasa'i: «صالح».
+- Salih bin Muhammad: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير».
+- Ibn Hajar: «صدوق له أوهام وكان يدلس».
+- Ibn Hibban menukil dari Ibn Jusha, dari Abu Zur'ah al-Dimashqi: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث». Atribusi berlapis dan makna teknis frase ini belum ditetapkan secara tegas.
+
+Pada sanad Ibn Majah no.1782, Muhammad menyatakan menerima dari Baqiyyah dengan «حدثنا بقية». Jadi, tadlis Muhammad tidak menjadi masalah tekstual pada sambungan tersebut. Kritik tentang awham dan riwayat munkar tetap dicatat.
+
+### Baqiyyah bin al-Walid
+
+Sumber langsung:
+- Al-Mizzi, *Tahdhib al-Kamal* 4/192–200 no.738: https://shamela.ws/book/3722/1707.
+- Ibn Hajar, *Taqrib al-Tahdhib*, no.734, hlm.126: https://shamela.ws/book/8609/52.
+- Ibn Hajar, *Tabaqat al-Mudallisin*, hlm.14 dan hlm.49 no.117: https://shamela.ws/book/1186/10 dan https://shamela.ws/book/1186/47.
+
+Al-Mizzi memasukkan Thawr bin Yazid ke dalam daftar guru Baqiyyah secara umum dan Muhammad bin al-Mushaffa ke dalam daftar orang yang meriwayatkan darinya. Abu Hatim menilai Baqiyyah «يكتب حديثه، ولا يحتج به». Al-Nasa'i membedakan antara redaksi eksplisit «حدثنا/أخبرنا» dan riwayat «عن»: «إذا قال حدثنا وأخبرنا فهو ثقة، وإذا قال عن فلان فلا يؤخذ عنه، لأنه لا يدرى عمن أخذه». Ibn Hajar dalam *Taqrib* menyebutnya «صدوق كثير التدليس عن الضعفاء».
+
+Ibn Hajar memasukkannya ke tingkat keempat mudallis. Definisi tingkat keempat: riwayat mereka tidak dijadikan hujah kecuali yang sama'-nya dinyatakan eksplisit, karena banyak melakukan tadlis dari perawi lemah dan majhul. Baqiyyah disebut sebagai contoh.
+
+**Penerapan pada A-01:** sanad Ibn Majah menyebut Muhammad → Baqiyyah dengan «حدثنا», tetapi Baqiyyah → Thawr dengan «عن». Terdaftarnya Thawr sebagai guru Baqiyyah membuktikan hubungan periwayatan umum yang tercatat dalam kitab rijal; hal itu tidak mengubah lafaz mu'an'an pada hadis Ibn Majah menjadi pernyataan sama' eksplisit.
+
+### Status A-01 setelah audit dua perawi
+
+- Identitas, hubungan guru-murid, dan penilaian ulama atas Muhammad bin al-Mushaffa telah dicatat.
+- Profil rijal Baqiyyah dan klasifikasi tadlisnya telah diverifikasi langsung.
+- Sambungan Muhammad → Baqiyyah memakai «حدثنا».
+- Sambungan Baqiyyah → Thawr pada hadis yang diteliti tetap «عن».
+- Audit Abu Ahmad al-Marrar, Thawr, Khalid bin Ma'dan, dan Abu Umamah serta kesinambungan sambungan berikutnya belum selesai.
+- Tidak ada penetapan derajat akhir hadis pada tahap ini.
+
+**Tugas berikutnya:** lengkapi rijal dan kesinambungan perawi A-01 yang tersisa, lalu kembalikan perhatian ke perawi A-02 yang identitasnya belum pasti.
