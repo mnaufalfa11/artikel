@@ -66,6 +66,10 @@ Sumber: Isma'il al-Taymi al-Asbahani, *al-Targhib wa al-Tarhib*, edisi al-Lu'lu'
 
 **Titik pemeriksaan:** jalur ini bertemu A-01 pada Tsaur dan rangkaian sesudahnya, tetapi memiliki perawi tambahan sebelum Tsaur. Jalur ini tidak membuktikan Baqiyyah menerima hadis dari Umar.
 
+**Audit identitas perawi ketiga:** Al-Isfahani menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* 2/656 no.179 [mencatat](https://shamela.ws/book/30195/640) varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad lain dari Ibn Abi Awfa. Ini kemungkinan paralel orang yang sama, tetapi penghubung eksplisit belum ditemukan. Al-Sam'ani menjelaskan «الصيدلاني» sebagai nisbah profesi penjual obat yang dipakai banyak orang (*al-Ansab* 8/359–360: https://shamela.ws/book/12317/3220), sehingga nisbah itu sendiri bukan pembeda identitas. Nama-nama lain yang sama-sama memiliki nisbah ini, seperti Muhammad bin Uthman bin Thabit al-Saydalani atau Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi al-Saydalani al-Kufi, berbeda nama/nasab dan tidak boleh disatukan dengan perawi A-02.
+
+**Status A-02:** identitas belum terkonfirmasi; belum ditemukan jarh atau ta'dil khusus dalam sumber rijal yang diperiksa.
+
 ### A-03 — Al-Syajari no. 1617
 
 **Status sumber:** dibaca langsung pada sesi penyusunan inventaris.  
