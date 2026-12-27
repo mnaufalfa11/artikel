@@ -171,3 +171,11 @@ Pembacaan langsung al-Isfahani, *al-Targhib wa al-Tarhib* 1/314, no. 374 (https:
 Karena itu, matriks M-03 tidak boleh menyalin jarh M-02 kepada perawinya. Nama lengkap M-03 teridentifikasi melalui catatan edisi al-Isfahani, tetapi penilaian rijal khusus 'Abd al-Rahman belum terverifikasi dalam sumber yang diperiksa. Label «متروك» pada catatan edisi al-Isfahani perlu diperlakukan sebagai penilaian editor yang belum berhasil ditelusuri ke entri rijal primer dengan nama yang tepat. Sampai bukti itu ditemukan, status M-03: **rijal perawi ini belum terverifikasi**; jangan menetapkan tsiqah, matruk, atau majhul secara mutlak.
 
 Konsekuensinya, alasan menolak M-03 sebagai penguat hadis Ibn Majah tidak boleh dibangun dengan memindahkan jarh 'Abd al-Rahim. M-03 tetap bukan jalur independen yang terbukti menguatkan I-01; sanad dan matannya berbeda, dan penelitian rijalnya belum selesai.
+
+## Pembaruan J-01: pengujian dugaan perantara Umar bin Harun
+
+Al-Isfahani no. 373 (1/314; https://shamela.ws/book/1501/313) memuat jalur Umar bin Harun → Tsaur → Khalid → Abu Umamah dengan matan dua malam Id. Catatan kaki edisi menghubungkannya dengan Ibn Majah no. 1782 dan menyebut jalur Baqiyyah → Tsaur → Khalid → Abu Umamah. Catatan itu tidak menyebut Baqiyyah menerima dari Umar.
+
+Al-Albani, *Silsilat al-Ahadith al-Da‘ifah* no. 521 (2/11; https://shamela.ws/book/12762/837), mula-mula menyebut «فلا أستبعد» bahwa Umar adalah guru yang digugurkan Baqiyyah. Pada no. 5163 (11/268; https://shamela.ws/book/12762/7108), ia menulis «فقد تعين الآن الكذاب الذي يمكن أن يكون بقية تلقاه عنه ثم دلسه». Perhatikan bahwa ia masih memakai «يمكن أن يكون»: identitas orang yang diduga telah ditentukan, tetapi transmisi Baqiyyah darinya tetap dinyatakan sebagai kemungkinan.
+
+**Status J-01:** jalur paralel Umar dari Tsaur terbukti; dugaan Umar sebagai perantara yang digugurkan Baqiyyah masuk akal sebagai inferensi al-Albani, tetapi belum ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur untuk hadis ini. Jangan menuliskannya sebagai fakta yang sudah terbukti.
