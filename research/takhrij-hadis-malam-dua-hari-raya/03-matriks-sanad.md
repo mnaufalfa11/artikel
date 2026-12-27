@@ -296,3 +296,27 @@ Kutipan ini berkaitan dengan Muhammad bin al-Mushaffa, bukan Baqiyyah. Atribusin
 | Abu Umamah → Nabi ﷺ | «عن أبي أمامة عن النبي» pada Ibn Majah | Sahabat; marfu' eksplisit |
 
 **Status A-01:** audit awal seluruh perawi dalam sanad telah dilakukan dan empat sambungan selain Baqiyyah → Thawr memiliki bukti eksplisit atau keterangan langsung yang relevan. Titik yang masih memerlukan pembahasan khusus adalah an'anah Baqiyyah pada hadis Ibn Majah. Ini belum merupakan keputusan derajat keseluruhan hadis.
+
+## 10. Pembaruan matriks: jalur terkait hasil perluasan pencarian (2026-12-27)
+
+| ID | Sumber | Ujung sanad | Sanad ringkas | Matan/varian | Penilaian yang ditemukan dan batas |
+|---|---|---|---|---|---|
+| B-05 | Ibn al-A'rabi, *Mu'jam Shuyukh Ibn al-A'rabi* 3/1047 no.2252; Abu Nu'aym, *Ma'rifat al-Sahabah* 5/2414 no.5908 | Ibn Kurdus → ayahnya (identitas tidak disebut) | Mufaddal bin Fadalah → Isa bin Ibrahim al-Qurashi → Salamah bin Sulayman al-Jazari → Marwan bin Salim → Ibn Kurdus → ayahnya | Menghidupkan dua malam Id dan malam pertengahan Sya'ban | Al-Dhahabi, *Mizan al-I'tidal* 3/308: «حديث منكر مرسل». Marwan bin Salim mendapat jarh sangat keras. Bukan syahid yang kuat bagi A-01; tambahan malam Sya'ban dan sanad berbeda. |
+| B-06 | Al-Khallal, *Fada'il Shahr Rajab*, hlm.75 no.17 | Khalid bin Ma'dan (tabi'i) | Salamah bin Musa al-Ansari → Abu Musa al-Hilali → Khalid bin Ma'dan | Perkataan tentang lima malam: Rajab, pertengahan Sya'ban, Fitri, Adha, Asyura | Teks berhenti pada Khalid; bukan marfu'. Tidak menjadi syahid hadis Nabi. Sanad atsar memerlukan audit tersendiri jika digunakan. |
+| B-02a | Al-Bayhaqi, *al-Sunan al-Kubra* edisi al-Turki 6/627 no.6365; *Shu'ab al-Iman* edisi al-Rushd 5/287 no.3438; edisi Zaghlul 3/341 no.3711 | Abu al-Darda | Al-Syafi'i → Ibrahim bin Muhammad → Thawr → Khalid → Abu al-Darda | «من قام ليلتي العيد لله محتسبا لم يمت قلبه حين تموت القلوب» | Mauquf pada Abu al-Darda. Tiga penempatan memuat inti sanad sama, bukan tiga jalur independen. Editor al-Rushd menyebut Ibrahim bin Abi Yahya matruk. |
+
+### 10.1 Batas hubungan B-05 sampai B-06 dengan A-01
+
+- B-05 memuat tiga malam, bukan hanya dua malam Id, dan dinilai munkar mursal oleh al-Dhahabi. Ia tidak dipakai sebagai syahid yang kuat.
+- B-06 adalah perkataan Khalid bin Ma'dan, bukan sabda Nabi. Ia merupakan atsar yang relevan untuk sejarah gagasan menghidupkan malam tertentu, tetapi tidak menguatkan marfu' A-01.
+- B-02a adalah riwayat mauquf pada Abu al-Darda. Ia dicatat sebagai atsar sahabat yang serupa tema, bukan otomatis penguat marfu'.
+
+### 10.2 Catatan A-04 setelah pembacaan silang
+
+Pada A-04, dua persoalan perlu dipisahkan:
+1. Al-Tabarani menyatakan Umar bin Harun satu-satunya yang meriwayatkan hadis itu dari Thawr dan Jarir tafarrud membawanya. Ini adalah keterangan tafarrud, bukan penilaian tsiqah.
+2. Abu Hatim dalam *al-Marasīl* menyatakan «خالد بن معدان لم يصح سماعه من عبادة بن الصامت»; al-Mizzi juga menyebut «ولم يذكر سماعا منه» dan menukil pendapat «وقيل: لم يسمع منه».
+
+Dengan demikian, A-04 tidak hanya bermasalah karena jarh Umar bin Harun, tetapi juga karena sama' Khalid dari 'Ubadah tidak terkonfirmasi. Jarir dan Hāmid yang memiliki penilaian baik tidak menghilangkan dua persoalan itu.
+
+**Status matriks:** pembaruan ini menambah pemetaan riwayat terkait, tetapi belum menyusun kesimpulan derajat keseluruhan hadis. Pengujian mutaba'ah/syawahid tetap menunggu seluruh jalur relevan selesai diperiksa.
