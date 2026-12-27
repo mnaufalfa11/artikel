@@ -442,3 +442,13 @@ Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) me
 - [ ] Menemukan sanad eksplisit Abu Humayd no. 1617 → Umar bin Harun.
 
 **Status:** identitas Abu Humayd tetap belum terverifikasi. Penemuan Ja'far → Ahmad bin Abi Humayd al-Aydhaji memperluas daftar guru Ja'far yang diketahui, tetapi tidak mengidentifikasi perawi pada no. 1617. Tahap 2 dan 3 tetap berjalan; tidak ada perubahan pada penilaian akhir hadis.
+
+
+### Tambahan pemeriksaan *Tarikh Asbahan* — 2026-12-27
+
+- [x] Menemukan dan membaca *Tarikh Asbahan* karya Abu Nu'aym al-Asbahani 1/74 (book_id 1714, page_id 141): https://shamela.ws/book/1714/141.
+- [x] Memastikan sumber awal ini menyebut Ja'far bin Ahmad bin Faris sebagai guru Abdullah bin Muhammad bin Ja'far.
+- [x] Mencari frasa «أبو حميد» dalam *Tarikh Asbahan*; satu hasil yang ditemukan adalah Abu Humayd dari penduduk Thaif, tanpa hubungan dengan Ja'far atau Umar bin Harun.
+- [ ] Menemukan penyebutan Abu Humayd yang menjadi guru Ja'far pada sanad no. 1617.
+
+**Catatan:** identitas Ja'far dan relasinya dengan Abdullah bin Muhammad bin Ja'far semakin kuat. Identitas Abu Humayd no. 1617 belum berubah: tetap belum terverifikasi.
