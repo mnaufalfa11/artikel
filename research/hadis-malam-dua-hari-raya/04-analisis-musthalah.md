@@ -301,3 +301,12 @@ Ia menyebut variasi lain: Muhammad bin Humayr dari Tsaur dengan bentuk Tsaur dar
 - Riwayat larangan daging kuda dalam *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* al-Bayhaqi 19/469 tetap menjadi bukti tekstual yang lebih kuat bahwa Baqiyyah pernah menyatakan menerima langsung dari Tsaur pada riwayat lain; lafaz itu disampaikan melalui dua murid/jalur transmisi berbeda.
 - Akan tetapi, bukti tersebut tetap bukan sama‘ pada hadis dua malam Id. Selain itu, al-Bayhaqi menilai sanad riwayat daging kuda tersebut mudtarib. Bukti hubungan langsung Baqiyyah–Tsaur harus dibedakan dari penilaian kualitas riwayat daging kuda dan dari status sanad Ibn Majah no. 1782.
 - Kesimpulan yang seimbang: hubungan langsung Baqiyyah–Tsaur mempunyai dukungan tekstual yang nyata pada riwayat lain, tetapi sanad hadis Ibn Majah tetap mu‘an‘an. Tidak ada bukti bahwa Umar bin Harun menjadi perantara pada hadis malam Id.
+
+
+## Catatan analitis: hipotesis Umar sebagai perantara yang digugurkan
+
+Pembedaan sanad menghasilkan kesimpulan lebih presisi. Jalur al-Isfahani no. 373 benar-benar memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada hadis dua malam Id. Ini berbeda dari jalur al-Daraqutni no. 2703 (Umar → Jarir → Tsaur → Makhul, mahfuz mauquf dari Makhul) dan jalur al-Tabarani melalui Ubadah yang dibahas Ibn Hajar dalam *Nata’ij al-Afkar* 5/77.
+
+Jalur al-Isfahani memberi dasar faktual bagi kemungkinan yang diajukan al-Albani: Umar adalah perawi hadis yang sama dari Tsaur dengan rangkaian setelah Tsaur yang sama. Tetapi ia tidak membuktikan bahwa Baqiyyah menerima hadis itu dari Umar. Tidak ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur. Dua perawi dapat meriwayatkan secara terpisah dari Tsaur. Karena itu, hipotesis Umar sebagai perantara yang digugurkan tetap kemungkinan yang layak diuji, bukan fakta yang telah terbukti.
+
+Al-Albani no. 521 menggunakan «فلا أستبعد» dan no. 5163 menyebut «يمكن أن يكون بقية تلقاه عنه». Rumusan ini sendiri mempertahankan sifat ihtimal. Jangan menulis seolah-olah al-Albani telah menemukan sanad eksplisit Baqiyyah dari Umar.
