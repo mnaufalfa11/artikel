@@ -274,3 +274,12 @@ Temuan ini juga tidak membuktikan Umar bin Harun sebagai guru yang digugurkan Ba
 - [ ] Menuntaskan audit rijal perawi lain pada sanad utama, khususnya Abu Ahmad al-Marrar dan Khalid bin Ma‘dan.
 
 Rincian: 09-audit-muhammad-bin-al-mushaffa.md.
+
+
+## 12. Koreksi penting: satu klaim sama‘ Baqiyyah dari Tsaur tidak terjaga
+
+Riwayat *Syu‘ab al-Iman* 6/489 yang sebelumnya dipakai sebagai contoh «حدثني ثور بن يزيد» ternyata merupakan hadis perdagangan «إن أطيب الكسب كسب التجار». Ibn Abi Hatim membahas riwayat yang sama dalam *al-‘Ilal* no. 1151, 3/636–637 (https://shamela.ws/book/1350/1874; https://shamela.ws/book/1350/1875). Abu Hatim menyatakan: «هذا حديث باطل، ولم يضبط أبو تقي عن بقية، وكان بقية لا يذكر الخبر في مثل هذا». Catatan kaki editor menjelaskan bahwa Baqiyyah meriwayatkan hadis tersebut secara mu‘an‘an dan Abu Taqi keliru menambahkan lafaz sama‘ dari Tsaur.
+
+**Konsekuensi koreksi:** contoh *Syu‘ab* tersebut harus dikeluarkan dari bukti mapan sama‘ Baqiyyah–Tsaur. Ini penting karena sebelumnya contoh tersebut dipakai sebagai salah satu bukti bahwa Baqiyyah pernah menyatakan sama‘ dari Tsaur. Contoh *al-Tamhid* 6/552 (https://shamela.ws/book/236/3709) adalah riwayat berbeda dan masih perlu pemeriksaan tersendiri. Kritik Abu Hatim terhadap hadis perdagangan tidak boleh otomatis digeneralisasi ke seluruh riwayat Baqiyyah dari Tsaur.
+
+Riwayat yang dikritik bukan hadis dua malam Id. Relevansinya ialah menunjukkan bahwa lafaz sama‘ yang dinisbatkan kepada Baqiyyah dapat keliru pada jalur tertentu. Ia menambah kehati-hatian dalam menilai ‘an‘anah pada Ibn Majah, tetapi tidak membuktikan bahwa Umar bin Harun adalah perantara yang digugurkan dalam hadis tersebut. Rincian: [10-audit-klaim-sama-baqiyyah-dari-tsaur.md](10-audit-klaim-sama-baqiyyah-dari-tsaur.md).
