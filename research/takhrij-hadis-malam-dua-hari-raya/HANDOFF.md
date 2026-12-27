@@ -41,6 +41,7 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 - Inventaris memisahkan jalur Abu Umamah, Ubadah, varian Makhul/Mu'adz, Abu al-Darda, serta hadis empat/lima malam. Statusnya masih awal.
 
 ## Tugas aktif berikutnya
-1. Baca ulang langsung sumber primer jalur Abu al-Darda yang tercatat di arsip Proyek B, terutama al-Bayhaqi, lalu pastikan sanad, matan, status mauquf, dan atribusi komentar al-Dhahabi/editor.
-2. Setelah itu, lengkapi dokumen sumber primer bersama dengan metadata dan asal-usul arsip.
-3. Baru kemudian bangun matriks sanad mandiri Proyek A, tanpa menyalin kesimpulan analitis Proyek B.
+1. Sumber primer jalur Abu al-Darda telah dibaca langsung pada al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-'Ilmiyyah 3/445 no. 6293. Nomor berbeda yang tercatat pada edisi lain belum direkonsiliasi.
+2. Lanjutkan dengan pembacaan ulang sumber empat malam dari Mu'adz dan sumber bukti sama' Baqiyyah dari Tsaur yang belum masuk register final.
+3. Setelah verifikasi, lengkapi register sumber primer bersama dengan metadata dan asal-usul arsip.
+4. Baru kemudian bangun matriks sanad mandiri Proyek A, tanpa menyalin kesimpulan analitis Proyek B.
