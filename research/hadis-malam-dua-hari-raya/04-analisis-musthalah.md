@@ -95,7 +95,7 @@ Untuk setiap isu, gunakan format:
 
 Klasifikasi Ibn Hajar atas Baqiyyah sebagai mudallis tingkat keempat tetap relevan. Akan tetapi, sekarang ditemukan dua bukti konkret bahwa Baqiyyah pernah meriwayatkan langsung dari Tsaur bin Yazid dengan lafaz tahdits:
 
-1. **Al-Bayhaqi, Syu‘ab al-Iman**, 6/489: https://shamela.ws/book/10660/3270. Sanadnya memuat «حدثنا بقية، حدثني ثور بن يزيد» dalam riwayat dari Tsaur, dari Khalid bin Ma‘dan, dari Mu‘adz bin Jabal.
+1. **Al-Bayhaqi, al-Sunan al-Kubra**, 19/469, no. 19474: https://shamela.ws/book/148486/11147. Sanadnya memuat «حدثنا محمد بن المصفى، حدثنا بقية، حدثني ثور بن يزيد» dalam riwayat larangan daging kuda. Al-Bayhaqi juga menyebut sanad ini mudtarib setelah membandingkannya dengan beberapa varian.
 2. **Ibn ‘Abd al-Barr, al-Tamhid**, 6/552: https://shamela.ws/book/236/3709. Sanadnya juga memuat «حدثنا بقية، قال: حدثني ثور بن يزيد» dalam riwayat dari Tsaur tentang larangan daging kuda dan hewan tertentu.
 
 ### Apa yang dibuktikan?
