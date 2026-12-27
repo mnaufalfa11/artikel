@@ -344,3 +344,12 @@ Identitas Abu Humayd belum ditemukan. Beberapa tokoh lain dengan kunyah Abu Huma
 *Al-Kuna wa al-Asma* al-Dulabi 1/401 dan 1/439 secara eksplisit menyebut Abu Humayd sebagai Ahmad bin Muhammad bin al-Mughira (dalam satu redaksi: bin Sinan). *Al-Kamal fi Asma' al-Rijal* 3/95–96, no. 1383, menyebut beberapa variasi nama dan daftar guru yang diketahui, tanpa mencantumkan Umar bin Harun.
 
 Dalam *Tartib al-Amali* al-Syajari 1/79 no. 294 terdapat perawi «أبو حميد الحمصي» pada sanad lain. Ini membuat Ahmad bin Muhammad al-Mughira al-Himsi menjadi kandidat yang perlu diuji untuk Abu Humayd no. 1617, tetapi belum membuktikan keduanya orang yang sama. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Dengan demikian, identitas Abu Humayd no. 1617 masih belum dapat dipastikan; jangan menisbatkan ta'dil Ahmad al-Mughira kepadanya sebelum identitasnya terbukti.
+
+
+## Pembaruan 2026-12-27 — Sumber paralel Abu Humayd al-Himsi
+
+Pembacaan *Tabaqat al-Muhaddithin bi-Asbahan* Abu al-Shaykh 4/208 (https://shamela.ws/book/4182/1894) menemukan sanad «هبة الله → أبو طالب → أبو حميد الحمصي → موسى بن أيوب → ضمرة → ابن شوذب». Sanad yang sama muncul dalam *Tartib al-Amali al-Khamisiyyah* al-Syajari 1/79 no. 294 (https://shamela.ws/book/9392/69). Biografi Hibat Allah pada halaman sebelumnya menyebut Abu Talib sebagai salah seorang gurunya.
+
+Temuan ini memastikan adanya seorang Abu Humayd al-Himsi dalam jalur tersebut dan memberikan paralel lebih awal dari kitab Abu al-Shaykh. Namun, ia **belum terbukti** sebagai Abu Humayd dalam al-Syajari no. 1617 (2/69), yang meriwayatkan dari Umar bin Harun. Ahmad bin Muhammad bin al-Mughira al-Himsi tetap kandidat berdasarkan kecocokan kunyah dan nisbah, bukan identifikasi yang sudah terkonfirmasi. Nama lengkap Abu Talib juga belum ditemukan. Jangan memindahkan ta'dil «صدوق ثقة» kepada Abu Humayd no. 1617.
+
+Dokumentasi rinci dan teks Arab ada di [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md). Status tahap tetap: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum dimulai.
