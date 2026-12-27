@@ -319,3 +319,8 @@ Sanad Ibn Majah menggunakan «حدثنا بقية» pada sambungan Muhammad kepa
 Ditemukan dan dibaca langsung jalur al-Isfahani no. 373 yang memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada hadis dua malam Id. Ini adalah jalur paralel yang paling relevan terhadap dugaan al-Albani. Jalur al-Daraqutni no. 2703 berbeda: Umar → Jarir → Tsaur → Makhul, dengan bentuk mahfuz mauquf dari Makhul. Jalur al-Tabarani no. 159 melalui Umar dan Tsaur menuju Ubadah juga berbeda dari jalur Ibn Majah yang menyebut Abu Umamah.
 
 Pencarian frasa Baqiyyah dari Umar belum menemukan sanad eksplisit Baqiyyah → Umar → Tsaur. Karena itu, jalur Umar pada al-Isfahani menjadikan hipotesis al-Albani relevan, tetapi tidak membuktikan bahwa Baqiyyah menerima darinya. Kesamaan guru dan rangkaian sesudah Tsaur masih dapat dijelaskan dengan kemungkinan keduanya menerima secara terpisah dari Tsaur. Rincian dicatat dalam dokumen 11.
+
+
+## 2026-12-27 — Sumber lebih awal jalur Umar
+
+Ditemukan *Tartib al-Amali al-Khamisiyyah* al-Syajari 2/69, no. 1617 (https://shamela.ws/book/9392/445), yang memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada matan malam Id. Jalur sebelum Umar melalui Ja‘far bin Ahmad → Abu Humayd, berbeda dari jalur al-Isfahani. Ini memperkuat dokumentasi jalur Umar dari Tsaur, tetapi belum membuktikan Baqiyyah meriwayatkan dari Umar. Identitas Abu Humayd masih perlu diperiksa. Catatan lengkap ada pada dokumen 11.
