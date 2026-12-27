@@ -586,3 +586,60 @@ Catatan editor edisi al-Rushd menyebut sanad no.3438 lemah karena Ibrahim bin Mu
 2. B-06 adalah perkataan Khalid bin Ma'dan tentang lima malam; bukan hadis marfu'.
 3. B-02 adalah riwayat mauquf dari Abu al-Darda melalui jalur al-Syafi'i–Ibrahim bin Muhammad–Thawr–Khalid. Penempatan berulang dalam kitab/edisi al-Bayhaqi tidak memperbanyak jalur independen.
 4. Tidak satu pun dari B-05, B-06, atau B-02 boleh digabung dengan A-01 hanya karena ada kesamaan malam Id dalam matannya.
+
+## I. Klarifikasi identitas Abu Humayd A-03 dan nama-nama yang mirip pada A-02
+
+### I-01 — Abu Humayd al-Himsi pada al-Syajari no.294
+
+Al-Syajari, *Tartib al-Amali al-Khamisiyyah*, 1/79, no.294, [book 9392, page 69](https://shamela.ws/book/9392/69), menulis:
+
+```arabic
+أَبُو طَالِبٍ
+← أَبُو حُمَيْدٍ الْحِمْصِيُّ
+← مُوسَى بْنُ أَيُّوبَ
+← ضَمْرَةُ
+← شَوْذَبٌ
+```
+
+Identitas Abu Humayd pada jalur ini cocok sangat kuat dengan Abu Humayd al-'Awahi al-Himsi yang disebut dalam kitab rijal sebagai Ahmad bin Muhammad bin al-Mughira. Dasar kecocokannya:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 2/72, no.135, [book 2170, page 477](https://shamela.ws/book/2170/477), menyebut: «أحمد بن محمد بن سيار الحمصي أبو حميد», meriwayatkan dari Abu Haywah Shurayh bin Yazid, Yahya bin Sa'id al-'Attar, al-Mu'afa bin 'Imran, dan 'Uthman bin Sa'id; lalu berkata: «كتبت عنه وهو صدوق ثقة».
+- Al-Mizzi, *Tahdhib al-Kamal*, 1/472–473, no.99, [page 431](https://shamela.ws/book/3722/431), menggabungkan varian nama: «أحمد بن محمد بن المغيرة بن سنان»، «أحمد بن محمد بن معروف بن سنان»، dan «أحمد بن محمد بن سيار»، al-Azdi al-Himsi, Abu Humayd al-'Awahi. Pada daftar guru di halaman 1/473 tercantum Musa bin Ayyub al-Nusaybi.
+- Al-Mizzi, *Tahdhib al-Kamal*, 33/265, [page 17937](https://shamela.ws/book/3722/17937), secara eksplisit menulis: «أبو حميد العوهي الحمصي، اسمه: أحمد بن محمد بن المغيرة».
+- Al-Dulabi, *al-Kuna wa al-Asma'*, 1/401 no.714, 1/439 no.785, 2/601 no.1075, dan 2/722 no.1262, [pages 1134](https://shamela.ws/book/13056/1134), [1218](https://shamela.ws/book/13056/1218), [1593](https://shamela.ws/book/13056/1593), [1832](https://shamela.ws/book/13056/1832), juga mencatat Abu Humayd dengan bentuk nama Ahmad bin Muhammad bin al-Mughira, dengan variasi tambahan «bin Sinan» atau «bin Sayyar».
+
+**Kesimpulan terbatas I-01:** Abu Humayd al-Himsi pada al-Syajari no.294 sangat kuat teridentifikasi sebagai Ahmad bin Muhammad bin al-Mughira al-Himsi, dengan variasi nasab sebagaimana dicatat para penulis rijal. Penilaian Ibn Abi Hatim «صدوق ثقة» berlaku untuk perawi yang teridentifikasi ini.
+
+### I-02 — Apakah Abu Humayd no.1617 orang yang sama?
+
+Al-Syajari no.1617, 2/69, [book 9392, page 445](https://shamela.ws/book/9392/445), hanya menulis:
+
+```arabic
+جَعْفَرُ بْنُ أَحْمَدَ
+← أَبُو حُمَيْدٍ
+← عُمَرُ بْنُ هَارُونَ
+← ثَوْرُ بْنُ يَزِيدَ
+```
+
+Tidak ada nisbah «الحمصي» atau nama lengkap untuk Abu Humayd tersebut. Pencarian frasa «أبو حميد» dalam *Tartib al-Amali al-Khamisiyyah* menemukan dua kemunculan yang relevan: no.294 (1/79), dengan nisbah al-Himsi, dan no.1617 (2/69), tanpa nisbah. Namun, dua kemunculan dalam karya yang sama tidak cukup untuk memastikan identitasnya.
+
+Daftar guru dan murid Abu Humayd al-'Awahi al-Himsi dalam *Tahdhib al-Kamal* 1/472–473 telah diperiksa. Musa bin Ayyub tercantum sebagai gurunya; Umar bin Harun tidak tercantum. Daftar muridnya juga tidak mencantumkan Ja'far bin Ahmad bin Faris. Ini adalah hasil negatif dari daftar biografi yang diperiksa, bukan bukti mutlak bahwa hubungan itu tidak pernah terjadi.
+
+Pencarian frasa yang menggabungkan «أبو حميد» dengan «عمر بن هارون» dalam korpus Shamela yang tersedia hanya mengembalikan satu kecocokan yang relevan, yaitu al-Syajari no.1617. Belum ditemukan sumber lain yang menyebut nama lengkap Abu Humayd tersebut dari Umar bin Harun.
+
+**Kesimpulan terbatas I-02:** Abu Humayd pada no.1617 tetap **mubham dan belum teridentifikasi**. Ahmad bin Muhammad bin al-Mughira al-Himsi adalah kandidat yang dikenal dengan kunyah Abu Humayd, tetapi belum ada bukti langsung yang menghubungkannya dengan sanad no.1617. Jangan pindahkan ta'dil «صدوق ثقة» dari Abu Humayd al-Himsi no.294 kepada perawi mubham no.1617.
+
+### I-03 — A-02: Ahmad bin Muhammad Uthman al-Sayd al-Kufi dan nama senama
+
+Al-Isfahani, *al-Targhib wa al-Tarhib*, 1/314 no.373, [book 1501, page 313](https://shamela.ws/book/1501/313), menulis «أحمد بن محمد عثمان الصيدلاني الكوفي».
+
+Abu Musa al-Madini, *al-Tawalat*, 2/656 no.179, [book 30195, page 640](https://shamela.ws/book/30195/640), menulis «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad lain dari 'Abd Allah bin Abi Awfa. Kesamaan nama dan nisbah sangat dekat, tetapi belum ditemukan biografi yang secara eksplisit menyatakan keduanya satu orang. Ada kemungkinan bentuk pada al-Isfahani merupakan penghilangan «بن», tetapi kemungkinan ini belum boleh ditetapkan sebagai kepastian.
+
+Beberapa nama senama yang ditemukan dan harus dipisahkan:
+1. *Tarikh Baghdad*, edisi al-'Ilmiyyah, 5/272 no.2758, [book 23764, page 2086](https://shamela.ws/book/23764/2086), mencatat «أحمد بن محمد بن عثمان النهرواني». Nisbahnya al-Nahrawani, bukan al-Sayd al-Kufi.
+2. *al-Jarh wa al-Ta'dil* Ibn Abi Hatim, 2/72, no.137, [book 2170, page 477](https://shamela.ws/book/2170/477), mencatat «أحمد بن محمد بن عثمان الدمشقي», yang meriwayatkan dari al-Walid bin Muslim dan Muhammad bin Shu'ayb bin Shabur. Nisbahnya al-Dimashqi, bukan al-Sayd al-Kufi.
+3. *Tartib al-Amali al-Khamisiyyah* al-Syajari 1/67 no.240 dan 2/135 no.1864, [pages 57](https://shamela.ws/book/9392/57) dan [511](https://shamela.ws/book/9392/511), menyebut «أحمد بن محمد بن عثمان الثقفي». Nisbahnya al-Thaqafi, bukan al-Sayd al-Kufi.
+4. *Tarikh al-Islam* al-Dhahabi, edisi al-Tawfiqiyyah, 30/342, [book 22771, page 10313](https://shamela.ws/book/22771/10313), menyebut «محمد بن أحمد بن أبي العلاء، أبو منصور السدوسي الصيدلاني الكوفي». Nama dan nisbahnya berbeda; ini bukan perawi A-02.
+
+Pencarian nama al-Sayd al-Kufi pada sejumlah kitab rijal yang tersedia, termasuk *Tahdhib al-Kamal*, *Tahdhib al-Tahdhib*, *al-Jarh wa al-Ta'dil*, *Mizan al-I'tidal*, dan *Taqrib al-Tahdhib*, belum menemukan entri khusus yang dapat dipastikan cocok. Hasil ini terbatas pada korpus dan redaksi yang diperiksa.
+
+**Kesimpulan terbatas I-03:** hubungan identitas antara perawi al-Isfahani no.373 dan perawi *al-Tawalat* no.179 masih mungkin, tetapi belum terkonfirmasi. Tidak ditemukan jarh atau ta'dil eksplisit untuk al-Sayd al-Kufi dalam kitab rijal yang diperiksa. Jangan memindahkan ta'dil/ jarh dari nama-nama senama di atas.
