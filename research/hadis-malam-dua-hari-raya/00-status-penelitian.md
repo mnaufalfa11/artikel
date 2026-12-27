@@ -303,3 +303,19 @@ Sumber al-Syajari (w. 499 H) lebih awal daripada al-Isfahani (w. 535 H) dan memu
 - [ ] Menemukan bukti eksplisit Baqiyyah menerima hadis malam Id dari Umar atau sanad spesifik yang menolak kemungkinan itu.
 
 **Batas kesimpulan:** bukti sama‘ Baqiyyah dari Tsaur pada hadis lain tidak menghapus ‘an‘anah pada sanad Ibn Majah no. 1782. Jalur Umar dari Tsaur juga tidak membuktikan Baqiyyah mengambil hadis tersebut melalui Umar. Tahap 2 tetap berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum selesai. Rincian pada [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md).
+
+
+## Hasil audit kelengkapan dokumentasi (2026-12-27)
+
+Seluruh 17 berkas dalam folder penelitian telah dicocokkan. Rincian konsistensi, status, dan koreksi lintas dokumen tercatat di [13-audit-kelengkapan-dokumentasi.md](13-audit-kelengkapan-dokumentasi.md).
+
+Status resmi tidak berubah:
+- Tahap 1: **selesai**.
+- Tahap 2: **berjalan**.
+- Tahap 3–4: **diperbarui sebagian**.
+- Tahap 5–7: **belum selesai**.
+
+Koreksi yang wajib dibawa ke sesi berikutnya:
+- *Syu‘ab al-Iman* 6/489 tidak lagi dihitung sebagai bukti sama‘ Baqiyyah dari Tsaur yang mapan setelah kritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151.
+- Bukti tekstual yang masih dicatat pada *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 19/469 berasal dari riwayat lain dan sanadnya dinilai mudtarib oleh al-Bayhaqi.
+- Al-Syajari no. 1617 telah memenuhi tugas pencarian sumber lebih awal jalur Umar; identitas Abu Humayd tetap belum selesai.
