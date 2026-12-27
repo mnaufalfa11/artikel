@@ -725,3 +725,20 @@ Ditemukan nama-nama senama:
 - Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi al-Saydalani al-Kufi pada *Tarikh al-Islam* 30/342.
 
 Semua nama di atas berbeda nisbah atau susunan nama. Tidak ada ta'dil atau jarh dari mereka yang dapat dipindahkan kepada A-02. Status A-02 tetap belum teridentifikasi dan belum ditemukan penilaian rijal khusus.
+
+## 12. Edisi al-Isfahani dan varian matan A-02
+
+Dua edisi *al-Targhib wa al-Tarhib* al-Isma'ili no.373 telah dibaca langsung:
+
+| Edisi | Lokasi | Matan akhir |
+|---|---|---|
+| al-Lu'lu'ah | 1/314 no.373; [book 1501, page 313](https://shamela.ws/book/1501/313) | «لم يمت قلبه حين تموت القلوب» |
+| Sya'ban | 1/248 no.373; [book 26884, page 194](https://shamela.ws/book/26884/194) | «لم يمت قلبه حتى تموت القلوب» |
+
+Sanad yang dicantumkan dalam kedua edisi sama persis, dari Muhammad bin Ahmad bin Harun sampai Abu Umamah. Karena itu, perbedaan ini adalah varian edisi teks, bukan jalur hadis tambahan. Teks edisi al-Lu'lu'ah dipertahankan sebagai kutipan utama A-02 dan bacaan edisi Sya'ban ditambahkan sebagai varian.
+
+## 13. Al-Ansab al-Sam'ani untuk A-02
+
+Al-Sam'ani, *al-Ansab*, edisi al-Hindiyyah, 8/359–360, [book 12317, pages 3220–3221](https://shamela.ws/book/12317/3220), menjelaskan nisbah «الصيدلاني» sebagai nisbah profesi penjual obat-obatan dan menyebut banyak orang yang dikenal dengannya. Pencarian dalam dua edisi *al-Ansab* yang tersedia untuk frasa «الصيدلاني الكوفي» tidak menemukan entri yang bisa dihubungkan secara pasti dengan Ahmad bin Muhammad Uthman pada A-02.
+
+Hasil nihil ini hanya berlaku pada dua edisi kitab dan redaksi pencarian yang diperiksa; bukan bukti bahwa biografi A-02 tidak ada.
