@@ -107,3 +107,13 @@ Berkas yang diperbarui:
 
 - Query aset kini `style.css?v=4` dan `app.js?v=5`.
 - Pengujian visual lintas perangkat belum dianggap selesai.
+
+
+## Serah-terima penelitian hadis malam dua hari raya — 2026-12-27 (lanjutan)
+
+- Dokumen 15 diperbarui setelah membaca *Juz' min Hadith Ibn Shahin* hlm. 351 no. 17 dan *Tarikh Dimashq* 30/333.
+- Hasil Ibn Shahin yang memuat Muhammad bin Harun bin Humayd → Dawud bin Rusyayd → Baqiyyah bukan sanad Baqiyyah → Umar bin Harun dan bukan sanad al-Syajari no. 1617.
+- *Tarikh Dimashq* menunjukkan Ja'far bin Ahmad bin Faris al-Asbahani meriwayatkan dari Ahmad bin Abi Humayd al-Aydhaji. Jangan menyamakan nama ini dengan kunyah «أبو حميد» pada sanad no. 1617.
+- Identitas Abu Humayd pada no. 1617 tetap belum terverifikasi. Tidak ada dasar untuk menetapkan bahwa ia Ahmad bin Muhammad al-Mughira al-Himsi.
+- Dokumen 15, status penelitian, dan catatan perkembangan sudah diperbarui. Commit dokumen 15: 925c2dff6d758a5a9591fbdbc8ebeb637bf47ca6; status: 4eaef2685f4bafdfe3a91117a91be25070846ac0; catatan perkembangan: 7c2f554bd109e36cad61083ffeddacfbd6d151f8.
+- Langkah berikutnya: lanjutkan penelusuran biografi Ja'far dan guru-gurunya dari sumber Asbahani awal; kemudian cari varian nama/kunyah Abu Humayd dan sanad eksplisitnya dari Umar bin Harun. Jangan mengulang pencarian umum Baqiyyah → Umar bin Harun yang sudah dilakukan.
