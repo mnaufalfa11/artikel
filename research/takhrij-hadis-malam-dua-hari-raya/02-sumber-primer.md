@@ -566,7 +566,7 @@ Sumber:
 
 Ini keterangan eksplisit sama' Thawr dari Khalid.
 
-4. Al-Mizzi, *Tahdhib al-Kamal*, 4/421 dan biografi Khalid 8/169, mencantumkan hubungan Thawr dan Khalid; [halaman 1935](https://shamela.ws/book/3722/1935) dan [3881](https://shamela.ws/book/3722/3881).
+4. Al-Mizzi, *Tahdhib al-Kamal*, biografi Khalid 8/169, mencantumkan Thawr bin Yazid di antara murid Khalid; [halaman Shamela](https://shamela.ws/book/3722/3881).
 
 **Status hubungan:** Thawr → Khalid bukan hanya hubungan guru-murid dalam daftar rijal; al-Bukhari dan Abu Ahmad al-Hakim menyebut sama' secara eksplisit.
 
