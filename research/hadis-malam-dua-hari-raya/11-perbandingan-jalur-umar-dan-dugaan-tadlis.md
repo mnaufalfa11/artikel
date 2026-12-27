@@ -101,7 +101,9 @@ Inferensi yang mungkin:
 **Kesimpulan:** hipotesis al-Albani mempunyai dasar sebagai kemungkinan yang patut diuji karena ada jalur Umar pada hadis yang sama. Namun, bukti yang tersedia belum mengubahnya menjadi fakta. Tanpa bukti transmisi Baqiyyah dari Umar atau qarīnah khusus yang menunjukkan pengguguran itu, kita tidak boleh memastikan bahwa Umar adalah perantara yang dibuang dari sanad Ibn Majah.
 
 ## 8. Pekerjaan lanjutan
-- [ ] Menelusuri sumber lebih awal atau jalur lain bagi sanad Umar → Tsaur → Khalid → Abu Umamah dalam hadis yang sama.
+
+Catatan status: butir pencarian sumber lebih awal telah diselesaikan oleh penemuan al-Syajari no. 1617 yang dicatat di bawah. Identifikasi Abu Humayd dan bukti transmisi Baqiyyah dari Umar tetap terbuka.
+- [x] Menelusuri sumber lebih awal bagi sanad Umar → Tsaur → Khalid → Abu Umamah melalui al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617.
 - [ ] Menelusuri apakah Baqiyyah meriwayatkan dari Umar bin Harun pada hadis lain dengan sanad eksplisit.
 - [ ] Memeriksa redaksi kritik rijal tentang Umar bin Harun dan apakah ada keterangan khusus bahwa Baqiyyah meriwayatkan darinya.
 - [ ] Membandingkan seluruh varian matan: «من قام ليلتي العيدين» dan «من أحيا ليلتي العيد».
