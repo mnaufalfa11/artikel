@@ -283,3 +283,12 @@ Ia menyebut variasi lain: Muhammad bin Humayr dari Tsaur dengan bentuk Tsaur dar
 - [ ] Menelusuri contoh sanad eksplisit Baqiyyah dari Umar bin Harun pada hadis lain.
 
 **Hasil sementara:** jalur al-Isfahani membuktikan Umar juga meriwayatkan hadis dua malam Id dari Tsaur → Khalid → Abu Umamah. Hal ini membuat Umar kandidat yang mungkin dalam hipotesis al-Albani, tetapi tidak membuktikan Baqiyyah menerima darinya. Jalur al-Daraqutni (Makhul) dan jalur al-Tabarani melalui Ubadah adalah varian berbeda. Hipotesis pengguguran Umar tetap belum terkonfirmasi. Rincian ada di [11-perbandingan-jalur-umar-dan-dugaan-tadlis.md](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md).
+
+
+### Tambahan sumber lebih awal untuk jalur Umar
+
+- [x] Membaca langsung al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/book/9392/445).
+- [x] Memastikan sanad Umar → Tsaur → Khalid → Abu Umamah pada matan malam Id.
+- [ ] Mengidentifikasi Abu Humayd dalam jalur al-Syajari dan memeriksa rijalnya.
+
+Sumber al-Syajari (w. 499 H) lebih awal daripada al-Isfahani (w. 535 H) dan memuat jalur Umar yang sama dengan perantara sebelum Umar yang berbeda. Ini menguatkan dokumentasi bahwa Umar meriwayatkan hadis tersebut dari Tsaur. Namun, tidak membuktikan Baqiyyah menerima darinya. Rincian ditambahkan pada dokumen 11.
