@@ -121,3 +121,18 @@ Matan: «من قام ليلتي العيد إيمانًا واحتسابًا ل�
 Jalur ini dan jalur al-Isfahani no. 373 sama-sama memuat Umar → Tsaur → Khalid → Abu Umamah pada hadis malam Id, tetapi jalur periwayatan sampai kepada Umar berbeda: pada al-Syajari melalui Ja‘far bin Ahmad → Abu Humayd, sedangkan pada al-Isfahani melalui al-Mundhir bin Muhammad → Ahmad bin Musa al-Asadi. Ini memperkuat bahwa jalur Umar bukan sekadar salah kutip pada satu sumber belakangan. Namun, identitas dan penilaian Abu Humayd pada jalur al-Syajari belum diaudit, dan kedua jalur tetap tidak membuktikan Baqiyyah meriwayatkan dari Umar.
 
 **Batas kesimpulan:** sumber al-Syajari menambah dokumentasi jalur Umar dari Tsaur. Ia tidak menambahkan mata rantai Baqiyyah → Umar. Jadi, hipotesis al-Albani makin memiliki konteks riwayat yang layak diuji, tetapi belum berubah menjadi bukti langsung bahwa Baqiyyah menggugurkan Umar.
+
+
+## Pemeriksaan frasa eksplisit Baqiyyah → Umar bin Harun — 2026-12-27
+
+Pencarian Shamela dilakukan dengan frasa berurutan berikut:
+- «بقية عن عمر بن هارون» — tidak ditemukan halaman yang cocok.
+- «بقية حدثنا عمر بن هارون» — tidak ditemukan halaman yang cocok.
+- «بقية حدثني عمر بن هارون» — tidak ditemukan halaman yang cocok.
+- «بقية عمر بن هارون» — tidak ditemukan halaman yang cocok sebagai frasa berurutan.
+
+Pencarian longgar (near) «بقية عن عمر بن هارون» menghasilkan 22 halaman, tetapi contoh yang terbaca tidak menunjukkan Umar bin Harun sebagai guru Baqiyyah. Salah satu hasil *al-Kamil fi Du'afa' al-Rijal* Ibn 'Adi 6/14 (https://shamela.ws/book/12579/2688) menyebut «أخبرني عمر بن موسى»; ini Umar bin Musa, bukan Umar bin Harun. Hasil pencarian berdekatan lainnya mencampurkan nama perawi dan kutipan penjelas, sehingga tidak dapat diperlakukan sebagai sanad langsung.
+
+Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) menyebut jalur Ahmad bin Yahya → Hamid bin Yahya → Jarir → «رجل وهو عمر بن هارون» → Dharr bin Yazid → Khalid bin Ma'dan → 'Ubadah bin al-Samit. Ini jalur Umar bin Harun yang berbeda dari no. 1617: perawi setelah Umar ialah Dharr bin Yazid, bukan Tsaur bin Yazid; sahabatnya 'Ubadah, bukan Abu Umamah. Jalur ini tidak menghubungkan Baqiyyah dengan Umar.
+
+**Hasil terbatas:** pencarian frasa eksplisit tidak menemukan bukti Baqiyyah meriwayatkan dari Umar bin Harun. Hasil nihil hanya berlaku pada korpus Shamela yang tersedia dan bentuk frasa yang dicari; tidak membuktikan ketiadaan mutlak. Hipotesis al-Albani tetap mungkin sebagai dugaan, tetapi belum terbukti.
