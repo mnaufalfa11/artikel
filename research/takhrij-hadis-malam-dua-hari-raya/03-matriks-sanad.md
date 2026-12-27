@@ -43,9 +43,9 @@ Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-j
 | Baqiyyah bin al-Walid | A-01 | Al-Mizzi mencantumkan Thawr bin Yazid sebagai salah satu gurunya. Abu Hatim: «يكتب حديثه، ولا يحتج به»; al-Nasa'i: «إذا قال حدثنا وأخبرنا فهو ثقة، وإذا قال عن فلان فلا يؤخذ عنه». Ibn Hajar menilainya «صدوق كثير التدليس عن الضعفاء» dan memasukkannya ke tingkat keempat mudallis. | A-01 memakai «عن ثور». Menurut definisi tingkat keempat Ibn Hajar, riwayatnya tidak dijadikan hujah kecuali ketika sama' dinyatakan eksplisit pada riwayat yang sedang dinilai. Sama' pada riwayat lain tidak mengubah lafaz A-01. |
 | Abu Ahmad al-Marrar bin Hamuwiya | A-01 | Ibn Abi Hatim mencatat Abu Hatim mendengar darinya di Hamadhan; al-Dhahabi menyebut «وكان من كبار الأئمة» dan menukil dari Shirawayh «ثقة عالما فقيها سنيا». | Ibn Hajar dan al-Dhahabi secara eksplisit menghubungkannya dengan jalur Ibn Majah: al-Marrar → Muhammad bin al-Mushaffa. Identitas dan hubungan sanad terkonfirmasi. |
 | Muhammad bin al-Mushaffa | A-01 | Nama lengkap Muhammad bin Musaffa bin Bahlul al-Qurashi al-Himsi. Abu Hatim: «صدوق»; al-Nasa'i: «صالح». Salih bin Muhammad mengkritik: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير». Ibn Hajar: «صدوق له أوهام وكان يدلس». | Al-Mizzi mencantumkan Baqiyyah sebagai salah satu gurunya; Ibn Hajar secara eksplisit menyebut Ibn Majah meriwayatkan dari Abu Ahmad al-Marrar bin Hamuwiya dari Muhammad. Pada sanad Ibn Majah, sighat «حدثنا بقية» eksplisit. |
-| al-Mundhir bin Muhammad bin al-Mundhir | A-02 | Ibn Hajar menghubungkan entri ini dengan al-Mundhir al-Qabusi; al-Daraqutni menukil «متروك». | Identifikasi kuat dengan catatan tarjih Ibn Hajar «فيما أرى». |
-| Ahmad bin Muhammad Uthman al-Sayd al-Kufi | A-02 | Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* 2/656 no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad lain dari Ibn Abi Awfa. | Kesamaan inti nama dan nisbah membuat identifikasi mungkin, tetapi belum ada penghubung eksplisit atau biografi/ta'dil khusus. Nisbah al-Saydalani bersifat pekerjaan dan dipakai banyak orang; sanad *al-Tawalat* sendiri lemah karena Thabit bin Hammad mendapat jarh berat. Ahmad bin Muhammad bin Uthman al-Nahrawani dalam *Tarikh Baghdad*/*Mizan al-I'tidal* adalah tokoh lain; jangan samakan. |
-| Ahmad bin Musa al-Asadi | A-02 | Catatan proyek lama mengidentifikasinya sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi dan menukil «صدوق» dari al-Daraqutni. | Perlu mengimpor ulang bukti sumber lengkap dari arsip dan memeriksa identitas sebelum final. |
+| al-Mundhir bin Muhammad bin al-Mundhir | A-02 | Ibn Hajar, *Lisan al-Mizan* 8/153–154, menghubungkan entri «منذر بن محمد بن المنذر» dengan «منذر بن محمد القابوسي» dan menyatakan «وهو الذي قبله فيما أرى». Catatan editor mengutip *Rijal al-Najashi* dengan nama lengkap al-Qabusi. | Identifikasi kuat tetapi tetap tarjih Ibn Hajar, bukan kepastian tanpa sisa. Jarh yang dinukil melalui sumber berbeda: al-Daraqutni «ليس بالقوي» (Mizan 8763), «مجهول» (Mizan 8764), dan «متروك/متروك الحديث» (Su'alat al-Hakim no.234 serta riwayat al-Barqani). Semua atribusi harus dipertahankan. |
+| Ahmad bin Muhammad Uthman al-Sayd al-Kufi | A-02 | Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* 2/656 no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad lain dari Ibn Abi Awfa. Al-Sam'ani menjelaskan bahwa nisbah al-Saydalani dipakai banyak orang. | Identitas dua penyebutan masih mungkin tetapi belum terkonfirmasi; belum ditemukan biografi atau jarh/ta'dil khusus. Tokoh senama al-Nahrawani, al-Dimashqi, al-Thaqafi, dan Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi telah dibedakan. Jangan pindahkan penilaian mereka kepada A-02. |
+| Ahmad bin Musa al-Asadi | A-02 | Identitas sangat kuat sebagai Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi. Al-Daraqutni dan al-Sam'ani menyebut guru-gurunya Waddah bin Yahya, Makhul bin Ibrahim, Abu Nu'aym, dan selainnya; Ibn Makula menguatkan nama lengkap dan nisbahnya. | Identitas terkonfirmasi kuat. Belum ditemukan jarh atau ta'dil eksplisit untuk Ahmad al-Himār sendiri. Lafaz «كوفي صويلح» dalam Mizan 4/202 adalah penilaian Ahmad terhadap Musa bin Abi Habib, bukan terhadap dirinya. Frasa «لا بأس به» dalam biografi Awn bin Abi Juhaifah juga bukan penilaian atas Ahmad. |
 | Umar bin Harun | A-02, A-03, A-04, B-01 | Sejumlah kritikus menukil kritik sangat keras, termasuk «متروك الحديث» dari al-Nasa'i. | Data rijal telah diaudit dalam arsip B; perlu register silang pada A. |
 | Abu Humayd | A-03 | Disebut hanya dengan kunyah pada sanad no. 1617. Kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi terbukti sebagai perawi lain, tetapi belum terhubung kepada sanad no. 1617. | Belum teridentifikasi. |
 | Ahmad bin Yahya bin Khalid bin Hayyan | A-04 | Nasab dan kemunculan sebagai perawi diketahui; ta'dil khusus belum ditemukan pada kitab-kitab yang diperiksa. | Belum ada penilaian eksplisit. |
@@ -374,3 +374,42 @@ Nama senama yang berhasil diperiksa:
 | A-04 | Ahmad bin Yahya bin Khalid bin Hayyan | Identitas, kunyah, nisbah, guru dan murid diketahui | Ta'dil khusus belum ditemukan | Identitas jelas; jarh/ta'dil khusus belum selesai |
 
 **Catatan istilah:** tabel tidak menetapkan hukum istilah «مجهول العين» bagi A-02 atau A-03 no.1617. Tabel hanya menyatakan bahwa identitas individual belum dipastikan. Penetapan jahalah secara teknis menunggu audit jumlah perawi yang meriwayatkan darinya dan kaidah ulama yang relevan.
+
+## 12. Pembaruan rijal A-02: identitas Ahmad al-Himār dan al-Mundhir al-Qabusi (2026-12-27)
+
+### 12.1 Ahmad bin Musa al-Asadi
+
+Perawi yang ditulis ringkas oleh al-Isfahani sebagai «أحمد بن موسى الأسدي» sangat kuat diidentifikasi sebagai **Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi**.
+
+Sumber langsung:
+- Al-Daraqutni, *al-Mu'talif wa al-Mukhtalif*, 2/739: «أحمد بن موسى الحمار الأسدي، يحدث عن وضاح بن يحيى ومخول بن إبراهيم وأبي نعيم وغيرهم، حدثنا عنه جماعة من شيوخنا».
+- Al-Sam'ani, *al-Ansab*, 4/203: «أحمد بن موسى بن إسحاق الحمار الأسدي الكوفي»; menyebut guru-guru yang sama.
+- Ibn Makula, *al-Ikmal*, 2/542–543: menguatkan nama lengkap dan nisbah; menyebut guru serta murid.
+- Khatib al-Baghdadi, *Tarikh Baghdad* 4/479, memuat contoh sanad lain yang melalui Ahmad bin Musa al-Himār al-Kufi.
+
+**Status:** identitas sangat kuat; belum ditemukan ta'dil atau jarh eksplisit terhadap Ahmad bin Musa sendiri dalam sumber yang diperiksa. Keterangan al-Daraqutni «حدثنا عنه جماعة من شيوخنا» menunjukkan riwayat sejumlah guru darinya, tetapi tidak otomatis merupakan lafaz tawthiq. Frasa «كوفي صويلح» pada *Mizan al-I'tidal* 4/202 adalah ucapan Ahmad al-Himār tentang Musa bin Abi Habib, bukan ta'dil bagi dirinya. Begitu pula «لا بأس به» pada *Tahdhib al-Tahdhib* 10/366 merujuk kepada Awn bin Abi Juhaifah yang sedang dibahas.
+
+Pada A-02, sanad al-Isfahani sendiri menulis «حدثنا أحمد بن موسى الأسدي، حدثنا عمر بن هارون», jadi sanad tersebut secara eksplisit menyatakan Ahmad menerima riwayat dari Umar. Belum ditemukan saksi biografi independen yang menyebut Umar bin Harun dalam daftar guru Ahmad al-Himār; daftar al-Sam'ani menyebut beberapa guru dan «غيرهم», sehingga tidak disebutnya Umar bukan penafian mutlak.
+
+### 12.2 al-Mundhir bin Muhammad bin al-Mundhir dan al-Qabusi
+
+Identifikasi al-Mundhir pada A-02 memiliki bukti kuat, tetapi sumber rijal menampilkan beberapa bentuk nama dan penilaian:
+- Al-Dhahabi, *Mizan al-I'tidal* 4/182 no.8763: «منذر بن محمد بن المنذر. عن أبيه، وعنه ابن عقدة. قال الدارقطني: ليس بالقوي».
+- Pada halaman sama no.8764: «منذر بن محمد القابوسي. قال الدارقطني: مجهول».
+- Ibn Hajar, *Lisan al-Mizan* 8/153–154, mengulang no.7915 sebagai «منذر بن محمد بن المنذر» dan no.7915 مكرر sebagai «منذر بن محمد القابوسي». Ia berkata: «وهو الذي قبله فيما أرى».
+- Catatan editor *Lisan al-Mizan* 8/154 mengutip *Rijal al-Najashi*: «منذر بن محمد بن المنذر بن سعيد بن أبي الجهم القابوسي، أبو القاسم».
+- Al-Daraqutni, *Su'alat al-Hakim*, hlm.157 no.234, menilai «المنذر بن محمد القابوسي متروك».
+- Ibn Hajar juga menukil pertanyaan al-Barqani kepada al-Daraqutni, yang dijawab «متروك الحديث».
+
+**Status:** besar kemungkinan al-Mundhir dalam sanad al-Isfahani no.373 adalah al-Mundhir al-Qabusi, berdasarkan penghubungan Ibn Hajar dan nama lengkap yang dikutip editor. Namun, Ibn Hajar sendiri memberi pembatas «فيما أرى». Pertahankan beberapa penilaian al-Daraqutni menurut sumbernya: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث». Jangan mengubahnya menjadi satu kutipan seolah-olah semua berasal dari satu tempat.
+
+### 12.3 A-02: hasil status rijal terkini
+
+| Perawi | Identitas | Penilaian yang terverifikasi | Status |
+|---|---|---|---|
+| Ahmad bin Muhammad Uthman al-Sayd al-Kufi | Belum terkonfirmasi; ada varian dekat pada *al-Tawalat* no.179 | Belum ditemukan penilaian khusus | Masih terbuka |
+| al-Mundhir bin Muhammad bin al-Mundhir | Sangat mungkin al-Mundhir bin Muhammad bin al-Mundhir bin Sa'id bin Abi al-Jahm al-Qabusi | Beberapa nukilan al-Daraqutni: «ليس بالقوي», «مجهول», «متروك/متروك الحديث» | Identitas kuat sebagai tarjih; jarh keras dengan variasi nukilan |
+| Ahmad bin Musa al-Asadi | Sangat kuat Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi | Belum ditemukan jarh/ta'dil eksplisit untuk dirinya | Identitas terkonfirmasi kuat; grading perawi belum selesai |
+| Umar bin Harun al-Balkhi | Identitas tercatat dalam sumber rijal Proyek B | Kritik sangat keras dari sejumlah kritikus, termasuk «متروك الحديث» | Perlu tetap dicatat sebagai titik jarh utama A-02 |
+
+**Batas:** identitas perawi yang berhasil ditetapkan tidak otomatis menyelesaikan penilaian sanad. A-02 tetap memerlukan audit semua perawi, termasuk Ahmad bin Muhammad Uthman al-Sayd al-Kufi, dan pemeriksaan keseluruhan sanad.
