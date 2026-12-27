@@ -73,7 +73,7 @@
 - [ ] Memeriksa seluruh sambungan, liqa', sama', tadlis, dan perawi mubham.
 - [ ] Menggabungkan data rijal bersama dari arsip proyek B dengan rujukan asal.
 
-**Status Tahap 3:** audit awal A-04 dan jalur empat malam sudah terdokumentasi; audit seluruh perawi A-01–A-04 belum selesai.
+**Status Tahap 3:** audit awal A-04 dan jalur empat malam telah terdokumentasi; guru Ja'far pada A-03 teridentifikasi kuat; Abu Humayd masih belum pasti; audit seluruh perawi A-01–A-04 belum selesai.
 
 
 ### Pembaruan Tahap 3 — 2026-12-27
@@ -83,7 +83,8 @@
 - [x] Membaca ulang biografi Khalid pada *Tahdhib al-Kamal* 8/168–169 dan biografi 'Ubadah pada 14/184.
 - [x] Mengumpulkan jarh Umar bin Harun dari *al-Jarh wa al-Ta'dil* 6/140–141, *Tahdhib al-Kamal* 21/526–531, dan *al-Du'afa' wa al-Matrukun* al-Nasa'i hlm.84.
 - [x] Memeriksa penilaian Jarir bin 'Abd al-Hamid dan Hāmid bin Yahya al-Balkhi dari sumber rijal langsung.
-- [ ] Mengidentifikasi Abu Humayd pada A-03 secara pasti.
+- [x] Mengidentifikasi guru «Ja'far bin Ahmad» pada A-03 secara kuat sebagai Ja'far bin Ahmad bin Faris melalui sanad Abu Muhammad Ibn Hayyan dalam *Tarikh Asbahan*.
+- [ ] Memastikan identitas Abu Humayd yang hanya disebut kunyah pada A-03 no.1617; kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi belum terbukti.
 - [ ] Menuntaskan identitas/penilaian Ahmad bin Muhammad Uthman pada A-02.
 - [ ] Mengimpor serta memverifikasi semua data rijal A-01 dari arsip Proyek B, khususnya Muhammad bin al-Mushaffa dan Baqiyyah.
 
