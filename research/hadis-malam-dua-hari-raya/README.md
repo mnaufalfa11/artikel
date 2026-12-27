@@ -85,3 +85,8 @@ Perawi kedua sanad Ibn Majah, Muhammad bin al-Mushaffa, telah diaudit melalui su
 
 ### Sumber lebih awal jalur Umar
 Al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/book/9392/445), memuat jalur Umar → Tsaur → Khalid → Abu Umamah pada hadis malam Id. Tambahan ini dicatat dalam dokumen 11; ia menguatkan dokumentasi jalur Umar, bukan bukti Baqiyyah menerima dari Umar.
+
+
+## Pembaruan penelusuran (2026-12-27)
+
+Pembacaan *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401 menguatkan identifikasi kontekstual Ja'far dalam sanad al-Syajari no. 1617 sebagai Ja'far bin Ahmad bin Faris (w. 289 H). Identitas Abu Humayd yang meriwayatkan dari Umar bin Harun masih belum diketahui. Rincian dan batas inferensi ada pada [dokumen 12](12-audit-umar-baqiyyah-dan-abu-humayd.md).
