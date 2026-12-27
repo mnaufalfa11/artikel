@@ -91,6 +91,8 @@ Sumber: Isma'il al-Taymi al-Asbahani, *al-Targhib wa al-Tarhib*, edisi al-Lu'lu'
 
 Sumber: Yahya bin al-Husayn al-Syajari, *Tartib al-Amali al-Khamisiyyah*, 2/69, no. 1617. [Halaman Shamela](https://shamela.ws/book/9392/445).
 
+**Catatan status riwayat:** redaksi sumber berbunyi «عن أبي أمامة الباهلي قال» lalu matan, tanpa lafaz «عن النبي» atau «قال رسول الله». Karena itu, pada halaman yang dibaca atribusi marfu' tidak eksplisit; jangan mengubahnya menjadi marfu' tanpa pembanding sumber lain.
+
 **Titik pemeriksaan:** «أبو حميد» hanya disebut dengan kunyah. Identitasnya belum terverifikasi. Identifikasi Ja'far sebagai Ja'far bin Ahmad bin Faris kuat secara kontekstual, tetapi nama lengkap tidak ditulis pada sanad no. 1617. Jangan menganggap Abu Humayd no. 1617 sebagai Ahmad al-Mughira al-Himsi hanya karena ada Abu Humayd al-Himsi pada jalur lain.
 
 ### A-04 — Al-Tabarani, al-Mu'jam al-Awsat no. 159
