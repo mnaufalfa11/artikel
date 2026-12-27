@@ -67,9 +67,10 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 2. A-02: *al-Tawalat* 2/656 no.179 memuat varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad lain dari Ibn Abi Awfa. Ini mungkin orang yang sama dengan perawi al-Isfahani no.373 yang tertulis «أحمد بن محمد عثمان», tetapi belum ada penghubung eksplisit. Nisbah al-Saydalani dipakai banyak orang. Belum ditemukan biografi atau jarh/ta'dil khusus; lanjutkan pencarian tanpa menggabungkan tokoh bernama dekat.
 3. Audit awal seluruh perawi A-01 telah diselesaikan: Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa → Baqiyyah → Thawr → Khalid → Abu Umamah. Bukti sama' eksplisit ditemukan pada Thawr → Khalid dan Khalid → Abu Umamah. Masalah tersisa pada A-01 ialah an'anah Baqiyyah dari Thawr; analisisnya harus memakai klasifikasi tadlis Ibn Hajar dan tidak boleh menyimpulkan sama' hanya dari hubungan guru-murid umum.
 4. Lanjutkan A-02: cari penghubung eksplisit apakah Ahmad bin Muhammad Uthman al-Saydalani pada al-Isfahani no.373 sama dengan varian «أحمد بن محمد بن عثمان» pada al-Tawalat no.179; jangan gabungkan tanpa bukti.
-5. Lanjutkan A-03: identitas Ja'far bin Ahmad sudah kuat sebagai Ja'far bin Ahmad bin Faris; Abu Humayd no.1617 tetap mubham. Jangan samakan dengan Ahmad al-Mughira al-Himsi tanpa penghubung eksplisit.
+5. A-03 dipisahkan menjadi dua pembahasan: Abu Humayd al-Himsi pada al-Syajari no.294 (1/79) sangat kuat teridentifikasi sebagai Ahmad bin Muhammad bin al-Mughira/al-Sayyar; Ibn Abi Hatim menilainya «صدوق ثقة» dan Musa bin Ayyub tercatat sebagai gurunya. Akan tetapi Abu Humayd tanpa nisbah pada no.1617 (2/69) tetap mubham. Jangan memindahkan identitas/ta'dil no.294 kepada no.1617 tanpa penghubung.
 6. Audit lanjutan terhadap perluasan pencarian 2026-12-27: B-05 (Ibn Kurdus, Marwan bin Salim) telah dibaca langsung pada Ibn al-A'rabi, Abu Nu'aym, al-Dhahabi, dan Ibn Hajar; B-06 (atsar lima malam Khalid) telah dibaca langsung pada al-Khallal; B-02 telah dibandingkan pada tiga penempatan al-Bayhaqi. Jangan mengulang pembacaan sumber tersebut tanpa alasan; lanjutkan pencarian sumber primer untuk A-01–A-04 yang belum ditemukan.
-7. Cari biografi atau identifikasi yang masih hilang untuk Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02 dan Abu Humayd no.1617 A-03. Jangan menyamakan perawi bernama mirip tanpa penghubung guru-murid/nisbah yang terbukti.
+7. Cari biografi khusus Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02; nama-nama senama yang ber-nisbah al-Nahrawani, al-Dimashqi, al-Thaqafi, dan Muhammad bin Ahmad bin Abi al-'Ala telah dibedakan dan tidak boleh dicampur.
+8. Untuk Abu Humayd no.1617, cari penghubung eksplisit melalui sanad Ja'far bin Ahmad bin Faris atau jalur lain yang menghubungkannya dengan Ahmad bin Muhammad bin al-Mughira al-Himsi.
 8. Setelah pencarian sumber primer dan identitas A-02/A-03 memadai, perbarui matriks dengan uji kesamaan matan, independensi sanad, dan status marfu'/mauquf/maqtu'. Baru setelah itu lakukan analisis mutaba'ah/syawahid.
 
 
@@ -82,6 +83,17 @@ Berkas inventaris, register sumber primer, dan matriks telah diperluas dengan:
 - **B-02:** riwayat mauquf Abu al-Darda telah dibaca pada *al-Sunan al-Kubra* edisi al-Turki dan dua edisi *Shu'ab al-Iman*. Ketiganya memiliki inti sanad sama; jangan dihitung sebagai tiga jalur mandiri.
 - Penilaian al-Haythami atas jalur 'Ubadah dan penilaian al-Albani atas riwayat itu juga dicatat sebagai pendapat masing-masing ulama, bukan sebagai kesimpulan mandiri Proyek A.
 
-**Sumber yang sudah dicatat:** [01-inventaris-jalur.md](01-inventaris-jalur.md), [02-sumber-primer.md](02-sumber-primer.md), [03-matriks-sanad.md), dan [catatan-perkembangan.md](catatan-perkembangan.md).
+**Sumber yang sudah dicatat:** [01-inventaris-jalur.md](01-inventaris-jalur.md), [02-sumber-primer.md](02-sumber-primer.md), [03-matriks-sanad.md](03-matriks-sanad.md), dan [catatan-perkembangan.md](catatan-perkembangan.md).
 
 **Tugas aktif:** kembali ke dua titik identitas yang belum selesai, yaitu Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02 dan Abu Humayd no.1617 A-03. Setelah itu lanjutkan pencarian sumber primer tambahan untuk jalur inti. Jangan menyusun kesimpulan akhir derajat sebelum independensi jalur dan syarat penguatan diuji.
+
+
+## Pembaruan pekerjaan 2026-12-27 — klarifikasi A-03 dan A-02
+
+- Abu Humayd al-Himsi no.294 pada *Tartib al-Amali* 1/79 sangat kuat cocok dengan Ahmad bin Muhammad bin al-Mughira/al-Sayyar al-'Awahi al-Himsi dalam *Tahdhib al-Kamal* 1/472–473 dan 33/265.
+- Ibn Abi Hatim dalam *al-Jarh wa al-Ta'dil* 2/72 no.135 menyebut Ahmad bin Muhammad bin Sayyar al-Himsi, Abu Humayd, dan berkata «كتبت عنه وهو صدوق ثقة».
+- Guru Abu Humayd yang tercantum dalam *Tahdhib al-Kamal* termasuk Musa bin Ayyub; ini cocok dengan sanad no.294.
+- Perawi no.1617 tetap belum teridentifikasi: ia hanya disebut Abu Humayd tanpa nisbah, dan belum ada hubungan eksplisit dengan no.294.
+- A-02: beberapa nama senama dengan nisbah al-Nahrawani, al-Dimashqi, dan al-Thaqafi telah diverifikasi sebagai tokoh berbeda. A-02 tetap belum teridentifikasi.
+
+**Tugas aktif:** utamakan pencarian penghubung Abu Humayd no.1617 ↔ Ahmad bin al-Mughira dan biografi khusus Ahmad bin Muhammad Uthman al-Sayd al-Kufi. Jangan mengulang pembacaan rijal no.294 kecuali untuk varian teks baru.
