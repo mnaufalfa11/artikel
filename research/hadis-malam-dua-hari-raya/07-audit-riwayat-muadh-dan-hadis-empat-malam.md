@@ -130,3 +130,34 @@ Maka:
 - [x] Memeriksa penilaian Zayd al-'Ammi dan Suwayd bin Sa'id.
 - [ ] Menelusuri lebih lanjut identitas dan rijal 'Abd al-Rahman bin Zayd pada varian al-Isfahani.
 - [ ] Menyelesaikan audit seluruh jalur hadis utama Ibn Majah dan varian al-Daraqutni.
+
+
+## Pembaruan 2026-12-27: identifikasi varian lima malam dan batas kritik rijal
+
+Pembacaan ulang langsung al-Isfahani, *al-Targhib wa al-Tarhib* 1/314, no. 374 (page_id 313; https://shamela.ws/book/1501/313), memastikan teks sanadnya:
+
+```arabic
+حدثنا سويد بن سعيد، حدثنا عبد الرحمن بن زيد، عن أبيه، عن وهب بن منبه، عن معاذ بن جبل
+```
+
+Catatan edisi pada halaman yang sama mengidentifikasi perawi itu sebagai **عبد الرحمن بن زيد بن الحواري العمي البصري**. Catatan tersebut juga memberi label «متروك» dan menisbatkan kritik «كذبه ابن معين». Akan tetapi, atribusi kritik itu perlu ditahan sampai sumber rijal yang menyebut nama perawi secara tepat ditemukan.
+
+Pembacaan *Tahdhib al-Kamal* 10/57–59 (page_id 4830–4832; https://shamela.ws/book/3722/4830) mengonfirmasi bahwa Zayd al-'Ammi mempunyai dua putra yang berbeda: 'Abd al-Rahman dan 'Abd al-Rahim. Entri yang dibaca pada bagian ini adalah biografi **Zayd**, bukan biografi kedua putranya. Ia mencatat keduanya sebagai putra Zayd dan menyebut masing-masing sebagai perawi darinya. Karena itu, halaman ini menguatkan identitas kekerabatan, tetapi bukan penilaian jarh wa ta'dil terhadap 'Abd al-Rahman.
+
+Pembacaan *Tahdhib al-Tahdhib* 8/88–89 (page_id 6050–6051; https://shamela.ws/book/1278/6050) adalah entri **'Abd al-Rahim bin Zayd**, bukan 'Abd al-Rahman. Pada catatan kaki halaman 89, Ibn Hajar menukil perkataan Muhammad bin al-Muthanna:
+
+```arabic
+ما سمعت عبد الرحمن يحدث عن عبد الرحيم بن زيد العمي شيئًا قط
+```
+
+Nukilan ini menyebut 'Abd al-Rahman sebagai orang yang berbeda dari 'Abd al-Rahim; ia tidak boleh dipindahkan menjadi jarh terhadap 'Abd al-Rahman. Seluruh kritik berat yang tercantum pada halaman tersebut—termasuk «متروك الحديث» dari al-Nasa'i dan nukilan «كذاب خبيث» dari Ibn Ma'in—berada dalam pembahasan **'Abd al-Rahim**.
+
+### Rumusan sementara yang aman
+
+- **Teridentifikasi:** varian lima malam al-Isfahani menulis 'Abd al-Rahman bin Zayd; catatan edisinya menyebut nama lengkap 'Abd al-Rahman bin Zayd bin al-Hawari al-'Ammi al-Basri.
+- **Teridentifikasi:** 'Abd al-Rahman dan 'Abd al-Rahim adalah dua putra Zayd yang berbeda.
+- **Belum terverifikasi:** penilaian jarh wa ta'dil khusus terhadap 'Abd al-Rahman dalam sumber rijal yang telah dibaca.
+- **Tidak sah dipindahkan:** kritik keras yang secara eksplisit membahas 'Abd al-Rahim tidak otomatis berlaku bagi 'Abd al-Rahman.
+- **Konsekuensi:** sanad varian lima malam belum boleh divonis berdasarkan jarh terhadap 'Abd al-Rahim. Ia tetap belum dapat dipakai sebagai penguat hadis Ibn Majah karena sanadnya berbeda dan kualitas perawinya belum selesai diteliti.
+
+Pencarian lanjutan perlu diarahkan pada entri yang menyebut nama 'Abd al-Rahman secara eksplisit, bukan hanya nama ayahnya atau saudaranya. Sampai sumber itu ditemukan, status rijalnya dicatat sebagai **belum terverifikasi**, bukan tsiqah, matruk, atau majhul secara mutlak.
