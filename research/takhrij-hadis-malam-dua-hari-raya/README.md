@@ -46,3 +46,4 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 ## Dokumen kerja yang sudah dibuat
 
 - [01 — Inventaris jalur dan varian riwayat](01-inventaris-jalur.md): inventaris awal berbasis pembacaan sumber primer, dengan pemisahan jalur inti dan riwayat terkait.
+- [02 — Register sumber primer](02-sumber-primer.md): metadata halaman yang telah dibaca langsung, pemisahan teks pengarang dan catatan editor, serta daftar sumber yang masih perlu dibaca ulang.
