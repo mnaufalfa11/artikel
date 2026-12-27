@@ -203,3 +203,14 @@ Rincian ada dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riw
 ## Catatan koreksi 2026-12-27: rijal varian lima malam
 
 Identitas perawi pada varian lima malam al-Isfahani no. 374 kini terbaca sebagai 'Abd al-Rahman bin Zayd bin al-Hawari al-'Ammi al-Basri (berdasarkan catatan edisi pada https://shamela.ws/book/1501/313). Namun, penilaian rijal khusus terhadapnya belum terverifikasi. Ia berbeda dari 'Abd al-Rahim bin Zayd yang menjadi objek jarh sangat keras pada sejumlah sumber. Jangan memindahkan penilaian 'Abd al-Rahim kepada 'Abd al-Rahman. Butir checklist identitas/rijal M-03 tetap terbuka sampai ditemukan sumber rijal yang tepat. Rincian dicatat dalam 07-audit-riwayat-muadh-dan-hadis-empat-malam.md dan matriks 03.
+
+## Pembaruan 2026-12-27: audit dugaan Baqiyyah menggugurkan Umar
+
+- [x] Membaca langsung al-Isfahani no. 373: jalur Umar bin Harun → Tsaur → Khalid → Abu Umamah.
+- [x] Membaca langsung al-Albani, *Silsilah al-Dha‘ifah* no. 521: rumusan awal «فلا أستبعد».
+- [x] Membaca langsung al-Albani, *Silsilah al-Dha‘ifah* no. 5163: rumusan lanjutan «يمكن أن يكون بقية تلقاه عنه».
+- [x] Membaca langsung biografi Baqiyyah dalam *al-Jarh wa al-Ta‘dil* 2/434–435.
+- [x] Mencatat bahwa catatan kaki al-Isfahani menyebut jalur Ibn Majah melalui Baqiyyah dari Tsaur, tetapi tidak menyebut Umar sebagai guru Baqiyyah pada sanad tersebut.
+- [ ] Menemukan sanad eksplisit Baqiyyah → Umar bin Harun → Tsaur untuk hadis dua malam Id.
+
+**Hasil sementara:** dugaan al-Albani mempunyai dasar komparatif dari jalur paralel Umar dan karakter tadlis Baqiyyah, tetapi hubungan khusus Baqiyyah menerima hadis ini dari Umar belum terbukti secara eksplisit. Tahap 2 dan Tahap 4 tetap berjalan.
