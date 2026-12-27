@@ -198,3 +198,6 @@ Biografi Ja'far bin Ahmad bin Faris dalam *Tabaqat al-Muhaddithin* 3/346 no. 401
 Data ini mendukung identifikasi kontekstual Ja'far pada sanad al-Syajari no. 1617 sebagai Ja'far bin Ahmad bin Faris, tetapi belum membuktikan bahwa Ja'far meriwayatkan dari Ahmad al-Mughira. Pencarian terarah belum menemukan sanad Ja'far → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun. Identitas Abu Humayd no. 1617 tetap belum diketahui. Jangan memindahkan ta'dil Ahmad al-Mughira kepada Abu Humayd no. 1617.
 
 Tugas berikutnya: cari sanad eksplisit yang menghubungkan Ja'far dan Ahmad al-Mughira; cari identitas lengkap Abu Humayd pada jalur Umar bin Harun; dan lanjutkan pencarian Baqiyyah → Umar pada hadis ini. Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
+
+
+Tambahan dari *Tarikh Baghdad*: 3/119 no. 739 menyebut Muhammad bin Hamkan meriwayatkan dari Ja'far bin Ahmad bin Faris al-Asbahani (https://shamela.ws/book/736/1033), dan 4/31 memuat sanad Ibn Battah yang mendengar langsung dari Ja'far (https://shamela.ws/book/736/1653). Ini menguatkan identitas Ja'far, bukan identitas Abu Humayd. Abu Humayd no. 1617 tetap belum teridentifikasi.
