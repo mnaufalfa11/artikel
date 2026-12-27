@@ -360,3 +360,16 @@ Bagian ini melengkapi ringkasan temuan di atas dengan mencatat langkah penelusur
 
 ### Batas dokumentasi
 Pencarian yang tidak menemukan hasil dicatat sebagai hasil pencarian terbatas, bukan bukti ketiadaan. Hasil katalog yang tidak mengidentifikasi entri kitab tidak boleh dipakai sebagai sumber penilaian perawi. Rincian temuan substantif juga dicatat dalam dokumen 12-audit-umar-baqiyyah-dan-abu-humayd.md.
+
+
+## 2026-12-27 — Audit kelengkapan seluruh dokumen penelitian
+
+Seluruh 17 berkas dalam folder riset diperiksa dan dicocokkan: dokumen status, audit referensi, penelusuran sumber primer, matriks sanad, analisis musthalah, kesimpulan sementara, audit tematik 06–12, README, catatan perkembangan, handoff, dan panduan perintah. Audit ini menemukan bahwa mayoritas temuan substantif telah tercatat, tetapi beberapa ringkasan lama belum sinkron dengan koreksi terbaru.
+
+Koreksi penting yang dipastikan:
+1. *Syu‘ab al-Iman* 6/489 tidak lagi dihitung sebagai bukti sama‘ Baqiyyah dari Tsaur yang mapan karena kritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151.
+2. *Al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 19/469 tetap dicatat sebagai bukti tekstual sama‘ pada riwayat larangan daging kuda yang berbeda; al-Bayhaqi menilai sanad riwayat itu mudtarib. Bukti ini tidak menghapus ‘an‘anah pada hadis Ibn Majah.
+3. Jalur al-Syajari no. 1617 telah ditemukan sebagai sumber lebih awal jalur Umar. Identitas Abu Humayd tetap belum terpecahkan.
+4. Penilaian Hāmid bin Yahya al-Balkhi telah ditemukan: Abu Hatim «صدوق». Ringkasan lama yang menyebutnya belum dinilai harus dibaca sebagai catatan sebelum temuan itu.
+
+README dan konteks chat baru diselaraskan. Daftar perbedaan serta status seluruh dokumen ada dalam [13-audit-kelengkapan-dokumentasi.md](13-audit-kelengkapan-dokumentasi.md). Status tahap tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum selesai.
