@@ -94,3 +94,52 @@ Kritik terhadap 'Abd al-Rahim bin Zayd sangat keras: dari kalangan kritikus terd
 2. Audit semua sambungan sanad, termasuk sama' Khalid dari 'Ubadah.
 3. Cari jalur primer tambahan bagi matan hadis dua malam Id.
 4. Perbarui matriks dan uji syarat mutaba'ah/syawahid setelah data memadai.
+
+## 2026-12-27 — Audit kesinambungan sanad jalur al-Tabarani dari 'Ubadah
+
+Sumber primer dibaca langsung melalui MCP Shamela:
+
+1. Al-Tabarani, *al-Mu'jam al-Awsat*, 1/57, no.159: https://shamela.ws/book/28171/160.
+2. Ibn Abi Hatim, *al-Marasīl*, hlm.52, no.183: https://shamela.ws/book/6046/51.
+3. Al-Mizzi, *Tahdhib al-Kamal*, 8/168–169: https://shamela.ws/book/3722/3880.
+4. Al-Mizzi, *Tahdhib al-Kamal*, 14/184: https://shamela.ws/book/3722/7113.
+5. Ahmad bin Hanbal, *al-Musnad*, edisi al-Risalah, 37/425, no.22765: https://shamela.ws/book/25794/18930.
+
+Al-Tabarani menampilkan sanad A-04 dari 'Ubadah dengan lafaz «عن رجل وهو عمر بن هارون البلخي», lalu menulis bahwa Umar satu-satunya yang meriwayatkan hadis tersebut dari Tsaur dan Jarir bertafarrud dengannya. Matan pada sumber ini eksplisit marfu'.
+
+Abu Hatim dalam *al-Marasīl* no.183 berkata:
+
+```arabic
+خَالِدُ بْنُ مَعْدَانَ لَمْ يَصِحْ سَمَاعُهُ مِنْ عُبَادَةَ بْنِ الصَّامِتِ
+```
+
+Maknanya: sama' Khalid dari 'Ubadah tidak terbukti sahih/terkonfirmasi. Redaksi ini tidak boleh diubah menjadi kepastian mutlak «لم يسمع». Al-Mizzi menulis «ولم يذكر سماعا منه» pada biografi Khalid dan menukil «وقيل: لم يسمع منه» dalam biografi 'Ubadah.
+
+Catatan editor modern pada *Musnad Ahmad* no.22765 juga menyatakan Khalid tidak mendengar dari 'Ubadah, dan menambahkan atribusi bahwa Abu Nu'aym menyebut «ولم يلقه». Akan tetapi, halaman *Tuhfat al-Ashraf* 4/248 yang dirujuk tidak menampilkan ucapan Abu Nu'aym, hanya kepala entri Khalid dari 'Ubadah. Karena sumber asal perkataan Abu Nu'aym belum ditemukan langsung, klaim «لم يلقه» dicatat sebagai atribusi editor modern yang belum diverifikasi, bukan kutipan primer.
+
+### Jarh Umar bin Harun
+
+Sumber yang dibaca langsung:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 6/140–141, no.765: https://shamela.ws/book/2170/2644.
+- Al-Mizzi, *Tahdhib al-Kamal*, 21/526–531, no.4317: https://shamela.ws/book/3722/11174.
+- Al-Nasa'i, *al-Du'afa' wa al-Matrukun*, hlm.84, no.475: https://shamela.ws/book/10805/74.
+
+Al-Nasa'i menyebut «متروك الحديث»; Ibn Ma'in menukil «ليس بشيء» dan dalam riwayat lain «ليس هو ثقة», serta sejumlah nukilan jarh lebih keras; Abu Hatim menyebut «ضعيف الحديث». Al-Daraqutni menyebut «ضعيف». Riwayat kritik kronologi Umar dari Ja'far bin Muhammad juga dicatat oleh al-Mizzi melalui kisah Ibn al-Mubarak. Semua penilaian disajikan dengan atribusi, bukan sebagai penilaian mandiri.
+
+### Perawi lapisan atas A-04
+
+Jarir bin 'Abd al-Hamid dinilai tsiqah/hujjah oleh sejumlah kritikus dalam *Tahdhib al-Tahdhib* 2/584–585; Abu Khaythama menyebut «لم يكن يدلس». Hāmid bin Yahya al-Balkhi dinilai «صدوق» oleh Abu Hatim dalam *al-Jarh wa al-Ta'dil* 3/301 no.1338. Ahmad bin Yahya bin Khalid bin Hayyan teridentifikasi, tetapi ta'dil eksplisit belum ditemukan.
+
+**Kesimpulan tahap ini:** A-04 menghadapi dua persoalan terpisah: jarh berat terhadap Umar bin Harun dan tidak terkonfirmasinya sama' Khalid dari 'Ubadah. Karena itu A-04 belum layak menjadi penguat kuat bagi A-01. Ini belum merupakan kesimpulan akhir seluruh hadis.
+
+## Status pekerjaan setelah audit A-04
+
+- Audit sumber primer A-04: dibaca langsung dan dicatat.
+- Audit sama' Khalid dari 'Ubadah: sumber Abu Hatim dibaca langsung; redaksi dibedakan dari «لم يسمع».
+- Audit jarh Umar bin Harun: tiga kitab rijal dibaca langsung.
+- Identitas Abu Humayd A-03: belum selesai.
+- Identitas Ahmad bin Muhammad Uthman A-02: belum selesai.
+- Audit seluruh perawi A-01: belum selesai.
+- Analisis syawahid/mutaba'at dan kesimpulan derajat: belum dimulai.
+
+**Tugas aktif berikutnya:** tuntaskan identitas Abu Humayd no.1617 pada A-03 dengan mencari bukti yang menghubungkannya secara eksplisit kepada perawi yang dikenal. Jangan samakan dengan Abu Humayd al-Himsi hanya karena sama kunyah atau nisbah serupa.
