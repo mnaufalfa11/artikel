@@ -1,0 +1,87 @@
+# Audit identitas Abu Humayd pada sanad al-Syajari no. 1617
+
+**Tanggal:** 2026-12-27  
+**Sumber utama:** Maktabah Syamilah melalui MCP Shamela.  
+**Fokus:** identifikasi «أبو حميد» pada *Tartib al-Amali al-Khamisiyyah* 2/69 no. 1617.
+
+## 1. Teks sanad yang diperiksa
+
+Al-Syajari no. 1617 memuat:
+
+~~~arabic
+حَدَّثَنَا أَبُو مُحَمَّدٍ عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ جَعْفَرِ بْنِ حَيَّانَ، قَالَ: حَدَّثَنَا جَعْفَرُ بْنُ أَحْمَدَ، قَالَ: حَدَّثَنَا أَبُو حُمَيْدٍ، قَالَ: حَدَّثَنَا عُمَرُ بْنُ هَارُونَ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ
+~~~
+
+Sumber: *Tartib al-Amali al-Khamisiyyah* 2/69 no. 1617, Shamela book_id 9392, page_id 445: https://shamela.ws/book/9392/445.
+
+Nama Abu Humayd pada sanad ini hanya disebut dengan kunyah, tanpa nama atau nisbah.
+
+## 2. Penguatan identifikasi Ja'far bin Ahmad
+
+Pembacaan komparatif dalam kitab yang sama:
+
+- No. 1617, 2/69 (page_id 445): «حدثنا جعفر بن أحمد»; sebelumnya guru Ja'far adalah Abdullah bin Muhammad bin Ja'far bin Hayyan.
+- No. 1621, 2/69 (page_id 445): sanad lain menyebut «جعفر بن أحمد بن فارس» dengan guru yang sama, Abdullah bin Muhammad bin Ja'far bin Hibban.
+- No. 1635, 2/73 (page_id 449): menyebut eksplisit «جعفر بن أحمد بن فارس»; guru langsungnya juga Abdullah bin Muhammad bin Ja'far bin Hayyan.
+
+Kecocokan konteks guru dan penyebutan nama lengkap pada no. 1621 dan 1635 membuat identifikasi Ja'far dalam no. 1617 sebagai Ja'far bin Ahmad bin Faris al-Asbahani **kuat secara kontekstual**. Ini tetap identifikasi kontekstual, bukan karena nama lengkap tertulis pada sanad no. 1617 sendiri.
+
+Biografi Ja'far dalam *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401 menyebut ia wafat di al-Karkh tahun 289 H, memiliki *al-Muwatta'* dari Ibn Mus'ab, dan banyak menulis hadis di Makkah, Basrah, Rayy, serta Asbahan: https://shamela.ws/book/4182/1231. Halaman sesudahnya memuat dua riwayat dengan «حدثنا جعفر بن أحمد» (page_id 1232–1233), tetapi belum menyebut Abu Humayd sebagai gurunya.
+
+## 3. Kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi
+
+*Tahdhib al-Kamal* 1/472–473 no. 1383 menyebut:
+
+~~~arabic
+أَحْمَدُ بْنُ مُحَمَّدِ بْنِ الْمُغِيرَةِ بْنِ سِنَانَ ... الْأَزْدِيُّ الْحِمْصِيُّ، أَبُو حُمَيْدٍ الْعَوْهِيُّ
+~~~
+
+Sumber: book_id 3722, page_id 431–432: https://shamela.ws/book/3722/431.
+
+Identitas Abu Humayd al-Himsi ini dikonfirmasi oleh banyak jalur lain, di antaranya:
+
+1. *Tafsir al-Tabari* 4/516 (book_id 7798, page_id 2926) menyebut «أبو حميد الحمصي أحمد بن المغيرة» dan sanadnya dari Yahya bin Sa'id al-'Attar: https://shamela.ws/book/7798/2926.
+2. *Tafsir al-Tabari* 5/374 pada edisi lain (book_id 43, page_id 2680) menyebut nama yang sama dan catatan edisi mengidentifikasikannya sebagai Ahmad bin Muhammad bin al-Mughira bin Sayyar: https://shamela.ws/book/43/2680.
+3. *Tahdhib al-Athar*, Musnad Umar no. 204 (book_id 13092, page_id 186), menyebut «أبو حميد الحمصي أحمد بن المغيرة»: https://shamela.ws/book/13092/186.
+4. *Fada'il al-Sahabah* Ahmad bin Hanbal no. 385 dan 401 menyebut Abu Humayd al-Himsi Ahmad bin Muhammad: https://shamela.ws/book/13136/374 dan https://shamela.ws/book/13136/390.
+5. *Tarikh Dimashq* 22/410 (book_id 71, page_id 10096) menyebut «أبو حميد الحمصي أحمد بن محمد بن سيار»: https://shamela.ws/book/71/10096.
+
+Dengan demikian, Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira adalah perawi nyata dan teridentifikasi kuat dalam sejumlah sumber.
+
+### 3.1 Apakah ia sama dengan Abu Humayd no. 1617?
+
+Belum terbukti. Dalam daftar guru Ahmad bin Muhammad al-Mughira pada *Tahdhib al-Kamal* 1/472–473, terdapat antara lain Musa bin Ayyub al-Nasibi, tetapi nama Umar bin Harun tidak tercantum.
+
+Ketiadaan Umar dari daftar guru adalah indikasi negatif terbatas, bukan bukti mutlak bahwa periwayatan itu mustahil. Namun, pencarian yang telah dilakukan belum menemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun.
+
+Al-Syajari no. 294, 1/79, memang menyebut «أبو حميد الحمصي» meriwayatkan dari Musa bin Ayyub. Jalur itu cocok dengan identitas Ahmad al-Mughira, tetapi tidak menghubungkan Abu Humayd no. 1617 dengan orang yang sama, sebab sanad no. 1617 menyebut guru Umar bin Harun.
+
+## 4. Kandidat lain bernama Abu Humayd
+
+Pencarian frasa dalam Shamela menemukan «أبو حميد الخراساني» dalam *al-Ibanah al-Kubra* Ibn Battah 4/294, no. 1947 (book_id 8206, page_id 2151): https://shamela.ws/book/8206/2151.
+
+Teks menggambarkannya sebagai muadzin masjid Simak dan menyebut ia wafat syahid karena tenggelam di laut. Sanadnya melalui 'Awn bin 'Umarah. Tidak ada hubungan yang ditunjukkan dengan Ja'far bin Ahmad bin Faris atau Umar bin Harun. Karena itu, tokoh ini hanya dicatat sebagai homonim/kandidat kunyah lain, bukan sebagai identifikasi Abu Humayd no. 1617.
+
+Pencarian frasa «أبو حميد البلخي» dan «أبو حميد البخاري» tidak menghasilkan temuan dalam korpus yang tersedia. «أبو حميد المروزي» muncul dalam indeks *al-Muntazam*, tetapi belum menghasilkan identitas dan sanad yang dapat dihubungkan dengan jalur ini. Hasil nihil pencarian hanya berlaku pada korpus digital dan redaksi yang dicari.
+
+## 5. Kesimpulan audit
+
+1. Ja'far pada sanad no. 1617 sangat mungkin Ja'far bin Ahmad bin Faris al-Asbahani, berdasarkan perbandingan no. 1621 dan 1635 serta kesamaan guru langsung.
+2. Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira adalah kandidat yang nyata dan terdokumentasi luas, tetapi belum terbukti sebagai Abu Humayd no. 1617.
+3. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun; ini petunjuk negatif terbatas.
+4. Abu Humayd al-Khurasani dalam *al-Ibanah* adalah tokoh lain yang belum terhubung dengan sanad ini.
+5. Identitas Abu Humayd pada no. 1617 tetap **majhul al-'ayn secara identifikasi sanad sementara**? Jangan tetapkan istilah hukum ini sebelum pemeriksaan lebih lengkap. Rumusan yang aman: **identitas belum terverifikasi; tidak boleh memindahkan ta'dil Ahmad al-Mughira kepadanya.**
+
+## 6. Checklist lanjutan
+
+- [x] Membaca ulang sanad no. 1617.
+- [x] Membandingkan penyebutan Ja'far pada no. 1621 dan 1635.
+- [x] Mengonfirmasi identitas Abu Humayd al-Himsi melalui beberapa sumber.
+- [x] Membaca contoh Abu Humayd al-Khurasani dan memisahkannya dari kandidat al-Himsi.
+- [ ] Menemukan sumber yang menghubungkan Ja'far bin Ahmad bin Faris dengan Abu Humayd bernama lengkap.
+- [ ] Menemukan sumber yang membuktikan Abu Humayd no. 1617 meriwayatkan dari Umar bin Harun.
+- [ ] Menuntaskan pemeriksaan kemungkinan perawi lain bernama Abu Humayd dari lingkungan Balkh/Khurasan.
+- [ ] Menentukan status rijal Abu Humayd no. 1617 setelah identitasnya terverifikasi.
+
+**Status:** identitas Abu Humayd no. 1617 belum selesai. Tidak ada perubahan pada kesimpulan utama bahwa hipotesis Baqiyyah menggugurkan Umar bin Harun belum terbukti.
+
