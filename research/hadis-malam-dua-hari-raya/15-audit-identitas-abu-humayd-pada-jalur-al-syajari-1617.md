@@ -70,7 +70,7 @@ Pencarian frasa «أبو حميد البلخي» dan «أبو حميد البخ�
 2. Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira adalah kandidat yang nyata dan terdokumentasi luas, tetapi belum terbukti sebagai Abu Humayd no. 1617.
 3. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun; ini petunjuk negatif terbatas.
 4. Abu Humayd al-Khurasani dalam *al-Ibanah* adalah tokoh lain yang belum terhubung dengan sanad ini.
-5. Identitas Abu Humayd pada no. 1617 tetap **majhul al-'ayn secara identifikasi sanad sementara**? Jangan tetapkan istilah hukum ini sebelum pemeriksaan lebih lengkap. Rumusan yang aman: **identitas belum terverifikasi; tidak boleh memindahkan ta'dil Ahmad al-Mughira kepadanya.**
+5. Identitas Abu Humayd pada no. 1617 tetap **belum terverifikasi**. Belum cukup dasar untuk menetapkan istilah teknis majhul al-'ayn atau memindahkan ta'dil Ahmad al-Mughira kepadanya.
 
 ## 6. Checklist lanjutan
 
