@@ -1,5 +1,13 @@
 ## 2026-12-27
 
+### Audit hubungan Baqiyyah dan Umar bin Harun dalam kitab rijal
+
+- Membaca daftar guru Baqiyyah dan daftar murid Umar bin Harun dalam *Tahdhib al-Kamal*.
+- Mencatat bahwa keduanya tidak saling tercantum pada daftar yang diperiksa, dengan batasan bahwa daftar guru/murid tidak selalu lengkap.
+- Mengutip penilaian al-Nasa'i tentang perbedaan lafaz periwayatan Baqiyyah serta kritik para naqqad terhadap Umar bin Harun.
+- Menegaskan bahwa dugaan Umar sebagai perantara tersembunyi tetap belum terbukti.
+- Menambahkan dokumen `research/hadis-malam-dua-hari-raya/14-audit-hubungan-baqiyyah-dan-umar-dalam-kitab-rijal.md`.
+
 ### Pembentukan kerangka penelitian bentuk bumi
 
 - Membuat folder riset `research/pandangan-ulama-salaf-bentuk-bumi/`.
