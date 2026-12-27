@@ -219,7 +219,7 @@ Sumber yang tercatat: Ibn al-Jawzi, *al-'Ilal al-Mutanahiyah* no. 934; Ibn 'Asak
 Pada 2/77–78, no. 934, sanad yang dicantumkan:
 
 ```arabic
-ظَاهِرُ بْنُ طَاهِرٍ
+زَاهِرُ بْنُ طَاهِرٍ
 ← أَبُو سَعْدٍ الْكَمْرُوذِيُّ
 ← ابْنُ سَعِيدٍ الْبَصْرِيُّ
 ← مُحَمَّدُ بْنُ إِدْرِيسَ
