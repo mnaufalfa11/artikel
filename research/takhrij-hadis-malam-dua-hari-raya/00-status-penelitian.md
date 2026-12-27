@@ -168,3 +168,24 @@
 - [03-matriks-sanad.md](03-matriks-sanad.md)
 
 **Pekerjaan selanjutnya:** telusuri sumber yang dapat menghubungkan Ja'far bin Ahmad bin Faris dengan Ahmad bin Muhammad bin al-Mughira al-Himsi, atau membuktikan guru Umar bin Harun pada jalur no.1617. Secara terpisah, cari biografi khusus Ahmad bin Muhammad Uthman al-Sayd al-Kufi. Jangan memindahkan ta'dil dari perawi senama.
+
+
+## Pembaruan status 2026-12-27 — audit rijal A-02
+
+### Tahap 3 — Rijal dan kesinambungan
+- [x] Mengidentifikasi Ahmad bin Musa al-Asadi pada A-02 dengan sangat kuat sebagai Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi melalui al-Daraqutni, Ibn Makula, dan al-Sam'ani.
+- [x] Memeriksa ulang kutipan rijal yang sebelumnya diduga menilai Ahmad al-Himār; dua frasa yang tampak sebagai pujian ternyata merujuk kepada perawi lain yang sedang dibahas. Belum ditemukan jarh/ta'dil eksplisit atas Ahmad al-Himār sendiri.
+- [x] Menelusuri nama al-Mundhir A-02 melalui *Mizan al-I'tidal*, *Lisan al-Mizan*, dan *Su'alat al-Hakim*. Ibn Hajar sangat mungkin menyatukan «منذر بن محمد بن المنذر» dengan «منذر بن محمد القابوسي», tetapi memberi pembatas «فيما أرى».
+- [x] Mencatat perbedaan nukilan jarh al-Daraqutni atas al-Mundhir: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث» sesuai masing-masing sumber.
+- [ ] Identitas dan penilaian Ahmad bin Muhammad Uthman al-Sayd al-Kufi masih belum tuntas.
+- [ ] Audit rijal seluruh perawi A-02 masih perlu dilengkapi; termasuk verifikasi sanad dan daftar guru Ahmad al-Himār.
+- [ ] Abu Humayd no.1617 pada A-03 masih mubham.
+
+**Status A-02:** identitas dua perawi kini jauh lebih jelas, tetapi sanad belum selesai dinilai. Ahmad al-Himār belum memiliki ta'dil eksplisit yang ditemukan; al-Mundhir memiliki jarh serius dengan variasi redaksi sumber.
+
+### Pekerjaan berikutnya
+1. Lanjutkan pencarian identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi, tanpa mencampurnya dengan nama senama yang ber-nisbah berbeda.
+2. Telusuri apakah ada sumber yang menyebut Ahmad al-Himār meriwayatkan langsung dari Umar bin Harun. Sanad al-Isfahani sendiri memakai «حدثنا»; pencarian ini bertujuan memeriksa penguat biografis, bukan menyangkal teks sanad.
+3. Lanjutkan upaya menghubungkan Abu Humayd no.1617 dengan kandidat yang dikenal, tetapi jangan memindahkan ta'dil Abu Humayd no.294.
+4. Lengkapi rijal perawi A-02 lain yang belum tuntas, kemudian perbarui matriks.
+5. Jangan menyimpulkan derajat hadis keseluruhan sebelum audit jalur A-01 sampai A-04 dan pengujian independensi selesai.
