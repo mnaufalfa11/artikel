@@ -1,5 +1,13 @@
 ## 2026-12-27
 
+### Audit identitas Abu Humayd pada al-Syajari no. 1617
+
+- Menguatkan identifikasi Ja'far sebagai Ja'far bin Ahmad bin Faris melalui perbandingan no. 1617, 1621, dan 1635.
+- Mengonfirmasi keberadaan Abu Humayd al-Himsi/Ahmad al-Mughira dalam sumber-sumber lain, tetapi belum menghubungkannya dengan Umar bin Harun.
+- Mencatat Abu Humayd al-Khurasani sebagai tokoh lain yang belum terkait dengan sanad ini.
+- Menambahkan dokumen 15 dan memperbarui README, status, matriks, dokumen 12, dan catatan perkembangan.
+- Kesimpulan: identitas Abu Humayd no. 1617 belum terverifikasi; tidak memindahkan ta'dil Ahmad al-Mughira.
+
 ### Audit pencarian Baqiyyah dari perawi bernama Umar
 
 - Memeriksa langsung beberapa contoh Baqiyyah meriwayatkan dari Umar bin Musa, Umar al-Dimashqi, dan Umar bin Ja'tham.
