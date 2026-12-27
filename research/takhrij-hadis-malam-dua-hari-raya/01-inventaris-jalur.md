@@ -643,3 +643,43 @@ Beberapa nama senama yang ditemukan dan harus dipisahkan:
 Pencarian nama al-Sayd al-Kufi pada sejumlah kitab rijal yang tersedia, termasuk *Tahdhib al-Kamal*, *Tahdhib al-Tahdhib*, *al-Jarh wa al-Ta'dil*, *Mizan al-I'tidal*, dan *Taqrib al-Tahdhib*, belum menemukan entri khusus yang dapat dipastikan cocok. Hasil ini terbatas pada korpus dan redaksi yang diperiksa.
 
 **Kesimpulan terbatas I-03:** hubungan identitas antara perawi al-Isfahani no.373 dan perawi *al-Tawalat* no.179 masih mungkin, tetapi belum terkonfirmasi. Tidak ditemukan jarh atau ta'dil eksplisit untuk al-Sayd al-Kufi dalam kitab rijal yang diperiksa. Jangan memindahkan ta'dil/ jarh dari nama-nama senama di atas.
+
+### Varian edisi A-02: al-Lu'lu'ah dan edisi Sya'ban
+
+Pembacaan ulang langsung atas dua edisi *al-Targhib wa al-Tarhib* al-Isma'ili menunjukkan sanad no.373 yang sama, tetapi berbeda pada akhir matan:
+
+**Edisi al-Lu'lu'ah**, 1/314, no.373, [book 1501, page 313](https://shamela.ws/book/1501/313):
+```arabic
+مَنْ أَحْيَا لَيْلَتَيِ الْعِيدِ إِيمَانًا وَاحْتِسَابًا
+لَمْ يَمُتْ قَلْبُهُ حِينَ تَمُوتُ الْقُلُوبُ
+```
+
+**Edisi Sya'ban**, 1/248, no.373, [book 26884, page 194](https://shamela.ws/book/26884/194):
+```arabic
+مَنْ أَحْيَا لَيْلَتَيِ الْعِيدِ إِيمَانًا وَاحْتِسَابًا
+لَمْ يَمُتْ قَلْبُهُ حَتَّى تَمُوتَ الْقُلُوبُ
+```
+
+Kedua edisi menulis sanad yang sama:
+```arabic
+مُحَمَّدُ بْنُ أَحْمَدَ بْنِ هَارُونَ
+← أَبُو بَكْرِ بْنُ مَرْدَوَيْهِ
+← أَحْمَدُ بْنُ مُحَمَّدٍ عُثْمَانَ الصَّيْدَلَانِيُّ الْكُوفِيُّ
+← الْمُنْذِرُ بْنُ مُحَمَّدِ بْنِ الْمُنْذِرِ
+← أَحْمَدُ بْنُ مُوسَى الْأَسَدِيُّ
+← عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ
+← ثَوْرُ بْنُ يَزِيدَ
+← خَالِدُ بْنِ مَعْدَانَ
+← أَبُو أُمَامَةَ
+← النَّبِيُّ ﷺ
+```
+
+Perbedaan «حين تموت القلوب» dan «حتى تموت القلوب» dicatat sebagai varian antar-edisi pada teks kitab yang sama. Karena sanadnya sama, dua edisi ini tidak menambah jalur periwayatan independen. Untuk kutipan utama dalam inventaris, sementara dipakai teks edisi al-Lu'lu'ah dan varian edisi Sya'ban dicatat sebagai perbandingan.
+
+Catatan tambahan: pada edisi al-Lu'lu'ah, catatan kaki no.373 menyatakan sanad sangat lemah karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk. Itu komentar editor, bukan bagian teks pengarang. Edisi Sya'ban yang dibaca tidak menampilkan catatan rijal pada bagian no.373.
+
+### Pencarian nisbah A-02 pada al-Ansab al-Sam'ani
+
+Dibaca langsung al-Sam'ani, *al-Ansab*, edisi al-Hindiyyah, 8/359–360, [book 12317, pages 3220–3221](https://shamela.ws/book/12317/3220). Al-Sam'ani menjelaskan bahwa «الصيدلاني» adalah nisbah bagi orang yang menjual obat-obatan dan bahwa banyak orang dikenal dengan nisbah itu. Pencarian dalam dua edisi *al-Ansab* yang tersedia dengan frasa «الصيدلاني الكوفي» tidak menemukan entri yang dapat dihubungkan secara pasti dengan Ahmad bin Muhammad Uthman pada A-02. Hasil negatif ini terbatas pada dua teks/edisi dan redaksi pencarian tersebut.
+
+**Konsekuensi untuk A-02:** nisbah al-Saydalani tidak dapat diperlakukan sebagai identitas unik. Identifikasi tetap memerlukan padanan nama, guru-murid, tempat tinggal/perjalanan, atau biografi eksplisit.
