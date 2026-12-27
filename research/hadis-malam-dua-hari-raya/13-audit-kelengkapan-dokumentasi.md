@@ -5,7 +5,7 @@ Cakupan: seluruh isi folder `research/hadis-malam-dua-hari-raya/` pada branch ut
 
 ## 1. Ruang lingkup audit
 
-Ditemukan dan diperiksa 17 berkas:
+Ditemukan dan diperiksa 18 berkas:
 - Dokumen inti: `00-status-penelitian.md` sampai `05-kesimpulan-sementara.md`.
 - Dokumen audit tematik: `06` sampai `12`.
 - Dokumen pengelolaan: `README.md`, `catatan-perkembangan.md`, `konteks-chat-baru.md`, dan `panduan-perintah-chat.md`.
@@ -83,3 +83,12 @@ README belum memetakan seluruh dokumen dan statusnya tertinggal. Handoff harus m
 Dokumentasi penelitian **tidak perlu diulang dari awal**. Sebagian besar pekerjaan substantif telah tercatat dalam dokumen 00–12 dan jurnal perkembangan. Masalah utamanya adalah beberapa ringkasan lama belum sepenuhnya diselaraskan dengan koreksi terbaru, dan sebagian checklist tematik belum diperbarui setelah tugas lanjutan dikerjakan.
 
 Status yang dapat dipakai untuk melanjutkan penelitian: **Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum selesai.** Gunakan dokumen ini sebagai daftar kontrol konsistensi, bukan sebagai pengganti sumber primer.
+
+
+## Koreksi jumlah berkas — verifikasi direktori 2026-12-27
+
+Direktori GitHub diperiksa ulang melalui endpoint isi direktori, bukan dihitung dari daftar parsial dalam narasi audit. Hasilnya tepat **18 berkas**:
+- 00–13: 14 dokumen bernomor.
+- README.md, catatan-perkembangan.md, konteks-chat-baru.md, panduan-perintah-chat.md: 4 dokumen pendukung.
+
+Dengan demikian, penyebutan «17 berkas» pada audit sebelumnya merupakan kesalahan hitung dan harus dianggap digantikan oleh angka 18. Nama berkas pada daftar direktori terverifikasi.
