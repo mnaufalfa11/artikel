@@ -280,3 +280,18 @@ Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) me
 ### Catatan audit tambahan untuk sanad al-Syajari no. 1617 (2026-12-27)
 
 Perawi «أبو حميد» pada sanad no. 1617 belum dapat dipastikan sebagai Ahmad bin Muhammad bin al-Mughira al-Himsi. *Syu'ab al-Iman* 3/264 (https://shamela.ws/book/10660/1421) dan *Tahdhib al-Kamal* 1/472–473 (https://shamela.ws/book/3722/431) membuktikan adanya perawi bernama Ahmad bin Muhammad bin al-Mughira yang dikenal dengan kunyah Abu Humayd. Namun daftar guru yang disebut al-Mizzi tidak mencantumkan Umar bin Harun, dan belum ditemukan bukti bahwa Ja'far bin Ahmad bin Faris meriwayatkan darinya. Karena itu, baris perawi Abu Humayd pada jalur ini tetap diberi status **identitas belum terverifikasi**, bukan otomatis dinilai berdasarkan biografi al-Himsi.
+
+
+### Pembaruan audit J-06: al-Isfahani no. 373 (2026-12-27)
+
+Pembacaan ulang *al-Targhib wa al-Tarhib* 1/314 no. 373 (https://shamela.ws/book/1501/313) mengonfirmasi sanad: Muhammad bin Ahmad bin Harun → Abu Bakr bin Mardawayh → Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi → al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa al-Asadi → Umar bin Harun al-Balkhi → Thawr → Khalid bin Ma'dan → Abu Umamah.
+
+Audit rijal tambahan:
+- *Mizan al-I'tidal* 4/182 no. 8763 (https://shamela.ws/book/1692/2212) menukil al-Daraqutni: «ليس بالقوي» untuk al-Mundhir bin Muhammad bin al-Mundhir.
+- *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234 (https://shamela.ws/book/5950/73) menyebut al-Mundhir bin Muhammad al-Qabusi: «متروك».
+- *Lisan al-Mizan* 8/153–154 (https://shamela.ws/book/36357/4335) menghubungkan al-Qabusi dengan entri sebelumnya «منذر بن محمد بن المنذر» menurut tarjih Ibn Hajar, dan mengutip nama lengkap dari *Rijal al-Najashi*. Dengan demikian, pengaitan perawi no. 373 dengan al-Mundhir al-Qabusi kuat, tetapi tetap catat bahwa Ibn Hajar memakai ungkapan «فيما أرى».
+- Umar bin Harun al-Balkhi juga telah ditetapkan matruk dalam audit rijal sebelumnya.
+- Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi muncul dalam sanad lain pada *al-Tawalat* 2/656 no. 179 (https://shamela.ws/book/30195/640), tetapi penilaian rijal khususnya belum ditemukan.
+- Ahmad bin Musa al-Asadi belum teridentifikasi. Jangan menyamakannya dengan Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi hanya karena sebagian nama sama.
+
+**Kesimpulan J-06:** terdapat sekurang-kurangnya dua perawi dengan kritik sangat keras, al-Mundhir al-Qabusi dan Umar bin Harun. Jalur ini sangat lemah sebagai jalur mandiri dan tidak dapat dianggap penguat yang kuat bagi jalur Ibn Majah. Jalur J-06 bertemu dengan J-01 pada Thawr dan rangkaian setelahnya; ini tidak membuktikan Baqiyyah meriwayatkan dari Umar.
