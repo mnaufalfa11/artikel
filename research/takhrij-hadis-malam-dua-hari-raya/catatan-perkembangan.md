@@ -428,3 +428,20 @@ Dibaca langsung al-Mizzi, *Tahdhib al-Kamal*, 31/521: https://shamela.ws/book/37
 Keterangan ini berarti Muhammad bin al-Mundhir bin Sa'id al-Qabusi adalah ayah al-Mundhir bin Muhammad. Ini menguatkan secara langsung nasab perawi al-Isfahani no.373 yang tertulis «المنذر بن محمد بن المنذر» dan mendukung penghubungan Ibn Hajar dalam *Lisan al-Mizan* 8/153–154 bahwa entri «منذر بن محمد بن المنذر» adalah orang yang sama dengan al-Mundhir al-Qabusi «فيما أرى».
 
 Catatan Abu Hatim pada halaman yang sama, «ضعيف الحديث», merujuk kepada Yahya bin Muhammad bin 'Abbad, bukan al-Mundhir. Jangan memindahkannya. Penilaian al-Daraqutni atas al-Mundhir tetap dicatat dari sumber berbeda: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث».
+
+## 2026-12-27 — Audit rijal Umar bin Harun dan relasinya dengan Thawr
+
+Dibaca langsung:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 6/140–141 no.765: https://shamela.ws/book/2170/2644.
+- Al-Mizzi, *Tahdhib al-Kamal* 21/521–527: https://shamela.ws/book/3722/11169.
+
+Al-Mizzi mencantumkan Thawr bin Yazid dalam daftar guru Umar bin Harun («روى عن»). Ini menguatkan hubungan periwayatan Umar dari Thawr, tetapi tidak membuktikan lafaz sama' eksplisit untuk hadis malam Id karena sanad A-02/A-03/A-04 memakai «عن ثور».
+
+Ibn Abi Hatim mencatat jarh keras:
+- Ibn Ma'in: «ليس بشيء» dan dalam nukilan lain «كذاب».
+- Abu Hatim: «ضعيف الحديث» serta menjelaskan bahwa Ibn al-Mubarak mengkritik klaim Umar mendengar dari Ja'far bin Muhammad.
+- Ada laporan Ahmad bin Hanbal tidak lagi meriwayatkan darinya dan Ibrahim bin Musa meninggalkan riwayatnya.
+
+Namun, al-Mizzi juga menukil beberapa laporan yang lebih ringan atau positif dari Abu 'Asim, Ahmad bin Sayyar, dan Qutaybah. Semua dinukil dengan atribusi. Kritik tentang klaim sama' Umar dari Ja'far adalah kasus khusus dan tidak boleh dipindahkan sebagai bukti ia tidak mendengar Thawr.
+
+**Status:** hubungan guru-murid Umar–Thawr tercatat dalam sumber rijal; sama' eksplisit Umar dari Thawr pada hadis-hadis A-02/A-03/A-04 belum ditemukan. Jarh terhadap Umar serius dan beragam; audit sanad keseluruhan belum selesai.
