@@ -29,3 +29,7 @@ Arsip lama berada di ../hadis-malam-dua-hari-raya/. Arsip tersebut berjudul dan 
 
 ## Prosedur penutupan sesi
 Catat sumber yang dibaca, hasil, koreksi, batas kesimpulan, file yang diubah, commit, dan tugas berikutnya. Fetch ulang semua file yang diubah. Perbarui HANDOFF terakhir.
+
+## Hubungan antarproyek
+
+Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan penggunaan data bersama, rujukan silang, pencatatan dampak, dan pemisahan kesimpulan. Proyek ini tetap bertanggung jawab atas analisis dan status penelitiannya sendiri.
