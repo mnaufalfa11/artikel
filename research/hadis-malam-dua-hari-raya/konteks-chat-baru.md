@@ -188,3 +188,13 @@ Identitas Abu Humayd pada *Tartib al-Amali* al-Syajari no. 294 (1/79) sangat kua
 **Batas:** ini tidak otomatis mengidentifikasi Abu Humayd no. 1617 (2/69), karena no. 1617 hanya menyebut kunyah dan menempatkannya sebagai murid Umar bin Harun. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* 1/472–473 menyebut Musa bin Ayyub tetapi tidak menyebut Umar bin Harun (https://shamela.ws/book/3722/431). Ini indikasi negatif, bukan bukti mustahil meriwayatkan darinya. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Ja'far bin Ahmad bin Faris wafat 289 H (https://shamela.ws/book/4182/1231), tetapi belum ada bukti bahwa ia menerima dari Ahmad al-Mughira.
 
 Dokumen 12 (audit) dan 03 (matriks) memuat rincian. Tugas berikutnya: cari sanad atau daftar guru eksplisit yang menghubungkan Ahmad al-Mughira dengan Umar bin Harun; telusuri jaringan Ja'far bin Ahmad; dan teruskan pencarian jalur Baqiyyah → Umar pada hadis ini. Tahap 2 berjalan, Tahap 3–4 sebagian, Tahap 5–7 belum dimulai.
+
+
+
+## Handoff 2026-12-27 — Penelusuran lanjutan Ja'far bin Ahmad bin Faris
+
+Biografi Ja'far bin Ahmad bin Faris dalam *Tabaqat al-Muhaddithin* 3/346 no. 401 menyebut wafat 289 H, riwayat *al-Muwatta’* dari Ibn Mus'ab, serta aktivitas menulis hadis di Makkah, Basrah, Rayy, dan Asbahan (https://shamela.ws/book/4182/1231). Pada 3/621 no. 522, Ahmad bin Muhammad bin Sa'id al-Mu'ayyan disebut pernah melakukan perjalanan bersama Ja'far dan Ja'far menuliskan hadis untuknya (https://shamela.ws/book/4182/1588).
+
+Data ini mendukung identifikasi kontekstual Ja'far pada sanad al-Syajari no. 1617 sebagai Ja'far bin Ahmad bin Faris, tetapi belum membuktikan bahwa Ja'far meriwayatkan dari Ahmad al-Mughira. Pencarian terarah belum menemukan sanad Ja'far → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun. Identitas Abu Humayd no. 1617 tetap belum diketahui. Jangan memindahkan ta'dil Ahmad al-Mughira kepada Abu Humayd no. 1617.
+
+Tugas berikutnya: cari sanad eksplisit yang menghubungkan Ja'far dan Ahmad al-Mughira; cari identitas lengkap Abu Humayd pada jalur Umar bin Harun; dan lanjutkan pencarian Baqiyyah → Umar pada hadis ini. Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
