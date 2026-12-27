@@ -85,10 +85,13 @@
 - [x] Memeriksa penilaian Jarir bin 'Abd al-Hamid dan Hāmid bin Yahya al-Balkhi dari sumber rijal langsung.
 - [x] Mengidentifikasi guru «Ja'far bin Ahmad» pada A-03 secara kuat sebagai Ja'far bin Ahmad bin Faris melalui sanad Abu Muhammad Ibn Hayyan dalam *Tarikh Asbahan*.
 - [ ] Memastikan identitas Abu Humayd yang hanya disebut kunyah pada A-03 no.1617; kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi belum terbukti.
-- [ ] Menuntaskan identitas/penilaian Ahmad bin Muhammad Uthman pada A-02.
+- [x] Memeriksa paralel nama A-02 pada *al-Tawalat* 2/656 no.179 serta memisahkan beberapa tokoh lain yang sama-sama bernisbah al-Saydalani.
+- [ ] Memastikan apakah Ahmad bin Muhammad Uthman pada al-Isfahani no.373 sama dengan varian «Ahmad bin Muhammad bin Uthman» pada *al-Tawalat*. Biografi dan jarh wa ta'dil khusus belum ditemukan.
 - [ ] Mengimpor serta memverifikasi semua data rijal A-01 dari arsip Proyek B, khususnya Muhammad bin al-Mushaffa dan Baqiyyah.
 
 **Hasil khusus A-04:** riwayat al-Tabarani marfu' secara eksplisit, tetapi Umar bin Harun mendapat jarh berat dan sama' Khalid dari 'Ubadah tidak terkonfirmasi menurut Abu Hatim. Jangan mengubah redaksi «لم يصح سماعه» menjadi kepastian «لم يسمع». Status A-04 belum layak sebagai penguat kuat bagi A-01.
+
+**Hasil sementara A-02:** al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad berbeda. Identitas keduanya mungkin sama, tetapi belum ada penghubung eksplisit. Nisbah «الصيدلاني» dipakai banyak orang; beberapa tokoh yang mirip namanya telah dipisahkan. Belum ditemukan jarh atau ta'dil khusus bagi perawi A-02.
 
 
 
