@@ -116,7 +116,7 @@
 - [audit-migrasi.md](audit-migrasi.md)
 - [HANDOFF.md](HANDOFF.md)
 
-**Pekerjaan berikutnya:** (1) tuntaskan pencarian biografi/identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02 dan Abu Humayd no.1617 pada A-03; (2) lanjutkan pelacakan sumber primer untuk A-01/A-02/A-03 yang belum terinventarisasi; (3) setelah itu lakukan pengujian independensi dan kelayakan mutaba'ah/syawahid. Jangan menyusun kesimpulan derajat sebelum jalur relevan dan rijalnya memadai.
+**Pekerjaan berikutnya:** (1) lanjutkan pencarian identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02; (2) cari penghubung langsung apakah Abu Humayd no.1617 adalah Abu Humayd al-Himsi yang sudah teridentifikasi pada no.294; (2) lanjutkan pelacakan sumber primer untuk A-01/A-02/A-03 yang belum terinventarisasi; (3) setelah itu lakukan pengujian independensi dan kelayakan mutaba'ah/syawahid. Jangan menyusun kesimpulan derajat sebelum jalur relevan dan rijalnya memadai.
 
 
 ## Pembaruan status 2026-12-27 — perluasan jalur terkait
@@ -134,7 +134,9 @@
 - [x] Memperjelas bahwa B-06 berakhir pada Khalid bin Ma'dan dan tidak marfu'.
 - [x] Memperluas dokumentasi jalur Abu al-Darda sebagai mauquf.
 - [ ] Audit rinci Salamah bin Musa dan Abu Musa al-Hilali pada sanad atsar B-06 hanya diperlukan bila atsar itu akan dianalisis lebih jauh.
-- [ ] Identitas A-02 dan Abu Humayd A-03 masih belum tuntas.
+- [ ] Identitas A-02 al-Sayd al-Kufi masih belum tuntas.
+- [x] Abu Humayd al-Himsi pada al-Syajari no.294 teridentifikasi sangat kuat sebagai Ahmad bin Muhammad bin al-Mughira/al-Sayyar; Ibn Abi Hatim menilainya «صدوق ثقة».
+- [ ] Abu Humayd tanpa nisbah pada al-Syajari no.1617 tetap mubham; identitas no.294 tidak boleh dipindahkan kepadanya tanpa penghubung.
 
 ### Tahap 4 — Analisis hubungan dan penguatan
 - [x] Memisahkan B-05, B-06, dan B-02 dari jalur marfu' A-01.
@@ -146,3 +148,23 @@
 **Dokumen yang diperbarui:** [01-inventaris-jalur.md](01-inventaris-jalur.md), [02-sumber-primer.md](02-sumber-primer.md), dan [03-matriks-sanad.md](03-matriks-sanad.md).
 
 **Batas hasil sesi:** pencarian Shamela memperluas jalur terkait, tetapi belum membuktikan adanya jalur sahih independen yang menguatkan sanad Ibn Majah no.1782. Tidak ada kesimpulan derajat akhir yang dibuat.
+
+
+## Pembaruan status 2026-12-27 — audit identitas perawi A-03 dan A-02
+
+### Tahap 3 — Rijal
+- [x] Mengidentifikasi Abu Humayd al-Himsi pada al-Syajari no.294 dengan sangat kuat sebagai Ahmad bin Muhammad bin al-Mughira/al-Sayyar al-'Awahi.
+- [x] Membaca langsung *al-Jarh wa al-Ta'dil* Ibn Abi Hatim 2/72 no.135: «أحمد بن محمد بن سيار الحمصي أبو حميد ... كتبت عنه وهو صدوق ثقة».
+- [x] Membaca langsung *Tahdhib al-Kamal* al-Mizzi 1/472–473 dan 33/265 untuk varian nama, guru dan murid Abu Humayd.
+- [x] Memastikan bahwa Musa bin Ayyub termasuk guru Abu Humayd al-'Awahi al-Himsi; ini cocok dengan sanad al-Syajari no.294.
+- [ ] Menemukan penghubung yang memastikan Abu Humayd tanpa nisbah pada al-Syajari no.1617 adalah orang yang sama. Sampai kini belum ditemukan.
+- [ ] Menuntaskan pencarian identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02. Beberapa nama senama dengan nisbah lain telah dikeluarkan dari kandidat.
+
+**Catatan status penting:** A-03 no.294 sudah teridentifikasi, tetapi A-03 no.1617 tetap mubham. Jangan tulis bahwa seluruh perawi Abu Humayd pada A-03 telah teridentifikasi.
+
+### Dokumen terbaru
+- [01-inventaris-jalur.md](01-inventaris-jalur.md)
+- [02-sumber-primer.md](02-sumber-primer.md)
+- [03-matriks-sanad.md](03-matriks-sanad.md)
+
+**Pekerjaan selanjutnya:** telusuri sumber yang dapat menghubungkan Ja'far bin Ahmad bin Faris dengan Ahmad bin Muhammad bin al-Mughira al-Himsi, atau membuktikan guru Umar bin Harun pada jalur no.1617. Secara terpisah, cari biografi khusus Ahmad bin Muhammad Uthman al-Sayd al-Kufi. Jangan memindahkan ta'dil dari perawi senama.
