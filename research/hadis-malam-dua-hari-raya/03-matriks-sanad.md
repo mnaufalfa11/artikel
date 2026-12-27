@@ -160,3 +160,14 @@ Jalur Umar dari Tsaur, jalur Makhul/Mu‘adz, dan sanad Ibn Majah harus diperlak
 | Wahb bin Munabbih | Rijal dikenal; tidak ditemukan kritik khusus yang menjadi cacat utama dalam audit sesi ini | Jangan menyatakan seluruh sanad sehat hanya karena Wahb dikenal; cacat 'Abd al-Rahim tetap ada. |
 
 Sumber halaman dan rincian inferensi terdapat dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riwayat-muadh-dan-hadis-empat-malam.md).
+
+
+## Koreksi status M-03: identitas perawi dan batas jarh wa ta'dil
+
+Pembacaan langsung al-Isfahani, *al-Targhib wa al-Tarhib* 1/314, no. 374 (https://shamela.ws/book/1501/313), menunjukkan teks «عبد الرحمن بن زيد». Catatan edisi mengidentifikasikannya sebagai 'Abd al-Rahman bin Zayd bin al-Hawari al-'Ammi al-Basri.
+
+*Tahdhib al-Kamal* 10/57 (https://shamela.ws/book/3722/4830) menyebut 'Abd al-Rahman dan 'Abd al-Rahim sebagai dua putra Zayd yang berbeda. Adapun *Tahdhib al-Tahdhib* 8/88–89 (https://shamela.ws/book/1278/6050) yang memuat kritik keras—termasuk penilaian matruk dan nukilan «كذاب خبيث»—sedang membahas **'Abd al-Rahim**, bukan 'Abd al-Rahman. Catatan kaki pada halaman 89 justru menyebut 'Abd al-Rahman sebagai orang lain: «ما سمعت عبد الرحمن يحدث عن عبد الرحيم بن زيد العمي شيئًا قط».
+
+Karena itu, matriks M-03 tidak boleh menyalin jarh M-02 kepada perawinya. Nama lengkap M-03 teridentifikasi melalui catatan edisi al-Isfahani, tetapi penilaian rijal khusus 'Abd al-Rahman belum terverifikasi dalam sumber yang diperiksa. Label «متروك» pada catatan edisi al-Isfahani perlu diperlakukan sebagai penilaian editor yang belum berhasil ditelusuri ke entri rijal primer dengan nama yang tepat. Sampai bukti itu ditemukan, status M-03: **rijal perawi ini belum terverifikasi**; jangan menetapkan tsiqah, matruk, atau majhul secara mutlak.
+
+Konsekuensinya, alasan menolak M-03 sebagai penguat hadis Ibn Majah tidak boleh dibangun dengan memindahkan jarh 'Abd al-Rahim. M-03 tetap bukan jalur independen yang terbukti menguatkan I-01; sanad dan matannya berbeda, dan penelitian rijalnya belum selesai.
