@@ -418,3 +418,13 @@ Al-Daraqutni dalam *Su'alat al-Hakim* no.234 menilai al-Qabusi «متروك». I
 - [ ] Audit sanad dan perawi lain pada A-02 belum selesai.
 
 **Tugas berikutnya:** teruskan identifikasi al-Sayd al-Kufi, periksa sumber lain yang dapat memberi jarh/ta'dil Ahmad al-Himār, dan audit perawi lain dalam A-02. Setelah itu kembali ke penghubung Abu Humayd no.1617 dan pencarian jalur primer tambahan.
+
+
+## 2026-12-27 — Penguatan identifikasi genealogis al-Mundhir al-Qabusi
+
+Dibaca langsung al-Mizzi, *Tahdhib al-Kamal*, 31/521: https://shamela.ws/book/3722/17070. Pada biografi Yahya bin Muhammad bin 'Abbad, al-Mizzi menyebut salah satu muridnya:
+«محمد بن المنذر بن سعيد بن أبي الجهم القابوسي، والد المنذر بن محمد».
+
+Keterangan ini berarti Muhammad bin al-Mundhir bin Sa'id al-Qabusi adalah ayah al-Mundhir bin Muhammad. Ini menguatkan secara langsung nasab perawi al-Isfahani no.373 yang tertulis «المنذر بن محمد بن المنذر» dan mendukung penghubungan Ibn Hajar dalam *Lisan al-Mizan* 8/153–154 bahwa entri «منذر بن محمد بن المنذر» adalah orang yang sama dengan al-Mundhir al-Qabusi «فيما أرى».
+
+Catatan Abu Hatim pada halaman yang sama, «ضعيف الحديث», merujuk kepada Yahya bin Muhammad bin 'Abbad, bukan al-Mundhir. Jangan memindahkannya. Penilaian al-Daraqutni atas al-Mundhir tetap dicatat dari sumber berbeda: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث».
