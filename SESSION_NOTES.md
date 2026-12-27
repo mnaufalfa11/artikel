@@ -117,3 +117,7 @@ Berkas yang diperbarui:
 - Identitas Abu Humayd pada no. 1617 tetap belum terverifikasi. Tidak ada dasar untuk menetapkan bahwa ia Ahmad bin Muhammad al-Mughira al-Himsi.
 - Dokumen 15, status penelitian, dan catatan perkembangan sudah diperbarui. Commit dokumen 15: 925c2dff6d758a5a9591fbdbc8ebeb637bf47ca6; status: 4eaef2685f4bafdfe3a91117a91be25070846ac0; catatan perkembangan: 7c2f554bd109e36cad61083ffeddacfbd6d151f8.
 - Langkah berikutnya: lanjutkan penelusuran biografi Ja'far dan guru-gurunya dari sumber Asbahani awal; kemudian cari varian nama/kunyah Abu Humayd dan sanad eksplisitnya dari Umar bin Harun. Jangan mengulang pencarian umum Baqiyyah → Umar bin Harun yang sudah dilakukan.
+
+- Tambahan setelah serah-terima: *Tarikh Asbahan* Abu Nu'aym 1/74 (https://shamela.ws/book/1714/141) menyebut Ja'far bin Ahmad bin Faris sebagai guru Abdullah bin Muhammad bin Ja'far. Ini menguatkan identifikasi Ja'far pada al-Syajari no. 1617.
+- Pencarian «أبو حميد» dalam *Tarikh Asbahan* hanya menemukan Abu Humayd dari Thaif yang meriwayatkan dari al-Mas'udi (1/285), tanpa hubungan dengan sanad ini.
+- Dokumen 15, status, dan catatan perkembangan diperbarui. Identitas Abu Humayd no. 1617 tetap belum terverifikasi.
