@@ -194,3 +194,30 @@ Hasil:
 **Status A-03:** Ja'far bin Ahmad sangat kuat diidentifikasi sebagai Ja'far bin Ahmad bin Faris; Abu Humayd sesudahnya belum diketahui. Sanad dan penilaian perawi tetap harus dipisahkan dari hipotesis identitas.
 
 **Tugas lanjutan:** selesaikan A-02 (Ahmad bin Muhammad Uthman al-Sayd al-Kufi), lalu audit rijal A-01 yang belum dimigrasi dari Proyek B.
+
+## 2026-12-27 — Audit identitas awal perawi A-02 (Ahmad bin Muhammad Uthman al-Saydalani al-Kufi)
+
+Sumber dibaca langsung melalui MCP Shamela:
+
+1. Al-Isfahani, *al-Targhib wa al-Tarhib*, edisi al-Lu'lu'ah, 1/314 no.373: https://shamela.ws/book/1501/313.
+2. Al-Isfahani, edisi Ta'liq Sya'ban, 1/248 no.373: https://shamela.ws/book/26884/194.
+3. Abu Musa al-Madini, *al-Tawalat*, 2/656 no.179: https://shamela.ws/book/30195/640.
+4. Al-Khatib, *Tarikh Baghdad*, 4/78 no.1247: https://shamela.ws/book/736/1700.
+5. Al-Sam'ani, *al-Ansab*, 8/359–360: https://shamela.ws/book/12317/3220.
+6. Al-Dhahabi, *Tarikh al-Islam*, edisi Basyar, 10/122: https://shamela.ws/book/35100/9612.
+7. Al-Sam'ani, *al-Ansab*, 1/200: https://shamela.ws/book/12317/236.
+
+### Paralel nama
+
+Al-Isfahani no.373 dalam kedua edisi menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». Dalam *al-Tawalat* 2/656 no.179, nama pada sanad riwayat lain dari Ibn Abi Awfa tertulis «أحمد بن محمد بن عثمان الصيدلاني الكوفي». Kesamaan nama inti dan nisbah membuat keduanya mungkin satu orang, tetapi penghubung eksplisit belum ditemukan.
+
+### Pembedaan tokoh bernisbah sama
+
+- Al-Sam'ani menjelaskan «الصيدلاني» sebagai nisbah profesi penjual obat dan bahan farmasi, serta menyebut nisbah itu pada banyak orang. Jadi nisbah bukan identitas unik.
+- Al-Khatib, *Tarikh Baghdad* 4/78 no.1247, menulis «محمد بن عثمان بن ثابت بن إسماعيل بن أبان، أبو بكر الصيدلاني» dan menilainya «ثقة». Ini tokoh lain; tidak ada bukti bahwa perawi A-02 adalah putranya atau kerabatnya. Ta'dil tokoh tersebut tidak boleh dipindahkan.
+- Al-Dhahabi, *Tarikh al-Islam* 10/122, mencatat «محمد بن أحمد بن أبي العلاء، أبو منصور السدوسي الصيدلاني الكوفي». Ini pun nama dan nasab berbeda dari Ahmad bin Muhammad Uthman pada A-02.
+- Pencarian dalam kitab-kitab rijal inti yang tersedia belum menemukan biografi atau ta'dil/jarh khusus yang dapat dipastikan milik Ahmad bin Muhammad Uthman.
+
+**Status A-02:** identitas belum terkonfirmasi; nama varian *al-Tawalat* merupakan paralel yang patut dicatat, bukan bukti bahwa keduanya pasti satu orang. Belum ditemukan jarh atau ta'dil eksplisit. Hasil negatif ini dibatasi pada kitab/redaksi yang diperiksa.
+
+**Tugas berikutnya:** lanjutkan pencarian penghubung A-02 pada sanad paralel atau biografi guru dan muridnya. Setelah itu, audit dan migrasikan bukti rijal A-01, terutama Muhammad bin al-Mushaffa dan Baqiyyah, dari arsip Proyek B dengan verifikasi ulang sumber asal.
