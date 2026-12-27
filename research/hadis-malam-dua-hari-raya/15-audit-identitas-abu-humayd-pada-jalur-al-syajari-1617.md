@@ -85,3 +85,47 @@ Pencarian frasa «أبو حميد البلخي» dan «أبو حميد البخ�
 
 **Status:** identitas Abu Humayd no. 1617 belum selesai. Tidak ada perubahan pada kesimpulan utama bahwa hipotesis Baqiyyah menggugurkan Umar bin Harun belum terbukti.
 
+
+
+## 7. Penelusuran tambahan 2026-12-27: sumber paralel tentang Ja'far dan kunyah Abu Humayd
+
+### 7.1 Pemeriksaan *Juz' min Hadith Ibn Shahin*
+
+Pencarian frasa «أبو حميد عمر بن هارون» menampilkan *Juz' min Hadith Ibn Shahin*, hlm. 351, no. 17 (book_id 26517, page_id 18):
+
+~~~arabic
+حَدَّثَنَا أَبُو حَفْصٍ عُمَرُ، حَدَّثَنَا مُحَمَّدُ بْنُ هَارُونَ بْنِ حُمَيْدِ بْنِ الْمُجَدَّرِ، حَدَّثَنَا دَاوُدُ بْنُ رُشَيْدٍ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ بَحِيرِ بْنِ سَعْدٍ...
+~~~
+
+Sumber: https://shamela.ws/book/26517/18.
+
+Riwayat ini **tidak berhubungan** dengan sanad al-Syajari no. 1617. Nama «محمد بن هارون بن حميد بن المجدر» adalah perawi di antara Umar dan Dawud bin Rusyayd; bukan Abu Humayd yang meriwayatkan dari Umar bin Harun al-Balkhi. Kemiripan unsur nama «هارون» dan «حميد» tidak boleh dijadikan penghubung sanad.
+
+### 7.2 Riwayat Ja'far dari Ahmad bin Abi Humayd al-Aydhaji
+
+Dalam *Tarikh Dimashq* karya Ibn 'Asakir 30/333, ditemukan sanad:
+
+~~~arabic
+... مُحَمَّدُ بْنُ أَحْمَدَ بْنِ بَطَّةَ الْأَصْبَهَانِيُّ، حَدَّثَنَا جَعْفَرُ بْنُ أَحْمَدَ بْنِ فَارِسٍ الْأَصْبَهَانِيُّ، حَدَّثَنَا أَحْمَدُ بْنُ أَبِي حُمَيْدٍ الْأَيْذَجِيُّ، ثَنَا الْفَرَجُ بْنُ عَبَّادٍ...
+~~~
+
+Sumber: book_id 71, page_id 13523: https://shamela.ws/book/71/13523.
+
+Ini memberi bukti bahwa Ja'far bin Ahmad bin Faris al-Asbahani memang meriwayatkan dari seorang perawi bernama **Ahmad bin Abi Humayd al-Aydhaji**. Namun nama itu bukan «أبو حميد» yang tertulis pada sanad no. 1617. Secara lafaz, Ahmad bin Abi Humayd adalah nama seorang perawi berbeda; tidak ada dasar untuk menyamakannya dengan kunyah Abu Humayd pada no. 1617.
+
+Penemuan ini juga menunjukkan bahwa daftar guru Ja'far perlu ditelusuri lebih luas, tetapi belum menjawab identitas Abu Humayd no. 1617.
+
+### 7.3 Hasil pencarian nama Ja'far dalam sumber lain
+
+Pencarian frasa «جعفر بن أحمد بن فارس» dalam *Tarikh Dimashq* menemukan banyak jalur yang menyebut **عبد الله بن جعفر بن أحمد بن فارس**, yaitu putra Ja'far, sebagai perawi dari Yunus bin Habib dan lainnya. Temuan ini membantu memastikan keberadaan keluarga periwayatan al-Asbahani, tetapi tidak memberikan biografi lengkap Ja'far sendiri atau nama Abu Humayd dalam sanad no. 1617.
+
+Pencarian lanjutan pada *Sunan al-Kubra* al-Bayhaqi dan *al-Asma' al-Mubhamah* al-Khatib juga menemukan jalur melalui putra Ja'far, bukan jalur Ja'far → Abu Humayd.
+
+### 7.4 Kesimpulan tambahan
+
+1. Riwayat Ibn Shahin yang memuat Baqiyyah dan Muhammad bin Harun bin Humayd adalah hasil yang mirip secara kata, tetapi tidak relevan untuk menghubungkan Baqiyyah dengan Umar bin Harun.
+2. Ja'far bin Ahmad bin Faris terbukti meriwayatkan dari Ahmad bin Abi Humayd al-Aydhaji dalam *Tarikh Dimashq* 30/333. Perawi ini tidak boleh disamakan dengan «أبو حميد» pada no. 1617.
+3. Belum ditemukan sanad paralel yang menamai Abu Humayd no. 1617 dengan nama lengkap, atau yang secara eksplisit menghubungkan Abu Humayd tersebut dengan Umar bin Harun.
+4. Status identitas Abu Humayd no. 1617 tetap **belum terverifikasi**.
+
+**Batas pencarian:** hasil pencarian negatif berlaku untuk redaksi dan korpus Shamela yang diperiksa, bukan bukti mutlak bahwa riwayat tersebut tidak pernah tercatat di sumber lain.
