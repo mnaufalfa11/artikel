@@ -221,6 +221,15 @@ Hasil negatif ini terbatas pada redaksi dan kitab yang diperiksa; ini bukan bukt
 
 **Status A-02:** nama perawi jelas tertulis dalam sanad al-Isfahani no.373; varian paralel dengan tambahan «بن» muncul dalam *al-Tawalat* no.179; identitas dua penyebutan belum terkonfirmasi; jarh wa ta'dil khusus belum ditemukan. Jangan menerapkan ta'dil tokoh-tokoh lain yang sama-sama bernisbah al-Saydalani.
 
+#### Pemeriksaan homonim tambahan dari pencarian frasa
+
+Pencarian frasa «الصيدلاني الكوفي» dalam koleksi Shamela menghasilkan delapan halaman. Dari delapan hasil itu, yang benar-benar memuat perawi A-02 adalah dua edisi *al-Targhib wa al-Tarhib* no.373 dan *al-Tawalat* no.179. Hasil lain memperlihatkan beberapa tokoh berbeda:
+- *Tali Talkhis al-Mutashabih* 1/201 menyebut «عبيد بن حسان الصيدلاني الكوفي», seorang perawi lain yang meriwayatkan dari al-A'mash, Mansur bin al-Mu'tamir, dan Mis'ar bin Kidam. Ini bukan Ahmad bin Muhammad Uthman.
+- *Tarikh Baghdad* 6/340 no.2831, [page 3249](https://shamela.ws/book/736/3249), menyebut «أحمد بن محمد الصيدلاني» yang mendengar dari Ishaq bin Wahb al-Wasiti dan 'Abd Allah bin Muhammad bin 'Aishun al-Harrani; diriwayatkan darinya al-Tabarani dan 'Ali bin Umar al-Sukkari. Ia disebut al-Saydalani al-Baghdadi, bukan al-Kufi, dan nasab lengkapnya tidak dijelaskan pada entri tersebut. Ia dicatat sebagai homonim/calon lain yang tidak dapat digabungkan dengan A-02.
+- *Tuhfat al-Gharib* 1/152, [page 148](https://shamela.ws/book/1208/148), menyebut Ibrahim bin Yusuf al-Saydalani al-Kufi sebagai guru Ahmad bin Hamdan al-Tustari; ini pun orang yang berbeda.
+
+Pencarian ini tidak menemukan biografi yang secara eksplisit menghubungkan perawi al-Isfahani dengan nama-nama tersebut. Karena itu hasilnya memperkuat batas kehati-hatian, bukan menghasilkan identifikasi baru.
+
 ### 6.2 Abu Humayd dan Ja'far bin Ahmad pada A-03
 
 #### Perbedaan redaksi pada dua riwayat al-Syajari
