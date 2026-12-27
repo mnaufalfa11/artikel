@@ -179,3 +179,16 @@ Al-Isfahani no. 373 (1/314; https://shamela.ws/book/1501/313) memuat jalur Umar 
 Al-Albani, *Silsilat al-Ahadith al-Da‘ifah* no. 521 (2/11; https://shamela.ws/book/12762/837), mula-mula menyebut «فلا أستبعد» bahwa Umar adalah guru yang digugurkan Baqiyyah. Pada no. 5163 (11/268; https://shamela.ws/book/12762/7108), ia menulis «فقد تعين الآن الكذاب الذي يمكن أن يكون بقية تلقاه عنه ثم دلسه». Perhatikan bahwa ia masih memakai «يمكن أن يكون»: identitas orang yang diduga telah ditentukan, tetapi transmisi Baqiyyah darinya tetap dinyatakan sebagai kemungkinan.
 
 **Status J-01:** jalur paralel Umar dari Tsaur terbukti; dugaan Umar sebagai perantara yang digugurkan Baqiyyah masuk akal sebagai inferensi al-Albani, tetapi belum ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur untuk hadis ini. Jangan menuliskannya sebagai fakta yang sudah terbukti.
+
+
+## Pembaruan J-01: bukti sama‘ Baqiyyah dari Tsaur pada riwayat lain
+
+Al-Bayhaqi, *Syu‘ab al-Iman* 6/489, halaman digital 3270 (https://shamela.ws/book/10660/3270), memuat redaksi eksplisit:
+```arabic
+حدثنا بقية، حدثني ثور بن يزيد
+```
+Ini membuktikan bahwa Baqiyyah pernah menerima riwayat langsung dari Tsaur pada hadis lain.
+
+Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), juga mencatat riwayat Ibn Musaffa → Baqiyyah → Tsaur → Aban → Anas. Ibn Musaffa adalah murid Baqiyyah yang sama pada sanad Ibn Majah no. 1782, tetapi matannya berbeda. Ibn ‘Adi menyebut varian lain «عن بقية عن ثور عمن حدثه عن أنس»; perantara yang tidak disebut berada setelah Tsaur, bukan antara Baqiyyah dan Tsaur.
+
+**Implikasi matriks:** hubungan Baqiyyah–Tsaur secara umum terbukti dan bukan sekadar asumsi. Akan tetapi, sanad Ibn Majah no. 1782 tetap mu‘an‘an («عن ثور»), bukan «حدثني ثور». Sama‘ pada riwayat lain tidak otomatis menghapus persoalan ‘an‘anah pada hadis ini. Tidak ada bukti dari temuan ini bahwa Umar bin Harun adalah guru yang digugurkan Baqiyyah dalam hadis dua malam Id.
