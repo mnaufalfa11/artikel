@@ -126,3 +126,9 @@ Berkas yang diperbarui:
 - *Tahdhib al-Kamal* 1/472–473 (https://shamela.ws/book/3722/431) menyebut guru-guru Ahmad al-Mughira, tetapi tidak mencantumkan Umar bin Harun. Ini petunjuk negatif terbatas saja.
 - *Tabaqat al-Muhaddithin bi-Asbahan* 4/208 (https://shamela.ws/book/4182/1894) menyebut Abu Humayd al-Himsi dalam sanad dari Musa bin Ayyub.
 - Belum ada bukti bahwa Abu Humayd pada al-Syajari no. 1617 adalah Ahmad al-Mughira; belum ditemukan Ja'far → Ahmad al-Mughira atau Ahmad al-Mughira → Umar bin Harun. Dokumen 15 dan checklist status sudah diperbarui. Commit doc 15: c087ce9878c831e20767b3276607043b01fad7f3.
+
+- Dokumen 16 dibuat: audit jalur al-Isfahani no. 373. Sumber primer: *al-Targhib wa al-Tarhib* 1/314 no. 373.
+- Temuan penting: *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234 menyebut al-Mundhir bin Muhammad al-Qabusi «متروك»; *Lisan al-Mizan* 8/153–154 menganggap al-Qabusi kemungkinan orang yang sama dengan «منذر بن محمد بن المنذر» pada sanad no. 373. *Mizan al-I'tidal* 4/182 juga menukil «ليس بالقوي» untuk nama tersebut.
+- Umar bin Harun juga matruk dalam audit terdahulu. Maka jalur al-Isfahani no. 373 sangat lemah dan tidak layak dijadikan penguat kuat bagi jalur Ibn Majah. J-06 bertemu J-01 pada Thawr dan sesudahnya.
+- Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi muncul pada sanad lain dalam *al-Tawalat* 2/656, tetapi belum ditemukan penilaian rijal khusus. Ahmad bin Musa al-Asadi belum teridentifikasi.
+- Commit dokumen 16: e2bd0f297ad38e7c0b1dba2b38ab89356f1477f6.
