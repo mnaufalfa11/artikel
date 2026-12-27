@@ -152,3 +152,9 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Catatan tahqiq *Syu'ab al-Iman* mengidentifikasi Abu Humayd dalam sanad lain sebagai Ahmad bin Muhammad bin al-Mughira bin Sinan al-Himsi/al-'Awahi.
 - Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* tidak mencantumkan Umar bin Harun. Penyamaan kandidat ini dengan Abu Humayd no. 1617 belum terbukti.
 - Dokumen 15, status penelitian, catatan perkembangan, dan SESSION_NOTES.md diperbarui.
+
+- Membuat dokumen 16 untuk audit jalur al-Isfahani no. 373.
+- Memeriksa *Mizan al-I'tidal* 4/182, *Su'alat al-Hakim li al-Daraqutni* hlm. 157, dan *Lisan al-Mizan* 8/153–154. Ditemukan kritik «متروك» terhadap al-Mundhir al-Qabusi; Ibn Hajar menganggapnya kemungkinan orang yang sama dengan al-Mundhir bin Muhammad bin al-Mundhir pada sanad no. 373.
+- Menemukan sanad lain yang memuat Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi dalam *al-Tawalat* 2/656; status rijalnya belum ditemukan. Ahmad bin Musa al-Asadi belum teridentifikasi.
+- Kesimpulan J-06: sangat lemah sebagai jalur mandiri karena al-Mundhir dan Umar bin Harun memiliki kritik sangat keras. Tidak menjadi penguat kuat bagi jalur Ibn Majah.
+- Memperbarui README penelitian, matriks sanad, status, catatan perkembangan, SESSION_NOTES.md, dan CHANGELOG.md.
