@@ -199,3 +199,15 @@
 - [ ] Penilaian al-Daraqutni tetap memiliki beberapa redaksi/nukilan berbeda: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث». Semua harus dipertahankan dengan atribusi dan konteks sumber.
 
 **Status:** identitas genealogis al-Qabusi sekarang didukung langsung oleh *Tahdhib al-Kamal*, selain tarjih Ibn Hajar. Namun sanad A-02 tetap belum selesai karena Ahmad bin Muhammad Uthman al-Sayd al-Kufi belum teridentifikasi dan rijal lain masih perlu diaudit.
+
+## Pembaruan status 2026-12-27 — audit Umar bin Harun
+
+### Tahap 3 — Rijal dan kesinambungan
+- [x] Membaca langsung *Tahdhib al-Kamal* 21/521–527; Thawr bin Yazid tercantum sebagai salah satu guru Umar bin Harun.
+- [x] Membaca langsung *al-Jarh wa al-Ta'dil* Ibn Abi Hatim 6/140–141 no.765; mencatat jarh Ibn Ma'in dan Abu Hatim serta kritik Ibn al-Mubarak terhadap klaim sama' Umar dari Ja'far bin Muhammad.
+- [x] Mencatat juga laporan yang lebih ringan/positif dari Abu 'Asim, Ahmad bin Sayyar, dan Qutaybah melalui al-Mizzi.
+- [x] Membedakan kritik khusus terhadap klaim sama' Umar dari Ja'far dengan relasi periwayatan Umar dari Thawr.
+- [ ] Sama' eksplisit Umar dari Thawr pada hadis A-02/A-03/A-04 belum ditemukan; sumber biografi hanya menyebut «روى عن ثور».
+- [ ] Audit keseluruhan A-02 dan perawi lainnya masih berlangsung.
+
+**Batas hasil:** hubungan guru-murid Umar–Thawr terkonfirmasi dalam biografi, tetapi itu tidak mengubah lafaz «عن ثور» pada jalur hadis menjadi «حدثنا ثور». Kritik atas riwayat Umar dari Ja'far tidak boleh dipakai sebagai bukti langsung bahwa ia tidak mendengar Thawr.
