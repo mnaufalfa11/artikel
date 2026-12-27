@@ -27,10 +27,7 @@ Pertanyaan utama: apakah Umar bin Harun benar-benar perawi yang digugurkan Baqiy
 2. **Jalur Ubadah ditemukan langsung** dalam al-Tabarani, al-Mu‘jam al-Awsat 1/57, no. 159: https://shamela.ws/book/28171/160. Sanadnya melewati Jarir → Umar bin Harun → Tsaur → Khalid → Ubadah. Al-Haythami menisbatkan riwayat ini kepada al-Kabir dan al-Awsat, tetapi teks al-Kabir belum diverifikasi langsung.
 3. **Al-Marrar teridentifikasi dan dinilai tsiqah** dalam nukilan Salih bin Ahmad yang dikutip al-Dhahabi, Siyar A‘lam al-Nubala’ 10/30, no. 2081: https://shamela.ws/book/22669/5510. Al-Dhahabi secara eksplisit menyebut Ibn Majah meriwayatkan dari al-Marrar melalui Muhammad bin al-Mushaffa.
 4. **Baqiyyah adalah mudallis tingkat keempat** menurut Ibn Hajar. Definisi tingkat keempat: riwayat mereka tidak dijadikan hujah kecuali jika sama‘ dinyatakan secara eksplisit pada riwayat yang dinilai, karena banyak tadlis dari perawi lemah dan majhul. Tabaqat al-Mudallisin, hlm. 14: https://shamela.ws/book/1186/10.
-5. **Baqiyyah terbukti mendengar langsung dari Tsaur pada dua riwayat lain**:
-   - Al-Bayhaqi, Syu‘ab al-Iman 6/489: https://shamela.ws/book/10660/3270.
-   - Ibn ‘Abd al-Barr, al-Tamhid 6/552: https://shamela.ws/book/236/3709.
-   Keduanya memakai lafaz «حدثني ثور بن يزيد», tetapi bukan hadis dua malam hari raya.
+5. **Bukti sama‘ Baqiyyah dari Tsaur pada riwayat lain harus dibaca dengan koreksi:** riwayat *Syu‘ab al-Iman* 6/489 tidak lagi dihitung sebagai bukti mapan karena lafaz sama‘ pada jalur tersebut dikritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151. Bukti tekstual yang masih dicatat terdapat pada *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* al-Bayhaqi 19/469, pada riwayat larangan daging kuda melalui jalur transmisi berbeda. Al-Bayhaqi menilai sanad riwayat tersebut mudtarib. Keduanya tetap bukan hadis dua malam hari raya. Lihat dokumen 08 dan 10.
 6. **Implikasi penting:** sanad Ibn Majah tetap memakai «عن ثور بن يزيد». Karena kaidah tingkat keempat mensyaratkan sama‘ eksplisit pada hadis yang dinilai, bukti sama‘ pada riwayat lain tidak menghapus cacat ‘an‘anah pada sanad ini. Bukti itu hanya menunjukkan bahwa hubungan langsung Baqiyyah–Tsaur memang terjadi pada sebagian riwayat.
 7. **Jalur Umar dari Abu Umamah** ditemukan pada al-Isfahani, al-Targhib wa al-Tarhib 1/314, no. 373: https://shamela.ws/book/1501/313. Umar → Tsaur → Khalid → Abu Umamah. Catatan edisi menyebut sanad sangat lemah karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk.
 8. **Jalur Makhul** dalam ‘Ilal al-Daraquthni no. 2703, 12/269: https://shamela.ws/book/9082/4520. Al-Daraquthni menyebut varian Umar bin Harun dari Jarir → Tsaur → Makhul yang menyandarkannya kepada Mu‘adz, sedangkan bentuk mahfuz menurutnya mauquf pada Makhul.
@@ -149,3 +146,8 @@ Temuan:
 - Pencarian «أبو حميد» dalam salinan *ما لم ينشر من الأمالي الشجرية* tidak menemukan hasil. Salinan tersebut bukan *Tartib al-Amali al-Khamisiyyah* no. 1617. Identitas Abu Humayd tetap belum diketahui.
 
 Tugas selanjutnya: identifikasi Abu Humayd dari teks sanad al-Syajari dan biografi Ja'far bin Ahmad; lanjutkan pencarian bukti spesifik hubungan Baqiyyah–Umar. Tahap 2 tetap berjalan, tahap 3–4 sebagian, tahap 5–7 belum selesai.
+
+
+## Audit kelengkapan dokumentasi 2026-12-27
+
+Seluruh berkas dalam folder riset telah dicocokkan. Hasil dan koreksi sinkronisasi dicatat dalam [13-audit-kelengkapan-dokumentasi.md](13-audit-kelengkapan-dokumentasi.md). Status resmi tetap: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum selesai. Jangan memakai klaim sama‘ dari *Syu‘ab al-Iman* 6/489 sebagai bukti mapan karena telah dikoreksi berdasarkan *al-‘Ilal* Ibn Abi Hatim no. 1151.
