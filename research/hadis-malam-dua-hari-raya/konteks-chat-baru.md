@@ -161,3 +161,12 @@ Seluruh berkas dalam folder riset telah dicocokkan. Hasil dan koreksi sinkronisa
 - Abu Humayd belum teridentifikasi. Beberapa tokoh lain berkunyah Abu Humayd telah ditemukan, tetapi belum ada bukti yang menghubungkan mereka dengan Umar bin Harun.
 - Jumlah berkas direktori riset telah diverifikasi: 18 berkas.
 - Tahap: 1 selesai; 2 berjalan; 3–4 sebagian; 5–7 belum dimulai.
+
+
+## Pembaruan sesi 2026-12-27 — Kandidat Abu Humayd
+
+- *Al-Kuna wa al-Asma* al-Dulabi 1/401 no. 714 dan 1/439 no. 785 menyebut Abu Humayd sebagai Ahmad bin Muhammad bin al-Mughira (pada satu redaksi: bin Sinan).
+- *Al-Kamal fi Asma' al-Rijal* 3/95–96 no. 1383 memberi beberapa variasi namanya dan daftar guru yang diketahui, tanpa mencantumkan Umar bin Harun.
+- *Tartib al-Amali* al-Syajari 1/79 no. 294 juga menyebut «Abu Humayd al-Himsi» dalam sanad berbeda. Ahmad al-Mughira menjadi kandidat yang perlu diuji, tetapi belum terbukti sebagai Abu Humayd pada no. 1617.
+- Belum ditemukan hubungan periwayatan eksplisit Ahmad al-Mughira → Umar bin Harun. Jangan menyamakan keduanya hanya berdasarkan kunyah dan nisbah.
+- Status Abu Humayd pada sanad no. 1617 tetap belum teridentifikasi.
