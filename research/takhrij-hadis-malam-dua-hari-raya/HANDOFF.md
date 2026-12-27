@@ -50,3 +50,22 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 2. Periksa kesinambungan setiap sambungan A-01 sampai A-04, khususnya Baqiyyah–Tsaur dan Khalid–'Ubadah.
 3. Telusuri sumber primer lain untuk redaksi A-01 dan varian yang belum masuk inventaris.
 4. Setelah itu, perbarui matriks dan uji kelayakan mutaba'ah/syawahid.
+
+### Audit lanjutan A-04 — 2026-12-27
+
+- Al-Tabarani, *al-Mu'jam al-Awsat* 1/57 no.159 dibaca langsung. Sanadnya menyebut «عن رجل وهو عمر بن هارون البلخي» dan al-Tabarani menyatakan Umar satu-satunya yang meriwayatkan dari Thawr dalam riwayat tersebut serta Jarir bertafarrud dengannya.
+- Ibn Abi Hatim, *al-Marasīl* hlm.52 no.183 dibaca langsung: «خالد بن معدان لم يصح سماعه من عبادة بن الصامت». Redaksi ini berarti sama' tidak terkonfirmasi, bukan kepastian mutlak bahwa ia tidak pernah mendengar.
+- Al-Mizzi, *Tahdhib al-Kamal* 8/168 dan 14/184 menukil bahwa sama' tidak disebutkan dan ada pendapat bahwa Khalid tidak mendengar dari 'Ubadah.
+- Umar bin Harun mendapat jarh berat dalam *al-Jarh wa al-Ta'dil* 6/140–141, *Tahdhib al-Kamal* 21/526–531, dan *al-Du'afa' wa al-Matrukun* al-Nasa'i hlm.84.
+- Jarir dinilai tsiqah/hujjah oleh sejumlah kritikus dan Abu Khaythama menilainya tidak melakukan tadlis; Hāmid bin Yahya al-Balkhi dinilai «صدوق» oleh Abu Hatim.
+- Atribusi tambahan bahwa Abu Nu'aym menyatakan Khalid tidak bertemu 'Ubadah masih hanya terbaca dalam catatan editor *Musnad Ahmad*. Sumber asal perkataan tersebut belum diverifikasi langsung; jangan menyatakannya sebagai kutipan primer.
+- Status A-04 dicatat sebagai jalur yang tidak layak menjadi penguat kuat bagi A-01 karena jarh Umar dan masalah sama' Khalid–'Ubadah yang tidak terkonfirmasi. Ini belum menjadi kesimpulan derajat keseluruhan hadis.
+
+## Tugas aktif berikutnya
+
+1. Tuntaskan identitas Abu Humayd pada A-03; uji apakah ia sama dengan Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira bin Sayyar. Sampai ada penghubung sanad eksplisit, jangan samakan.
+2. Tuntaskan identitas dan jarh wa ta'dil Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02; bedakan kemungkinan paralel «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dari identitas yang belum terbukti.
+3. Selesaikan audit perawi A-01, khususnya Muhammad bin al-Mushaffa dan Baqiyyah, dengan merujuk kembali data Proyek B dan memeriksa ulang sumber asal.
+4. Periksa kesinambungan A-02 dan A-03 pada Umar bin Harun, serta identitas Abu Humayd dan Ahmad bin Yahya pada A-03/A-04.
+5. Lacak sumber primer tambahan yang memuat hadis dua malam Id, lalu perbarui matriks sebelum analisis syawahid/mutaba'at.
+
