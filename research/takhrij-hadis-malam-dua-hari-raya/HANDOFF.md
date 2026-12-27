@@ -12,13 +12,13 @@ Jangan menyamakan proyek ini dengan proyek pengujian penilaian al-Albani. Pertan
 ## Titik awal
 Arsip lama berada di ../hadis-malam-dua-hari-raya/. Audit tingkat bagian dan kronologinya telah dicatat dalam audit-migrasi.md. Data sumber/rijal hanya dipindahkan setelah dibaca langsung atau diverifikasi ulang; arsip lama tetap dipertahankan.
 
-## Tugas aktif
-1. Lengkapi audit rijal seluruh perawi pada A-01 sampai A-04, terutama perawi yang belum teridentifikasi atau belum ditemukan ta'dil/jarh yang jelas.
-2. Audit kesinambungan sanad: lafaz periwayatan, kemungkinan liqa'/sama', tadlis, dan perawi mubham.
-3. Telusuri sumber primer tambahan untuk hadis dua malam Id dan variasi sanad/matan yang belum masuk inventaris.
-4. Periksa sumber asal varian lain yang tercatat pada audit migrasi; bedakan jalur yang sama dari riwayat dengan makna serupa.
-5. Lengkapi matriks sanad dengan kutipan dan rujukan rijal, lalu uji independensi setiap jalur.
-6. Setelah seluruh jalur relevan dan rijal memadai, susun analisis derajat tanpa mengimpor kesimpulan khusus proyek al-Albani.
+## Tugas aktif terkini
+1. Lanjutkan pencarian penghubung untuk Abu Humayd no.1617: periksa apakah Ja'far bin Ahmad bin Faris pernah meriwayatkan dari Ahmad bin Muhammad bin al-Mughira al-Himsi, atau apakah ada sumber yang menegaskan Abu Humayd pada sanad no.1617 adalah tokoh tersebut. Jangan gunakan kesamaan kunyah sebagai bukti identitas.
+2. Lanjutkan identifikasi Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02. Varian al-Tawalat no.179 masih mungkin satu orang, tetapi belum terkonfirmasi. Pisahkan nama senama dengan nisbah al-Nahrawani, al-Dimashqi, dan al-Thaqafi.
+3. Perluas pencarian sumber primer untuk jalur inti A-01 sampai A-04 yang belum terinventarisasi. Jangan mengulang pembacaan B-05, B-06, dan B-02 kecuali untuk membandingkan varian yang memang baru.
+4. Lengkapi audit rijal dan kesinambungan sanad yang tersisa, termasuk lafaz periwayatan, liqa'/sama', tadlis, serta perawi mubham.
+5. Setelah identitas dan sumber primer memadai, perbarui matriks untuk menguji kesamaan matan, independensi jalur, serta status marfu'/mauquf/maqtu'.
+6. Baru setelah itu susun analisis mutaba'ah/syawahid dan penilaian jalur. Jangan mengimpor kesimpulan khusus Proyek B.
 
 ## Hal yang jangan dilakukan
 - Jangan menyatakan seluruh penelitian takhrij telah selesai.
@@ -71,7 +71,7 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 6. Audit lanjutan terhadap perluasan pencarian 2026-12-27: B-05 (Ibn Kurdus, Marwan bin Salim) telah dibaca langsung pada Ibn al-A'rabi, Abu Nu'aym, al-Dhahabi, dan Ibn Hajar; B-06 (atsar lima malam Khalid) telah dibaca langsung pada al-Khallal; B-02 telah dibandingkan pada tiga penempatan al-Bayhaqi. Jangan mengulang pembacaan sumber tersebut tanpa alasan; lanjutkan pencarian sumber primer untuk A-01–A-04 yang belum ditemukan.
 7. Cari biografi khusus Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02; nama-nama senama yang ber-nisbah al-Nahrawani, al-Dimashqi, al-Thaqafi, dan Muhammad bin Ahmad bin Abi al-'Ala telah dibedakan dan tidak boleh dicampur.
 8. Untuk Abu Humayd no.1617, cari penghubung eksplisit melalui sanad Ja'far bin Ahmad bin Faris atau jalur lain yang menghubungkannya dengan Ahmad bin Muhammad bin al-Mughira al-Himsi.
-8. Setelah pencarian sumber primer dan identitas A-02/A-03 memadai, perbarui matriks dengan uji kesamaan matan, independensi sanad, dan status marfu'/mauquf/maqtu'. Baru setelah itu lakukan analisis mutaba'ah/syawahid.
+9. Setelah pencarian sumber primer dan identitas A-02/A-03 memadai, perbarui matriks dengan uji kesamaan matan, independensi sanad, dan status marfu'/mauquf/maqtu'. Baru setelah itu lakukan analisis mutaba'ah/syawahid.
 
 
 
