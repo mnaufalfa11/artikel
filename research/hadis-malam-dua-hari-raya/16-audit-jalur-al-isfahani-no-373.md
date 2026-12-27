@@ -74,7 +74,7 @@ Pernyataan «وهو الذي قبله فيما أرى» menunjukkan Ibn Hajar me
 
 ## 3. Pemeriksaan dua perawi sebelum al-Mundhir
 
-### 3.1 Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi
+### 3.1 Varian nama Ahmad bin Muhammad Uthman al-Sayd al-Kufi
 
 Nama ini tertulis dalam sanad al-Isfahani no. 373. Pencarian frasa «أحمد بن محمد عثمان الصيدلاني الكوفي» menemukan satu sanad lain dalam *al-Tawalat* karya Abu Musa al-Madini, 2/656 no. 179 (book_id 30195, page_id 640):
 
@@ -84,7 +84,7 @@ Nama ini tertulis dalam sanad al-Isfahani no. 373. Pencarian frasa «أحمد ب
 
 Sumber: https://shamela.ws/book/30195/640.
 
-Ini mengonfirmasi bahwa nama tersebut muncul dalam jalur periwayatan lain. Namun, sumber yang diperiksa belum memberikan biografi lengkap atau penilaian jarh wa ta'dil yang jelas untuknya. Statusnya dalam audit ini: **belum terverifikasi**.
+Ada perbedaan redaksi yang perlu dipertahankan: al-Isfahani no. 373 menulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* menulis «أحمد بن محمد بن عثمان». Keduanya mungkin merujuk kepada orang yang sama, tetapi tambahan «بن» dalam sumber kedua berarti identitasnya belum dapat dipastikan hanya dari kesamaan nama dan kunyah/nisbah. Sumber yang diperiksa belum memberikan biografi lengkap atau penilaian jarh wa ta'dil yang jelas. Statusnya: **belum terverifikasi**.
 
 ### 3.2 Ahmad bin Musa al-Asadi
 
