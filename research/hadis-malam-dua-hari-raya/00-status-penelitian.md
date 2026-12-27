@@ -464,3 +464,16 @@ Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) me
 - [ ] Menemukan bukti eksplisit bahwa Ahmad al-Mughira meriwayatkan dari Umar bin Harun.
 
 **Status:** kandidat al-Himsi kini teridentifikasi lebih jelas sebagai perawi nyata, tetapi penyamaannya dengan Abu Humayd no. 1617 belum terbukti. Daftar guru al-Mizzi tidak memuat Umar bin Harun; ini petunjuk negatif terbatas, bukan bukti kemustahilan. Tidak ada perubahan pada penilaian akhir hadis.
+
+
+### Audit jalur al-Isfahani no. 373 — 2026-12-27
+
+- [x] Membaca teks primer *al-Targhib wa al-Tarhib* 1/314 no. 373: https://shamela.ws/book/1501/313.
+- [x] Membaca *Mizan al-I'tidal* 4/182 no. 8763 untuk al-Mundhir bin Muhammad bin al-Mundhir: https://shamela.ws/book/1692/2212.
+- [x] Membaca *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234 yang menyebut al-Mundhir al-Qabusi «متروك»: https://shamela.ws/book/5950/73.
+- [x] Membaca *Lisan al-Mizan* 8/153–154; Ibn Hajar menganggap al-Qabusi kemungkinan orang yang sama dengan al-Mundhir bin Muhammad bin al-Mundhir: https://shamela.ws/book/36357/4335.
+- [x] Menemukan sanad lain untuk Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi dalam *al-Tawalat* 2/656 no. 179: https://shamela.ws/book/30195/640.
+- [ ] Menemukan penilaian rijal khusus Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi.
+- [ ] Memastikan identitas Ahmad bin Musa al-Asadi pada sanad no. 373.
+
+**Status J-06:** al-Mundhir sangat mungkin al-Qabusi yang dinilai matruk; Umar bin Harun juga matruk. Jalur ini sangat lemah dan tidak layak diperlakukan sebagai penguat kuat bagi jalur Ibn Majah. Kesimpulan akhir seluruh hadis belum diputuskan.
