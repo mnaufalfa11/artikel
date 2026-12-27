@@ -13,12 +13,14 @@ Jangan menyamakan proyek ini dengan proyek pengujian penilaian al-Albani. Pertan
 Arsip lama berada di ../hadis-malam-dua-hari-raya/. Audit tingkat bagian dan kronologinya telah dicatat dalam audit-migrasi.md. Data sumber/rijal hanya dipindahkan setelah dibaca langsung atau diverifikasi ulang; arsip lama tetap dipertahankan.
 
 ## Tugas aktif terkini
-1. Lanjutkan pencarian penghubung untuk Abu Humayd no.1617: periksa apakah Ja'far bin Ahmad bin Faris pernah meriwayatkan dari Ahmad bin Muhammad bin al-Mughira al-Himsi, atau apakah ada sumber yang menegaskan Abu Humayd pada sanad no.1617 adalah tokoh tersebut. Jangan gunakan kesamaan kunyah sebagai bukti identitas.
-2. Lanjutkan identifikasi Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02. Varian al-Tawalat no.179 masih mungkin satu orang, tetapi belum terkonfirmasi. Pisahkan nama senama dengan nisbah al-Nahrawani, al-Dimashqi, dan al-Thaqafi.
-3. Perluas pencarian sumber primer untuk jalur inti A-01 sampai A-04 yang belum terinventarisasi. Jangan mengulang pembacaan B-05, B-06, dan B-02 kecuali untuk membandingkan varian yang memang baru.
-4. Lengkapi audit rijal dan kesinambungan sanad yang tersisa, termasuk lafaz periwayatan, liqa'/sama', tadlis, serta perawi mubham.
-5. Setelah identitas dan sumber primer memadai, perbarui matriks untuk menguji kesamaan matan, independensi jalur, serta status marfu'/mauquf/maqtu'.
-6. Baru setelah itu susun analisis mutaba'ah/syawahid dan penilaian jalur. Jangan mengimpor kesimpulan khusus Proyek B.
+1. Lanjutkan pencarian biografi Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02. Varian *al-Tawalat* no.179 masih mungkin orang yang sama, tetapi belum terkonfirmasi. Nisbah al-Saydalani dipakai banyak orang; jangan gabungkan tokoh senama.
+2. Lanjutkan audit rijal A-02: Ahmad bin Musa al-Asadi sangat kuat teridentifikasi sebagai Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi, tetapi belum ditemukan jarh/ta'dil eksplisit atas dirinya. al-Mundhir sangat mungkin al-Qabusi menurut tarjih Ibn Hajar «فيما أرى»; pertahankan perbedaan nukilan al-Daraqutni «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث».
+3. Telusuri apakah ada sumber rijal/riwayat lain yang menyebut Ahmad al-Himār meriwayatkan dari Umar bin Harun. Teks sanad al-Isfahani sendiri sudah menyebut «حدثنا عمر بن هارون»; pencarian tambahan untuk menguji jaringan periwayatan.
+4. Lanjutkan pencarian penghubung untuk Abu Humayd no.1617: periksa apakah Ja'far bin Ahmad bin Faris pernah meriwayatkan dari Ahmad bin Muhammad bin al-Mughira al-Himsi, atau apakah ada sumber yang menegaskan Abu Humayd pada sanad no.1617 adalah tokoh tersebut. Jangan gunakan kesamaan kunyah sebagai bukti identitas.
+5. Perluas pencarian sumber primer untuk jalur inti A-01 sampai A-04 yang belum terinventarisasi. Jangan mengulang B-05, B-06, dan B-02 kecuali untuk membandingkan varian yang memang baru.
+6. Lengkapi audit rijal dan kesinambungan sanad yang tersisa, termasuk lafaz periwayatan, liqa'/sama', tadlis, serta perawi mubham.
+7. Setelah identitas dan sumber primer memadai, perbarui matriks untuk menguji kesamaan matan, independensi jalur, serta status marfu'/mauquf/maqtu'.
+8. Baru setelah itu susun analisis mutaba'ah/syawahid dan penilaian jalur. Jangan mengimpor kesimpulan khusus Proyek B.
 
 ## Hal yang jangan dilakukan
 - Jangan menyatakan seluruh penelitian takhrij telah selesai.
@@ -97,3 +99,14 @@ Berkas inventaris, register sumber primer, dan matriks telah diperluas dengan:
 - A-02: beberapa nama senama dengan nisbah al-Nahrawani, al-Dimashqi, dan al-Thaqafi telah diverifikasi sebagai tokoh berbeda. A-02 tetap belum teridentifikasi.
 
 **Tugas aktif:** utamakan pencarian penghubung Abu Humayd no.1617 ↔ Ahmad bin al-Mughira dan biografi khusus Ahmad bin Muhammad Uthman al-Sayd al-Kufi. Jangan mengulang pembacaan rijal no.294 kecuali untuk varian teks baru.
+
+
+## Pembaruan pekerjaan 2026-12-27 — audit rijal A-02
+
+- Ahmad bin Musa al-Asadi pada al-Isfahani no.373 sangat kuat teridentifikasi sebagai Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi, melalui al-Daraqutni, Ibn Makula, dan al-Sam'ani. Belum ditemukan ta'dil/jarh eksplisit untuk Ahmad sendiri.
+- Koreksi penting: «كوفي صويلح» dalam *Mizan al-I'tidal* 4/202 adalah ucapan Ahmad al-Himār tentang Musa bin Abi Habib, bukan penilaian dirinya. Frasa «لا بأس به» pada *Tahdhib al-Tahdhib* 10/366 juga merujuk kepada Awn bin Abi Juhaifah, bukan Ahmad.
+- al-Mundhir bin Muhammad bin al-Mundhir pada A-02 sangat mungkin al-Mundhir al-Qabusi, berdasarkan penghubungan Ibn Hajar dalam *Lisan al-Mizan* 8/153–154 dan nama lengkap yang dikutip dari *Rijal al-Najashi*. Namun Ibn Hajar memberi pembatas «فيما أرى».
+- Penilaian al-Daraqutni atas al-Mundhir dicatat dengan sumbernya: «ليس بالقوي» pada *Mizan* no.8763, «مجهول» pada *Mizan* no.8764, dan «متروك» dalam *Su'alat al-Hakim* no.234, serta nukilan «متروك الحديث» melalui pertanyaan al-Barqani.
+- [03-matriks-sanad.md](03-matriks-sanad.md) telah diperbarui untuk membetulkan status dua perawi tersebut.
+
+**Status pekerjaan:** audit rijal A-02 belum selesai; identitas al-Sayd al-Kufi tetap belum terkonfirmasi. Jangan menyimpulkan derajat A-02 hanya dari identitas dua perawi ini.
