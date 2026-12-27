@@ -116,4 +116,33 @@
 - [audit-migrasi.md](audit-migrasi.md)
 - [HANDOFF.md](HANDOFF.md)
 
-**Pekerjaan berikutnya:** lanjutkan audit A-02 dan A-03, khususnya status identitas perawi A-02 dan Abu Humayd pada A-03; kemudian perluas inventaris jalur primer. Jangan menyusun kesimpulan derajat sebelum jalur tambahan dan syarat penguatan selesai diperiksa.
+**Pekerjaan berikutnya:** (1) tuntaskan pencarian biografi/identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02 dan Abu Humayd no.1617 pada A-03; (2) lanjutkan pelacakan sumber primer untuk A-01/A-02/A-03 yang belum terinventarisasi; (3) setelah itu lakukan pengujian independensi dan kelayakan mutaba'ah/syawahid. Jangan menyusun kesimpulan derajat sebelum jalur relevan dan rijalnya memadai.
+
+
+## Pembaruan status 2026-12-27 — perluasan jalur terkait
+
+### Tahap 2 — Inventarisasi jalur
+- [x] Menambahkan riwayat Ibn Kurdus melalui Marwan bin Salim tentang dua malam Id dan malam pertengahan Sya'ban sebagai jalur terpisah B-05.
+- [x] Menambahkan atsar lima malam dari Khalid bin Ma'dan sebagai B-06, dengan catatan bahwa teksnya bukan marfu'.
+- [x] Membaca silang jalur Abu al-Darda pada *al-Sunan al-Kubra* edisi al-Turki dan dua edisi *Shu'ab al-Iman*.
+- [x] Memisahkan tiga penempatan al-Bayhaqi yang memiliki inti sanad sama agar tidak dihitung sebagai tiga jalur independen.
+- [ ] Pencarian sumber primer tambahan untuk A-01 sampai A-04 belum selesai.
+
+### Tahap 3 — Rijal dan kesinambungan
+- [x] Mencatat jarh Marwan bin Salim dari *Mizan al-I'tidal* dan *al-Isabah*.
+- [x] Mencatat masalah sanad B-05 berdasarkan penilaian al-Dhahabi «حديث منكر مرسل».
+- [x] Memperjelas bahwa B-06 berakhir pada Khalid bin Ma'dan dan tidak marfu'.
+- [x] Memperluas dokumentasi jalur Abu al-Darda sebagai mauquf.
+- [ ] Audit rinci Salamah bin Musa dan Abu Musa al-Hilali pada sanad atsar B-06 hanya diperlukan bila atsar itu akan dianalisis lebih jauh.
+- [ ] Identitas A-02 dan Abu Humayd A-03 masih belum tuntas.
+
+### Tahap 4 — Analisis hubungan dan penguatan
+- [x] Memisahkan B-05, B-06, dan B-02 dari jalur marfu' A-01.
+- [x] Menegaskan bahwa B-05, meskipun menyebut malam Id, memuat tambahan malam pertengahan Sya'ban dan dinilai munkar mursal oleh al-Dhahabi.
+- [x] Menegaskan bahwa B-06 adalah perkataan Khalid, bukan hadis marfu'.
+- [x] Menegaskan bahwa B-02 adalah mauquf pada Abu al-Darda, bukan jalur marfu'.
+- [ ] Pengujian keseluruhan mutaba'ah/syawahid tetap belum dimulai secara menyeluruh.
+
+**Dokumen yang diperbarui:** [01-inventaris-jalur.md](01-inventaris-jalur.md), [02-sumber-primer.md](02-sumber-primer.md), dan [03-matriks-sanad.md](03-matriks-sanad.md).
+
+**Batas hasil sesi:** pencarian Shamela memperluas jalur terkait, tetapi belum membuktikan adanya jalur sahih independen yang menguatkan sanad Ibn Majah no.1782. Tidak ada kesimpulan derajat akhir yang dibuat.
