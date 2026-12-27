@@ -250,3 +250,38 @@ File kronologi memuat 569 baris dengan entri bertanggal yang saling menumpuk. Ka
 - [ ] Lengkapi daftar data rijal bersama yang siap dirujuk silang.
 
 **Tugas aktif:** lanjutkan pembacaan primer untuk varian empat malam dari Mu'adz, kemudian sumber pembanding sama' Baqiyyah dari Tsaur. Data dari Proyek B hanya dipindahkan setelah sumber, kutipan, dan batas inferensinya diperiksa.
+
+## Pembaruan migrasi dan verifikasi sesi 2026-12-27
+
+### Dokumen Proyek A yang sekarang tersedia
+
+- [01-inventaris-jalur.md](01-inventaris-jalur.md) — inventaris awal jalur inti dan riwayat yang terkait.
+- [02-sumber-primer.md](02-sumber-primer.md) — register sumber primer dengan metadata dan status baca langsung.
+- [03-matriks-sanad.md](03-matriks-sanad.md) — matriks awal sanad, variasi, titik rijal, serta hubungan yang masih perlu diuji.
+- [00-status-penelitian.md](00-status-penelitian.md) — checklist khusus Proyek A.
+
+### Perkembangan yang telah diverifikasi langsung
+
+1. Sumber Ibn Majah no. 1782, al-Isfahani no. 373–374, al-Tabarani al-Awsat no. 159, al-Syajari no. 1617, al-Daraqutni no. 2703, dan al-Bayhaqi no. 6293 telah dibaca langsung dan dicatat.
+2. Riwayat empat malam dari Mu'adz dibaca langsung pada Ibn al-Jawzi no. 934 (2/77–78), Ibn 'Asakir (43/93), dan Ibn Qudamah no. 15. Ketiganya memuat inti sanad yang sama setelah Suwayd bin Sa'id.
+3. Rijal 'Abd al-Rahim bin Zayd dan Zayd al-'Ammi diperiksa pada Ibn Abi Hatim, al-Mizzi, al-Nasa'i, Ibn Hajar, dan al-Dhahabi. 'Abd al-Rahim dan 'Abd al-Rahman bin Zayd harus diperlakukan sebagai dua nama perawi yang berbeda.
+4. Klaim sama' pada *Syu'ab al-Iman* 6/489 diperiksa silang dengan *al-'Ilal* Ibn Abi Hatim no. 1151. Abu Hatim menilai Abu Taqi tidak akurat meriwayatkan dari Baqiyyah; penjelasan rinci tentang 'an'anah Baqiyyah berada dalam catatan editor, bukan teks Abu Hatim.
+5. *Al-Tamhid* 6/552 dan *al-Sunan al-Kubra* al-Bayhaqi edisi al-'Ilmiyyah 9/550 memuat lafaz sama' Baqiyyah dari Tsaur pada hadis lain tentang daging kuda. Namun sumber-sumber tersebut juga memuat kritik kelemahan atau idtirab sanad. Data ini tidak menghapus 'an'anah pada Ibn Majah.
+6. *Al-Kamil* Ibn 'Adi 5/517 memuat contoh tambahan yang masih bermasalah karena terkait Jahdar yang dituduh mencuri hadis; belum dipakai sebagai bukti sama' yang mapan.
+
+### Status migrasi dan audit
+
+- [x] Audit tingkat bagian dokumen lama 01–16.
+- [x] Audit kronologi catatan-perkembangan.md dan identifikasi koreksi/supersesi utama.
+- [x] Inventaris awal jalur Proyek A.
+- [x] Register awal sumber primer Proyek A.
+- [x] Matriks awal sanad Proyek A.
+- [x] Verifikasi langsung sumber utama empat malam dari Mu'adz.
+- [x] Audit awal bukti sama' Baqiyyah dari Tsaur dan pembetulan klaim yang tidak terjaga.
+- [ ] Memigrasikan profil rijal bersama secara terstruktur, lengkap dengan sumber dan kutipan yang diverifikasi.
+- [ ] Menuntaskan semua jalur primer yang mungkin memuat hadis utama.
+- [ ] Menuntaskan audit kesinambungan dan rijal A-01 sampai A-04.
+- [ ] Menguji independensi jalur dan syarat penguatan.
+- [ ] Menyusun kesimpulan takhrij.
+
+**Tugas aktif:** lanjutkan audit rijal pada jalur inti A-01 sampai A-04. Prioritaskan perawi yang identitas atau penilaian rijalnya belum tuntas. Setelah data rijal dan sambungan sanad lengkap, perbarui matriks sebelum menilai kekuatan jalur.
