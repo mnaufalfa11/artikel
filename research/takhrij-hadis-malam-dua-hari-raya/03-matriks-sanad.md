@@ -41,6 +41,7 @@ Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-j
 | Perawi | Jalur | Data dari sumber rijal yang telah dibaca | Status pemeriksaan |
 |---|---|---|---|
 | Baqiyyah bin al-Walid | A-01 | Al-Mizzi mencantumkan Thawr bin Yazid sebagai salah satu gurunya. Abu Hatim: «يكتب حديثه، ولا يحتج به»; al-Nasa'i: «إذا قال حدثنا وأخبرنا فهو ثقة، وإذا قال عن فلان فلا يؤخذ عنه». Ibn Hajar menilainya «صدوق كثير التدليس عن الضعفاء» dan memasukkannya ke tingkat keempat mudallis. | A-01 memakai «عن ثور». Menurut definisi tingkat keempat Ibn Hajar, riwayatnya tidak dijadikan hujah kecuali ketika sama' dinyatakan eksplisit pada riwayat yang sedang dinilai. Sama' pada riwayat lain tidak mengubah lafaz A-01. |
+| Abu Ahmad al-Marrar bin Hamuwiya | A-01 | Ibn Abi Hatim mencatat Abu Hatim mendengar darinya di Hamadhan; al-Dhahabi menyebutnya «وكان من كبار الأئمة» dan menukil dari Shirawayh «ثقة عالما فقيها سنيا». | Ibn Hajar dan al-Dhahabi secara eksplisit menghubungkannya dengan jalur Ibn Majah: al-Marrar → Muhammad bin al-Mushaffa. |
 | Muhammad bin al-Mushaffa | A-01 | Nama lengkap Muhammad bin Musaffa bin Bahlul al-Qurashi al-Himsi. Abu Hatim: «صدوق»; al-Nasa'i: «صالح». Salih bin Muhammad mengkritik: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير». Ibn Hajar: «صدوق له أوهام وكان يدلس». | Al-Mizzi mencantumkan Baqiyyah sebagai salah satu gurunya; Ibn Hajar secara eksplisit menyebut Ibn Majah meriwayatkan dari Abu Ahmad al-Marrar bin Hamuwiya dari Muhammad. Pada sanad Ibn Majah, sighat «حدثنا بقية» eksplisit. |
 | al-Mundhir bin Muhammad bin al-Mundhir | A-02 | Ibn Hajar menghubungkan entri ini dengan al-Mundhir al-Qabusi; al-Daraqutni menukil «متروك». | Identifikasi kuat dengan catatan tarjih Ibn Hajar «فيما أرى». |
 | Ahmad bin Muhammad Uthman al-Sayd al-Kufi | A-02 | Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* 2/656 no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad lain dari Ibn Abi Awfa. | Kesamaan inti nama dan nisbah membuat identifikasi mungkin, tetapi belum ada penghubung eksplisit atau biografi/ta'dil khusus. Nisbah al-Saydalani bersifat pekerjaan dan dipakai banyak orang; jangan samakan dengan Muhammad bin Uthman bin Thabit atau Muhammad bin Ahmad bin Abi al-'Ala. |
@@ -50,7 +51,7 @@ Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-j
 | Ahmad bin Yahya bin Khalid bin Hayyan | A-04 | Nasab dan kemunculan sebagai perawi diketahui; ta'dil khusus belum ditemukan pada kitab-kitab yang diperiksa. | Belum ada penilaian eksplisit. |
 | Hāmid bin Yahya al-Balkhi | A-04 | Abu Hatim menilainya «صدوق»; namanya pada teks al-Tabarani adalah حامد. | Identitas dan ta'dil ditemukan. |
 | Jarir bin 'Abd al-Hamid | A-04 | Dinilai tsiqah dalam sumber rijal; Abu Khaythama dinukil berkata «لم يكن يدلس». | Perlu mengimpor bukti rinci dari arsip B bila dipakai dalam analisis final. |
-| Khalid bin Ma'dan | A-01, A-02, A-03, A-04, B-02 | Dikenal tsiqah; Thawr meriwayatkan darinya. Untuk A-04, Abu Hatim berkata «لم يصح سماعه من عبادة بن الصامت»; al-Mizzi menulis «ولم يذكر سماعا منه» dan «وقيل: لم يسمع منه». | Sama' Khalid dari 'Ubadah tidak terkonfirmasi; jangan ubah redaksi Abu Hatim menjadi kepastian «لم يسمع». |
+| Khalid bin Ma'dan | A-01, A-02, A-03, A-04, B-02 | Al-Bukhari mencatat sama'-nya dari Abu Umamah; al-Bukhari dan Abu Ahmad al-Hakim mencatat sama' Thawr darinya. Pada A-04, Abu Hatim berkata «لم يصح سماعه من عبادة بن الصامت»; al-Mizzi menulis «ولم يذكر سماعا منه» dan «وقيل: لم يسمع منه». | Sambungan A-01 Khalid → Abu Umamah didukung sama' eksplisit; masalah Khalid–'Ubadah hanya berlaku pada A-04 dan redaksi Abu Hatim tidak boleh diubah menjadi kepastian «لم يسمع». |
 | 'Abd al-Rahim bin Zayd al-'Ammi | B-04 | Ibn Ma'in: «ليس بشيء»/«كذاب» pada nukilan berbeda; al-Juzajani «غير ثقة»; Abu Hatim «ترك حديثه»; al-Nasa'i «متروك الحديث»; Ibn Hajar «متروك». | Kritik keras terverifikasi melalui beberapa kitab rijal. |
 | Zayd al-'Ammi | B-03, B-04 | Abu Hatim: «ضعيف الحديث، يكتب حديثه ولا يحتج به»; al-Nasa'i: «ضعيف»; kritikus lain juga memberi jarh. | Lemah menurut penilaian ulama yang dikutip; bukan hasil penilaian mandiri. |
 | Suwayd bin Sa'id | B-03, B-04 | Arsip B mencatat kritik tentang tadlis dan perubahan hafalan setelah tua/buta serta variasi penilaian. | Perlu register silang dan pemeriksaan ulang sebelum analisis final. |
@@ -252,3 +253,45 @@ Ibn Hibban, *al-Majruhin* 1/88 [page 81](https://shamela.ws/book/151099/81), mer
 Kutipan ini berkaitan dengan Muhammad bin al-Mushaffa, bukan Baqiyyah. Atribusinya berlapis dan frasa «يسويان الحديث» dicatat tanpa dipaksakan ke satu arti teknis tertentu. Ia tidak boleh diubah menjadi tuduhan yang lebih keras tanpa pemeriksaan konteks dan penjelasan ulama.
 
 **Status A-01 setelah audit dua perawi:** identitas dan penilaian Muhammad bin al-Mushaffa telah dikumpulkan dan ditautkan ke sumber primer rijal; identitas Baqiyyah, daftar gurunya, dan kritik terhadap tadlisnya juga telah dicatat. Titik yang tetap memerlukan perhatian pada sanad Ibn Majah adalah an'anah Baqiyyah dari Thawr. Bagian ini belum merupakan penilaian akhir atas seluruh sanad atau keseluruhan hadis.
+
+## 9. Kelengkapan rijal dan sambungan A-01 setelah pembacaan langsung
+
+### Abu Ahmad al-Marrar bin Hamuwiya
+
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 8/443 no.2024, [page 3690](https://shamela.ws/book/2170/3690), menyebutnya «مرار بن حمويه أبو أحمد الهمذاني» dan mengatakan Abu Hatim mendengar darinya di Hamadhan.
+- Al-Dhahabi, *Tarikh al-Islam* 6/213–214 no.541, [pages 6149–6150](https://shamela.ws/book/35100/6149), menulis nama lengkap al-Marrar bin Hamuwiya bin Mansur, Abu Ahmad al-Thaqafi al-Faqih al-Hamadhani, dan menyatakan Ibn Majah meriwayatkan darinya dari Muhammad bin al-Mushaffa.
+- Al-Dhahabi menyebutnya «وكان من كبار الأئمة»; ia menukil Abu Zur'ah berkata «أنا أحفظ والمرار أفقه» dan Abu Shuja' Shirawayh menilainya «ثقة عالما فقيها سنيا».
+- Al-Mizzi, *Tahdhib al-Kamal* 27/353–355 [pages 14743–14745](https://shamela.ws/book/3722/14743), menukil riwayat pujian yang sama.
+- Ibn Hajar, *Tahdhib al-Tahdhib* 12/331 no.6685, [page 9631](https://shamela.ws/book/1278/9631), menyatakan: «وروى ابن ماجه أيضًا عن أبي أحمد المرار ابن حمويه عنه», dengan «عنه» kembali kepada Muhammad bin al-Mushaffa.
+
+**Catatan pembedaan:** perdebatan tentang identitas “Abu Ahmad” dalam salah satu sanad *Sahih al-Bukhari* dari Abu Ghassan adalah konteks lain. Pada sanad Ibn Majah no.1782 tertulis nama spesifik «أبو أحمد المرار بن حمويه»; jangan memindahkan ambiguitas sanad Bukhari kepada sanad Ibn Majah ini.
+
+### Thawr bin Yazid al-Kala'i al-Rahbi
+
+- Al-Bukhari, *al-Tarikh al-Kabir* 2/656 no.2113, [page 1411](https://shamela.ws/book/113/1411), menulis «سمع خالد بن معدان وراشد بن سعد».
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 2/468–469 no.1904, [pages 873–874](https://shamela.ws/book/2170/873), menukil:
+  - Ibn Ma'in: «ثور بن يزيد ثقة».
+  - Abu Hatim: «ثور بن يزيد صدوق حافظ».
+  - Ahmad bin Hanbal: «ثور بن يزيد الكلاعي ليس به بأس».
+  - Muhammad bin Ishaq: «وكان ثقة».
+  - Sufyan al-Thawri berkata: «خذوا عنه واتقوا قرنيه», dengan penjelasan sumber bahwa ini terkait paham Qadari.
+- Abu Ahmad al-Hakim, *al-Asami wa al-Kuna* 3/112 no.2130, [page 2174](https://shamela.ws/book/625/2174), menulis: «سمع أبا عبد الله خالد بن معدان الكلاعي».
+
+### Khalid bin Ma'dan al-Kala'i
+
+- Al-Bukhari, *al-Tarikh al-Kabir* 3/603–605 no.3479, [pages 2085–2087](https://shamela.ws/book/113/2085), menulis pada 3/604: «سمع أبا أمامة ونمير بن الأسود وجبير بن نفير والمقدام».
+- Al-Kalabadhi, *Rijal Sahih al-Bukhari* 1/228 no.302, [page 204](https://shamela.ws/book/10902/204), juga menulis «سمع أبا أمامة».
+- Al-Mizzi, *Tahdhib al-Kamal* 8/167–170 no.1653, [pages 3879–3882](https://shamela.ws/book/3722/3879), menyebut Khalid dari Abu Umamah dan Thawr sebagai murid Khalid; al-'Ijli menilainya «شامي تابعي ثقة».
+
+### Penilaian sambungan A-01
+
+| Sambungan | Bukti | Status |
+|---|---|---|
+| al-Marrar → Muhammad bin al-Mushaffa | Ibn Hajar dan al-Dhahabi menyebut Ibn Majah meriwayatkan melalui al-Marrar dari Muhammad | Teridentifikasi dan eksplisit |
+| Muhammad → Baqiyyah | «حدثنا بقية» pada Ibn Majah | Tahdits eksplisit |
+| Baqiyyah → Thawr | «عن ثور» pada Ibn Majah | Mu'an'an; sama' eksplisit pada hadis ini belum dinyatakan |
+| Thawr → Khalid | «سمع خالد بن معدان» pada al-Bukhari; sama' diulang oleh Abu Ahmad al-Hakim | Sama' eksplisit |
+| Khalid → Abu Umamah | «سمع أبا أمامة» pada al-Bukhari dan al-Kalabadhi | Sama' eksplisit |
+| Abu Umamah → Nabi ﷺ | «عن أبي أمامة عن النبي» pada Ibn Majah | Sahabat; marfu' eksplisit |
+
+**Status A-01:** audit awal seluruh perawi dalam sanad telah dilakukan dan empat sambungan selain Baqiyyah → Thawr memiliki bukti eksplisit atau keterangan langsung yang relevan. Titik yang masih memerlukan pembahasan khusus adalah an'anah Baqiyyah pada hadis Ibn Majah. Ini belum merupakan keputusan derajat keseluruhan hadis.
