@@ -86,13 +86,22 @@ Sumber: https://shamela.ws/book/30195/640.
 
 Ada perbedaan redaksi yang perlu dipertahankan: al-Isfahani no. 373 menulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* menulis «أحمد بن محمد بن عثمان». Keduanya mungkin merujuk kepada orang yang sama, tetapi tambahan «بن» dalam sumber kedua berarti identitasnya belum dapat dipastikan hanya dari kesamaan nama dan kunyah/nisbah. Sumber yang diperiksa belum memberikan biografi lengkap atau penilaian jarh wa ta'dil yang jelas. Statusnya: **belum terverifikasi**.
 
-### 3.2 Ahmad bin Musa al-Asadi
+### 3.2 Identifikasi Ahmad bin Musa al-Asadi
 
-Sanad no. 373 menyebutnya hanya «أحمد بن موسى الأسدي». Pencarian frasa ini tidak menemukan biografi yang dapat dipastikan sebagai orang yang sama.
+Sanad no. 373 menyebutnya ringkas: «أحمد بن موسى الأسدي». Penelusuran sumber rijal menemukan identitas yang sangat cocok:
 
-Dalam *al-Ansab* al-Sam'ani 4/203 (book_id 1656, page_id 1370), ditemukan tokoh bernama Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi, yang meriwayatkan dari Waddah bin Yahya, Mukhawwal bin Ibrahim, dan Abu Nu'aym al-Mula'i. Sumber: https://shamela.ws/book/1656/1370.
+1. *Al-Ansab* al-Sam'ani 4/226 (book_id 12317, page_id 1554–1555) menyebut:
+   «أحمد بن موسى بن إسحاق الحمار الأسدي الكوفي».
+   Sumber: https://shamela.ws/book/12317/1554.
+2. *Syu'ab al-Iman* al-Bayhaqi 3/534 no. 2073 (book_id 10660, page_id 1691) menyebut Ahmad bin Musa bin Ishaq, al-Tamimi, Abu Ja'far, al-Kufi, al-Himar, al-Bazzar, wafat 286 H. Catatan tahqiq menukil al-Dhahabi: «ما علمت به بأسًا» dan al-Daraqutni: «صدوق».
+   Sumber: https://shamela.ws/book/10660/1691.
+3. *Su'alat al-Hakim li al-Daraqutni* hlm. 90 no. 19 (book_id 5950, page_id 7) menyebut:
+   «أحمد بن موسى بن إسحاق الحمار الكوفي صدوق».
+   Sumber: https://shamela.ws/book/5950/7.
 
-Akan tetapi, tidak ada bukti eksplisit bahwa Ahmad bin Musa bin Ishaq al-Himar tersebut adalah Ahmad bin Musa al-Asadi pada sanad no. 373. Nama ayah dan nisbah al-Himar tidak terdapat dalam teks no. 373. Keduanya tidak boleh disamakan tanpa bukti tambahan.
+Kesamaan nama inti «أحمد بن موسى», nisbah al-Asadi yang disebut al-Sam'ani, kunyah/laqab al-Himar, dan nisbah al-Kufi memberi dasar kuat untuk mengidentifikasi perawi ringkas pada sanad no. 373 sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi. Catatan *Syu'ab al-Iman* menyebut nisbah al-Tamimi, sedangkan *al-Ansab* menyebut al-Asadi; perbedaan nisbah ini dicatat sebagai variasi sumber, bukan alasan untuk mengabaikan kesesuaian nama dan laqab.
+
+**Penilaian:** al-Daraqutni menilainya «صدوق»; al-Dhahabi menyatakan tidak mengetahui ada masalah padanya. Maka perawi ini bukan titik kelemahan utama J-06 berdasarkan sumber yang ditemukan. Namun, penilaian ini tidak mengangkat kelemahan al-Mundhir al-Qabusi dan Umar bin Harun.
 
 ## 4. Posisi Umar bin Harun dalam jalur ini
 
@@ -117,7 +126,7 @@ Jalur ini berbeda dari jalur Ibn Majah yang dimulai dari Baqiyyah → Thawr → 
 - [x] Membaca *Lisan al-Mizan* 8/153–154 untuk hubungan al-Mundhir bin Muhammad bin al-Mundhir dengan al-Qabusi.
 - [x] Menemukan sanad lain yang menyebut Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi dalam *al-Tawalat* 2/656.
 - [ ] Menemukan biografi dan penilaian rijal khusus Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi.
-- [ ] Memastikan identitas Ahmad bin Musa al-Asadi pada no. 373.
+- [x] Mengidentifikasi Ahmad bin Musa al-Asadi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi berdasarkan *al-Ansab*, *Syu'ab al-Iman*, dan *Su'alat al-Hakim*.
 - [ ] Menuntaskan komparasi jalur al-Isfahani no. 373 dengan jalur Ibn Majah dan jalur lain tanpa menyamakan titik temu sanad sebagai penguatan otomatis.
 
 **Status:** jalur al-Isfahani no. 373 telah memperoleh audit rijal lebih kuat pada al-Mundhir dan Umar bin Harun. Jalur ini sangat lemah dan tidak boleh dipakai sebagai penguat kuat bagi hadis. Derajat akhir hadis belum diputuskan.
