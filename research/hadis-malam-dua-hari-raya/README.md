@@ -90,3 +90,7 @@ Al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/
 ## Pembaruan penelusuran (2026-12-27)
 
 Pembacaan *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401 menguatkan identifikasi kontekstual Ja'far dalam sanad al-Syajari no. 1617 sebagai Ja'far bin Ahmad bin Faris (w. 289 H). Identitas Abu Humayd yang meriwayatkan dari Umar bin Harun masih belum diketahui. Rincian dan batas inferensi ada pada [dokumen 12](12-audit-umar-baqiyyah-dan-abu-humayd.md).
+
+
+### Audit tambahan
+- [15 — Audit identitas Abu Humayd pada jalur al-Syajari no. 1617](15-audit-identitas-abu-humayd-pada-jalur-al-syajari-1617.md)
