@@ -391,3 +391,31 @@ Suwayd bin Sa'id dibaca pada Ibn Abi Hatim, al-Jarh wa al-Ta'dil 4/240 (page_id 
 3. **Terbukti:** Baqiyyah dikenal memiliki masalah periwayatan dari perawi-perawi majhul dan tadlis; Ibn Hajar menempatkannya pada tingkatan keempat dalam *Tabaqat al-Mudallisin* (rujuk catatan sebelumnya).
 4. **Belum terbukti secara eksplisit:** tidak ditemukan sanad yang berbunyi Baqiyyah → Umar bin Harun → Tsaur pada hadis ini, atau pernyataan Baqiyyah sendiri bahwa ia menerima hadis ini dari Umar.
 5. **Karena itu:** hipotesis al-Albani memiliki dasar komparatif yang menjelaskan mengapa Umar dicurigai sebagai perantara yang digugurkan. Namun, berdasarkan bukti primer yang telah diperiksa, hubungan khusus Baqiyyah ← Umar pada hadis ini belum dapat disebut fakta sanad. Perlu dibedakan antara inferensi kritik hadis dan sanad yang benar-benar tercatat.
+
+
+## 11. Audit riwayat Baqiyyah dari Tsaur pada jalur lain
+
+### Al-Bayhaqi, *Syu‘ab al-Iman* 6/489, halaman digital 3270
+Tautan: https://shamela.ws/book/10660/3270
+
+Sanad yang terbaca:
+```arabic
+محمد بن الحارث الصياد، حدثنا هشام بن عبد الملك أبوالتقي، حدثنا بقية، حدثني ثور بن يزيد، عن خالد بن معدان، عن معاذ بن جبل...
+```
+Redaksi «حدثني ثور بن يزيد» merupakan bukti eksplisit bahwa Baqiyyah menyatakan menerima riwayat langsung dari Tsaur pada hadis lain. Matan riwayat ini bukan hadis dua malam Id.
+
+### Ibn ‘Adi, *al-Kamil fi Du‘afa’ al-Rijal* 2/313–314, halaman digital 785–786
+Tautan: https://shamela.ws/book/12579/785
+
+Ibn ‘Adi mencatat jalur Ibn Musaffa → Baqiyyah → Tsaur → Aban → Anas dalam hadis lain. Ia menulis:
+```arabic
+وهذا الحديث لم يجود إسناده غير بن مصفى عن بقية عن ثور عن أبان، عن أنس ورأيت غير بن مصفى روى عن بقية عن ثور عمن حدثه عن أنس
+```
+Ini relevan karena Ibn Musaffa juga merupakan murid Baqiyyah dalam sanad Ibn Majah no. 1782. Namun, hadis yang dibahas Ibn ‘Adi berbeda. Dalam varian yang ia sebut, «عمن حدثه» berada setelah Tsaur, yakni pada jalur Tsaur menuju Anas, bukan bukti adanya perantara antara Baqiyyah dan Tsaur.
+
+### Ibn ‘Adi, *al-Kamil* 5/517, halaman digital 2633
+Tautan: https://shamela.ws/book/12579/2633
+
+Terdapat pula sanad «عبد الرحمن بن الحارث، حدثنا بقية، حدثنا ثور بن يزيد عن خالد بن معدان عن معاذ بن جبل» pada hadis lain tentang الحلبة. Ibn ‘Adi sedang mengkritik ‘Abd al-Rahman bin al-Harith; karena itu riwayat ini hanya dicatat sebagai contoh sanad lain yang menampilkan Baqiyyah dari Tsaur, bukan sebagai jalur penguat hadis malam Id.
+
+**Kesimpulan:** sama‘ Baqiyyah dari Tsaur pada riwayat lain terbukti secara eksplisit melalui redaksi «حدثني ثور». Namun, sanad Ibn Majah no. 1782 sendiri tetap menggunakan «عن ثور». Bukti sama‘ pada riwayat lain tidak membuktikan sama‘ pada hadis yang sedang diteliti dan tidak mengidentifikasi Umar bin Harun sebagai guru Baqiyyah pada hadis ini. Rincian audit dibuat dalam dokumen 08.
