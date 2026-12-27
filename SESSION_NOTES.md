@@ -1,3 +1,12 @@
+## Lanjutan penelitian hadis malam dua hari raya — 2026-12-27
+
+- Penelitian berlanjut pada `research/hadis-malam-dua-hari-raya/`.
+- Audit terbaru membaca daftar guru Baqiyyah dan daftar murid Umar bin Harun dalam *Tahdhib al-Kamal*. Keduanya tidak saling tercantum pada daftar yang diperiksa; ini indikasi negatif terbatas, bukan bukti mutlak.
+- Al-Nasa'i, sebagaimana dinukil al-Mizzi, membedakan periwayatan Baqiyyah dengan «حدثنا/أخبرنا» dan «عن فلان»; sanad Ibn Majah no. 1782 tetap memakai «عن ثور».
+- Sejumlah kritikus menilai Umar bin Harun sangat lemah, bahkan matruk; rincian perbedaan nukilan dicatat pada dokumen audit khusus.
+- Hipotesis Umar sebagai perantara yang digugurkan Baqiyyah belum terbukti. Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum selesai.
+- Dokumen terbaru: `research/hadis-malam-dua-hari-raya/14-audit-hubungan-baqiyyah-dan-umar-dalam-kitab-rijal.md`.
+
 ## Posisi penelitian baru — 2026-12-27
 
 Kerangka penelitian **Pandangan Ulama Salaf tentang Bentuk Bumi** telah dibuat di:
