@@ -196,6 +196,11 @@ Bukti yang telah dibaca langsung:
 
 Data ini cukup kuat untuk mengenali Abu Humayd al-Himsi pada no.294 sebagai kandidat Ahmad bin Muhammad bin al-Mughira, dengan variasi nama yang dicatat oleh ahli rijal. Namun, hal itu belum membuktikan bahwa Abu Humayd tanpa nisbah pada no.1617 adalah orang yang sama. Tidak tercantumnya Umar bin Harun dalam daftar guru yang ditampilkan oleh al-Mizzi menjadi petunjuk negatif terbatas, bukan bukti pasti bahwa ia tidak meriwayatkan darinya.
 
+Pemeriksaan silang dari arah sebaliknya juga dilakukan pada biografi Umar bin Harun dalam *Tahdhib al-Kamal*, 21/521–523, no.4317, [halaman 521](https://shamela.ws/book/3722/11169), [522](https://shamela.ws/book/3722/11170), dan [523](https://shamela.ws/book/3722/11171). Al-Mizzi memuat daftar guru Umar, yang mencakup Thawr bin Yazid, Ja'far bin Muhammad, dan sejumlah perawi lain, serta daftar orang yang meriwayatkan dari Umar pada halaman 522–523. Dalam daftar murid yang ditampilkan itu, Abu Humayd maupun Ahmad bin Muhammad bin al-Mughira tidak disebutkan.
+
+Ketiadaan nama pada daftar murid ini merupakan indikasi negatif tambahan yang terbatas. Daftar biografi tidak harus memuat seluruh guru atau murid seorang perawi; karena itu, hasil tersebut tidak membatalkan sanad al-Syajari yang secara eksplisit menulis «أبو حميد عن عمر بن هارون». Namun, ketika digabung dengan tidak tercantumnya Umar sebagai guru Ahmad al-Mughira dalam biografinya, bukti yang tersedia **belum mendukung penyamaan** Abu Humayd no.1617 dengan Ahmad al-Mughira al-Himsi. Hubungan dalam sanad tetap dicatat sebagaimana teks, sedangkan identitas Abu Humayd tetap mubham.
+
+
 #### Identifikasi Ja'far bin Ahmad pada A-03
 
 Pada sanad no.1617, nama guru Abu Muhammad Ibn Hayyan ditulis singkat sebagai «جعفر بن أحمد». Sumber-sumber berikut memberi hubungan yang kuat dengan Ja'far bin Ahmad bin Faris:
