@@ -236,3 +236,13 @@ Al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/
 **Jalur no. 1617 (2/69):** Abu Humayd hanya disebut dengan kunyah, dan gurunya dalam sanad itu Umar bin Harun. *Tahdhib al-Kamal* 1/472–473 mencantumkan daftar guru Ahmad al-Mughira yang diketahui, termasuk Musa bin Ayyub, tetapi tidak menyebut Umar bin Harun (https://shamela.ws/book/3722/431). Ketiadaan ini merupakan indikasi negatif, bukan bukti pasti bahwa ia tidak pernah meriwayatkan dari Umar. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Ja'far bin Ahmad bin Faris (w. 289 H) memang tercatat dalam *Tabaqat al-Muhaddithin* 3/346 no. 401 (https://shamela.ws/book/4182/1231), sehingga pertemuan kronologis mungkin, tetapi sumber itu tidak menyebut Ahmad al-Mughira sebagai gurunya.
 
 **Kesimpulan matriks:** identifikasi Abu Humayd pada no. 294 kuat; identifikasi Abu Humayd pada no. 1617 belum terkonfirmasi. Jangan memindahkan penilaian tsiqah Ahmad al-Mughira kepada perawi no. 1617 sebelum identitasnya terbukti.
+
+
+
+### Pembaruan audit Ja'far bin Ahmad bin Faris (2026-12-27)
+
+Biografi Ja'far bin Ahmad bin Faris dalam *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401 (https://shamela.ws/book/4182/1231) menyebut wafat 289 H, riwayat *al-Muwatta’* dari Ibn Mus'ab, serta aktivitas menulis hadis di Makkah, Basrah, Rayy, dan Asbahan. Abu al-Shaykh meriwayatkan beberapa berita melalui «جعفر بن أحمد» tepat setelah biografinya. Ini memperkuat identifikasi kontekstual Ja'far pada al-Syajari no. 1617 sebagai Ja'far bin Ahmad bin Faris, tetapi tidak menyediakan daftar guru Ja'far.
+
+Abu al-Shaykh 3/621 no. 522 menyebut Ahmad bin Muhammad bin Sa'id al-Mu'ayyan melakukan perjalanan bersama Ja'far bin Ahmad bin Faris dan Ja'far menuliskan hadis untuknya (https://shamela.ws/book/4182/1588). Keterangan tersebut menggambarkan jaringan perjalanan Ja'far, tetapi tidak menghubungkannya dengan Abu Humayd atau Ahmad bin Muhammad al-Mughira.
+
+Pencarian terarah dalam *Tabaqat al-Muhaddithin* dan *Tahdhib al-Kamal* belum menemukan sanad Ja'far bin Ahmad bin Faris dari Ahmad al-Mughira atau sanad Ahmad al-Mughira dari Umar bin Harun. Hasil pencarian nihil tidak membuktikan ketiadaan hubungan dalam seluruh sumber. **Status:** Abu Humayd pada no. 1617 tetap belum teridentifikasi; jangan memindahkan ta'dil Ahmad al-Mughira kepadanya.
