@@ -143,3 +143,7 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Memisahkan Ahmad bin Abi Humayd al-Aydhaji dari kunyah «أبو حميد» pada sanad al-Syajari no. 1617.
 - Memperbarui dokumen 15, checklist status penelitian, catatan perkembangan, dan SESSION_NOTES.md.
 - Kesimpulan tetap: identitas Abu Humayd no. 1617 belum terverifikasi; tidak ada perubahan pada derajat hadis atau kesimpulan tentang dugaan tadlis Baqiyyah.
+
+- Pemeriksaan *Tarikh Asbahan* Abu Nu'aym 1/74 menguatkan hubungan Ja'far bin Ahmad bin Faris sebagai guru Abdullah bin Muhammad bin Ja'far pada sanad al-Syajari.
+- Pencarian Abu Humayd dalam kitab yang sama hanya menemukan perawi dari Thaif yang tidak terkait dengan sanad yang diteliti.
+- Memperbarui dokumen 15, status penelitian, catatan perkembangan, dan SESSION_NOTES.md. Identitas Abu Humayd no. 1617 tetap belum terverifikasi.
