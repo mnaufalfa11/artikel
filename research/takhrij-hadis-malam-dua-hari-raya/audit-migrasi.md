@@ -172,7 +172,7 @@ Audit berikut mengurai fungsi bagian berdasarkan isi dan heading dokumen, bukan 
 - [ ] Buat inventaris jalur mandiri Proyek A dan matriks sanad mandiri.
 - [ ] Audit ulang semua tautan dan metadata edisi saat migrasi.
 
-**Tugas aktif berikutnya:** verifikasi ulang sumber primer jalur Abu al-Darda, lalu susun dokumen sumber primer bersama. Jangan melakukan pemindahan massal sebelum kutipan dan metadata diverifikasi.
+**Tugas aktif berikutnya:** baca ulang sumber primer hadis empat malam dari Mu'adz dan sumber riwayat sama' Baqiyyah dari Tsaur; verifikasi setiap teks dan metadata sebelum memasukkannya ke register. Setelah itu, bangun matriks sanad mandiri.
 ## Audit kronologi catatan-perkembangan.md (2026-12-27)
 
 File kronologi memuat 569 baris dengan entri bertanggal yang saling menumpuk. Karena seluruh entri bertanggal sama, urutan dan koreksi internal lebih penting daripada tanggal saja. Berikut pemetaan fungsi dan supersesi yang harus dipertahankan saat migrasi.
