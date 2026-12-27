@@ -113,7 +113,7 @@ Jalur ini berbeda dari jalur Ibn Majah yang dimulai dari Baqiyyah → Thawr → 
 
 1. Al-Mundhir bin Muhammad bin al-Mundhir pada sanad no. 373 sangat mungkin merupakan al-Mundhir al-Qabusi, berdasarkan pengaitan Ibn Hajar dalam *Lisan al-Mizan*. Al-Daraqutni menukil penilaian «متروك» untuk al-Qabusi.
 2. Umar bin Harun juga dinilai matruk dalam audit rijal terdahulu.
-3. Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi belum ditemukan penilaian rijal khusus.
+3. Perawi yang ditulis al-Isfahani sebagai «أحمد بن محمد عثمان الصيدلاني الكوفي» belum dipastikan identitasnya. *Al-Tawalat* memiliki varian «أحمد بن محمد بن عثمان»; penilaian rijal khusus belum ditemukan.
 4. Ahmad bin Musa al-Asadi belum dapat diidentifikasi secara pasti; tidak boleh otomatis disamakan dengan Ahmad bin Musa bin Ishaq al-Himar al-Asadi.
 5. Dengan adanya dua perawi yang memiliki kritik sangat keras, jalur no. 373 sangat lemah sebagai jalur mandiri dan tidak dapat menjadi penguat yang memadai bagi jalur Ibn Majah.
 6. Kesimpulan ini hanya mengenai jalur al-Isfahani no. 373. Penilaian akhir seluruh hadis tetap menunggu audit seluruh jalur dan syarat penguatan.
