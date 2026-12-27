@@ -374,3 +374,47 @@ Nisbah atau susunan nama masing-masing berbeda dari perawi A-02. Tidak ada penil
 - [ ] Analisis keseluruhan syawahid/mutaba'at belum dilakukan.
 
 **Pekerjaan berikutnya:** cari bukti penghubung antara Ja'far bin Ahmad bin Faris dan Ahmad bin Muhammad bin al-Mughira al-Himsi, atau bukti identitas lain untuk Abu Humayd no.1617. Secara terpisah, lanjutkan pencarian biografi khusus A-02. Tidak ada keputusan derajat akhir hadis yang dibuat.
+
+
+## 2026-12-27 — Audit rijal A-02: Ahmad al-Himār dan al-Mundhir al-Qabusi
+
+### Ahmad bin Musa al-Himār
+
+Dibaca langsung:
+- Al-Daraqutni, *al-Mu'talif wa al-Mukhtalif*, 2/739: https://shamela.ws/book/12581/581.
+- Al-Sam'ani, *al-Ansab*, edisi Amin Damj, 4/203: https://shamela.ws/book/1656/1370.
+- Al-Sam'ani, *al-Ansab*, edisi al-Jinan wa al-Fikr, 2/253: https://shamela.ws/book/1660/761.
+- Ibn Makula, *al-Ikmal*, 2/542–543: https://shamela.ws/book/843/1197.
+- Al-Khatib al-Baghdadi, *Tarikh Baghdad*, 4/479: https://shamela.ws/book/736/2099.
+- Al-Dhahabi, *Mizan al-I'tidal*, 4/202: https://shamela.ws/book/1692/2232.
+- Ibn Hajar, *Tahdhib al-Tahdhib*, 10/366: https://shamela.ws/book/1278/8116.
+
+Identitas Ahmad bin Musa al-Asadi pada al-Isfahani no.373 sangat kuat cocok dengan Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi. Al-Daraqutni dan al-Sam'ani menyebut guru-gurunya, sedangkan Ibn Makula menguatkan nama dan nisbahnya. Namun, belum ditemukan jarh atau ta'dil eksplisit untuk Ahmad sendiri.
+
+**Koreksi:** frasa «كوفي صويلح» dalam *Mizan al-I'tidal* 4/202 merupakan ucapan Ahmad al-Himār tentang Musa bin Abi Habib, bukan ta'dil Ahmad. Frasa «لا بأس به» dalam biografi Awn bin Abi Juhaifah pada *Tahdhib al-Tahdhib* 10/366 juga merujuk kepada Awn, bukan Ahmad al-Himār. Jangan mengambil salah satu dari dua frasa tersebut sebagai jarh/ta'dil Ahmad.
+
+### al-Mundhir bin Muhammad bin al-Mundhir / al-Qabusi
+
+Dibaca langsung:
+- Al-Dhahabi, *Mizan al-I'tidal*, 4/182: https://shamela.ws/book/1692/2212.
+- Ibn Hajar, *Lisan al-Mizan* edisi Abu Ghuddah, 8/153–154: https://shamela.ws/book/36357/4335.
+- Al-Daraqutni, *Su'alat al-Hakim*, hlm.157 no.234: https://shamela.ws/book/5950/73.
+
+*Mizan al-I'tidal* memuat dua entri:
+- no.8763 «منذر بن محمد بن المنذر»، dengan nukilan al-Daraqutni «ليس بالقوي».
+- no.8764 «منذر بن محمد القابوسي»، dengan nukilan al-Daraqutni «مجهول».
+
+Ibn Hajar dalam *Lisan al-Mizan* memuat bentuk pertama, kemudian bentuk al-Qabusi sebagai entri berulang, dan berkata: «وهو الذي قبله فيما أرى». Catatan editor mengutip *Rijal al-Najashi* dengan nama lengkap «منذر بن محمد بن المنذر بن سعيد بن أبي الجهم القابوسي». Ini menguatkan bahwa al-Mundhir A-02 kemungkinan al-Qabusi, tetapi penghubungan tersebut tetap ditandai sebagai tarjih Ibn Hajar.
+
+Al-Daraqutni dalam *Su'alat al-Hakim* no.234 menilai al-Qabusi «متروك». Ibn Hajar juga menukil laporan pertanyaan al-Barqani kepada al-Daraqutni dengan jawaban «متروك الحديث». Ketiga redaksi penilaian yang ditemukan berbeda dan harus dicatat menurut sumber masing-masing: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث».
+
+## Status setelah audit A-02
+
+- [x] Ahmad bin Musa al-Asadi teridentifikasi sangat kuat sebagai Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi.
+- [ ] Belum ditemukan jarh/ta'dil eksplisit untuk Ahmad al-Himār sendiri.
+- [x] al-Mundhir A-02 sangat mungkin al-Qabusi menurut tarjih Ibn Hajar «فيما أرى».
+- [x] Perbedaan jarh al-Daraqutni dicatat sesuai sumbernya, tidak disatukan.
+- [ ] Ahmad bin Muhammad Uthman al-Sayd al-Kufi tetap belum teridentifikasi.
+- [ ] Audit sanad dan perawi lain pada A-02 belum selesai.
+
+**Tugas berikutnya:** teruskan identifikasi al-Sayd al-Kufi, periksa sumber lain yang dapat memberi jarh/ta'dil Ahmad al-Himār, dan audit perawi lain dalam A-02. Setelah itu kembali ke penghubung Abu Humayd no.1617 dan pencarian jalur primer tambahan.
