@@ -766,3 +766,13 @@ Bukti identitas dari al-Daraqutni, Ibn Makula, dan al-Sam'ani konsisten. Belum d
 ### 14.2 al-Mundhir
 
 Ibn Hajar mengaitkan bentuk «منذر بن محمد بن المنذر» dengan «منذر بن محمد القابوسي» dan menyatakan «وهو الذي قبله فيما أرى». Catatan editor menukil *Rijal al-Najashi* dengan nama lengkap «منذر بن محمد بن المنذر بن سعيد بن أبي الجهم القابوسي». Al-Daraqutni disebut menilainya dengan beberapa redaksi: «ليس بالقوي», «مجهول», dan «متروك الحديث» melalui sumber-sumber yang berbeda. Ini perlu disimpan sebagai perbedaan nukilan jarh, bukan diringkas menjadi satu kutipan tunggal.
+
+### Bukti nasab langsung untuk al-Mundhir al-Qabusi
+
+Al-Mizzi, *Tahdhib al-Kamal*, 31/521, [book 3722, page 17070](https://shamela.ws/book/3722/17070), pada biografi Yahya bin Muhammad bin 'Abbad mencantumkan salah satu muridnya sebagai:
+
+```arabic
+مُحَمَّدُ بْنُ الْمُنْذِرِ بْنِ سَعِيدِ بْنِ أَبِي الْجَهْمِ الْقَابُوسِيُّ، وَالِدُ الْمُنْذِرِ بْنِ مُحَمَّدٍ
+```
+
+Artinya, Muhammad bin al-Mundhir bin Sa'id bin Abi al-Jahm al-Qabusi adalah ayah al-Mundhir bin Muhammad. Ini menguatkan identifikasi genealogis al-Mundhir pada al-Isfahani no.373 dengan keluarga al-Qabusi. Kutipan tersebut merupakan keterangan nasab dalam biografi Yahya, bukan jarh/ta'dil al-Mundhir. Abu Hatim pada halaman yang sama menilai Yahya bin Muhammad bin 'Abbad «ضعيف الحديث»; penilaian itu tidak boleh dipindahkan kepada al-Mundhir.
