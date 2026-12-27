@@ -21,7 +21,7 @@ Nama Abu Humayd pada sanad ini hanya disebut dengan kunyah, tanpa nama atau nisb
 Pembacaan komparatif dalam kitab yang sama:
 
 - No. 1617, 2/69 (page_id 445): «حدثنا جعفر بن أحمد»; sebelumnya guru Ja'far adalah Abdullah bin Muhammad bin Ja'far bin Hayyan.
-- No. 1621, 2/69 (page_id 445): sanad lain menyebut «جعفر بن أحمد بن فارس» dengan guru yang sama, Abdullah bin Muhammad bin Ja'far bin Hibban.
+- No. 1621, 2/69 (page_id 445): sanad lain menyebut «جعفر بن أحمد بن فارس» dengan guru yang sama, Abdullah bin Muhammad bin Ja'far bin Hayyan.
 - No. 1635, 2/73 (page_id 449): menyebut eksplisit «جعفر بن أحمد بن فارس»; guru langsungnya juga Abdullah bin Muhammad bin Ja'far bin Hayyan.
 
 Kecocokan konteks guru dan penyebutan nama lengkap pada no. 1621 dan 1635 membuat identifikasi Ja'far dalam no. 1617 sebagai Ja'far bin Ahmad bin Faris al-Asbahani **kuat secara kontekstual**. Ini tetap identifikasi kontekstual, bukan karena nama lengkap tertulis pada sanad no. 1617 sendiri.
