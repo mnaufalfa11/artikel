@@ -493,3 +493,28 @@ Pencarian longgar (near) «بقية عن عمر بن هارون» menghasilkan 2
 Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) menyebut jalur Ahmad bin Yahya → Hamid bin Yahya → Jarir → «رجل وهو عمر بن هارون» → Dharr bin Yazid → Khalid bin Ma'dan → 'Ubadah bin al-Samit. Ini jalur Umar bin Harun yang berbeda dari no. 1617: perawi setelah Umar ialah Dharr bin Yazid, bukan Tsaur bin Yazid; sahabatnya 'Ubadah, bukan Abu Umamah. Jalur ini tidak menghubungkan Baqiyyah dengan Umar.
 
 **Hasil terbatas:** pencarian frasa eksplisit tidak menemukan bukti Baqiyyah meriwayatkan dari Umar bin Harun. Hasil nihil hanya berlaku pada korpus Shamela yang tersedia dan bentuk frasa yang dicari; tidak membuktikan ketiadaan mutlak. Hipotesis al-Albani tetap mungkin sebagai dugaan, tetapi belum terbukti.
+
+
+## 2026-12-27 — Penelusuran sumber paralel Ja'far dan Abu Humayd
+
+### Sumber yang dibaca langsung
+
+1. *Juz' min Hadith Ibn Shahin*, hlm. 351, no. 17 (book_id 26517, page_id 18): https://shamela.ws/book/26517/18.
+2. *Tarikh Dimashq* karya Ibn 'Asakir, 30/333 (book_id 71, page_id 13523): https://shamela.ws/book/71/13523.
+3. *Tartib al-Amali al-Khamisiyyah*, 2/69, no. 1617–1621 (book_id 9392, page_id 445): https://shamela.ws/book/9392/445.
+
+### Hasil
+
+- Hasil pencarian «أبو حميد عمر بن هارون» pada *Juz' min Hadith Ibn Shahin* ternyata hanya memuat Muhammad bin Harun bin Humayd bin al-Mujaddar → Dawud bin Rusyayd → Baqiyyah. Ini bukan sanad Baqiyyah dari Umar bin Harun, dan bukan sanad yang memuat Abu Humayd pada al-Syajari.
+- *Tarikh Dimashq* 30/333 memuat Ja'far bin Ahmad bin Faris al-Asbahani meriwayatkan dari Ahmad bin Abi Humayd al-Aydhaji. Nama Ahmad bin Abi Humayd tidak sama secara lafaz dengan kunyah «أبو حميد» pada sanad no. 1617; keduanya tidak boleh disatukan tanpa bukti.
+- Pencarian lain pada *Tarikh Dimashq*, *Sunan al-Kubra* al-Bayhaqi, dan *al-Asma' al-Mubhamah* al-Khatib menemukan sejumlah jalur melalui Abdullah bin Ja'far bin Ahmad bin Faris (putra Ja'far), tetapi belum mengidentifikasi Abu Humayd no. 1617.
+
+### Kesimpulan dan batas
+
+Identitas Abu Humayd pada sanad al-Syajari no. 1617 tetap belum terverifikasi. Penelusuran ini memperluas data guru Ja'far, tetapi belum menemukan nama lengkap Abu Humayd atau bukti hubungan Abu Humayd → Umar bin Harun. Hasil nihil tetap dibatasi pada korpus Shamela dan redaksi yang dicari. Tidak ada perubahan pada kesimpulan tentang hipotesis Baqiyyah menggugurkan Umar bin Harun.
+
+### Langkah berikutnya
+
+1. Telusuri biografi Ja'far bin Ahmad bin Faris melalui sumber Asbahani yang lebih awal dan daftar guru/muridnya.
+2. Telusuri nama lengkap Ahmad bin Abi Humayd al-Aydhaji agar tidak tercampur dengan Abu Humayd al-Himsi.
+3. Cari kemungkinan varian penulisan nama/kunyah Abu Humayd pada sanad Ja'far → Umar bin Harun.
