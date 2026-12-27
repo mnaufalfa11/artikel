@@ -344,3 +344,149 @@ A-04 mempunyai beberapa masalah yang berbeda dan tidak boleh diringkas menjadi s
 4. **Jarir dan Hāmid** memiliki penilaian yang baik, tetapi hal itu tidak mengangkat perawi yang mendapat jarh berat pada lapisan sanad di bawahnya.
 
 Maka A-04 tidak dapat diperlakukan sebagai mutaba'ah kuat bagi A-01. Status ini merupakan evaluasi awal sanad A-04, bukan kesimpulan akhir seluruh hadis.
+
+## 8. Audit rijal A-01: Muhammad bin al-Mushaffa dan Baqiyyah bin al-Walid
+
+Audit ini memindahkan **data rijal bersama** dari arsip Proyek B setelah sumber-sumber pokok dibaca langsung kembali. Tujuannya bukan menyalin kesimpulan Proyek B, melainkan memberi Proyek A data perawi yang relevan untuk penilaian sanad Ibn Majah no.1782.
+
+### 8.1 Bunyi sanad pada Ibn Majah
+
+Sunan Ibn Majah no.1782, Kitab al-Siyam, bab tentang orang yang qiyam pada dua malam Id, memuat:
+
+```arabic
+حَدَّثَنَا أَبُو أَحْمَدَ الْمَرَّارُ بْنُ حَمُّوَيْهِ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى، قَالَ: حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ ﷺ...
+```
+
+Sumber: Ibn Majah, *Sunan Ibn Majah*, edisi Muhammad Fu'ad 'Abd al-Baqi, 1/567, no.1782, [halaman Shamela](https://shamela.ws/book/1198/2354).
+
+Dua bentuk periwayatan yang harus dibedakan:
+- Muhammad bin al-Mushaffa dari Baqiyyah: «حدثنا بقية»; bentuk ini secara eksplisit menyatakan tahdits.
+- Baqiyyah dari Thawr: «عن ثور»; ini mu'an'an, bukan pernyataan eksplisit sama'.
+
+### 8.2 Identitas dan hubungan guru-murid Muhammad bin al-Mushaffa
+
+Nama lengkapnya: **محمد بن مصفى بن بهلول القرشي، أبو عبد الله الحمصي**.
+
+Sumber:
+1. Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 8/104, no.446, [halaman Shamela](https://shamela.ws/book/2170/3351).
+2. Al-Mizzi, *Tahdhib al-Kamal*, 26/465–468, no.5613, [halaman 465](https://shamela.ws/book/3722/14214), [466](https://shamela.ws/book/3722/14215), [467](https://shamela.ws/book/3722/14216), [468](https://shamela.ws/book/3722/14217).
+3. Ibn Hajar, *Tahdhib al-Tahdhib*, 12/331–332, no.6685, [halaman 331](https://shamela.ws/book/1278/9631), [332](https://shamela.ws/book/1278/9632).
+4. Ibn Hajar, *Taqrib al-Tahdhib*, hlm.507, no.6304, [halaman Shamela](https://shamela.ws/book/8609/433).
+
+Al-Mizzi dan Ibn Hajar mencatat Baqiyyah bin al-Walid di antara guru Muhammad bin al-Mushaffa. Keduanya juga mencantumkan Abu Ahmad al-Marrar bin Hamuwiyah di antara muridnya. Dengan demikian, dua sambungan awal sanad Ibn Majah—al-Marrar → Muhammad bin al-Mushaffa dan Muhammad bin al-Mushaffa → Baqiyyah—sesuai dengan hubungan guru-murid yang tercatat pada biografi rijal.
+
+### 8.3 Penilaian ulama atas Muhammad bin al-Mushaffa
+
+**Ta'dil yang dinukil:**
+
+Ibn Abi Hatim meriwayatkan pertanyaan kepada Abu Hatim:
+
+```arabic
+سُئِلَ أَبِي عَنْ مُحَمَّدِ بْنِ الْمُصَفَّى فَقَالَ: صَدُوقٌ
+```
+
+Maknanya, Abu Hatim menilainya «صدوق».
+
+Al-Mizzi, *Tahdhib al-Kamal* 26/468, menukil:
+
+```arabic
+قَالَ أَبُو حَاتِمٍ: صَدُوقٌ.
+وَقَالَ النَّسَائِيُّ: صَالِحٌ.
+```
+
+Jadi, Abu Hatim menyebutnya saduq dan al-Nasa'i menyebutnya salih.
+
+**Kritik terhadap ketelitian periwayatannya:**
+
+Ibn Hajar, *Tahdhib al-Tahdhib* 12/332, menukil dari Salih bin Muhammad:
+
+```arabic
+كَانَ مُخَلِّطًا، وَأَرْجُو أَنْ يَكُونَ صَادِقًا، وَقَدْ حَدَّثَ بِأَحَادِيثَ مَنَاكِيرَ
+```
+
+Ini merupakan kritik Salih bin Muhammad. Redaksi «مخلطا» dicatat sesuai sumber; jangan tanpa penjelasan mengubahnya menjadi vonis bahwa ia mengalami ikhtilat pada masa akhir hidup, karena kutipan yang dibaca tidak menyebut kronologi semacam itu.
+
+Ibn Hajar juga menukil bahwa Ibn Hibban memasukkannya dalam *al-Thiqat* tetapi menyebut bahwa ia pernah keliru («كان يخطئ»). Ibn Hajar selanjutnya menyebut contoh hadis yang diingkari Ahmad bin Hanbal. Kritik terhadap contoh hadis tertentu ini tidak boleh diperluas secara otomatis menjadi penolakan semua riwayat Muhammad bin al-Mushaffa.
+
+**Tadlis:**
+
+Ibn Hajar, *Taqrib al-Tahdhib* no.6304, menilainya:
+
+```arabic
+صَدُوقٌ لَهُ أَوْهَامٌ وَكَانَ يُدَلِّسُ
+```
+
+Artinya: saduq, memiliki beberapa kekeliruan, dan melakukan tadlis.
+
+Namun, pada sanad Ibn Majah no.1782, sambungan Muhammad bin al-Mushaffa kepada Baqiyyah berbentuk «حدثنا بقية». Dengan demikian, tadlis Muhammad bukan persoalan tekstual pada sambungan ini; penilaian tentang awham dan kritik riwayat munkar tetap merupakan data rijal yang harus dicatat untuk penilaian keseluruhan.
+
+**Kutipan tambahan Abu Zur'ah al-Dimashqi:**
+
+Ibn Hibban, *al-Majruhin*, edisi Hamdi, 1/88, memuat:
+
+```arabic
+سَمِعْتُ ابْنَ جَوْصَا يَقُولُ: سَمِعْتُ أَبَا زُرْعَةَ الدِّمَشْقِيَّ يَقُولُ: كَانَ صَفْوَانُ بْنُ صَالِحٍ وَمُحَمَّدُ بْنُ الْمُصَفَّى يُسَوِّيَانِ الْحَدِيثَ
+```
+
+Atribusinya berlapis: Ibn Hibban meriwayatkan dari Ibn Jusha, dari Abu Zur'ah al-Dimashqi. Frasa «يسويان الحديث» dicatat apa adanya. Makna teknis dan cakupan kritiknya tidak ditetapkan secara lebih keras daripada redaksi sumber.
+
+### 8.4 Identitas dan biografi Baqiyyah bin al-Walid
+
+Al-Mizzi, *Tahdhib al-Kamal*, 4/192–200, no.738, memuat nama lengkap:
+
+```arabic
+بَقِيَّةُ بْنُ الْوَلِيدِ بْنِ صَائِدِ بْنِ كَعْبِ بْنِ حُرَيْزٍ الْكَلَاعِيُّ الْحِمْيَرِيُّ الْمَيْثَمِيُّ، أَبُو يَحْمَدَ الْحِمْصِيُّ
+```
+
+[Halaman 192](https://shamela.ws/book/3722/1707), [193](https://shamela.ws/book/3722/1708), [194](https://shamela.ws/book/3722/1709), [195](https://shamela.ws/book/3722/1710), [196](https://shamela.ws/book/3722/1711), [197](https://shamela.ws/book/3722/1712), [198](https://shamela.ws/book/3722/1713), [199](https://shamela.ws/book/3722/1714), [200](https://shamela.ws/book/3722/1715).
+
+Pada daftar guru Baqiyyah, al-Mizzi secara eksplisit menyebut:
+
+```arabic
+وَثَوْرُ بْنُ يَزِيدَ
+```
+
+Ini membuktikan bahwa Thawr tercatat sebagai salah satu guru Baqiyyah secara umum. Namun, penyebutan Thawr dalam daftar guru tidak mengubah sighat pada sanad Ibn Majah no.1782 dari «عن ثور» menjadi «حدثني ثور» dan tidak membuktikan bahwa setiap riwayat Baqiyyah dari Thawr disampaikan dengan sama'.
+
+### 8.5 Penilaian kritikus terhadap Baqiyyah
+
+Al-Mizzi menghimpun sejumlah penilaian, yang di antaranya:
+
+- Ibn al-Mubarak, melalui Sufyan bin 'Abd al-Malik: «كان صدوقا، ولكنه كان يكتب عمن أقبل وأدبر».
+- Ahmad bin Hanbal, dalam perbandingan dengan Isma'il bin 'Ayyash: «بقية أحب إلي»; dalam keterangan lain ia membatasi penerimaan riwayat Baqiyyah dari perawi yang dikenal dan memperingatkan riwayat dari orang yang tidak dikenal.
+- Yahya bin Ma'in membedakan riwayat Baqiyyah dari perawi tsiqah/terkenal dan riwayatnya dari orang yang tidak dikenal. Ia juga memberi perhatian pada keadaan ketika Baqiyyah menyebut guru dengan kunyah tanpa nama.
+- Abu Hatim: «يكتب حديثه، ولا يحتج به، وهو أحب إلي من إسماعيل بن عياش».
+- Al-Nasa'i: «إذا قال: حدثنا وأخبرنا، فهو ثقة. وإذا قال: عن فلان، فلا يؤخذ عنه، لأنه لا يدرى عمن أخذه».
+- Al-Dhahabi, sebagaimana dinukil al-Mizzi dari *Mizan al-I'tidal*, meriwayatkan kritik Ibn al-Qattan bahwa Baqiyyah melakukan tadlis dari perawi lemah; al-Dhahabi menguatkan bahwa praktik itu benar terjadi, tetapi membedakan dari tuduhan bahwa ia sengaja berdusta.
+
+Kumpulan ini memperlihatkan adanya penilaian yang dibedakan menurut jenis guru dan bentuk periwayatan. Karena itu, jangan hanya mengutip satu ta'dil atau satu jarh tanpa menyertakan keterangan bersyarat para kritikus.
+
+### 8.6 Klasifikasi tadlis Baqiyyah menurut Ibn Hajar
+
+Ibn Hajar, *Tabaqat al-Mudallisin* / *Ta'rif Ahl al-Taqdis bi-Maratib al-Mawsufin bi al-Tadlis*, hlm.13–14, menjelaskan lima tingkatan. Definisi tingkat keempat pada hlm.14 berbunyi:
+
+```arabic
+الرَّابِعَةُ: مَنْ اتَّفَقَ عَلَى أَنَّهُ لَا يُحْتَجُّ بِشَيْءٍ مِنْ حَدِيثِهِمْ إِلَّا بِمَا صَرَّحُوا فِيهِ بِالسَّمَاعِ، لِكَثْرَةِ تَدْلِيسِهِمْ عَلَى الضُّعَفَاءِ وَالْمَجَاهِيلِ، كَبَقِيَّةَ بْنِ الْوَلِيدِ
+```
+
+Pada hlm.49, no.117, Ibn Hajar kembali memasukkan Baqiyyah ke tingkat keempat dan menyebut ia banyak melakukan tadlis dari perawi lemah serta majhul. [Hlm.49, halaman Shamela](https://shamela.ws/book/1186/47); [definisi tingkat keempat, hlm.14](https://shamela.ws/book/1186/10).
+
+Dengan demikian, menurut klasifikasi Ibn Hajar sendiri, riwayat Baqiyyah pada tingkat ini tidak dijadikan hujah kecuali apabila ia menyatakan sama' secara eksplisit **pada riwayat yang sedang dinilai**.
+
+### 8.7 Penerapan terbatas pada sanad Ibn Majah no.1782
+
+| Sambungan | Lafaz dalam sanad Ibn Majah | Data rijal | Batas penerapan |
+|---|---|---|---|
+| Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa | «حدثنا محمد بن المصفى» | Al-Mizzi dan Ibn Hajar menyebut al-Marrar sebagai murid Muhammad | Sesuai dengan hubungan guru-murid yang tercatat |
+| Muhammad bin al-Mushaffa → Baqiyyah | «حدثنا بقية» | Baqiyyah tercantum sebagai guru Muhammad | Sama' dinyatakan secara eksplisit; tadlis Muhammad tidak menjadi masalah tekstual pada sambungan ini |
+| Baqiyyah → Thawr | «عن ثور بن يزيد» | Thawr tercantum dalam daftar guru Baqiyyah; Baqiyyah diklasifikasikan tingkat keempat oleh Ibn Hajar | Hubungan guru-murid umum tidak menggantikan keharusan sighat sama' eksplisit pada hadis ini |
+
+**Kesimpulan kerja A-01 dari audit dua perawi ini:**
+
+1. Muhammad bin al-Mushaffa dikenal secara identitas dan memiliki ta'dil «صدوق» dari Abu Hatim serta «صالح» dari al-Nasa'i, disertai kritik tentang awham, riwayat munkar, dan tadlis.
+2. Pada sanad Ibn Majah, Muhammad menyatakan tahdits dari Baqiyyah dengan «حدثنا».
+3. Baqiyyah memang memiliki Thawr sebagai salah satu guru yang tercantum dalam kitab rijal, tetapi pada hadis ini ia menggunakan «عن ثور».
+4. Ibn Hajar memasukkan Baqiyyah ke tingkat keempat mudallis, yakni riwayatnya tidak dijadikan hujah kecuali jika sama' dinyatakan eksplisit pada riwayat yang dinilai.
+5. Sama' Baqiyyah dari Thawr pada riwayat lain tidak otomatis mengubah 'an'anah pada hadis Ibn Majah.
+6. Bagian ini hanya audit dua perawi dan dua sambungan sanad; belum menjadi kesimpulan akhir atas seluruh jalur atau derajat hadis.
+
