@@ -776,3 +776,16 @@ Al-Mizzi, *Tahdhib al-Kamal*, 31/521, [book 3722, page 17070](https://shamela.ws
 ```
 
 Artinya, Muhammad bin al-Mundhir bin Sa'id bin Abi al-Jahm al-Qabusi adalah ayah al-Mundhir bin Muhammad. Ini menguatkan identifikasi genealogis al-Mundhir pada al-Isfahani no.373 dengan keluarga al-Qabusi. Kutipan tersebut merupakan keterangan nasab dalam biografi Yahya, bukan jarh/ta'dil al-Mundhir. Abu Hatim pada halaman yang sama menilai Yahya bin Muhammad bin 'Abbad «ضعيف الحديث»; penilaian itu tidak boleh dipindahkan kepada al-Mundhir.
+
+## 15. Register sumber rijal Umar bin Harun al-Balkhi
+
+| Kitab | Lokasi | Halaman Shamela | Hasil |
+|---|---|---|---|
+| *al-Jarh wa al-Ta'dil*, Ibn Abi Hatim | 6/140–141, no.765 | [pages 2644–2645](https://shamela.ws/book/2170/2644) | Dibaca langsung; mencatat guru Ibn Jurayj, muridnya, kritik Ibn al-Mubarak atas klaim sama' Umar dari Ja'far, jarh Ibn Ma'in dan Abu Hatim, serta beberapa laporan lain. |
+| *Tahdhib al-Kamal*, al-Mizzi | 21/521–527 | [pages 11169–11175](https://shamela.ws/book/3722/11169) | Dibaca langsung; mencantumkan Thawr bin Yazid di antara guru Umar («روى عن»), serta mengumpulkan penilaian kritikus yang berbeda. |
+
+### Ringkasan yang harus dijaga
+
+- Hubungan periwayatan Umar dari Thawr disebut jelas dalam biografi al-Mizzi. Namun, lafaz «روى عن» tidak sama dengan pernyataan «سمع من».
+- Kritik Ibn al-Mubarak yang dicatat Ibn Abi Hatim berkaitan dengan klaim Umar mendengar dari Ja'far bin Muhammad. Jangan memindahkan masalah khusus itu kepada hubungan Umar–Thawr.
+- Ibn Ma'in dan Abu Hatim memberikan jarh serius terhadap Umar. Ada pula laporan pujian atau penilaian lebih ringan dari beberapa pihak; semuanya harus ditulis dengan atribusi.
