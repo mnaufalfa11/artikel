@@ -291,3 +291,15 @@ Audit rijal: Ibn Abi Hatim, al-Jarh wa al-Ta'dil 5/339–340 (https://shamela.ws
 Suwayd bin Sa'id dinilai Abu Hatim sebagai «صدوق كثير التدليس» (al-Jarh wa al-Ta'dil 4/240; https://shamela.ws/book/2170/1824). Al-Dhahabi mencatat perubahan hafalan setelah tua dan buta serta perbedaan penilaian (Mizan al-I'tidal 2/248–249; https://shamela.ws/book/1692/915). Dalam sanad yang diperiksa, Suwayd memakai lafaz eksplisit «حدثنا/حدثني» dari 'Abd al-Rahim; cacat utama tetap 'Abd al-Rahim yang sangat lemah.
 
 **Kesimpulan sesi:** hadis empat/lima malam adalah jalur tersendiri dan tidak dapat dijadikan penguat otomatis hadis Ibn Majah no. 1782. Varian al-Daraqutni tentang Makhul juga jalur berbeda dan bentuk mahfuznya mauquf. Matriks sanad dan analisis musthalah telah diperbarui; Tahap 2 masih berjalan, Tahap 3 dan 4 diperbarui sebagian, Tahap 5–7 belum selesai. Rincian lengkap tersimpan di dokumen 07-audit-riwayat-muadh-dan-hadis-empat-malam.md.
+
+
+## 2026-12-27 — Audit riwayat Baqiyyah dari Tsaur
+
+### Temuan baru
+- Al-Bayhaqi, *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270), memuat sanad «حدثنا بقية، حدثني ثور بن يزيد». Ini bukti sama‘ eksplisit Baqiyyah dari Tsaur pada hadis lain.
+- Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), mencatat jalur Ibn Musaffa → Baqiyyah → Tsaur → Aban → Anas pada hadis lain. Ibn Musaffa adalah murid Baqiyyah yang juga muncul pada sanad Ibn Majah no. 1782.
+- Ibn ‘Adi menyebut varian «عن بقية عن ثور عمن حدثه عن أنس». Perawi yang tidak disebut berada setelah Tsaur, bukan antara Baqiyyah dan Tsaur.
+- Ibn ‘Adi, *al-Kamil* 5/517 (https://shamela.ws/book/12579/2633), mencatat contoh lain Baqiyyah meriwayatkan dari Tsaur pada hadis yang berbeda.
+
+### Batas kesimpulan
+Sama‘ Baqiyyah dari Tsaur pada riwayat lain terbukti. Akan tetapi, sanad Ibn Majah no. 1782 masih menggunakan «عن ثور», dan tidak ditemukan sama‘ eksplisit pada hadis tersebut. Temuan ini juga tidak membuktikan bahwa Umar bin Harun adalah guru yang digugurkan Baqiyyah. Rincian disimpan dalam dokumen 08-audit-riwayat-baqiyyah-dari-tsaur.md.
