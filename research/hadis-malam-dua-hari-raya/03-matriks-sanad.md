@@ -181,17 +181,17 @@ Al-Albani, *Silsilat al-Ahadith al-Da‘ifah* no. 521 (2/11; https://shamela.ws/
 **Status J-01:** jalur paralel Umar dari Tsaur terbukti; dugaan Umar sebagai perantara yang digugurkan Baqiyyah masuk akal sebagai inferensi al-Albani, tetapi belum ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur untuk hadis ini. Jangan menuliskannya sebagai fakta yang sudah terbukti.
 
 
-## Pembaruan J-01: bukti sama‘ Baqiyyah dari Tsaur pada riwayat lain
+## Pembaruan J-01: bukti sama‘ Baqiyyah dari Tsaur pada riwayat lain — koreksi
 
-Al-Bayhaqi, *Syu‘ab al-Iman* 6/489, halaman digital 3270 (https://shamela.ws/book/10660/3270), memuat redaksi eksplisit:
-```arabic
-حدثنا بقية، حدثني ثور بن يزيد
-```
-Ini membuktikan bahwa Baqiyyah pernah menerima riwayat langsung dari Tsaur pada hadis lain.
+Riwayat *Syu‘ab al-Iman* 6/489 (https://shamela.ws/book/10660/3270) sebelumnya dicatat sebagai bukti «حدثني ثور». Namun, riwayat itu ternyata sama dengan hadis perdagangan yang dikritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151, 3/636–637 (https://shamela.ws/book/1350/1874; https://shamela.ws/book/1350/1875). Abu Hatim menyatakan Abu Taqi tidak ضبط riwayat Baqiyyah dan «وكان بقية لا يذكر الخبر في مثل هذا». Catatan kaki editor menjelaskan bahwa Baqiyyah meriwayatkannya secara mu‘an‘an dan lafaz sama‘ dari Tsaur keliru dinisbatkan Abu Taqi. Karena itu, *Syu‘ab* 6/489 tidak lagi dihitung sebagai bukti sama‘ yang mapan.
 
-Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), juga mencatat riwayat Ibn Musaffa → Baqiyyah → Tsaur → Aban → Anas. Ibn Musaffa adalah murid Baqiyyah yang sama pada sanad Ibn Majah no. 1782, tetapi matannya berbeda. Ibn ‘Adi menyebut varian lain «عن بقية عن ثور عمن حدثه عن أنس»; perantara yang tidak disebut berada setelah Tsaur, bukan antara Baqiyyah dan Tsaur.
+Bukti lain yang masih tercatat:
+- *Al-Tamhid* 6/552 (https://shamela.ws/book/236/3709) memuat jalur Musa bin Mu‘awiyah → Baqiyyah dengan lafaz «حدثني ثور».
+- *Al-Sunan al-Kubra* al-Bayhaqi 19/469, no. 19474 (https://shamela.ws/book/148486/11147) memuat jalur Ya‘qub bin Sufyan → Muhammad bin al-Mushaffa → Baqiyyah dengan lafaz «حدثني ثور». Al-Bayhaqi kemudian menilai sanad hadis larangan daging kuda tersebut mudtarib.
 
-**Implikasi matriks:** hubungan Baqiyyah–Tsaur secara umum terbukti dan bukan sekadar asumsi. Akan tetapi, sanad Ibn Majah no. 1782 tetap mu‘an‘an («عن ثور»), bukan «حدثني ثور». Sama‘ pada riwayat lain tidak otomatis menghapus persoalan ‘an‘anah pada hadis ini. Tidak ada bukti dari temuan ini bahwa Umar bin Harun adalah guru yang digugurkan Baqiyyah dalam hadis dua malam Id.
+Dua sumber tersebut memberi dukungan tekstual atas pernyataan sama‘ Baqiyyah dari Tsaur pada riwayat lain, tetapi bukan pada hadis Ibn Majah no. 1782. Kritik al-Bayhaqi terhadap idtirab sanad riwayat daging kuda juga harus tetap dicantumkan. Ibn ‘Adi, *al-Kamil* 2/313–314 (https://shamela.ws/book/12579/785), mencatat jalur Baqiyyah dari Tsaur pada hadis lain, tetapi bentuk yang dikutip adalah «عن بقية عن ثور» dan bukan bukti lafaz sama‘.
+
+**Implikasi matriks:** hubungan periwayatan Baqiyyah–Tsaur secara umum mempunyai dukungan, tetapi sanad Ibn Majah no. 1782 tetap mu‘an‘an («عن ثور»). Sama‘ pada riwayat lain tidak otomatis menyelesaikan ‘an‘anah pada hadis ini. Tidak ada bukti dari temuan tersebut bahwa Umar bin Harun adalah guru yang digugurkan Baqiyyah.
 
 
 ## Pembaruan rijal J-01: Muhammad bin al-Mushaffa
