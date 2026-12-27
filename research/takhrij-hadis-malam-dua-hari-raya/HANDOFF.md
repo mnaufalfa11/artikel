@@ -1,0 +1,31 @@
+# HANDOFF — Takhrij Hadis Menghidupkan Dua Malam Hari Raya
+
+**Status:** ruang kerja terpisah baru dibuat; migrasi materi belum selesai.  
+**Tanggal:** 2026-12-27
+
+## Tujuan proyek
+Melakukan takhrij menyeluruh dan menilai derajat hadis berdasarkan inventarisasi seluruh jalur, variasi matan, sumber primer, rijal, kesinambungan sanad, dan kemungkinan penguatan.
+
+## Batas penting
+Jangan menyamakan proyek ini dengan proyek pengujian penilaian al-Albani. Pertanyaan apakah Baqiyyah menerima hadis dari Umar bin Harun lalu menggugurkan namanya adalah fokus khusus proyek kedua. Data sanad yang sama boleh menjadi bukti sumber, tetapi kesimpulan kedua proyek tetap terpisah.
+
+## Titik awal
+Arsip lama berada di ../hadis-malam-dua-hari-raya/. Arsip tersebut berjudul dan berfokus pada pengujian penilaian al-Albani, tetapi memuat bahan yang lebih luas dan beberapa audit jalur yang dapat berguna untuk takhrij. Belum dilakukan migrasi terverifikasi atas dokumen-dokumen itu.
+
+## Tugas aktif
+1. Audit isi seluruh dokumen arsip lama dan klasifikasikan per bagian, bukan hanya per file.
+2. Tandai setiap bagian sebagai: (A) data sumber primer bersama, (B) data rijal bersama, (C) analisis takhrij, (D) analisis khusus al-Albani, atau (E) catatan pengelolaan.
+3. Susun inventaris seluruh jalur hadis yang relevan, termasuk jalur dengan sahabat/matan berbeda dan riwayat yang hanya serupa tema.
+4. Migrasikan materi A, B, dan C ke dokumen proyek ini dengan mencantumkan sumber file dan heading asal. Jangan salin bagian D sebagai kesimpulan takhrij.
+5. Verifikasi ulang setiap kutipan sumber primer yang dipindahkan melalui MCP Shamela.
+6. Setelah migrasi, buat checklist dan matriks sanad mandiri. Tetapkan tugas riset berikutnya setelah audit isi selesai.
+
+## Hal yang jangan dilakukan
+- Jangan menyatakan seluruh penelitian takhrij telah selesai.
+- Jangan memutuskan derajat akhir hadis sebelum inventaris jalur selesai.
+- Jangan menganggap semua riwayat tentang malam Id sebagai satu hadis atau jalur penguat.
+- Jangan menghapus, memindahkan, atau menimpa dokumen arsip lama selama migrasi.
+- Jangan menganggap dugaan al-Albani sebagai fakta sanad.
+
+## Prosedur penutupan sesi
+Catat sumber yang dibaca, hasil, koreksi, batas kesimpulan, file yang diubah, commit, dan tugas berikutnya. Fetch ulang semua file yang diubah. Perbarui HANDOFF terakhir.
