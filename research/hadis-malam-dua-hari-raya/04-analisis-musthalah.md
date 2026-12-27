@@ -232,3 +232,20 @@ Belum. Ada beberapa penghalang:
 Jadi M-02 dan M-03 dicatat sebagai riwayat tematik yang berkaitan, tetapi bukan mutaba'ah/syahid yang layak dipakai untuk menaikkan hadis Ibn Majah sebelum penelitian lebih lanjut. M-01 juga harus dipisahkan karena al-Daraqutni sedang membahas jalur Makhul dan menyatakan bentuk mahfuz mauquf.
 
 **Batas:** audit ini menguatkan pemetaan jalur Mu'adz, tetapi belum menuntaskan Tahap 2. Tidak ada perubahan terhadap status akhir hadis Ibn Majah; kesimpulan final belum ditetapkan.
+
+## Pembaruan analisis: kekuatan dan batas dugaan tadlis Baqiyyah (2026-12-27)
+
+Pembacaan langsung al-Albani no. 521 dan no. 5163 menunjukkan bahwa argumentasinya berkembang dari «فلا أستبعد» (tidak saya anggap mustahil) menjadi «فقد تعين الآن الكذاب الذي يمكن أن يكون بقية تلقاه عنه» (kini teridentifikasi orang yang mungkin diterima Baqiyyah darinya). Frasa «يمكن أن يكون» tetap menunjukkan kemungkinan, bukan kepastian transmisi yang disaksikan sanad eksplisit.
+
+Al-Isfahani no. 373 memang memuat jalur Umar bin Harun → Tsaur → Khalid → Abu Umamah dengan matan dua malam Id yang sama. Ini memberi dasar komparatif yang relevan bagi dugaan al-Albani. Namun, jalur Ibn Majah tetap hanya menulis Baqiyyah «عن ثور». Tidak ada sumber primer yang telah ditemukan dalam audit ini yang menuliskan Baqiyyah → Umar bin Harun → Tsaur untuk hadis tersebut.
+
+Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 2/434–435, biografi no. 1728, halaman digital 839–840 (https://shamela.ws/book/2170/839), menghimpun penilaian tentang Baqiyyah. Di antaranya:
+- Ibn Ma‘in: jika meriwayatkan dari perawi-perawi yang tidak dikenal, riwayatnya tidak diterima; jika menyamarkan nama orang, «فليس يساوي شيئا».
+- Ahmad bin Hanbal: jika ia meriwayatkan dari orang-orang yang tidak dikenal, jangan diterima.
+- Abu Hatim: «يكتب حديث بقية ولا يحتج به».
+- Abu Zur‘ah: cacat utamanya banyak meriwayatkan dari majhul; jika ia meriwayatkan dari perawi tsiqah, ia tsiqah.
+- Abu Mas‘har: «بقية أحاديثه ليست نقية فكن منها على تقية».
+
+Keterangan ini menguatkan perlunya pemeriksaan khusus terhadap guru yang disembunyikan atau tidak dinamai dalam periwayatan Baqiyyah. Akan tetapi, penilaian umum tentang kebiasaan Baqiyyah tidak mengidentifikasi guru pada hadis ini. Tidak boleh menyimpulkan bahwa guru yang dihapus pasti Umar hanya karena Umar memiliki jalur paralel yang sama.
+
+**Rumusan sementara:** ‘an‘anah Baqiyyah pada sanad Ibn Majah adalah cacat yang nyata menurut kaidah yang telah dicatat; Umar bin Harun merupakan kandidat perantara yang diajukan al-Albani berdasarkan jalur paralel. Identitas kandidat dan bukti bahwa ia benar-benar menjadi perantara adalah dua klaim berbeda. Klaim kedua belum terverifikasi.
