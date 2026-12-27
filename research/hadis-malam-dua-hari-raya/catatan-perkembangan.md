@@ -324,3 +324,14 @@ Pencarian frasa Baqiyyah dari Umar belum menemukan sanad eksplisit Baqiyyah → 
 ## 2026-12-27 — Sumber lebih awal jalur Umar
 
 Ditemukan *Tartib al-Amali al-Khamisiyyah* al-Syajari 2/69, no. 1617 (https://shamela.ws/book/9392/445), yang memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada matan malam Id. Jalur sebelum Umar melalui Ja‘far bin Ahmad → Abu Humayd, berbeda dari jalur al-Isfahani. Ini memperkuat dokumentasi jalur Umar dari Tsaur, tetapi belum membuktikan Baqiyyah meriwayatkan dari Umar. Identitas Abu Humayd masih perlu diperiksa. Catatan lengkap ada pada dokumen 11.
+
+
+## 2026-12-27 — Audit tambahan Umar bin Harun, Baqiyyah, dan Abu Humayd
+
+Dibaca langsung al-Bayhaqi, *al-Sunan al-Kubra* 19/469, no. 19474–19475. Pada hadis larangan daging kuda, Muhammad bin al-Mushaffa meriwayatkan dari Baqiyyah dengan lafaz «حدثنا بقية، حدثني ثور بن يزيد». Pada bagian yang sama al-Bayhaqi mencatat jalur Umar bin Harun dari Tsaur. Ini hanya pembanding pada hadis lain; tidak membuktikan Baqiyyah menerima hadis malam Id dari Umar.
+
+Dibaca langsung al-Dhahabi, *Mizan al-I'tidal* 3/229. Al-Dhahabi menukil kritik Ahmad bin Hanbal terhadap Umar bin Harun dan menyimpulkan: «وكان من أوعية العلم على ضعفه وكثرة مناكيره، وما أظنه ممن يتعمد الباطل». Dengan demikian, teks al-Dhahabi mengakui kelemahan dan banyaknya riwayat munkar, tetapi tidak menganggap Umar sengaja membuat kebatilan. Ini harus dibedakan dari penilaian kritikus lain yang menyebutnya matruk.
+
+Pencarian «أبو حميد» pada salinan Syamilah *ما لم ينشر من الأمالي الشجرية* tidak menghasilkan hasil. Salinan tersebut bukan *Tartib al-Amali al-Khamisiyyah* yang memuat sanad no. 1617. Karena itu, identitas Abu Humayd tetap belum terpecahkan; hasil pencarian nihil tidak boleh dianggap bukti bahwa ia tidak dikenal atau tidak ada dalam kitab sumber.
+
+Rincian, batas inferensi, dan tugas berikutnya dicatat di [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md).
