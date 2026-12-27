@@ -398,3 +398,10 @@ Koreksi kandidat sebelumnya: Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarr
 Pencarian «أبو حميد» dalam *Tabaqat al-Muhaddithin* Abu al-Shaykh menemukan Abu Humayd al-Himsi pada jilid 4 halaman 208 (https://shamela.ws/book/4182/1894), tetapi ia muncul dalam sanad lain dari Musa bin Ayyub dan Damrah, bukan jalur Umar bin Harun. *Al-Kuna wa al-Asma* al-Dulabi juga menyebut beberapa tokoh lain dengan kunyah Abu Humayd, antara lain Abu Humayd al-Sa'idi, Ahmad bin Muhammad bin al-Mughira al-Himsi, Qatadah bin al-Fudayl, dan 'Isam bin 'Amr. Belum ada dasar untuk menyamakan salah satu dari mereka dengan Abu Humayd pada sanad al-Syajari.
 
 Pencarian «أبو حميد عمر بن هارون» menghasilkan 12 halaman, tetapi belum mengungkap nama lengkap perawi tersebut. Kesimpulan tentang dugaan Baqiyyah menerima hadis dari Umar tidak berubah: belum ada sanad eksplisit Baqiyyah → Umar → Tsaur pada hadis ini.
+
+
+## 2026-12-27 — Kandidat Abu Humayd al-Himsi
+
+*Al-Kuna wa al-Asma* al-Dulabi 1/401 no. 714 dan 1/439 no. 785 menyebut «أبو حميد أحمد بن محمد بن المغيرة» (pada satu tempat ditambah «بن سنان»). *Al-Kamal fi Asma' al-Rijal* 3/95–96 no. 1383 menyebutnya dengan beberapa varian nama, serta daftar guru: Mu'awiyah bin Hafs, Abd al-Quddus bin al-Hajjaj, Yahya bin Sa'id al-'Attar, al-Mu'afa bin 'Imran, Haywah bin Shurayh, dan 'Uthman bin Sa'id bin Kathir bin Dinar. Daftar itu tidak menyebut Umar bin Harun.
+
+Dalam *Tartib al-Amali* al-Syajari 1/79 no. 294, ada perawi «أبو حميد الحمصي» yang meriwayatkan dari Musa bin Ayyub. Karena no. 1617 pada 2/69 hanya menyebut «أبو حميد» tanpa nisbah, Ahmad bin Muhammad al-Mughira al-Himsi menjadi kandidat yang perlu diuji, tetapi belum dapat dipastikan sebagai orang yang sama. Pencarian belum menemukan sanad eksplisit yang menghubungkannya dengan Umar bin Harun. Identitas Abu Humayd no. 1617 tetap terbuka.
