@@ -291,7 +291,7 @@ Audit rijal tambahan:
 - *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234 (https://shamela.ws/book/5950/73) menyebut al-Mundhir bin Muhammad al-Qabusi: «متروك».
 - *Lisan al-Mizan* 8/153–154 (https://shamela.ws/book/36357/4335) menghubungkan al-Qabusi dengan entri sebelumnya «منذر بن محمد بن المنذر» menurut tarjih Ibn Hajar, dan mengutip nama lengkap dari *Rijal al-Najashi*. Dengan demikian, pengaitan perawi no. 373 dengan al-Mundhir al-Qabusi kuat, tetapi tetap catat bahwa Ibn Hajar memakai ungkapan «فيما أرى».
 - Umar bin Harun al-Balkhi juga telah ditetapkan matruk dalam audit rijal sebelumnya.
-- Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi muncul dalam sanad lain pada *al-Tawalat* 2/656 no. 179 (https://shamela.ws/book/30195/640), tetapi penilaian rijal khususnya belum ditemukan.
+- Al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* 2/656 no. 179 (https://shamela.ws/book/30195/640) menulis «أحمد بن محمد بن عثمان». Ini varian yang mungkin merujuk orang sama, tetapi perbedaan nasab harus dicatat; identitasnya belum dipastikan dan penilaian rijal khusus belum ditemukan.
 - Ahmad bin Musa al-Asadi belum teridentifikasi. Jangan menyamakannya dengan Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi hanya karena sebagian nama sama.
 
 **Kesimpulan J-06:** terdapat sekurang-kurangnya dua perawi dengan kritik sangat keras, al-Mundhir al-Qabusi dan Umar bin Harun. Jalur ini sangat lemah sebagai jalur mandiri dan tidak dapat dianggap penguat yang kuat bagi jalur Ibn Majah. Jalur J-06 bertemu dengan J-01 pada Thawr dan rangkaian setelahnya; ini tidak membuktikan Baqiyyah meriwayatkan dari Umar.
