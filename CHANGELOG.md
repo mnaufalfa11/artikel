@@ -135,3 +135,11 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 
 - Menambahkan `PROJECT_CONTEXT.md`, `ROADMAP.md`, `CHANGELOG.md`, dan `SESSION_NOTES.md`.
 - Mencatat keputusan landing page, navigasi minimal, dan dropdown kategori dinamis.
+
+### Lanjutan audit identitas Abu Humayd pada sanad al-Syajari no. 1617
+
+- Membaca *Juz' min Hadith Ibn Shahin* hlm. 351 no. 17 dan memastikan kemiripan nama Muhammad bin Harun bin Humayd tidak membuktikan hubungan Baqiyyah dengan Umar bin Harun.
+- Menemukan dalam *Tarikh Dimashq* 30/333 bahwa Ja'far bin Ahmad bin Faris al-Asbahani meriwayatkan dari Ahmad bin Abi Humayd al-Aydhaji.
+- Memisahkan Ahmad bin Abi Humayd al-Aydhaji dari kunyah «أبو حميد» pada sanad al-Syajari no. 1617.
+- Memperbarui dokumen 15, checklist status penelitian, catatan perkembangan, dan SESSION_NOTES.md.
+- Kesimpulan tetap: identitas Abu Humayd no. 1617 belum terverifikasi; tidak ada perubahan pada derajat hadis atau kesimpulan tentang dugaan tadlis Baqiyyah.
