@@ -1,0 +1,83 @@
+# Matriks Sanad dan Hubungan Antarrute
+
+**Status:** matriks awal; belum mencakup seluruh jalur yang mungkin ada.  
+**Tanggal:** 2026-12-27  
+**Dasar:** sumber primer yang dibaca langsung dan data rijal yang ditautkan pada register sumber.  
+**Aturan:** penilaian perawi ditulis dengan atribusi. Matriks tidak menetapkan derajat akhir hadis. Kemiripan tema, titik temu sanad, atau penyebutan malam Fitri tidak otomatis menjadikan satu riwayat sebagai syahid bagi riwayat lain.
+
+## 1. Riwayat inti dua malam Id
+
+| ID | Sumber | Sahabat | Sanad dari sumber | Matan ringkas | Status pada sumber |
+|---|---|---|---|---|---|
+| A-01 | Ibn Majah no. 1782, 1/567 | Abu Umamah | Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa → Baqiyyah → Tsaur → Khalid bin Ma'dan → Abu Umamah | «من قام ليلتي العيدين محتسبا لله...» | Marfu' |
+| A-02 | Al-Isfahani no. 373, 1/314 | Abu Umamah | Muhammad bin Ahmad bin Harun → Abu Bakr Ibn Mardawayh → Ahmad bin Muhammad Uthman al-Sayd al-Kufi → al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa al-Asadi → Umar bin Harun → Tsaur → Khalid → Abu Umamah | «من أحيا ليلتي العيد إيمانا واحتسابا...» | Marfu' |
+| A-03 | Al-Syajari no. 1617, 2/69 | Abu Umamah | Abu Tahir 'Abd al-Karim → 'Abd Allah bin Muhammad bin Ja'far bin Hayyan → Ja'far bin Ahmad → Abu Humayd → Umar bin Harun → Tsaur → Khalid → Abu Umamah | «من قام ليلتي العيد إيمانا واحتسابا...» | Marfu' dalam bentuk atsar yang dinisbatkan kepada Nabi |
+| A-04 | Al-Tabarani, al-Mu'jam al-Awsat no. 159, 1/57 | 'Ubadah bin al-Samit | Ahmad bin Yahya bin Khalid bin Hayyan → Hāmid bin Yahya al-Balkhi → Jarir bin 'Abd al-Hamid → Umar bin Harun → Tsaur → Khalid → 'Ubadah | «من صلى ليلة الفطر والأضحى...» | Marfu'; al-Tabarani menyebut Umar satu-satunya yang meriwayatkan dari Tsaur dalam riwayat ini dan Jarir tafarrud dengannya |
+
+Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-jalur.md), sedangkan metadata pembacaan ada dalam [02-sumber-primer.md](02-sumber-primer.md).
+
+## 2. Riwayat lain yang terkait tema, tetapi sanadnya berbeda
+
+| ID | Sumber | Sahabat/ujung sanad | Sanad ringkas | Status dan batas |
+|---|---|---|---|---|
+| B-01 | Al-Daraqutni, *al-'Ilal* no. 2703, 12/269 | Makhul dari Abu Umamah; varian lain disandarkan kepada Mu'adz | Bentuk yang dinilai mahfuz: Jarir → Tsaur → Makhul → Abu Umamah, mauquf pada Makhul. Varian Umar: Umar bin Harun → Jarir → Tsaur → Makhul, lalu disandarkan kepada Mu'adz secara marfu'. | Al-Daraqutni menulis «والمحفوظ أنه موقوف عن مكحول». Ini bukan sanad Ibn Majah yang melalui Khalid bin Ma'dan. |
+| B-02 | Al-Bayhaqi, *al-Sunan al-Kubra* edisi al-'Ilmiyyah no. 6293, 3/445 | Abu al-Darda | Muhammad bin Musa bin al-Fadl → Abu al-'Abbas al-Ashamm → al-Rabi' → al-Syafi'i → Ibrahim bin Muhammad → Tsaur → Khalid → Abu al-Darda | Mauquf pada Abu al-Darda. Sesudahnya al-Bayhaqi mengutip perkataan al-Syafi'i «بلغنا» tentang lima malam; bagian itu bukan sanad marfu' riwayat Abu al-Darda. |
+| B-03 | Al-Isfahani no. 374, 1/314 | Mu'adz bin Jabal | Abu al-Fath al-Sahhaf → Abu Sa'id al-Naqqash → Abu Dharr al-Kindi → al-Husayn bin Ahmad al-Maliki → Suwayd bin Sa'id → 'Abd al-Rahman bin Zayd → ayahnya → Wahb bin Munabbih → Mu'adz | Marfu'; matan lima malam. Nama yang tertulis adalah 'Abd al-Rahman bin Zayd. Jangan disamakan dengan 'Abd al-Rahim. |
+| B-04a | Ibn al-Jawzi no. 934, 2/77–78 | Mu'adz bin Jabal | Zahir bin Tahir → Abu Sa'd al-Kamrudi → Ibn Sa'id al-Basri → Muhammad bin Idris → Suwayd bin Sa'id → 'Abd al-Rahim bin Zayd al-'Ammi → ayahnya → Wahb bin Munabbih → Mu'adz | Marfu'; matan empat malam. Ibn al-Jawzi menyatakan «هذا حديث لا يصح». |
+| B-04b | Ibn 'Asakir, *Tarikh Dimashq* 43/93 | Mu'adz bin Jabal | Ishaq Ibrahim bin Muhammad al-Mutahhari → 'Abd Allah bin Abi Yahya → Abu Ya'qub al-Bahri al-Jurjani → 'Ali bin Nasir → Suwayd bin Sa'id → 'Abd al-Rahim bin Zayd → ayahnya → Wahb → Mu'adz | Matan empat malam; inti sanad sama dengan B-04a setelah Suwayd. |
+| B-04c | Ibn Qudamah, *Fadl Yawm al-Tarwiyah wa 'Arafah* no. 15 | Mu'adz bin Jabal | Abu 'Amr Ahmad bin Muhammad al-Shiraji → Abu Labid Muhammad bin Idris → Suwayd bin Sa'id → 'Abd al-Rahim bin Zayd → ayahnya → Wahb → Mu'adz | Matan empat malam; inti sanad sama dengan B-04a setelah Suwayd. |
+
+### Catatan komparasi
+
+1. A-01, A-02, dan A-03 sampai kepada Abu Umamah melalui Tsaur → Khalid. A-02 dan A-03 menyertakan Umar bin Harun pada jalur yang tercatat, sedangkan A-01 menyebut Baqiyyah dengan lafaz «عن ثور».
+2. A-04 memiliki sahabat berbeda, yaitu 'Ubadah bin al-Samit. Al-Tabarani menyebut Umar bin Harun pada sanadnya. Data ini tidak membuktikan Baqiyyah menerima hadis dari Umar.
+3. B-01 berbeda pada guru di bawah Tsaur: Makhul, bukan Khalid bin Ma'dan. Al-Daraqutni menyebut bentuk yang mahfuz mauquf pada Makhul.
+4. B-02 berhenti pada Abu al-Darda dan tidak boleh digabung sebagai jalur marfu' Abu Umamah.
+5. B-03 dan B-04 menyebut sejumlah malam, bukan hanya dua malam Id. B-04a–c bertemu pada inti sanad yang sama setelah Suwayd; tiga pencantuman itu bukan tiga jalur independen setelah titik tersebut.
+6. B-03 menulis 'Abd al-Rahman bin Zayd, sedangkan B-04 menulis 'Abd al-Rahim bin Zayd. Al-Mizzi mencantumkan keduanya sebagai dua putra Zayd yang berbeda.
+
+## 3. Titik kritik rijal yang telah teridentifikasi
+
+| Perawi | Jalur | Data dari sumber rijal yang telah dibaca | Status pemeriksaan |
+|---|---|---|---|
+| Baqiyyah bin al-Walid | A-01 | Ibn Hajar menempatkannya pada tingkat keempat mudallis. Definisi tingkat ini menyatakan riwayat tidak dijadikan hujah kecuali sama' dinyatakan eksplisit pada riwayat yang dinilai. | Data kaidah tercatat; A-01 memakai «عن ثور». |
+| Muhammad bin al-Mushaffa | A-01 | Penilaian beragam; Abu Hatim menyebut «صدوق», Ibn Hajar «صدوق له أوهام وكان يدلس». Pada A-01 ia berkata «حدثنا بقية». | Ada dokumen khusus di arsip Proyek B; migrasi data rijal belum lengkap. |
+| al-Mundhir bin Muhammad bin al-Mundhir | A-02 | Ibn Hajar menghubungkan entri ini dengan al-Mundhir al-Qabusi; al-Daraqutni menukil «متروك». | Identifikasi kuat dengan catatan tarjih Ibn Hajar «فيما أرى». |
+| Ahmad bin Muhammad Uthman al-Sayd al-Kufi | A-02 | Ada varian penulisan dengan/ tanpa «بن» dalam sumber pembanding; biografi khusus belum ditemukan. | Belum terverifikasi. |
+| Ahmad bin Musa al-Asadi | A-02 | Catatan proyek lama mengidentifikasinya sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi dan menukil «صدوق» dari al-Daraqutni. | Perlu mengimpor ulang bukti sumber lengkap dari arsip dan memeriksa identitas sebelum final. |
+| Umar bin Harun | A-02, A-03, A-04, B-01 | Sejumlah kritikus menukil kritik sangat keras, termasuk «متروك الحديث» dari al-Nasa'i. | Data rijal telah diaudit dalam arsip B; perlu register silang pada A. |
+| Abu Humayd | A-03 | Disebut hanya dengan kunyah pada sanad no. 1617. Kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi terbukti sebagai perawi lain, tetapi belum terhubung kepada sanad no. 1617. | Belum teridentifikasi. |
+| Ahmad bin Yahya bin Khalid bin Hayyan | A-04 | Nasab dan kemunculan sebagai perawi diketahui; ta'dil khusus belum ditemukan pada kitab-kitab yang diperiksa. | Belum ada penilaian eksplisit. |
+| Hāmid bin Yahya al-Balkhi | A-04 | Abu Hatim menilainya «صدوق»; namanya pada teks al-Tabarani adalah حامد. | Identitas dan ta'dil ditemukan. |
+| Jarir bin 'Abd al-Hamid | A-04 | Dinilai tsiqah dalam sumber rijal; Abu Khaythama dinukil berkata «لم يكن يدلس». | Perlu mengimpor bukti rinci dari arsip B bila dipakai dalam analisis final. |
+| Khalid bin Ma'dan | A-01, A-02, A-03, A-04, B-02 | Dicatat tsiqah; ia meriwayatkan dari Abu Umamah. Pada jalur 'Ubadah, al-Mizzi menulis bahwa sama' dari 'Ubadah tidak disebutkan. | Perlu pisahkan masalah sambungan khusus A-04. |
+| 'Abd al-Rahim bin Zayd al-'Ammi | B-04 | Ibn Ma'in: «ليس بشيء»/«كذاب» pada nukilan berbeda; al-Juzajani «غير ثقة»; Abu Hatim «ترك حديثه»; al-Nasa'i «متروك الحديث»; Ibn Hajar «متروك». | Kritik keras terverifikasi melalui beberapa kitab rijal. |
+| Zayd al-'Ammi | B-03, B-04 | Abu Hatim: «ضعيف الحديث، يكتب حديثه ولا يحتج به»; al-Nasa'i: «ضعيف»; kritikus lain juga memberi jarh. | Lemah menurut penilaian ulama yang dikutip; bukan hasil penilaian mandiri. |
+| Suwayd bin Sa'id | B-03, B-04 | Arsip B mencatat kritik tentang tadlis dan perubahan hafalan setelah tua/buta serta variasi penilaian. | Perlu register silang dan pemeriksaan ulang sebelum analisis final. |
+| 'Abd al-Rahman bin Zayd | B-03 | Varian lima malam al-Isfahani. Tidak boleh dipindahkan kepadanya kritik untuk 'Abd al-Rahim. | Audit rijal khusus belum tuntas. |
+
+## 4. Hubungan jalur dan penguatan: status awal
+
+| Hubungan | Yang telah terverifikasi | Yang belum terbukti |
+|---|---|---|
+| A-01 dengan A-02/A-03 | Jalur Umar dari Tsaur ke Khalid dan Abu Umamah terdapat pada dua sumber; A-01 juga sampai ke Tsaur–Khalid–Abu Umamah melalui Baqiyyah. | Tidak ada sanad eksplisit bahwa Baqiyyah menerima hadis ini dari Umar lalu menggugurkannya. |
+| A-01 dengan A-04 | Sama-sama membahas malam Fitri/Id dan memiliki Umar → Tsaur → Khalid pada A-04. | Sahabat berbeda; kesamaan tema tidak otomatis menjadikannya syahid yang memenuhi syarat. |
+| A-01 dengan B-01 | Sama-sama menyebut malam Id dan Tsaur. | B-01 melalui Makhul, bukan Khalid; bentuk mahfuz menurut al-Daraqutni mauquf. |
+| A-01 dengan B-02 | Ada titik Tsaur → Khalid dan matan tentang malam Id. | B-02 mauquf pada Abu al-Darda; tidak otomatis menguatkan riwayat marfu'. |
+| A-01 dengan B-03/B-04 | Malam Fitri disebut sebagai bagian dari rangkaian beberapa malam. | Kesamaan tema tidak cukup untuk menjadikannya syahid bagi hadis dua malam Id. |
+| Baqiyyah dengan Tsaur | Beberapa riwayat lain mencatat lafaz sama' eksplisit; satu klaim dalam Syu'ab 6/489 tidak terjaga menurut kritik Abu Hatim dan catatan editor. | Sama' pada hadis Ibn Majah no. 1782 belum terbukti karena teksnya «عن ثور». |
+| Baqiyyah dengan Umar bin Harun | Jalur Umar dari Tsaur terbukti pada sumber lain. | Bukti langsung bahwa Baqiyyah menerima hadis malam Id dari Umar belum ditemukan. |
+
+## 5. Pekerjaan lanjutan matriks
+
+- [x] Catat sanad dan matan sumber inti A-01–A-04.
+- [x] Pisahkan varian Makhul/Mu'adz, Abu al-Darda, empat malam, dan lima malam.
+- [x] Baca langsung tiga sumber utama untuk hadis empat malam.
+- [x] Catat koreksi atas klaim sama' dalam Syu'ab al-Iman 6/489.
+- [ ] Lengkapi profil rijal seluruh perawi A-01–A-04 dari sumber yang telah dibaca, dengan kutipan dan halaman langsung.
+- [ ] Telusuri sumber primer lain untuk matan A-01 dan jalur yang mungkin berbeda.
+- [ ] Pastikan apakah ada jalur lain dari sahabat berbeda yang benar-benar membawa hadis yang sama, bukan hanya makna serupa.
+- [ ] Audit syarat mutaba'ah/syahid untuk setiap hubungan yang diusulkan.
+- [ ] Susun analisis derajat tiap sanad dan keseluruhan hadis setelah seluruh jalur relevan terkumpul.
+
+**Kesimpulan status:** matriks ini adalah pemetaan awal, bukan keputusan derajat. Jalur sangat lemah tidak dapat otomatis menjadi penguat; jalur yang bertemu pada perawi atau bertema sama perlu diperiksa kesamaan riwayat, independensi, dan keadaan perawinya terlebih dahulu.
