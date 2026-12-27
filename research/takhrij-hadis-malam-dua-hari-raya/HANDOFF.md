@@ -110,3 +110,15 @@ Berkas inventaris, register sumber primer, dan matriks telah diperluas dengan:
 - [03-matriks-sanad.md](03-matriks-sanad.md) telah diperbarui untuk membetulkan status dua perawi tersebut.
 
 **Status pekerjaan:** audit rijal A-02 belum selesai; identitas al-Sayd al-Kufi tetap belum terkonfirmasi. Jangan menyimpulkan derajat A-02 hanya dari identitas dua perawi ini.
+
+
+## Pembaruan pekerjaan 2026-12-27 — bukti nasab langsung al-Mundhir A-02
+
+Dibaca langsung *Tahdhib al-Kamal* 31/521, [book 3722, page 17070](https://shamela.ws/book/3722/17070). Dalam biografi Yahya bin Muhammad bin 'Abbad, al-Mizzi menyebut muridnya:
+«محمد بن المنذر بن سعيد بن أبي الجهم القابوسي، والد المنذر بن محمد».
+
+Keterangan ini menguatkan secara langsung bahwa ayah al-Mundhir bin Muhammad adalah Muhammad bin al-Mundhir bin Sa'id al-Qabusi. Ini mendukung identifikasi perawi A-02 «المنذر بن محمد بن المنذر» sebagai al-Mundhir al-Qabusi dan melengkapi penghubungan Ibn Hajar «وهو الذي قبله فيما أرى». Catatan di halaman yang sama bahwa Abu Hatim menilai Yahya «ضعيف الحديث» merujuk kepada Yahya, bukan kepada al-Mundhir.
+
+**Status al-Mundhir A-02:** identitas genealogis al-Qabusi kini didukung langsung oleh *Tahdhib al-Kamal*. Nukilan jarh al-Daraqutni tetap bervariasi dan harus dicatat masing-masing: «ليس بالقوي», «مجهول», «متروك/متروك الحديث».
+
+**Tugas aktif berikutnya:** lanjutkan pencarian identitas Ahmad bin Muhammad Uthman al-Sayd al-Kufi; audit apakah Ahmad al-Himār mempunyai penilaian jarh/ta'dil eksplisit; kemudian lanjutkan penghubung Abu Humayd no.1617 dan sumber primer tambahan untuk A-01–A-04.
