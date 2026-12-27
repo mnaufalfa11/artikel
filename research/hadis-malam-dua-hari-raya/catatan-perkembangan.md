@@ -423,3 +423,13 @@ Bukti identifikasi: *al-Kamal* 3/95–97 no. 1383 menyebut Ahmad bin Muhammad bi
 Tetapi no. 1617 hanya menyebut «أبو حميد» yang meriwayatkan dari Umar bin Harun. Daftar guru Ahmad al-Mughira dalam *Tahdhib al-Kamal* mencantumkan Musa bin Ayyub tetapi tidak mencantumkan Umar bin Harun (https://shamela.ws/book/3722/431). Ini indikasi negatif yang perlu dicatat, bukan bukti konklusif. Belum ditemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun. Ja'far bin Ahmad bin Faris wafat 289 H (https://shamela.ws/book/4182/1231), tetapi sumber yang dibaca belum menghubungkannya secara eksplisit dengan Ahmad al-Mughira sebagai guru.
 
 Dokumen 12 dan matriks 03 diperbarui dan diverifikasi. Status: Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
+
+
+
+## 2026-12-27 — Penelusuran lanjutan Ja'far bin Ahmad bin Faris
+
+Dibaca langsung biografi Ja'far bin Ahmad bin Faris dalam *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401: wafat 289 H, memiliki riwayat *al-Muwatta’* dari Ibn Mus'ab, dan banyak menulis hadis di Makkah, Basrah, Rayy, serta Asbahan (https://shamela.ws/book/4182/1231). Pada 3/621 no. 522, disebut Ahmad bin Muhammad bin Sa'id al-Mu'ayyan melakukan perjalanan bersama Ja'far dan Ja'far menuliskan hadis untuknya (https://shamela.ws/book/4182/1588).
+
+Kedua data tersebut mendukung konteks biografi dan jaringan Ja'far, tetapi tidak membuktikan bahwa Ja'far menerima hadis dari Ahmad bin Muhammad al-Mughira atau bahwa Abu Humayd no. 1617 adalah Ahmad al-Mughira. Pencarian terarah dalam *Tabaqat al-Muhaddithin* dan *Tahdhib al-Kamal* belum menemukan penghubung eksplisit Ja'far–Ahmad al-Mughira atau Ahmad al-Mughira–Umar bin Harun. Hasil nihil terbatas pada korpus digital dan frasa yang dicari.
+
+Status tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai. Rincian audit ditambahkan ke dokumen 12 dan matriks 03.
