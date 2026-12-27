@@ -46,7 +46,7 @@ Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-j
 | al-Mundhir bin Muhammad bin al-Mundhir | A-02 | Ibn Hajar, *Lisan al-Mizan* 8/153–154, menghubungkan entri «منذر بن محمد بن المنذر» dengan «منذر بن محمد القابوسي» dan menyatakan «وهو الذي قبله فيما أرى». Catatan editor mengutip *Rijal al-Najashi* dengan nama lengkap al-Qabusi. | Identifikasi kuat tetapi tetap tarjih Ibn Hajar, bukan kepastian tanpa sisa. Jarh yang dinukil melalui sumber berbeda: al-Daraqutni «ليس بالقوي» (Mizan 8763), «مجهول» (Mizan 8764), dan «متروك/متروك الحديث» (Su'alat al-Hakim no.234 serta riwayat al-Barqani). Semua atribusi harus dipertahankan. |
 | Ahmad bin Muhammad Uthman al-Sayd al-Kufi | A-02 | Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* 2/656 no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad lain dari Ibn Abi Awfa. Al-Sam'ani menjelaskan bahwa nisbah al-Saydalani dipakai banyak orang. | Identitas dua penyebutan masih mungkin tetapi belum terkonfirmasi; belum ditemukan biografi atau jarh/ta'dil khusus. Tokoh senama al-Nahrawani, al-Dimashqi, al-Thaqafi, dan Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi telah dibedakan. Jangan pindahkan penilaian mereka kepada A-02. |
 | Ahmad bin Musa al-Asadi | A-02 | Identitas sangat kuat sebagai Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi. Al-Daraqutni dan al-Sam'ani menyebut guru-gurunya Waddah bin Yahya, Makhul bin Ibrahim, Abu Nu'aym, dan selainnya; Ibn Makula menguatkan nama lengkap dan nisbahnya. | Identitas terkonfirmasi kuat. Belum ditemukan jarh atau ta'dil eksplisit untuk Ahmad al-Himār sendiri. Lafaz «كوفي صويلح» dalam Mizan 4/202 adalah penilaian Ahmad terhadap Musa bin Abi Habib, bukan terhadap dirinya. Frasa «لا بأس به» dalam biografi Awn bin Abi Juhaifah juga bukan penilaian atas Ahmad. |
-| Umar bin Harun | A-02, A-03, A-04, B-01 | Sejumlah kritikus menukil kritik sangat keras, termasuk «متروك الحديث» dari al-Nasa'i. | Data rijal telah diaudit dalam arsip B; perlu register silang pada A. |
+| Umar bin Harun | A-02, A-03, A-04, B-01 | Al-Mizzi, *Tahdhib al-Kamal* 21/521, mencantumkan Thawr bin Yazid di antara guru Umar («روى عن»). Ibn Abi Hatim 6/140–141 no.765 memuat jarh keras: Ibn Mubarak mengkritik klaim sama' Umar dari Ja'far bin Muhammad; Ibn Ma'in menyebutnya «ليس بشيء» dan dalam nukilan lain «كذاب»; Abu Hatim: «ضعيف الحديث». Ada pula nukilan pujian dari Abu 'Asim/Ahmad bin Sayyar dan Qutaybah, yang harus dicatat sebagai perbedaan penilaian. | Hubungan periwayatan Umar–Thawr tercatat dalam biografi; namun itu tidak membuktikan sama' eksplisit pada hadis ini karena jalur A-02/A-03/A-04 menggunakan «عن ثور». Kritik atas sama' Umar dari Ja'far tidak boleh dipindahkan sebagai bukti bahwa ia tidak mendengar Thawr. Umar tetap perawi yang mendapat jarh serius. |
 | Abu Humayd | A-03 | Disebut hanya dengan kunyah pada sanad no. 1617. Kandidat Ahmad bin Muhammad bin al-Mughira al-Himsi terbukti sebagai perawi lain, tetapi belum terhubung kepada sanad no. 1617. | Belum teridentifikasi. |
 | Ahmad bin Yahya bin Khalid bin Hayyan | A-04 | Nasab dan kemunculan sebagai perawi diketahui; ta'dil khusus belum ditemukan pada kitab-kitab yang diperiksa. | Belum ada penilaian eksplisit. |
 | Hāmid bin Yahya al-Balkhi | A-04 | Abu Hatim menilainya «صدوق»; namanya pada teks al-Tabarani adalah حامد. | Identitas dan ta'dil ditemukan. |
@@ -425,3 +425,43 @@ Pembacaan langsung *Tahdhib al-Kamal* al-Mizzi 31/521, [book 3722, page 17070](h
 Keterangan ini menguatkan nasab bahwa Muhammad bin al-Mundhir bin Sa'id al-Qabusi adalah ayah al-Mundhir bin Muhammad. Ini cocok dengan bentuk ringkas sanad A-02 «المنذر بن محمد بن المنذر» dan mendukung identifikasi perawi itu sebagai al-Mundhir al-Qabusi. Bukti ini berasal dari daftar perawi Yahya bin Muhammad bin 'Abbad, bukan dari suatu penilaian jarh/ta'dil atas al-Mundhir.
 
 Al-Mizzi pada halaman yang sama menukil Abu Hatim menilai Yahya bin Muhammad bin 'Abbad «ضعيف الحديث». Penilaian tersebut berlaku atas Yahya, bukan al-Mundhir, dan tidak boleh dipindahkan kepada al-Mundhir. Identitas al-Qabusi kini didukung oleh jalur nasab di *Tahdhib al-Kamal* dan penghubungan Ibn Hajar di *Lisan al-Mizan*; sedangkan variasi jarh al-Daraqutni tetap dicatat menurut sumbernya.
+
+## 13. Audit sumber rijal Umar bin Harun al-Balkhi (2026-12-27)
+
+### 13.1 Hubungan Umar bin Harun dengan Thawr bin Yazid
+
+Al-Mizzi, *Tahdhib al-Kamal* 21/521, [book 3722, page 11169](https://shamela.ws/book/3722/11169), pada daftar guru Umar bin Harun menulis:
+```arabic
+رَوَى عَنْ: ... وَثَوْرِ بْنِ يَزِيدَ الْحِمْصِيِّ، وَجَعْفَرِ بْنِ مُحَمَّدٍ الصَّادِقِ ...
+```
+
+Ini membuktikan bahwa hubungan periwayatan Umar dari Thawr dikenal dalam biografi perawi. Namun redaksi biografi adalah «روى عن», bukan «سمع من». Dengan demikian, ia menguatkan keberadaan relasi guru-murid, tetapi tidak membuktikan lafaz sama' eksplisit pada hadis tertentu.
+
+### 13.2 Jarh terhadap Umar dan kasus sama' dari Ja'far bin Muhammad
+
+Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 6/140–141, no.765, [pages 2644–2645](https://shamela.ws/book/2170/2644), memuat beberapa penilaian:
+- Ibn al-Mubarak mengkritik klaim Umar bin Harun mendengar dari Ja'far bin Muhammad. Riwayat ini disampaikan melalui Yahya bin al-Mughira al-Razi; teks menyebut Umar meriwayatkan sekitar enam puluh hadis dari Ja'far.
+- Ibn Ma'in dalam nukilan al-'Abbas al-Duri: «عمر بن هارون البلخي ليس بشيء».
+- Ibn Ma'in dalam nukilan lain melalui 'Ali bin al-Husayn bin al-Junayd: «عمر بن هارون كذاب».
+- Abu Hatim berkata: «هو ضعيف الحديث، نخسه ابن المبارك نخسة» dan menjelaskan keberatan Ibn al-Mubarak pada klaim Umar mendengar dari Ja'far setelah Ja'far wafat.
+- Ahmad bin Hanbal pada beberapa riwayat menyatakan ia banyak menulis hadis Umar tetapi tidak lagi meriwayatkan darinya; dalam nukilan lain ia tidak merasa mampu mengidentifikasi kesalahan tertentu tetapi menyebut keberatan Ibn Mahdi.
+- Abu Zur'ah menukil bahwa Ibrahim bin Musa meninggalkan periwayatan dari Umar karena orang-orang meninggalkan hadisnya.
+
+### 13.3 Penilaian yang berbeda
+
+Al-Mizzi, *Tahdhib al-Kamal* 21/524–527, [pages 11172–11175](https://shamela.ws/book/3722/11172), juga menukil laporan yang lebih ringan atau positif:
+- Abu 'Asim dikutip menyatakan Umar lebih baik dalam mengambil hadis dibanding Ibn al-Mubarak.
+- Ahmad bin Sayyar menyebut Umar banyak mendengar hadis dan meriwayatkan darinya sejumlah ahli hadis.
+- Ada laporan bahwa Qutaybah memuji dan menilainya.
+- Keterangan tentang sikap Ibn Mahdi juga datang dalam bentuk berbeda: sebagian meriwayatkan Ibn Mahdi mengkritik Umar, sementara Abu Raja' menukil bahwa Ibn Mahdi menyangkal pernah mengatakan hal buruk tentangnya.
+
+Catatan ini menunjukkan adanya perbedaan laporan dan evaluasi, bukan alasan menghapus jarh eksplisit dari Ibn Ma'in dan Abu Hatim. Sebaliknya, laporan kritik Umar dalam kasus klaim sama' dari Ja'far juga tidak boleh digeneralisasi menjadi bukti bahwa ia tidak pernah mendengar Thawr.
+
+### 13.4 Implikasi pada sanad A-02, A-03, dan A-04
+
+1. Al-Mizzi mencantumkan Thawr bin Yazid di antara guru Umar bin Harun. Hubungan periwayatan ini tidak asing dalam sumber rijal.
+2. Ketiga jalur A-02, A-03, dan A-04 memakai lafaz «عن ثور» setelah Umar. Biografi yang menyebut «روى عن ثور» tidak mengubah lafaz sanad tersebut menjadi sama' eksplisit.
+3. Kritik al-Mubarak terhadap sama' Umar dari Ja'far bin Muhammad adalah isu khusus hubungan Umar–Ja'far. Kritik tersebut tidak menjadi bukti langsung bahwa Umar tidak pernah mendengar Thawr.
+4. Meskipun ada laporan pujian, Umar tetap mendapat jarh serius dari Ibn Ma'in dan Abu Hatim. Penilaian sanad harus mempertimbangkan keseluruhan kritik dan tidak hanya mengutip satu laporan positif.
+
+**Status:** hubungan guru-murid Umar–Thawr terkonfirmasi melalui biografi al-Mizzi; sama' eksplisit Umar dari Thawr pada hadis-hadis A-02/A-03/A-04 belum ditemukan. Penilaian jarh Umar telah didokumentasikan dengan pembatas kasusnya.
