@@ -303,3 +303,12 @@ Suwayd bin Sa'id dinilai Abu Hatim sebagai «صدوق كثير التدليس» 
 
 ### Batas kesimpulan
 Sama‘ Baqiyyah dari Tsaur pada riwayat lain terbukti. Akan tetapi, sanad Ibn Majah no. 1782 masih menggunakan «عن ثور», dan tidak ditemukan sama‘ eksplisit pada hadis tersebut. Temuan ini juga tidak membuktikan bahwa Umar bin Harun adalah guru yang digugurkan Baqiyyah. Rincian disimpan dalam dokumen 08-audit-riwayat-baqiyyah-dari-tsaur.md.
+
+
+## 2026-12-27 — Audit rijal Muhammad bin al-Mushaffa
+
+Diperiksa langsung *al-Jarh wa al-Ta‘dil* Ibn Abi Hatim 8/104, *Tahdhib al-Kamal* al-Mizzi 26/465–468, *Tahdhib al-Tahdhib* Ibn Hajar 12/331–332, *Taqrib al-Tahdhib* no. 6304, dan *al-Majruhin* Ibn Hibban 1/88.
+
+Hasilnya menunjukkan penilaian beragam: Abu Hatim «صدوق», al-Nasa'i «صالح», Salih bin Muhammad menyebut ikhtilat/kekeliruan dan hadis munkar, sedangkan Ibn Hajar menilainya «صدوق له أوهام وكان يدلس». Ibn Hibban menukil ungkapan Abu Zur‘ah «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث»; makna teknis ungkapan ini belum ditetapkan.
+
+Sanad Ibn Majah menggunakan «حدثنا بقية» pada sambungan Muhammad kepada Baqiyyah, sehingga tadlis Muhammad tidak menjadi masalah tekstual pada sambungan itu. Rincian disimpan dalam dokumen 09.
