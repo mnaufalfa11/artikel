@@ -350,3 +350,44 @@ Zayd al-'Ammi, ayahnya, dibaca pada Tahdhib al-Kamal 10/57–59 (page_id 4830–
 Suwayd bin Sa'id dibaca pada Ibn Abi Hatim, al-Jarh wa al-Ta'dil 4/240 (page_id 1824): https://shamela.ws/book/2170/1824; Abu Hatim menyebutnya jujur tetapi banyak tadlis. Al-Dhahabi, Mizan al-I'tidal 2/248–249 (page_id 915–916): https://shamela.ws/book/1692/915, menjelaskan ia menua dan buta sehingga kadang ditalqin riwayat yang bukan miliknya, dengan penilaian para kritikus yang beragam. Pada sanad empat malam, Suwayd memakai lafaz eksplisit «حدثنا/حدثني» dari 'Abd al-Rahim; cacat utama yang jelas tetap 'Abd al-Rahim.
 
 **Batas kesimpulan:** hadis empat malam melalui 'Abd al-Rahim dan ayahnya adalah jalur tersendiri, sangat lemah, dan tidak dapat dijadikan penguat otomatis bagi hadis Ibn Majah no. 1782. Rincian lengkap ada dalam [07-audit-riwayat-muadh-dan-hadis-empat-malam.md](07-audit-riwayat-muadh-dan-hadis-empat-malam.md).
+
+
+## 10. Pembacaan langsung al-Isfahani no. 373 dan al-Albani no. 521 serta 5163
+
+### Al-Isfahani, *al-Targhib wa al-Tarhib* 1/314, no. 373
+- Tautan: https://shamela.ws/book/1501/313
+- Sanad teks pengarang:
+```arabic
+أخبرنا محمد بن أحمد بن هارون، أخبرنا أبو بكر بن مردويه، حدثنا أحمد بن محمد عثمان الصيدلاني الكوفي، حدثنا المنذر بن محمد بن المنذر، حدثنا أحمد بن موسى الأسدي، حدثنا عمر بن هارون البلخي، عن ثور بن يزيد، عن خالد بن معدان، عن أبي أمامة الباهلي قال: قال رسول الله ﷺ...
+```
+- Matan: «من أحيا ليلتي العيد إيمانا واحتسابا لم يمت قلبه حين تموت القلوب».
+- Catatan kaki edisi menyebut: «أخرجه ابن ماجه (١٧٨٢) من طريق بقية بن الوليد، عن ثور بن يزيد، به». Ini adalah pernyataan editor yang menghubungkan dua jalur pada bagian Tsaur → Khalid → Abu Umamah; catatan itu tidak menyatakan bahwa Baqiyyah meriwayatkan dari Umar bin Harun.
+- Catatan kaki juga menilai jalur al-Isfahani sangat lemah karena al-Mundhir bin Muhammad lemah dan Umar bin Harun matruk. Penilaian ini adalah catatan edisi, bukan kalimat pengarang dalam sanad.
+
+### Al-Albani, *Silsilat al-Ahadith al-Da‘ifah* 2/11–12, no. 521
+- Tautan: https://shamela.ws/book/12762/837
+- Al-Albani menulis bahwa Ibn Majah meriwayatkan melalui Baqiyyah → Tsaur → Khalid → Abu Umamah, lalu menyatakan:
+```arabic
+فلا يبعد أن يكون شيخه الذي أسقطه في هذا الحديث من أولئك الكذابين
+```
+- Ia kemudian menyebut telah melihat riwayat Umar bin Harun dari Tsaur dengan jalur yang sama, dan menyatakan:
+```arabic
+فلا أستبعد أن يكون هو الذي تلقاه بقية عنه ثم دلسه وأسقطه
+```
+- Redaksi «لا أستبعد» adalah kemungkinan/hipotesis, bukan laporan sanad eksplisit yang ditemukan pada sumber primer.
+
+### Al-Albani, *Silsilat al-Ahadith al-Da‘ifah* 11/268, no. 5163
+- Tautan: https://shamela.ws/book/12762/7108
+- Pada pembahasan ulang, al-Albani mengubah rumusan dari kemungkinan menjadi:
+```arabic
+فقد تعين الآن الكذاب الذي يمكن أن يكون بقية تلقاه عنه ثم دلسه، ألا وهو البلخي هذا
+```
+- Ia tetap menggunakan konstruksi «يمكن أن يكون» (mungkin saja Baqiyyah menerimanya darinya), meskipun menyebut sosok Umar bin Harun sebagai perawi yang kini teridentifikasi dalam jalur paralel. Jadi, «تعين الآن» menetapkan identitas orang yang diduga sebagai perantara, bukan membuktikan dengan sanad eksplisit bahwa Baqiyyah benar-benar menerima hadis ini dari Umar.
+- Al-Albani juga mencatat jalur Ibrahim bin Muhammad dari Tsaur → Khalid → Abu al-Darda secara mauquf, yang ia nilai bermasalah karena Ibrahim.
+
+### Kesimpulan verifikasi atas dugaan Baqiyyah menggugurkan Umar
+1. **Terbukti:** ada jalur paralel al-Isfahani no. 373 yang membawa matan yang sama melalui Umar bin Harun → Tsaur → Khalid → Abu Umamah.
+2. **Terbukti:** sanad Ibn Majah no. 1782 menampilkan Baqiyyah → (عن) Tsaur → Khalid → Abu Umamah.
+3. **Terbukti:** Baqiyyah dikenal memiliki masalah periwayatan dari perawi-perawi majhul dan tadlis; Ibn Hajar menempatkannya pada tingkatan keempat dalam *Tabaqat al-Mudallisin* (rujuk catatan sebelumnya).
+4. **Belum terbukti secara eksplisit:** tidak ditemukan sanad yang berbunyi Baqiyyah → Umar bin Harun → Tsaur pada hadis ini, atau pernyataan Baqiyyah sendiri bahwa ia menerima hadis ini dari Umar.
+5. **Karena itu:** hipotesis al-Albani memiliki dasar komparatif yang menjelaskan mengapa Umar dicurigai sebagai perantara yang digugurkan. Namun, berdasarkan bukti primer yang telah diperiksa, hubungan khusus Baqiyyah ← Umar pada hadis ini belum dapat disebut fakta sanad. Perlu dibedakan antara inferensi kritik hadis dan sanad yang benar-benar tercatat.
