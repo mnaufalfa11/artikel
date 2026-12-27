@@ -561,6 +561,6 @@ Sanad no. 373 memuat al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa a
 
 Umar bin Harun juga matruk menurut audit terdahulu. Karena terdapat dua perawi yang mendapat kritik sangat keras, J-06 sangat lemah sebagai jalur mandiri dan tidak layak menjadi penguat kuat bagi jalur Ibn Majah. J-06 bertemu J-01 pada Thawr dan rangkaian setelahnya; ini tidak membuktikan Baqiyyah meriwayatkan dari Umar.
 
-Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi ditemukan pula pada sanad lain dalam *al-Tawalat* 2/656, tetapi belum ditemukan penilaian rijal khusus. Ahmad bin Musa al-Asadi belum teridentifikasi secara pasti; jangan disamakan dengan Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi tanpa bukti.
+Al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sedangkan *al-Tawalat* 2/656 menulis «أحمد بن محمد بن عثمان». Ini varian nama yang mungkin merujuk orang sama, tetapi belum cukup untuk memastikan identitas. Penilaian rijal khusus belum ditemukan. Ahmad bin Musa al-Asadi belum teridentifikasi secara pasti; jangan disamakan dengan Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi tanpa bukti.
 
 Rincian lengkap dimasukkan dalam dokumen 16. Status akhir seluruh hadis belum diputuskan.
