@@ -1,6 +1,6 @@
 # HANDOFF — Takhrij Hadis Menghidupkan Dua Malam Hari Raya
 
-**Status:** ruang kerja terpisah baru dibuat; migrasi materi belum selesai.  
+**Status:** audit arsip tingkat bagian selesai; inventaris jalur, register sumber primer, dan matriks awal tersedia; verifikasi rijal dan seluruh jalur masih berjalan.  
 **Tanggal:** 2026-12-27
 
 ## Tujuan proyek
@@ -10,15 +10,15 @@ Melakukan takhrij menyeluruh dan menilai derajat hadis berdasarkan inventarisasi
 Jangan menyamakan proyek ini dengan proyek pengujian penilaian al-Albani. Pertanyaan apakah Baqiyyah menerima hadis dari Umar bin Harun lalu menggugurkan namanya adalah fokus khusus proyek kedua. Data sanad yang sama boleh menjadi bukti sumber, tetapi kesimpulan kedua proyek tetap terpisah.
 
 ## Titik awal
-Arsip lama berada di ../hadis-malam-dua-hari-raya/. Arsip tersebut berjudul dan berfokus pada pengujian penilaian al-Albani, tetapi memuat bahan yang lebih luas dan beberapa audit jalur yang dapat berguna untuk takhrij. Belum dilakukan migrasi terverifikasi atas dokumen-dokumen itu.
+Arsip lama berada di ../hadis-malam-dua-hari-raya/. Audit tingkat bagian dan kronologinya telah dicatat dalam audit-migrasi.md. Data sumber/rijal hanya dipindahkan setelah dibaca langsung atau diverifikasi ulang; arsip lama tetap dipertahankan.
 
 ## Tugas aktif
-1. Audit isi seluruh dokumen arsip lama dan klasifikasikan per bagian, bukan hanya per file.
-2. Tandai setiap bagian sebagai: (A) data sumber primer bersama, (B) data rijal bersama, (C) analisis takhrij, (D) analisis khusus al-Albani, atau (E) catatan pengelolaan.
-3. Susun inventaris seluruh jalur hadis yang relevan, termasuk jalur dengan sahabat/matan berbeda dan riwayat yang hanya serupa tema.
-4. Migrasikan materi A, B, dan C ke dokumen proyek ini dengan mencantumkan sumber file dan heading asal. Jangan salin bagian D sebagai kesimpulan takhrij.
-5. Verifikasi ulang setiap kutipan sumber primer yang dipindahkan melalui MCP Shamela.
-6. Setelah migrasi, buat checklist dan matriks sanad mandiri. Tetapkan tugas riset berikutnya setelah audit isi selesai.
+1. Lengkapi audit rijal seluruh perawi pada A-01 sampai A-04, terutama perawi yang belum teridentifikasi atau belum ditemukan ta'dil/jarh yang jelas.
+2. Audit kesinambungan sanad: lafaz periwayatan, kemungkinan liqa'/sama', tadlis, dan perawi mubham.
+3. Telusuri sumber primer tambahan untuk hadis dua malam Id dan variasi sanad/matan yang belum masuk inventaris.
+4. Periksa sumber asal varian lain yang tercatat pada audit migrasi; bedakan jalur yang sama dari riwayat dengan makna serupa.
+5. Lengkapi matriks sanad dengan kutipan dan rujukan rijal, lalu uji independensi setiap jalur.
+6. Setelah seluruh jalur relevan dan rijal memadai, susun analisis derajat tanpa mengimpor kesimpulan khusus proyek al-Albani.
 
 ## Hal yang jangan dilakukan
 - Jangan menyatakan seluruh penelitian takhrij telah selesai.
@@ -36,13 +36,17 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 
 ## Pembaruan pekerjaan 2026-12-27
 
-- Audit tingkat bagian dokumen arsip 01–16 dan audit kronologi `catatan-perkembangan.md` telah dipetakan dalam [audit-migrasi.md](audit-migrasi.md). Ini klasifikasi dan catatan supersesi, bukan verifikasi ulang seluruh kutipan.
-- [01-inventaris-jalur.md](01-inventaris-jalur.md) telah dibuat. Sumber Ibn Majah no. 1782, al-Isfahani no. 373–374, al-Tabarani al-Awsat no. 159, al-Syajari no. 1617, dan al-Daraqutni al-'Ilal no. 2703 dibaca langsung pada sesi ini.
-- Inventaris memisahkan jalur Abu Umamah, Ubadah, varian Makhul/Mu'adz, Abu al-Darda, serta hadis empat/lima malam. Statusnya masih awal.
+- Audit tingkat bagian dokumen arsip 01–16 dan audit kronologi `catatan-perkembangan.md` telah dipetakan dalam [audit-migrasi.md](audit-migrasi.md).
+- [01-inventaris-jalur.md](01-inventaris-jalur.md) memisahkan jalur inti Abu Umamah, Ubadah, dan riwayat terkait yang berbeda.
+- [02-sumber-primer.md](02-sumber-primer.md) diperluas dengan pembacaan langsung tiga sumber hadis empat malam dan sumber kritik atas klaim sama' Baqiyyah.
+- [03-matriks-sanad.md](03-matriks-sanad.md) dibuat sebagai pemetaan awal sanad dan titik rijal.
+- Ibn al-Jawzi no. 934, Ibn 'Asakir 43/93, dan Ibn Qudamah no. 15 memuat inti sanad empat malam yang sama setelah Suwayd bin Sa'id.
+- Klaim sama' pada *Syu'ab al-Iman* 6/489 dikoreksi berdasarkan *al-'Ilal* Ibn Abi Hatim no. 1151. Penjelasan bahwa Baqiyyah meriwayatkan dengan 'an'anah terdapat pada catatan editor, bukan teks Abu Hatim.
+- *Al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 9/550 memuat lafaz sama' pada riwayat lain tentang daging kuda, tetapi disertai penilaian kelemahan/idtirab sanad. Ini tidak menghapus 'an'anah pada Ibn Majah.
+- Data rijal awal 'Abd al-Rahim bin Zayd dan Zayd al-'Ammi telah dikumpulkan dari beberapa sumber; audit seluruh perawi A-01–A-04 masih belum selesai.
 
 ## Tugas aktif berikutnya
-1. Sumber primer jalur Abu al-Darda telah dibaca langsung pada al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-'Ilmiyyah 3/445 no. 6293. Nomor berbeda yang tercatat pada edisi lain belum direkonsiliasi.
-2. Lanjutkan dengan pembacaan ulang sumber empat malam dari Mu'adz dan sumber bukti sama' Baqiyyah dari Tsaur yang belum masuk register final.
-3. Setelah verifikasi, lengkapi register sumber primer bersama dengan metadata dan asal-usul arsip.
-4. Baru kemudian bangun matriks sanad mandiri Proyek A, tanpa menyalin kesimpulan analitis Proyek B.
-- [02-sumber-primer.md](02-sumber-primer.md) telah dibuat dan memuat sumber yang dibaca langsung, termasuk al-Bayhaqi edisi al-'Ilmiyyah 3/445 no. 6293 untuk jalur Abu al-Darda.
+1. Lengkapi profil rijal semua perawi A-01–A-04, dengan mendahulukan Ahmad bin Muhammad Uthman pada A-02, Abu Humayd pada A-03, dan Ahmad bin Yahya pada A-04.
+2. Periksa kesinambungan setiap sambungan A-01 sampai A-04, khususnya Baqiyyah–Tsaur dan Khalid–'Ubadah.
+3. Telusuri sumber primer lain untuk redaksi A-01 dan varian yang belum masuk inventaris.
+4. Setelah itu, perbarui matriks dan uji kelayakan mutaba'ah/syawahid.
