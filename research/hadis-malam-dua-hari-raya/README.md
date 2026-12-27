@@ -51,3 +51,9 @@ Penelitian masih pada tahap audit awal. Temuan yang sudah tercatat belum boleh d
 ## Pembaruan penelitian 2026-12-27
 
 Penelusuran sumber primer telah memisahkan varian al-Daraqutni tentang Makhul yang disandarkan kepada Mu'adz dari hadis empat malam melalui 'Abd al-Rahim bin Zayd → ayahnya → Wahb → Mu'adz. Keduanya bukan sanad yang sama dengan hadis Ibn Majah no. 1782. Rincian sumber dan audit rijal dicatat dalam dokumen nomor 07; tahap 2 masih berjalan.
+
+
+- [Audit riwayat Baqiyyah dari Tsaur](08-audit-riwayat-baqiyyah-dari-tsaur.md)
+
+### Pembaruan 2026-12-27
+Audit tambahan menemukan bukti sama‘ eksplisit Baqiyyah dari Tsaur pada riwayat lain dalam *Syu‘ab al-Iman* 6/489. Ibn ‘Adi juga mencatat riwayat Ibn Musaffa dari Baqiyyah dari Tsaur pada hadis lain. Temuan ini menguatkan adanya hubungan periwayatan langsung secara umum, tetapi tidak mengubah sanad Ibn Majah yang tetap mu‘an‘an dan tidak membuktikan Umar sebagai perantara yang digugurkan.
