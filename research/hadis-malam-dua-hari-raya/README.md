@@ -97,3 +97,7 @@ Pembacaan *Tabaqat al-Muhaddithin* Abu al-Shaykh 3/346 no. 401 menguatkan identi
 
 
 - [16. Audit jalur al-Isfahani no. 373](16-audit-jalur-al-isfahani-no-373.md) — identifikasi al-Mundhir al-Qabusi, kritik al-Daraqutni, dan pemeriksaan dua perawi sebelumnya.
+
+## Hubungan antarproyek
+
+Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan penggunaan data bersama, rujukan silang, pencatatan dampak, dan pemisahan kesimpulan. Proyek ini tetap bertanggung jawab atas analisis dan status penelitiannya sendiri.
