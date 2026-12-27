@@ -106,3 +106,16 @@ Inferensi yang mungkin:
 - [ ] Memeriksa redaksi kritik rijal tentang Umar bin Harun dan apakah ada keterangan khusus bahwa Baqiyyah meriwayatkan darinya.
 - [ ] Membandingkan seluruh varian matan: «من قام ليلتي العيدين» dan «من أحيا ليلتي العيد».
 - [ ] Setelah itu, menilai apakah hipotesis tadlis Umar layak disebut dugaan kuat atau tetap sekadar kemungkinan.
+
+
+## Tambahan sumber lebih awal: al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617
+
+Penelusuran redaksi matan menemukan sumber lain yang lebih awal daripada al-Isfahani: al-Syajari (w. 499 H), *Tartib al-Amali al-Khamisiyyah*, 2/69, no. 1617 (https://shamela.ws/book/9392/445). Sanadnya:
+
+«أخبرنا أبو طاهر عبد الكريم بن عبد الواحد بن محمد ... حدثنا أبو محمد عبد الله بن محمد بن جعفر بن حيان، حدثنا جعفر بن أحمد، حدثنا أبو حميد، حدثنا عمر بن هارون، عن ثور بن يزيد، عن خالد بن معدان، عن أبي أمامة الباهلي».
+
+Matan: «من قام ليلتي العيد إيمانًا واحتسابًا لم يمت قلبه يوم تموت القلوب».
+
+Jalur ini dan jalur al-Isfahani no. 373 sama-sama memuat Umar → Tsaur → Khalid → Abu Umamah pada hadis malam Id, tetapi jalur periwayatan sampai kepada Umar berbeda: pada al-Syajari melalui Ja‘far bin Ahmad → Abu Humayd, sedangkan pada al-Isfahani melalui al-Mundhir bin Muhammad → Ahmad bin Musa al-Asadi. Ini memperkuat bahwa jalur Umar bukan sekadar salah kutip pada satu sumber belakangan. Namun, identitas dan penilaian Abu Humayd pada jalur al-Syajari belum diaudit, dan kedua jalur tetap tidak membuktikan Baqiyyah meriwayatkan dari Umar.
+
+**Batas kesimpulan:** sumber al-Syajari menambah dokumentasi jalur Umar dari Tsaur. Ia tidak menambahkan mata rantai Baqiyyah → Umar. Jadi, hipotesis al-Albani makin memiliki konteks riwayat yang layak diuji, tetapi belum berubah menjadi bukti langsung bahwa Baqiyyah menggugurkan Umar.
