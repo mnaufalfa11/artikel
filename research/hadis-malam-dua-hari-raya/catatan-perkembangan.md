@@ -364,7 +364,7 @@ Pencarian yang tidak menemukan hasil dicatat sebagai hasil pencarian terbatas, b
 
 ## 2026-12-27 — Audit kelengkapan seluruh dokumen penelitian
 
-Seluruh 17 berkas dalam folder riset diperiksa dan dicocokkan: dokumen status, audit referensi, penelusuran sumber primer, matriks sanad, analisis musthalah, kesimpulan sementara, audit tematik 06–12, README, catatan perkembangan, handoff, dan panduan perintah. Audit ini menemukan bahwa mayoritas temuan substantif telah tercatat, tetapi beberapa ringkasan lama belum sinkron dengan koreksi terbaru.
+Seluruh 18 berkas dalam folder riset diperiksa dan dicocokkan: dokumen status, audit referensi, penelusuran sumber primer, matriks sanad, analisis musthalah, kesimpulan sementara, audit tematik 06–12, README, catatan perkembangan, handoff, dan panduan perintah. Audit ini menemukan bahwa mayoritas temuan substantif telah tercatat, tetapi beberapa ringkasan lama belum sinkron dengan koreksi terbaru.
 
 Koreksi penting yang dipastikan:
 1. *Syu‘ab al-Iman* 6/489 tidak lagi dihitung sebagai bukti sama‘ Baqiyyah dari Tsaur yang mapan karena kritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151.
@@ -373,3 +373,17 @@ Koreksi penting yang dipastikan:
 4. Penilaian Hāmid bin Yahya al-Balkhi telah ditemukan: Abu Hatim «صدوق». Ringkasan lama yang menyebutnya belum dinilai harus dibaca sebagai catatan sebelum temuan itu.
 
 README dan konteks chat baru diselaraskan. Daftar perbedaan serta status seluruh dokumen ada dalam [13-audit-kelengkapan-dokumentasi.md](13-audit-kelengkapan-dokumentasi.md). Status tahap tidak berubah: Tahap 1 selesai; Tahap 2 berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum selesai.
+
+
+## 2026-12-27 — Pembacaan ulang sanad al-Syajari dan kandidat identitas Ja'far
+
+*Tartib al-Amali al-Khamisiyyah* 2/69 no. 1617 dibaca ulang langsung melalui Shamela (https://shamela.ws/book/9392/445). Bagian sanadnya berbunyi «حدثنا جعفر بن أحمد، قال: حدثنا أبو حميد، قال: حدثنا عمر بن هارون». Abu Humayd hanya disebut dengan kunyah, tanpa nama lengkap.
+
+Penelusuran menemukan seorang perawi bernama Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj. Nama ini tercantum dalam *al-Muttafiq wa al-Muftariq* 1/614 (https://shamela.ws/book/9076/485) dan *Juz' bi-Intikhab Abi Tahir al-Salafi*, halaman 2 (https://shamela.ws/book/29790/2). Ia merupakan kandidat untuk Ja'far yang disebut ringkas dalam sanad al-Syajari. Namun belum ditemukan bukti bahwa Ja'far al-Sarraj tersebut menerima riwayat dari Abdullah bin Muhammad bin Ja'far bin Hayyan, guru yang disebut tepat sebelumnya dalam sanad no. 1617. Karena itu, identitasnya belum dipastikan.
+
+Dalam kitab al-Syajari yang sama, no. 1621 menyebut Ja'far bin Ahmad bin Faris pada sanad lain. Nama itu tidak boleh dipindahkan ke sanad no. 1617 karena konteks dan jalurnya berbeda.
+
+Pencarian «أبو حميد عمر بن هارون» dengan mode near (jarak lima kata) menghasilkan 12 halaman dalam korpus Shamela. Hasil tersebut belum mengidentifikasi nama lengkap Abu Humayd. Kesimpulan mengenai dugaan Baqiyyah menerima hadis dari Umar tidak berubah: tetap belum ada bukti eksplisit Baqiyyah → Umar → Tsaur pada hadis ini.
+
+### Koreksi jumlah berkas audit
+Pemeriksaan ulang direktori GitHub secara langsung menunjukkan **18 berkas**, bukan 17 seperti yang tertulis pada rekap audit sebelumnya. Daftar lengkap terdiri dari 00–13 (14 berkas) ditambah README, catatan-perkembangan, konteks-chat-baru, dan panduan-perintah-chat (4 berkas). Angka pada audit dan rekap sebelumnya dikoreksi.
