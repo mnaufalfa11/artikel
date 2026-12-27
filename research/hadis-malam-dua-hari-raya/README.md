@@ -37,13 +37,23 @@ Apakah identifikasi Umar bin Harun al-Balkhi sebagai perawi yang mungkin digugur
 - [Matriks jalur sanad](03-matriks-sanad.md)
 - [Analisis musthalah](04-analisis-musthalah.md)
 - [Kesimpulan sementara](05-kesimpulan-sementara.md)
+- [Audit Ahmad bin Yahya dan relasi Baqiyyah–Umar](06-audit-ahmad-bin-yahya-dan-relasi-baqiyyah-umar.md)
+- [Audit riwayat Mu‘adz dan hadis empat malam](07-audit-riwayat-muadh-dan-hadis-empat-malam.md)
+- [Audit riwayat Baqiyyah dari Tsaur](08-audit-riwayat-baqiyyah-dari-tsaur.md)
+- [Audit Muhammad bin al-Mushaffa](09-audit-muhammad-bin-al-mushaffa.md)
+- [Audit klaim sama‘ Baqiyyah dari Tsaur](10-audit-klaim-sama-baqiyyah-dari-tsaur.md)
+- [Perbandingan jalur Umar dan dugaan tadlis](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md)
+- [Audit Umar, Baqiyyah, dan Abu Humayd](12-audit-umar-baqiyyah-dan-abu-humayd.md)
+- [Audit kelengkapan dokumentasi](13-audit-kelengkapan-dokumentasi.md)
 - [Catatan perkembangan](catatan-perkembangan.md)
+- [Konteks untuk chat baru](konteks-chat-baru.md)
+- [Panduan perintah chat](panduan-perintah-chat.md)
 - [Konteks untuk chat baru](konteks-chat-baru.md)
 - [Panduan perintah untuk setiap tahap](panduan-perintah-chat.md)
 
 ## Status
 
-Penelitian masih pada tahap audit awal. Temuan yang sudah tercatat belum boleh dianggap sebagai hasil akhir sebelum kutipan, sanad, identitas perawi, dan rujukan halaman diverifikasi ulang.
+**Status terkini:** Tahap 1 audit referensi selesai; Tahap 2 penelusuran sumber primer dan rijal masih berjalan; Tahap 3 matriks sanad dan Tahap 4 analisis musthalah telah diperbarui sebagian; Tahap 5–7 belum selesai. Lihat [status dan checklist](00-status-penelitian.md) serta [audit kelengkapan dokumentasi](13-audit-kelengkapan-dokumentasi.md).
 
 
 - [Audit riwayat Mu'adz dan hadis empat malam](07-audit-riwayat-muadh-dan-hadis-empat-malam.md)
