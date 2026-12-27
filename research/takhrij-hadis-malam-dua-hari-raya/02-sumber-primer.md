@@ -742,3 +742,27 @@ Sanad yang dicantumkan dalam kedua edisi sama persis, dari Muhammad bin Ahmad bi
 Al-Sam'ani, *al-Ansab*, edisi al-Hindiyyah, 8/359–360, [book 12317, pages 3220–3221](https://shamela.ws/book/12317/3220), menjelaskan nisbah «الصيدلاني» sebagai nisbah profesi penjual obat-obatan dan menyebut banyak orang yang dikenal dengannya. Pencarian dalam dua edisi *al-Ansab* yang tersedia untuk frasa «الصيدلاني الكوفي» tidak menemukan entri yang bisa dihubungkan secara pasti dengan Ahmad bin Muhammad Uthman pada A-02.
 
 Hasil nihil ini hanya berlaku pada dua edisi kitab dan redaksi pencarian yang diperiksa; bukan bukti bahwa biografi A-02 tidak ada.
+
+## 14. Register pembacaan rijal A-02: Ahmad al-Himār dan al-Mundhir al-Qabusi
+
+| Perawi | Sumber | Lokasi | Hasil |
+|---|---|---|---|
+| Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi | *al-Mu'talif wa al-Mukhtalif*, al-Daraqutni | 2/739; [book 12581, page 581](https://shamela.ws/book/12581/581) | Menyebut Ahmad bin Musa al-Himār al-Asadi; guru Waddah, Makhul, Abu Nu'aym; «حدثنا عنه جماعة من شيوخنا». |
+| Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi | *al-Ansab*, al-Sam'ani, edisi Amin Damj | 4/203; [book 1656, page 1370](https://shamela.ws/book/1656/1370) | Nama lengkap, nisbah al-Asadi al-Kufi, dan guru-gurunya. |
+| Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi | *al-Ansab*, al-Sam'ani, edisi al-Jinan wa al-Fikr | 2/253; [book 1660, page 761](https://shamela.ws/book/1660/761) | Teks biografi sejalan dengan edisi Amin Damj. |
+| Ahmad bin Musa bin Ishaq al-Himār al-Asadi al-Kufi | *al-Ikmal*, Ibn Makula | 2/542–543; [pages 1197–1198](https://shamela.ws/book/843/1197) | Menyebut nama lengkap dan nisbah; guru serta beberapa murid. |
+| Ahmad bin Musa al-Himār al-Kufi | *Tarikh Baghdad*, al-Khatib | 4/479; [book 736, page 2099](https://shamela.ws/book/736/2099) | Memuat sanad lain yang melaluinya dari Muhammad bin 'Abd Allah al-Razi. |
+| Ahmad bin Musa al-Himār al-Kufi | *Tahdhib al-Kamal*, al-Mizzi | 6/149 dan 22/450; [pages 2814](https://shamela.ws/book/3722/2814), [11704](https://shamela.ws/book/3722/11704) | Disebut sebagai murid beberapa perawi yang biografinya sedang dibahas; ini bukan penilaian atas Ahmad bin Musa. |
+| Ahmad bin Musa al-Himār al-Kufi | *Tahdhib al-Tahdhib*, Ibn Hajar | 10/366; [book 1278, page 8116](https://shamela.ws/book/1278/8116) | Disebut sebagai salah satu murid 'Awn bin Abi Juhaifah. Frasa «لا بأس به» di bawah adalah penilaian terhadap 'Awn, bukan Ahmad. |
+| Ahmad bin Musa al-Himār al-Kufi | *Mizan al-I'tidal*, al-Dhahabi | 4/202; [book 1692, page 2232](https://shamela.ws/book/1692/2232) | Namanya muncul sebagai orang yang berkata «كوفي صويلح» tentang Musa bin Abi Habib. Bukan ta'dil untuk Ahmad. |
+| al-Mundhir bin Muhammad bin al-Mundhir / al-Qabusi | *Mizan al-I'tidal*, al-Dhahabi | 4/182; [book 1692, page 2212](https://shamela.ws/book/1692/2212) | Dua entri berdekatan: no.8763 «ليس بالقوي» dan no.8764 «مجهول». |
+| al-Mundhir al-Qabusi | *Su'alat al-Hakim li al-Daraqutni* | hlm.157, no.234; [book 5950, page 73](https://shamela.ws/book/5950/73) | Al-Daraqutni: «متروك». |
+| al-Mundhir bin Muhammad bin al-Mundhir / al-Qabusi | *Lisan al-Mizan*, Ibn Hajar, edisi Abu Ghuddah | 8/153–154; [pages 4335–4336](https://shamela.ws/book/36357/4335) | Ibn Hajar menganggap entri al-Qabusi sebagai pengulangan dari entri sebelumnya «فيما أرى»; catatan editor memberi nama lengkap al-Qabusi. |
+
+### 14.1 Ahmad al-Himār
+
+Bukti identitas dari al-Daraqutni, Ibn Makula, dan al-Sam'ani konsisten. Belum ditemukan penilaian jarh/ta'dil eksplisit terhadap dirinya. Pernyataan «كُوفيٌّ صُوَيْلِحٌ» yang muncul di *Mizan al-I'tidal* adalah penilaian Ahmad al-Himār terhadap Musa bin Abi Habib, bukan penilaian terhadap Ahmad sendiri. Demikian pula «لا بأس به» pada biografi 'Awn bin Abi Juhaifah merupakan penilaian terhadap 'Awn.
+
+### 14.2 al-Mundhir
+
+Ibn Hajar mengaitkan bentuk «منذر بن محمد بن المنذر» dengan «منذر بن محمد القابوسي» dan menyatakan «وهو الذي قبله فيما أرى». Catatan editor menukil *Rijal al-Najashi* dengan nama lengkap «منذر بن محمد بن المنذر بن سعيد بن أبي الجهم القابوسي». Al-Daraqutni disebut menilainya dengan beberapa redaksi: «ليس بالقوي», «مجهول», dan «متروك الحديث» melalui sumber-sumber yang berbeda. Ini perlu disimpan sebagai perbedaan nukilan jarh, bukan diringkas menjadi satu kutipan tunggal.
