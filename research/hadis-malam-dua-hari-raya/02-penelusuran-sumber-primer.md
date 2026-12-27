@@ -433,3 +433,10 @@ Penilaian yang dinukil:
 - Ibn Hibban menukil dari Abu Zur‘ah al-Dimashqi: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث» (*al-Majruhin* 1/88; https://shamela.ws/book/151099/81). Makna teknis ungkapan ini belum diputuskan dalam catatan.
 
 Dalam sanad Ibn Majah, lafaz sambungan Muhammad kepada Baqiyyah adalah «حدثنا بقية». Maka tadlis Muhammad tidak menjadi masalah tekstual pada sambungan ini, walau catatan awham dan kritik terhadap ketelitian periwayatannya tetap relevan. Rincian di dokumen 09.
+
+
+## Koreksi status bukti sama‘ Baqiyyah dari Tsaur (audit dokumentasi 2026-12-27)
+
+Bagian terdahulu yang mencatat *Syu‘ab al-Iman* 6/489 sebagai bukti sama‘ eksplisit Baqiyyah dari Tsaur adalah catatan historis sebelum pemeriksaan silang. **Statusnya telah dikoreksi:** riwayat tersebut sama dengan hadis perdagangan yang dibahas Ibn Abi Hatim dalam *al-‘Ilal* no. 1151, dan Abu Hatim mengkritik ketelitian Abu Taqi serta lafaz sama‘ yang dinisbatkan kepadanya. Karena itu, *Syu‘ab* 6/489 tidak dihitung sebagai bukti sama‘ yang mapan.
+
+Bukti tekstual yang masih dipertimbangkan ialah *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* al-Bayhaqi 19/469 pada riwayat larangan daging kuda, dengan lafaz «حدثني ثور». Keduanya bukan hadis malam Id; al-Bayhaqi juga menilai sanad riwayat tersebut mudtarib. Baca rincian dan batas penerapannya dalam dokumen 08 dan 10. Untuk status terbaru, bagian ini mengungguli uraian lama pada subbagian 11 yang belum diberi koreksi saat pertama ditulis.
