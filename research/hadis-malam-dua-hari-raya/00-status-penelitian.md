@@ -226,3 +226,17 @@ Identitas perawi pada varian lima malam al-Isfahani no. 374 kini terbaca sebagai
 - [ ] Menemukan bukti eksplisit Baqiyyah menerima hadis dua malam Id dari Umar bin Harun.
 
 **Hasil:** hubungan langsung Baqiyyah–Tsaur pada riwayat lain terverifikasi. Namun, sanad Ibn Majah tetap mu‘an‘an. Dugaan Umar sebagai perantara yang digugurkan belum terbukti.
+
+
+## Pembaruan 2026-12-27: audit Muhammad bin al-Mushaffa (perawi kedua sanad Ibn Majah)
+
+Nama lengkapnya Muhammad bin Musaffa bin Bahlul al-Qurasyi al-Himshi. Ibn Hajar, *Tahdhib al-Tahdhib* 12/331–332, no. 6685 (https://shamela.ws/book/1278/9631), menyebut Baqiyyah di antara gurunya dan Abu Ahmad al-Marrar bin Hamuwiyah di antara muridnya. Al-Mizzi, *Tahdhib al-Kamal* 26/465–468, no. 5613 (https://shamela.ws/book/3722/14214), juga mencantumkan data guru dan murid tersebut.
+
+Penilaian:
+- Abu Hatim: «صدوق» (*al-Jarh wa al-Ta‘dil* 8/104, no. 446; https://shamela.ws/book/2170/3351).
+- Al-Nasa'i: «صالح» (dinukil al-Mizzi, *Tahdhib al-Kamal* 26/468).
+- Salih bin Muhammad: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير» (Ibn Hajar, *Tahdhib al-Tahdhib* 12/332; https://shamela.ws/book/1278/9632).
+- Ibn Hajar dalam *Taqrib al-Tahdhib* no. 6304: «صدوق له أوهام وكان يدلس» (halaman cetak 507; https://shamela.ws/book/8609/433).
+- Ibn Hibban menukil dari Ibn Jusha, dari Abu Zur‘ah al-Dimashqi: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث» (*al-Majruhin* 1/88; https://shamela.ws/book/151099/81). Frasa «يسويان الحديث» dicatat tanpa memberi terjemahan teknis yang lebih tegas sebelum maknanya dikaji.
+
+Dalam sanad Ibn Majah, Muhammad bin al-Mushaffa berkata «حدثنا بقية», sehingga sambungan dirinya kepada Baqiyyah dinyatakan dengan sighat sama‘. Tadlisnya tidak menjadi cacat tekstual pada sambungan itu, tetapi catatan kekeliruan dan kritik rijalnya tetap perlu diperhitungkan. Rincian lengkap dalam dokumen 09.
