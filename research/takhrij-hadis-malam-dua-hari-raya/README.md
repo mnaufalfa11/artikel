@@ -38,3 +38,7 @@ Riwayat Sunan Ibn Majah no. 1782 adalah salah satu titik awal. Nomor dan redaksi
 Direktori ini baru dibuat untuk memisahkan ruang kerja. Materi penelitian yang relevan masih berada di arsip proyek lama dan belum seluruhnya dimigrasikan atau diverifikasi ulang untuk pertanyaan takhrij. **Belum ada klaim bahwa inventarisasi jalur atau tahapan takhrij telah selesai.**
 
 Mulai dari HANDOFF.md, lalu ikuti audit migrasi. Jangan menganggap dokumen proyek pengujian al-Albani otomatis menjadi dokumen proyek takhrij.
+
+## Hubungan antarproyek
+
+Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan penggunaan data bersama, rujukan silang, pencatatan dampak, dan pemisahan kesimpulan. Proyek ini tetap bertanggung jawab atas analisis dan status penelitiannya sendiri.
