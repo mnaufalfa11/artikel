@@ -33,3 +33,14 @@ Catat sumber yang dibaca, hasil, koreksi, batas kesimpulan, file yang diubah, co
 ## Hubungan antarproyek
 
 Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan penggunaan data bersama, rujukan silang, pencatatan dampak, dan pemisahan kesimpulan. Proyek ini tetap bertanggung jawab atas analisis dan status penelitiannya sendiri.
+
+## Pembaruan pekerjaan 2026-12-27
+
+- Audit tingkat bagian dokumen arsip 01–16 dan audit kronologi `catatan-perkembangan.md` telah dipetakan dalam [audit-migrasi.md](audit-migrasi.md). Ini klasifikasi dan catatan supersesi, bukan verifikasi ulang seluruh kutipan.
+- [01-inventaris-jalur.md](01-inventaris-jalur.md) telah dibuat. Sumber Ibn Majah no. 1782, al-Isfahani no. 373–374, al-Tabarani al-Awsat no. 159, al-Syajari no. 1617, dan al-Daraqutni al-'Ilal no. 2703 dibaca langsung pada sesi ini.
+- Inventaris memisahkan jalur Abu Umamah, Ubadah, varian Makhul/Mu'adz, Abu al-Darda, serta hadis empat/lima malam. Statusnya masih awal.
+
+## Tugas aktif berikutnya
+1. Baca ulang langsung sumber primer jalur Abu al-Darda yang tercatat di arsip Proyek B, terutama al-Bayhaqi, lalu pastikan sanad, matan, status mauquf, dan atribusi komentar al-Dhahabi/editor.
+2. Setelah itu, lengkapi dokumen sumber primer bersama dengan metadata dan asal-usul arsip.
+3. Baru kemudian bangun matriks sanad mandiri Proyek A, tanpa menyalin kesimpulan analitis Proyek B.
