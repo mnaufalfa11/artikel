@@ -72,3 +72,16 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 7. Cari biografi atau identifikasi yang masih hilang untuk Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02 dan Abu Humayd no.1617 A-03. Jangan menyamakan perawi bernama mirip tanpa penghubung guru-murid/nisbah yang terbukti.
 8. Setelah pencarian sumber primer dan identitas A-02/A-03 memadai, perbarui matriks dengan uji kesamaan matan, independensi sanad, dan status marfu'/mauquf/maqtu'. Baru setelah itu lakukan analisis mutaba'ah/syawahid.
 
+
+
+## Pembaruan pekerjaan 2026-12-27 — perluasan pencarian
+
+Berkas inventaris, register sumber primer, dan matriks telah diperluas dengan:
+- **B-05:** riwayat Ibn Kurdus melalui Marwan bin Salim, dengan matan dua malam Id ditambah malam pertengahan Sya'ban. Al-Dhahabi menyebutnya «حديث منكر مرسل»; Marwan mendapat jarh sangat keras.
+- **B-06:** perkataan Khalid bin Ma'dan tentang lima malam di *Fada'il Shahr Rajab* al-Khallal. Teks berhenti pada Khalid, bukan marfu'.
+- **B-02:** riwayat mauquf Abu al-Darda telah dibaca pada *al-Sunan al-Kubra* edisi al-Turki dan dua edisi *Shu'ab al-Iman*. Ketiganya memiliki inti sanad sama; jangan dihitung sebagai tiga jalur mandiri.
+- Penilaian al-Haythami atas jalur 'Ubadah dan penilaian al-Albani atas riwayat itu juga dicatat sebagai pendapat masing-masing ulama, bukan sebagai kesimpulan mandiri Proyek A.
+
+**Sumber yang sudah dicatat:** [01-inventaris-jalur.md](01-inventaris-jalur.md), [02-sumber-primer.md](02-sumber-primer.md), [03-matriks-sanad.md), dan [catatan-perkembangan.md](catatan-perkembangan.md).
+
+**Tugas aktif:** kembali ke dua titik identitas yang belum selesai, yaitu Ahmad bin Muhammad Uthman al-Sayd al-Kufi A-02 dan Abu Humayd no.1617 A-03. Setelah itu lanjutkan pencarian sumber primer tambahan untuk jalur inti. Jangan menyusun kesimpulan akhir derajat sebelum independensi jalur dan syarat penguatan diuji.
