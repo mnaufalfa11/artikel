@@ -57,3 +57,9 @@ Penelusuran sumber primer telah memisahkan varian al-Daraqutni tentang Makhul ya
 
 ### Pembaruan 2026-12-27
 Audit tambahan menemukan bukti sama‘ eksplisit Baqiyyah dari Tsaur pada riwayat lain dalam *Syu‘ab al-Iman* 6/489. Ibn ‘Adi juga mencatat riwayat Ibn Musaffa dari Baqiyyah dari Tsaur pada hadis lain. Temuan ini menguatkan adanya hubungan periwayatan langsung secara umum, tetapi tidak mengubah sanad Ibn Majah yang tetap mu‘an‘an dan tidak membuktikan Umar sebagai perantara yang digugurkan.
+
+
+- [Audit Muhammad bin al-Mushaffa](09-audit-muhammad-bin-al-mushaffa.md)
+
+### Pembaruan 2026-12-27
+Perawi kedua sanad Ibn Majah, Muhammad bin al-Mushaffa, telah diaudit melalui sumber rijal. Penilaiannya beragam: Abu Hatim menyebutnya saduq, al-Nasa'i salih, Salih bin Muhammad mengkritik kekeliruan dan hadis munkarnya, dan Ibn Hajar menyebutnya saduq dengan awham serta mudallis. Dalam sanad Ibn Majah ia memakai lafaz «حدثنا بقية». Rincian dan batas penerapan dicatat dalam dokumen 09.
