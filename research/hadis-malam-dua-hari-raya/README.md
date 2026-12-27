@@ -63,3 +63,7 @@ Audit tambahan menemukan bukti sama‘ eksplisit Baqiyyah dari Tsaur pada riwaya
 
 ### Pembaruan 2026-12-27
 Perawi kedua sanad Ibn Majah, Muhammad bin al-Mushaffa, telah diaudit melalui sumber rijal. Penilaiannya beragam: Abu Hatim menyebutnya saduq, al-Nasa'i salih, Salih bin Muhammad mengkritik kekeliruan dan hadis munkarnya, dan Ibn Hajar menyebutnya saduq dengan awham serta mudallis. Dalam sanad Ibn Majah ia memakai lafaz «حدثنا بقية». Rincian dan batas penerapan dicatat dalam dokumen 09.
+
+
+### Audit lanjutan Baqiyyah–Tsaur
+- [10-audit-klaim-sama-baqiyyah-dari-tsaur.md](10-audit-klaim-sama-baqiyyah-dari-tsaur.md) — kritik Abu Hatim terhadap klaim sama‘ Baqiyyah dalam riwayat perdagangan dan koreksi atas bukti yang sebelumnya dipakai.
