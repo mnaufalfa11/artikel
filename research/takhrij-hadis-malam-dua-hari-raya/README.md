@@ -42,3 +42,7 @@ Mulai dari HANDOFF.md, lalu ikuti audit migrasi. Jangan menganggap dokumen proye
 ## Hubungan antarproyek
 
 Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan penggunaan data bersama, rujukan silang, pencatatan dampak, dan pemisahan kesimpulan. Proyek ini tetap bertanggung jawab atas analisis dan status penelitiannya sendiri.
+
+## Dokumen kerja yang sudah dibuat
+
+- [01 — Inventaris jalur dan varian riwayat](01-inventaris-jalur.md): inventaris awal berbasis pembacaan sumber primer, dengan pemisahan jalur inti dan riwayat terkait.
