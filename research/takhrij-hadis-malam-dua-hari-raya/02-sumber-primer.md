@@ -679,3 +679,49 @@ Catatan editor edisi al-Rushd menyebut Ibrahim bin Muhammad bin Abi Yahya al-Asl
 ### 10.4 Penilaian jalur 'Ubadah dari al-Haythami dan al-Albani
 
 Al-Haythami dalam *Majma' al-Zawa'id* 2/198 no.3203 mencatat riwayat 'Ubadah dari al-Tabarani dalam *al-Kabir* dan *al-Awsat*, lalu menyebut Umar bin Harun al-Balkhi dan berkata «والغالب عليه الضعف». Al-Albani dalam *Silsilah al-Ahadith al-Da'ifah* 2/11 no.520 menilainya «موضوع» dengan alasan jarh Umar bin Harun. Ini dicatat sebagai penilaian masing-masing ulama atas riwayat 'Ubadah; tidak otomatis menjadi kesimpulan Proyek A atas hadis Ibn Majah atau semua jalur yang terkait.
+
+## 11. Audit rijal terarah A-03 dan pembatasan identitas A-02 (2026-12-27)
+
+| Materi | Kitab | Lokasi cetak | Halaman Shamela | Keterangan |
+|---|---|---|---|---|
+| Abu Humayd al-Himsi, nama dan penilaian | *al-Jarh wa al-Ta'dil*, Ibn Abi Hatim | 2/72, no.135 | [book 2170, page 477](https://shamela.ws/book/2170/477) | Dibaca langsung; «أحمد بن محمد بن سيار الحمصي أبو حميد»; Ibn Abi Hatim: «كتبت عنه وهو صدوق ثقة». |
+| Abu Humayd al-'Awahi al-Himsi dan variasi nasab | *Tahdhib al-Kamal*, al-Mizzi | 1/472–473, no.99 | [book 3722, pages 431–432](https://shamela.ws/book/3722/431) | Dibaca langsung; tiga bentuk nasab dan daftar guru/murid. |
+| Abu Humayd al-'Awahi al-Himsi | *Tahdhib al-Kamal*, al-Mizzi | 33/265 | [book 3722, page 17937](https://shamela.ws/book/3722/17937) | Dibaca langsung; menyatakan Abu Humayd al-'Awahi al-Himsi bernama Ahmad bin Muhammad bin al-Mughira. |
+| Abu Humayd al-Himsi dari Musa bin Ayyub | *Tartib al-Amali al-Khamisiyyah*, al-Syajari | 1/79, no.294 | [book 9392, page 69](https://shamela.ws/book/9392/69) | Dibaca langsung; sanad mencantumkan nisbah al-Himsi dan guru Musa bin Ayyub. |
+| Abu Humayd dengan varian nama | *al-Kuna wa al-Asma'*, al-Dulabi | 1/401 no.714; 1/439 no.785; 2/601 no.1075; 2/722 no.1262 | [pages 1134](https://shamela.ws/book/13056/1134), [1218](https://shamela.ws/book/13056/1218), [1593](https://shamela.ws/book/13056/1593), [1832](https://shamela.ws/book/13056/1832) | Dibaca langsung empat halaman; mencatat bentuk Ahmad bin Muhammad bin al-Mughira, dengan tambahan nasab yang bervariasi. |
+| Ja'far bin Ahmad bin Faris | *Tarikh Asbahan*, Abu Nu'aym | 1/295–296, no.504 dan contoh sanad | [pages 1448–1450](https://shamela.ws/book/1714/1448) | Dibaca langsung; identitas guru/riwayat Ja'far. Dalam contoh no.1617, Abu Humayd tanpa nisbah belum terhubung ke perawi ini secara biografi. |
+| Nama senama Ahmad bin Muhammad bin Uthman al-Nahrawani | *Tarikh Baghdad*, al-Khatib | 5/272, no.2758 | [book 23764, page 2086](https://shamela.ws/book/23764/2086) | Dibaca langsung; nisbah al-Nahrawani, bukan al-Sayd al-Kufi. |
+| Nama senama Ahmad bin Muhammad bin Uthman al-Dimashqi | *al-Jarh wa al-Ta'dil*, Ibn Abi Hatim | 2/72, no.137 | [book 2170, page 477](https://shamela.ws/book/2170/477) | Dibaca langsung; nisbah al-Dimashqi; jangan campur dengan A-02. |
+| Nama senama Ahmad bin Muhammad bin Uthman al-Thaqafi | *Tartib al-Amali al-Khamisiyyah*, al-Syajari | 1/67 no.240; 2/135 no.1864 | [pages 57](https://shamela.ws/book/9392/57), [511](https://shamela.ws/book/9392/511) | Dibaca langsung; nisbah al-Thaqafi, bukan al-Sayd al-Kufi. |
+| Nama senama Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi al-Saydalani al-Kufi | *Tarikh al-Islam*, al-Dhahabi | 30/342 | [book 22771, page 10313](https://shamela.ws/book/22771/10313) | Dibaca langsung; nama dan patronimik berbeda dari perawi A-02. |
+
+### 11.1 Identitas Abu Humayd al-Himsi pada no.294
+
+Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 2/72 no.135, menulis:
+
+```arabic
+أَحْمَدُ بْنُ مُحَمَّدِ بْنِ سَيَّارٍ الْحِمْصِيُّ أَبُو حُمَيْدٍ
+رَوَى عَنْ أَبِي حَيْوَةَ شُرَيْحِ بْنِ يَزِيدَ وَيَحْيَى بْنِ سَعِيدٍ الْعَطَّارِ وَالْمُعَافَى بْنِ عِمْرَانَ وَعُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارَ
+كَتَبْتُ عَنْهُ وَهُوَ صَدُوقٌ ثِقَةٌ
+```
+
+Al-Mizzi, *Tahdhib al-Kamal* 1/472–473 no.99, merangkum variasi identitas sebagai:
+- «أحمد بن محمد بن المغيرة بن سنان»
+- «أحمد بن محمد بن معروف بن سنان»
+- «أحمد بن محمد بن سيار»
+
+Ia menyebut semuanya pada entri Abu Humayd al-'Awahi al-Himsi. Di antara guru yang tercantum pada daftar al-Mizzi adalah Musa bin Ayyub al-Nusaybi. Ini cocok dengan al-Syajari no.294 (1/79), yang menyebut «أبو حميد الحمصي» meriwayatkan dari Musa bin Ayyub. Karena itu, identifikasi perawi no.294 sebagai Abu Humayd al-'Awahi al-Himsi, Ahmad bin Muhammad bin al-Mughira/al-Sayyar, sangat kuat. Penilaian «صدوق ثقة» pada kutipan Ibn Abi Hatim berlaku untuk perawi ini.
+
+Namun, hasil tersebut tidak dapat langsung dipindahkan kepada Abu Humayd no.1617 (2/69). No.1617 hanya memberi kunyah tanpa nisbah, dan belum ditemukan bukti bahwa perawi itu adalah Ahmad bin al-Mughira. *Tahdhib al-Kamal* 1/472–473 mencantumkan daftar guru serta murid Abu Humayd yang dikenal; Umar bin Harun dan Ja'far bin Ahmad bin Faris tidak tercantum pada daftar tersebut. Ketidakmunculan ini adalah petunjuk terbatas, bukan bukti mutlak bahwa hubungan periwayatan itu mustahil.
+
+### 11.2 Pencarian terbatas untuk A-02
+
+Pencarian di kitab-kitab rijal yang tersedia belum menemukan entri yang dapat dipastikan untuk «أحمد بن محمد عثمان الصيدلاني الكوفي». Hasil paralel paling dekat adalah *al-Tawalat* no.179, yang menulis «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad lain dari Ibn Abi Awfa. Belum ada penghubung eksplisit yang membuktikan kedua penyebutan itu satu individu.
+
+Ditemukan nama-nama senama:
+- Ahmad bin Muhammad bin Uthman al-Nahrawani pada *Tarikh Baghdad* 5/272 no.2758.
+- Ahmad bin Muhammad bin Uthman al-Dimashqi pada *al-Jarh wa al-Ta'dil* 2/72 no.137.
+- Ahmad bin Muhammad bin Uthman al-Thaqafi pada *Tartib al-Amali al-Khamisiyyah* 1/67 no.240 dan 2/135 no.1864.
+- Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi al-Saydalani al-Kufi pada *Tarikh al-Islam* 30/342.
+
+Semua nama di atas berbeda nisbah atau susunan nama. Tidak ada ta'dil atau jarh dari mereka yang dapat dipindahkan kepada A-02. Status A-02 tetap belum teridentifikasi dan belum ditemukan penilaian rijal khusus.
