@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|
 | A-01 | Ibn Majah no. 1782, 1/567 | Abu Umamah | Abu Ahmad al-Marrar → Muhammad bin al-Mushaffa → Baqiyyah → Tsaur → Khalid bin Ma'dan → Abu Umamah | «من قام ليلتي العيدين محتسبا لله...» | Marfu' |
 | A-02 | Al-Isfahani no. 373, 1/314 | Abu Umamah | Muhammad bin Ahmad bin Harun → Abu Bakr Ibn Mardawayh → Ahmad bin Muhammad Uthman al-Sayd al-Kufi → al-Mundhir bin Muhammad bin al-Mundhir → Ahmad bin Musa al-Asadi → Umar bin Harun → Tsaur → Khalid → Abu Umamah | «من أحيا ليلتي العيد إيمانا واحتسابا...» | Marfu' |
-| A-03 | Al-Syajari no. 1617, 2/69 | Abu Umamah | Abu Tahir 'Abd al-Karim → 'Abd Allah bin Muhammad bin Ja'far bin Hayyan → Ja'far bin Ahmad → Abu Humayd → Umar bin Harun → Tsaur → Khalid → Abu Umamah | «من قام ليلتي العيد إيمانا واحتسابا...» | Marfu' dalam bentuk atsar yang dinisbatkan kepada Nabi |
+| A-03 | Al-Syajari no. 1617, 2/69 | Abu Umamah | Abu Tahir 'Abd al-Karim → 'Abd Allah bin Muhammad bin Ja'far bin Hayyan → Ja'far bin Ahmad → Abu Humayd → Umar bin Harun → Tsaur → Khalid → Abu Umamah | «من قام ليلتي العيد إيمانا واحتسابا...» | Teks yang dibaca berhenti pada ucapan Abu Umamah; atribusi marfu' tidak eksplisit pada sanad/matan halaman ini |
 | A-04 | Al-Tabarani, al-Mu'jam al-Awsat no. 159, 1/57 | 'Ubadah bin al-Samit | Ahmad bin Yahya bin Khalid bin Hayyan → Hāmid bin Yahya al-Balkhi → Jarir bin 'Abd al-Hamid → Umar bin Harun → Tsaur → Khalid → 'Ubadah | «من صلى ليلة الفطر والأضحى...» | Marfu'; al-Tabarani menyebut Umar satu-satunya yang meriwayatkan dari Tsaur dalam riwayat ini dan Jarir tafarrud dengannya |
 
 Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-jalur.md), sedangkan metadata pembacaan ada dalam [02-sumber-primer.md](02-sumber-primer.md).
