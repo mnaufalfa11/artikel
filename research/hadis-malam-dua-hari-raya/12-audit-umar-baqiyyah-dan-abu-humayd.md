@@ -184,3 +184,46 @@ Pencarian lafaz gabungan «أبو حميد عمر بن هارون» dan pencaria
 - [ ] Periksa sumber biografi lebih awal untuk guru-guru Ahmad bin Muhammad al-Mughira dan tahun wafatnya.
 - [ ] Telusuri apakah Ja'far bin Ahmad bin Faris meriwayatkan dari Ahmad bin Muhammad al-Mughira pada sumber lain.
 - [ ] Cari kemungkinan Abu Humayd lain dari lingkungan Balkh/Khurasan, karena gurunya dalam sanad no. 1617 adalah Umar bin Harun al-Balkhi.
+
+
+## 2026-12-27 — Pengujian Abu Humayd al-Himsi melalui sumber paralel
+
+### 1. Pembacaan ulang al-Syajari no. 1617
+
+*Tartib al-Amali al-Khamisiyyah* 2/69 no. 1617 dibaca langsung kembali. Teks sanad bagian yang relevan:
+
+~~~arabic
+حَدَّثَنَا أَبُو مُحَمَّدٍ عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ جَعْفَرِ بْنِ حَيَّانَ، قَالَ: حَدَّثَنَا جَعْفَرُ بْنُ أَحْمَدَ، قَالَ: حَدَّثَنَا أَبُو حُمَيْدٍ، قَالَ: حَدَّثَنَا عُمَرُ بْنُ هَارُونَ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ
+~~~
+
+Rujukan: https://shamela.ws/book/9392/445. Pada no. 1617, perawi itu tetap hanya disebut «أبو حميد», tanpa nama atau nisbah.
+
+### 2. Sumber paralel lebih awal untuk Abu Humayd al-Himsi
+
+Dibaca langsung *Tabaqat al-Muhaddithin bi-Asbahan wa al-Waridin 'Alayha* karya Abu al-Shaykh, jilid 4, halaman 208 (book_id 4182, page_id 1894). Di sana terdapat sanad:
+
+~~~arabic
+حَدَّثَنَا هِبَةُ اللَّهِ، قَالَ: ثَنَا أَبُو طَالِبٍ، قَالَ: ثَنَا أَبُو حُمَيْدٍ الْحِمْصِيُّ، قَالَ: ثَنَا مُوسَى بْنُ أَيُّوبَ، قَالَ: ثَنَا ضَمْرَةُ، عَنِ ابْنِ شَوْذَبٍ
+~~~
+
+Rujukan: https://shamela.ws/book/4182/1894. Riwayat yang sama muncul dalam *Tartib al-Amali al-Khamisiyyah* 1/79 no. 294: https://shamela.ws/book/9392/69. Dengan demikian, sebutan «أبو حميد الحمصي» pada no. 294 memiliki paralel tekstual dalam kitab Abu al-Shaykh.
+
+Pada halaman sebelumnya, biografi Hibat Allah bin Muhammad menyebut bahwa ia meriwayatkan dari Ibn al-Nu'man, 'Ubayd, dan Abu Talib: «عن ابن النعمان، وعبيد، وأبي طالب، وغيرهم». Ini mengonfirmasi Abu Talib sebagai salah seorang guru Hibat Allah, tetapi teks yang dibaca belum memberikan nama lengkap Abu Talib.
+
+### 3. Batas identifikasi
+
+- Terbukti ada seorang perawi «أبو حميد الحمصي» dalam sanad Abu al-Shaykh dan al-Syajari no. 294.
+- Ahmad bin Muhammad bin al-Mughira al-Himsi dalam *al-Kamal* dan *al-Kuna wa al-Asma* cocok pada kunyah dan nisbah secara umum, tetapi belum ada penghubung eksplisit yang memastikan bahwa ia adalah Abu Humayd pada sanad no. 294.
+- Belum ada bukti bahwa Abu Humayd al-Himsi pada no. 294 adalah Abu Humayd pada no. 1617. Kedua sanad menghubungkannya kepada guru berbeda: Musa bin Ayyub pada satu riwayat, Umar bin Harun pada riwayat lain.
+- Nama lengkap Abu Talib pada jalur no. 294 belum ditemukan. Identitas Abu Humayd no. 1617 tetap belum dapat dipastikan.
+
+### 4. Kesimpulan dan tugas berikutnya
+
+Temuan ini memperkuat keberadaan seorang Abu Humayd al-Himsi dalam jaringan periwayatan Abu al-Shaykh, tetapi tidak menyelesaikan identitas Abu Humayd pada sanad hadis dua malam Id. Jangan memindahkan penilaian «صدوق ثقة» milik Ahmad bin Muhammad al-Mughira kepadanya sebelum identitas orangnya terhubung secara eksplisit.
+
+- [ ] Identifikasi Abu Talib yang menjadi guru Hibat Allah bin Muhammad dalam *Tabaqat al-Muhaddithin* 4/208.
+- [ ] Cari sumber rijal yang menghubungkan Ja'far bin Ahmad bin Faris dengan Abu Humayd bernama lengkap.
+- [ ] Cari bukti langsung bahwa Ahmad bin Muhammad bin al-Mughira meriwayatkan dari Umar bin Harun, atau temukan bukti yang menolak identifikasi itu.
+- [ ] Teruskan pencarian sanad eksplisit Baqiyyah → Umar bin Harun pada hadis ini.
+
+**Status tahap tidak berubah:** Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum dimulai.
