@@ -58,3 +58,41 @@ Pada sesi ini, pencarian dalam salinan Syamilah yang terunduh untuk judul *ما 
 - [ ] Perbarui matriks sanad setelah identitas Abu Humayd terverifikasi.
 
 **Status tahap:** Tahap 2 tetap berjalan. Tahap 3 dan 4 mendapat catatan tambahan, belum selesai. Tahap 5–7 belum dimulai.
+
+
+## 2026-12-27 — Pembacaan ulang sanad al-Syajari dan penelusuran identitas Ja'far
+
+### 1. Teks sanad primer
+
+Dibaca langsung *Tartib al-Amali al-Khamisiyyah* karya al-Syajari, 2/69, no. 1617 (Shamela book_id 9392, page_id 445; https://shamela.ws/book/9392/445). Teks sanad bagian yang relevan:
+
+```arabic
+حَدَّثَنَا جَعْفَرُ بْنُ أَحْمَدَ، قَالَ: حَدَّثَنَا أَبُو حُمَيْدٍ، قَالَ: حَدَّثَنَا عُمَرُ بْنُ هَارُونَ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ
+```
+
+Dengan demikian, pada sanad ini Abu Humayd disebut hanya dengan kunyah. Teks yang terbaca tidak menyertakan nama nasab, nisbah, atau keterangan lain yang dapat langsung mengidentifikasinya.
+
+### 2. Kandidat identitas Ja'far bin Ahmad
+
+Penelusuran Shamela menemukan seorang perawi bernama lengkap **أبو محمد جعفر بن أحمد بن الحسين السراج**:
+- *al-Muttafiq wa al-Muftariq* karya al-Khatib al-Baghdadi, 1/614 (book_id 9076, page_id 485; https://shamela.ws/book/9076/485), menyebut: «حدثني صاحبنا أبو محمد جعفر بن أحمد بن الحسين السراج». Ini membuktikan al-Khatib mengenal seorang guru bernama tersebut.
+- *Juz' bi-Intikhab Abi Tahir al-Salafi*, halaman 2 (book_id 29790, page_id 2; https://shamela.ws/book/29790/2), menyebut: «الشيخ أبو محمد جعفر بن أحمد بن الحسين بن السراج، ببغداد».
+- Pencarian pada *al-Mu'tanaf* karya al-Khatib (book_id 1603) juga menampilkan nama Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj dalam catatan tentang perjalanan dan samā‘.
+
+Temuan ini memberi kandidat kuat untuk diuji bagi nama ringkas «جعفر بن أحمد» dalam sanad al-Syajari. Akan tetapi, **identitasnya belum boleh dipastikan** hanya dari kemiripan nama. Bukti yang masih dibutuhkan ialah penghubung eksplisit bahwa Ja'far al-Sarraj tersebut meriwayatkan dari guru al-Syajari yang disebut tepat sebelum namanya, yaitu Abu Muhammad Abdullah bin Muhammad bin Ja'far bin Hayyan.
+
+### 3. Jangan mencampur dengan Ja'far bin Ahmad bin Faris
+
+Dalam kitab al-Syajari yang sama, no. 1621, terdapat nama «جعفر بن أحمد بن فارس» dalam sanad lain. Itu sanad dan konteks berbeda. Tidak ada dasar untuk menyamakan Ja'far no. 1617 dengan Ja'far bin Ahmad bin Faris no. 1621. Nama lengkap pada no. 1621 tidak otomatis melengkapi nama Ja'far pada no. 1617.
+
+### 4. Pencarian Abu Humayd
+
+Pencarian Shamela dengan kata «أبو حميد عمر بن هارون» (near, jarak 5 kata) menghasilkan 12 halaman dalam korpus yang terunduh. Di antara hasil tersebut, yang relevan dengan hadis malam dua hari raya adalah al-Syajari no. 1617; hasil lain mengandung kecocokan kata yang tidak menunjukkan identitas Abu Humayd dalam sanad ini. Belum ditemukan penyebutan nama lengkap Abu Humayd atau biografi yang menghubungkannya secara pasti dengan Umar bin Harun.
+
+**Kesimpulan sesi:** sanad al-Syajari telah diverifikasi ulang. Identitas Abu Humayd tetap belum diketahui. Identitas Ja'far sebagai Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj merupakan kandidat yang didukung kemunculan nama lengkap dalam sumber lain, tetapi hubungan langsungnya dengan guru yang disebut dalam sanad al-Syajari belum dibuktikan. Tidak ada perubahan pada kesimpulan tentang dugaan Baqiyyah menerima hadis ini dari Umar.
+
+### 5. Tugas lanjutan
+- [ ] Cari bukti eksplisit bahwa Ja'far al-Sarraj meriwayatkan dari Abu Muhammad Abdullah bin Muhammad bin Ja'far bin Hayyan.
+- [ ] Telusuri guru-guru Ja'far al-Sarraj melalui sumber tarikh dan rijal.
+- [ ] Telusuri apakah Abu Humayd disebut dengan nama lengkap pada jalur lain dari Umar bin Harun.
+- [ ] Jangan menyimpulkan identitas Abu Humayd atau Ja'far sebelum ada bukti penghubung.
