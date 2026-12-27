@@ -518,3 +518,14 @@ Identitas Abu Humayd pada sanad al-Syajari no. 1617 tetap belum terverifikasi. P
 1. Telusuri biografi Ja'far bin Ahmad bin Faris melalui sumber Asbahani yang lebih awal dan daftar guru/muridnya.
 2. Telusuri nama lengkap Ahmad bin Abi Humayd al-Aydhaji agar tidak tercampur dengan Abu Humayd al-Himsi.
 3. Cari kemungkinan varian penulisan nama/kunyah Abu Humayd pada sanad Ja'far → Umar bin Harun.
+
+
+## 2026-12-27 — Pemeriksaan sumber Asbahani awal
+
+Ditemukan dan dibaca *Tarikh Asbahan = Akhbar Asbahan* karya Abu Nu'aym al-Asbahani, 1/74 (book_id 1714, page_id 141): https://shamela.ws/book/1714/141. Teksnya menyebut Abdullah bin Muhammad bin Ja'far berkata bahwa ia mendengar Ja'far bin Ahmad bin Faris, dan Ja'far berkata bahwa ia mendengar al-'Abbas bin Yazid.
+
+Temuan ini menguatkan bahwa Ja'far bin Ahmad bin Faris memang guru Abdullah bin Muhammad bin Ja'far, yang muncul pada jalur al-Syajari no. 1617. Jadi identifikasi Ja'far tidak hanya berdasar kemiripan sanad no. 1617 dan 1621/1635, tetapi juga didukung sumber biografi/sejarah Asbahani awal.
+
+Pencarian «أبو حميد» dalam *Tarikh Asbahan* hanya menemukan Abu Humayd dari penduduk Thaif yang meriwayatkan dari al-Mas'udi (1/285, page_id 1388); tidak ada hubungan dengan Ja'far atau Umar bin Harun. Identitas Abu Humayd no. 1617 tetap belum terverifikasi.
+
+Dokumen 15 dan checklist status diperbarui. Langkah berikutnya: cari sumber Asbahani lain yang memuat daftar guru Ja'far atau sanad Ja'far → Abu Humayd → Umar bin Harun; jangan menganggap hasil homonim sebagai identitas yang sama.
