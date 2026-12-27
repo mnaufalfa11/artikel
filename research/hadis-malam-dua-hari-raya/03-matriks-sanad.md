@@ -205,3 +205,12 @@ Nama lengkap: محمد بن مصفى بن بهلول القرشي أبو عبد 
 - Abu Zur‘ah al-Dimashqi, melalui Ibn Jusha dalam kutipan Ibn Hibban: «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث» (*al-Majruhin* 1/88; https://shamela.ws/book/151099/81). Makna teknisnya belum ditetapkan.
 
 Sighat «حدثنا بقية» dalam sanad Ibn Majah secara eksplisit menyatakan penerimaan Muhammad dari Baqiyyah. Tadlis Muhammad bukan masalah tekstual pada sambungan tersebut; penilaian tentang awham dan kritik terhadap ketelitian periwayatannya tetap dicatat untuk evaluasi keseluruhan.
+
+
+## Pembaruan J-01: pemisahan tiga jalur Umar
+
+1. **Al-Isfahani no. 373, 1/314** (https://shamela.ws/book/1501/313): Umar bin Harun → Tsaur → Khalid → Abu Umamah. Ini jalur Umar yang benar-benar memuat hadis dua malam Id dengan rangkaian setelah Tsaur sama seperti Ibn Majah.
+2. **Al-Daraqutni no. 2703, 12/269** (https://shamela.ws/book/9082/4520): Umar → Jarir → Tsaur → Makhul, lalu disandarkan kepada Mu‘adz; al-Daraqutni menyatakan mahfuznya mauquf dari Makhul. Ini jalur berbeda, bukan jalur Abu Umamah.
+3. **Al-Tabarani, al-Mu‘jam al-Awsat no. 159; dibahas Ibn Hajar, Nata’ij al-Afkar 5/77** (https://shamela.ws/book/30108/1978): Umar → Tsaur → Khalid → Ubadah. Ini juga berbeda dari jalur Ibn Majah yang menyebut Abu Umamah.
+
+Jalur al-Isfahani membuat hipotesis Umar sebagai perantara yang mungkin digugurkan lebih relevan untuk diuji, karena Umar memang meriwayatkan hadis yang sama dari Tsaur dengan rangkaian sesudah Tsaur yang sama. Namun, belum ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur. Kesamaan jalur setelah Tsaur tidak membuktikan bahwa Baqiyyah menerima dari Umar; keduanya mungkin meriwayatkan secara terpisah dari Tsaur. Al-Albani sendiri memakai rumusan kemungkinan «يمكن أن يكون» pada no. 5163. Rincian: [11-perbandingan-jalur-umar-dan-dugaan-tadlis.md](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md).
