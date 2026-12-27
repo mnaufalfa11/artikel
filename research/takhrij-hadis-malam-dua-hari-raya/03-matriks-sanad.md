@@ -40,8 +40,8 @@ Sumber dan teks matan lengkap ada dalam [01-inventaris-jalur.md](01-inventaris-j
 
 | Perawi | Jalur | Data dari sumber rijal yang telah dibaca | Status pemeriksaan |
 |---|---|---|---|
-| Baqiyyah bin al-Walid | A-01 | Ibn Hajar menempatkannya pada tingkat keempat mudallis. Definisi tingkat ini menyatakan riwayat tidak dijadikan hujah kecuali sama' dinyatakan eksplisit pada riwayat yang dinilai. | Data kaidah tercatat; A-01 memakai «عن ثور». |
-| Muhammad bin al-Mushaffa | A-01 | Penilaian beragam; Abu Hatim menyebut «صدوق», Ibn Hajar «صدوق له أوهام وكان يدلس». Pada A-01 ia berkata «حدثنا بقية». | Ada dokumen khusus di arsip Proyek B; migrasi data rijal belum lengkap. |
+| Baqiyyah bin al-Walid | A-01 | Al-Mizzi mencantumkan Thawr bin Yazid sebagai salah satu gurunya. Abu Hatim: «يكتب حديثه، ولا يحتج به»; al-Nasa'i: «إذا قال حدثنا وأخبرنا فهو ثقة، وإذا قال عن فلان فلا يؤخذ عنه». Ibn Hajar menilainya «صدوق كثير التدليس عن الضعفاء» dan memasukkannya ke tingkat keempat mudallis. | A-01 memakai «عن ثور». Menurut definisi tingkat keempat Ibn Hajar, riwayatnya tidak dijadikan hujah kecuali ketika sama' dinyatakan eksplisit pada riwayat yang sedang dinilai. Sama' pada riwayat lain tidak mengubah lafaz A-01. |
+| Muhammad bin al-Mushaffa | A-01 | Nama lengkap Muhammad bin Musaffa bin Bahlul al-Qurashi al-Himsi. Abu Hatim: «صدوق»; al-Nasa'i: «صالح». Salih bin Muhammad mengkritik: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير». Ibn Hajar: «صدوق له أوهام وكان يدلس». | Identitas dan guru-muridnya dengan Baqiyyah serta Abu Ahmad al-Marrar terverifikasi dalam *Tahdhib al-Kamal*/*Tahdhib al-Tahdhib*. Pada sanad Ibn Majah, sighat «حدثنا بقية» eksplisit, jadi tadlis Muhammad tidak menjadi masalah tekstual pada sambungan ini. |
 | al-Mundhir bin Muhammad bin al-Mundhir | A-02 | Ibn Hajar menghubungkan entri ini dengan al-Mundhir al-Qabusi; al-Daraqutni menukil «متروك». | Identifikasi kuat dengan catatan tarjih Ibn Hajar «فيما أرى». |
 | Ahmad bin Muhammad Uthman al-Sayd al-Kufi | A-02 | Al-Isfahani no.373 menulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* 2/656 no.179 memiliki varian «أحمد بن محمد بن عثمان الصيدلاني الكوفي» pada sanad lain dari Ibn Abi Awfa. | Kesamaan inti nama dan nisbah membuat identifikasi mungkin, tetapi belum ada penghubung eksplisit atau biografi/ta'dil khusus. Nisbah al-Saydalani bersifat pekerjaan dan dipakai banyak orang; jangan samakan dengan Muhammad bin Uthman bin Thabit atau Muhammad bin Ahmad bin Abi al-'Ala. |
 | Ahmad bin Musa al-Asadi | A-02 | Catatan proyek lama mengidentifikasinya sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi dan menukil «صدوق» dari al-Daraqutni. | Perlu mengimpor ulang bukti sumber lengkap dari arsip dan memeriksa identitas sebelum final. |
@@ -200,3 +200,55 @@ Di antara redaksi kritikus:
 5. Jarir dan Hāmid memiliki penilaian yang baik, tetapi hal ini tidak meniadakan jarh Umar atau masalah sama' Khalid.
 
 **Status A-04:** jalur ini belum layak dijadikan penguat kuat bagi A-01. Jangan menyimpulkan status keseluruhan hadis hanya dari satu jalur; inventaris dan pengujian seluruh rute masih berjalan.
+
+## 8. Audit rijal A-01: Muhammad bin al-Mushaffa dan Baqiyyah
+
+### Muhammad bin al-Mushaffa
+
+Nama lengkap: Muhammad bin Musaffa bin Bahlul al-Qurashi, Abu 'Abd Allah al-Himsi. Sumber:
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 8/104 no.446: [page 3351](https://shamela.ws/book/2170/3351).
+- Al-Mizzi, *Tahdhib al-Kamal* 26/465–468 no.5613: [pages 14214–14217](https://shamela.ws/book/3722/14214).
+- Ibn Hajar, *Tahdhib al-Tahdhib* 12/331–332 no.6685: [pages 9631–9632](https://shamela.ws/book/1278/9631).
+- Ibn Hajar, *Taqrib al-Tahdhib* hlm.507 no.6304: [page 433](https://shamela.ws/book/8609/433).
+
+**Ta'dil:**
+- Abu Hatim: «صدوق».
+- Al-Nasa'i: «صالح».
+
+**Kritik:**
+- Salih bin Muhammad: «كان مخلطا، وأرجو أن يكون صادقا، وقد حدث بأحاديث مناكير».
+- Ibn Hajar: «صدوق له أوهام وكان يدلس».
+- Ibn Hibban memasukkannya dalam *al-Thiqat*, tetapi menukil bahwa ia pernah keliru («كان يخطئ»).
+- Ahmad bin Hanbal mengingkari dengan keras salah satu hadisnya, sebagaimana dinukil Ibn Hajar; kritik terhadap contoh itu tidak otomatis menolak semua riwayatnya.
+
+**Penerapan pada A-01:** guru Baqiyyah dan murid Abu Ahmad al-Marrar tercantum dalam biografinya. Pada sanad Ibn Majah, Muhammad memakai «حدثنا بقية»; sambungan ini dinyatakan dengan tahdits.
+
+### Baqiyyah bin al-Walid
+
+Al-Mizzi, *Tahdhib al-Kamal* 4/192–200 no.738: [pages 1707–1715](https://shamela.ws/book/3722/1707). Ia mencantumkan Thawr bin Yazid di antara guru Baqiyyah dan Muhammad bin al-Mushaffa di antara orang yang meriwayatkan darinya.
+
+Beberapa penilaian yang dinukil al-Mizzi:
+- Ibn al-Mubarak: «كان صدوقا، ولكنه كان يكتب عمن أقبل وأدبر».
+- Abu Hatim: «يكتب حديثه، ولا يحتج به».
+- Al-Nasa'i: «إذا قال: حدثنا وأخبرنا، فهو ثقة. وإذا قال: عن فلان، فلا يؤخذ عنه، لأنه لا يدرى عمن أخذه».
+- Ibn Hajar, *Taqrib al-Tahdhib*, no.734: «صدوق كثير التدليس عن الضعفاء» [page 52](https://shamela.ws/book/8609/52).
+
+Dalam *Tabaqat al-Mudallisin*, Ibn Hajar memasukkan Baqiyyah ke tingkatan keempat, no.117, hlm.49 [page 47](https://shamela.ws/book/1186/47). Definisi tingkat keempat pada hlm.14 [page 10](https://shamela.ws/book/1186/10) berbunyi:
+
+```arabic
+الرَّابِعَةُ: مَنْ اتَّفَقَ عَلَى أَنَّهُ لَا يُحْتَجُّ بِشَيْءٍ مِنْ حَدِيثِهِمْ إِلَّا بِمَا صَرَّحُوا فِيهِ بِالسَّمَاعِ، لِكَثْرَةِ تَدْلِيسِهِمْ عَلَى الضُّعَفَاءِ وَالْمَجَاهِيلِ، كَبَقِيَّةَ بْنِ الْوَلِيدِ
+```
+
+**Penerapan pada A-01:** Baqiyyah meriwayatkan dari Thawr dengan «عن ثور». Fakta bahwa Thawr tercantum sebagai salah satu guru Baqiyyah menguatkan hubungan periwayatan umum, tetapi tidak mengubah sighat pada sanad Ibn Majah menjadi «حدثني ثور». Menurut rumusan tingkatan keempat Ibn Hajar, yang diperhitungkan adalah pernyataan sama' eksplisit pada riwayat itu sendiri.
+
+### Catatan «يسويان الحديث»
+
+Ibn Hibban, *al-Majruhin* 1/88 [page 81](https://shamela.ws/book/151099/81), meriwayatkan melalui Ibn Jusha dari Abu Zur'ah al-Dimashqi:
+
+```arabic
+كَانَ صَفْوَانُ بْنُ صَالِحٍ وَمُحَمَّدُ بْنُ الْمُصَفَّى يُسَوِّيَانِ الْحَدِيثَ
+```
+
+Kutipan ini berkaitan dengan Muhammad bin al-Mushaffa, bukan Baqiyyah. Atribusinya berlapis dan frasa «يسويان الحديث» dicatat tanpa dipaksakan ke satu arti teknis tertentu. Ia tidak boleh diubah menjadi tuduhan yang lebih keras tanpa pemeriksaan konteks dan penjelasan ulama.
+
+**Status A-01 setelah audit dua perawi:** identitas dan penilaian Muhammad bin al-Mushaffa telah dikumpulkan dan ditautkan ke sumber primer rijal; identitas Baqiyyah, daftar gurunya, dan kritik terhadap tadlisnya juga telah dicatat. Titik yang tetap memerlukan perhatian pada sanad Ibn Majah adalah an'anah Baqiyyah dari Thawr. Bagian ini belum merupakan penilaian akhir atas seluruh sanad atau keseluruhan hadis.
