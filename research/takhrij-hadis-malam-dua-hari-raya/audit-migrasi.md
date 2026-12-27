@@ -173,3 +173,69 @@ Audit berikut mengurai fungsi bagian berdasarkan isi dan heading dokumen, bukan 
 - [ ] Audit ulang semua tautan dan metadata edisi saat migrasi.
 
 **Tugas aktif berikutnya:** audit catatan-perkembangan.md secara kronologis, tandai entri yang mengulang, mengoreksi, atau menggantikan temuan terdahulu, lalu susun daftar migrasi data sumber/rijal prioritas. Jangan melakukan pemindahan massal sebelum tahap ini selesai.
+## Audit kronologi catatan-perkembangan.md (2026-12-27)
+
+File kronologi memuat 569 baris dengan entri bertanggal yang saling menumpuk. Karena seluruh entri bertanggal sama, urutan dan koreksi internal lebih penting daripada tanggal saja. Berikut pemetaan fungsi dan supersesi yang harus dipertahankan saat migrasi.
+
+| Urutan/entri | Kategori | Perlakuan dan status |
+|---|---|---|
+| Penyelesaian Tahap 1 dan audit sumber awal | S + R + T + A + M | Metadata dan pembacaan sumber awal menjadi data bersama. Bagian penilaian al-Albani adalah objek Proyek B. Klaim status Tahap 1 hanya berlaku pada checklist B. |
+| Penemuan jalur Ubadah dan rijal awal | S + R + T + A | Jalur al-Awsat no. 159 merupakan jalur tersendiri melalui Ubadah; atribusi ke al-Kabir belum terverifikasi. Jangan gabungkan dengan jalur Abu Umamah. |
+| Klasifikasi tadlis Baqiyyah dan relasi Tsaur | S + R + A | Kutipan tabaqat, daftar guru, dan kritik periwayatan dapat dirujuk bersama. Penerapan hipotesis Umar tetap Proyek B. |
+| Rijal Muhammad al-Mushaffa, Khalid, Abu Umamah, al-Marrar | S + R + T | Data rijal untuk sanad Ibn Majah dapat digunakan Proyek A; catatan awal al-Marrar yang belum teridentifikasi telah disupersesi oleh entri identifikasi berikutnya. |
+| Identifikasi al-Marrar dan bukti sama' Baqiyyah dari Tsaur | S + R + A | Identifikasi al-Marrar sebagai perawi yang dinilai tsiqah memperbarui catatan lama. Klaim awal bahwa Syu'ab al-Iman 6/489 membuktikan sama' harus dibaca bersama koreksi berikutnya. |
+| Definisi tingkat keempat Ibn Hajar | S + R + A | Kutipan definisi tingkat keempat adalah sumber kaidah bersama. Penerapannya menegaskan bahwa sama' harus eksplisit pada riwayat yang sedang dinilai; riwayat lain tidak otomatis menyelesaikan 'an'anah Ibn Majah. |
+| Audit ulang jalur Ubadah dan koreksi Hāmid | S + R + T | Teks al-Awsat menulis Hāmid (حامد), bukan Hamid/Humayd yang keliru. Data perawi dapat digunakan bersama. |
+| Biografi Jarir dan ta'dil Hāmid | S + R | Jarir dinilai tsiqah dan dinukil «لم يكن يدلس»; Hāmid dinilai «صدوق» oleh Abu Hatim. Ini melengkapi data rijal J-04, bukan menghilangkan kritik Umar. |
+| Ahmad bin Yahya dan pencarian al-Mu'jam al-Kabir | S + R + M | Identitas nasab diketahui, ta'dil khusus belum ditemukan; hasil nihil terbatas pada korpus dan redaksi. Jalur Ubadah di al-Awsat terverifikasi, atribusi ke al-Kabir belum. |
+| Tambahan pencarian rijal Ahmad | R + M | Hasil pencarian negatif pada kitab-kitab yang disebut harus dipertahankan dengan batasnya; jangan menyebut perawi majhul mutlak. |
+| Jalur Makhul/Mu'adz dan dugaan Umar sebagai guru Baqiyyah | S + R + T + A | Pisahkan jalur al-Daraqutni (Umar–Jarir–Tsaur–Makhul) dari sanad Ibn Majah dan jalur Umar–Tsaur–Khalid–Abu Umamah. Rumusan al-Albani tetap kemungkinan, bukan bukti. |
+| Audit Ahmad bin Yahya dan daftar perawi Umar | S + R + A | Data daftar guru/murid adalah indikasi negatif terbatas; kesimpulan hipotesis tetap khusus B. |
+| Audit riwayat Mu'adz dan hadis empat malam | S + R + T | Dua varian Mu'adz harus terpisah: varian Makhul yang menurut al-Daraqutni mahfuz mauquf, dan hadis empat malam melalui 'Abd al-Rahim bin Zayd. Varian lima malam dengan 'Abd al-Rahman tidak boleh dicampur. |
+| Audit riwayat Baqiyyah dari Tsaur | S + R + A | Temuan awal Syu'ab 6/489 **dikoreksi**: jangan gunakan sebagai bukti sama' yang mapan setelah kritik Abu Hatim. Bukti pada al-Tamhid 6/552 dan al-Sunan al-Kubra 19/469 adalah riwayat lain, dengan catatan al-Bayhaqi tentang idtirab. |
+| Audit rijal Muhammad bin al-Mushaffa | S + R + A | Data jarh wa ta'dil dapat dirujuk bersama; implikasi terhadap sanad dan argumen al-Albani tetap dianalisis mandiri. |
+| Perbandingan jalur Umar dan sumber awal al-Syajari | S + R + T + A | Al-Syajari no. 1617 adalah jalur Umar dari Tsaur menuju Abu Umamah. Ini memperluas inventaris jalur, tetapi tidak membuktikan Baqiyyah menerima darinya. |
+| Audit tambahan Umar, Baqiyyah, Abu Humayd | S + R + A | Catatan al-Dhahabi tentang kelemahan dan banyaknya munkar pada Umar harus dipertahankan bersama kalimat bahwa ia tidak dianggap sengaja berdusta. Pencarian pada kitab al-Amali yang berbeda tidak menyelesaikan identitas Abu Humayd. |
+| Rekap jejak penelusuran dan audit kelengkapan | M + S + R + A | Ringkasan histori dan batas pencarian; bukan sumber primer baru. Koreksi dokumen 13 harus menjadi rujukan pengelolaan, bukan checklist Proyek A. |
+| Pembacaan ulang sanad al-Syajari dan kandidat Ja'far | S + R + A | Kandidat Ja'far al-Sarraj yang lebih awal kemudian dikoreksi oleh identifikasi kontekstual yang lebih kuat sebagai Ja'far bin Ahmad bin Faris. Jangan mempertahankan kandidat awal sebagai identitas terpilih. |
+| Identifikasi kontekstual Ja'far dan kunyah Abu Humayd | S + R | Ja'far kuat teridentifikasi secara kontekstual; Abu Humayd tetap mubham. |
+| Kandidat Abu Humayd al-Himsi dan paralel no. 294 | S + R + A | Identitas Abu Humayd al-Himsi pada jalur no. 294 dapat dipastikan melalui sumber paralel; identitas itu **tidak** boleh dipindahkan ke no. 1617 tanpa penghubung. |
+| Identifikasi Abu Humayd no. 294 dan batas no. 1617 | S + R + A | Menegaskan bahwa Abu Humayd al-'Awhi/al-Himsi pada no. 294 adalah Ahmad al-Mughira; no. 1617 tetap belum teridentifikasi. Daftar guru yang tidak menyebut Umar hanya indikasi negatif. |
+| Penelusuran lanjutan jaringan Ja'far | S + R + M | Bukti jaringan Ja'far tidak membuktikan hubungan Ja'far–Ahmad al-Mughira atau Abu Humayd–Umar. Catat hasil pencarian negatif terbatas. |
+| Audit silang rijal Baqiyyah dan Umar | S + R + A | Daftar guru Baqiyyah dan murid Umar tidak menyebut satu sama lain pada bagian yang diperiksa. Ini indikasi negatif, bukan penafian mutlak. |
+| Pemeriksaan hasil pencarian Baqiyyah dari perawi bernama Umar | S + R + A | Bedakan Umar bin Musa, Umar al-Dimashqi, Umar bin Ja'tham, dan Umar bin Harun. Kecocokan nama bukan bukti guru-murid. |
+| Pemeriksaan frasa eksplisit Baqiyyah → Umar | M + A | Hasil nihil terbatas pada korpus dan redaksi pencarian; jangan dipakai sebagai bukti mutlak. Jalur al-Syajari no. 1636 berbeda dari no. 1617 dan tidak menghubungkan Baqiyyah. |
+| Penelusuran paralel Ja'far dan Abu Humayd | S + R + M | Ahmad bin Abi Humayd al-Aydhaji bukan otomatis «أبو حميد» pada no. 1617. Hasil ini tidak menyelesaikan identitas Abu Humayd. |
+| Pemeriksaan sumber Asbahani awal | S + R | *Tarikh Asbahan* menguatkan Ja'far sebagai guru Abdullah bin Muhammad bin Ja'far; tidak menyebut Abu Humayd sebagai guru Ja'far. |
+| Audit lanjutan kandidat Abu Humayd al-Himsi | S + R + A | Menguatkan bahwa Abu Humayd al-Himsi adalah perawi nyata, tetapi tidak mengidentifikasikannya sebagai Abu Humayd no. 1617. |
+| Audit rijal al-Isfahani no. 373 | S + R + T + A | Jalur no. 373 dan audit rijalnya dapat masuk inventaris Proyek A. Identifikasi al-Mundhir sebagai al-Qabusi memiliki dasar tarjih Ibn Hajar; varian nama Ahmad bin Muhammad Uthman belum tuntas. Kesimpulan jalur sangat lemah tidak otomatis menjadi kesimpulan derajat hadis keseluruhan. |
+
+### Koreksi dan supersesi kronologis yang wajib dijaga
+
+1. **Al-Marrar:** catatan awal yang menyatakan identifikasi/status belum tuntas disupersesi oleh pembacaan *Siyar A'lam al-Nubala'* 10/30 yang mengidentifikasi al-Marrar dalam sanad Ibn Majah dan menukil ta'dil.
+2. **Sama' Baqiyyah dari Tsaur:** klaim awal berdasarkan *Syu'ab al-Iman* 6/489 tidak boleh dipakai sebagai bukti mapan setelah kritik Abu Hatim dalam *al-'Ilal* Ibn Abi Hatim no. 1151. Bukti pada *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 19/469 tetap merupakan riwayat lain dan tidak menghapus 'an'anah pada Ibn Majah.
+3. **Hāmid bin Yahya:** ejaan yang benar pada sanad al-Tabarani adalah حامد بن يحيى البلخي. Ta'dil Abu Hatim «صدوق» ditemukan kemudian; catatan sebelum penemuan itu bersifat historis.
+4. **Ahmad bin Yahya:** nasabnya teridentifikasi, tetapi ta'dil khusus belum ditemukan pada sumber yang disebut. Jangan mengubah hasil ini menjadi vonis majhul mutlak.
+5. **Mu'adz:** jalur Makhul yang diangkat kepada Mu'adz berbeda dari hadis empat malam melalui 'Abd al-Rahim bin Zayd; varian lima malam memakai 'Abd al-Rahman bin Zayd. Jangan mencampur dua nama putra Zayd.
+6. **Abu Humayd:** identitas Abu Humayd pada al-Syajari no. 294 sebagai Ahmad al-Mughira tidak membuktikan Abu Humayd pada no. 1617 orang yang sama. Identitas no. 1617 tetap belum terverifikasi.
+7. **Ja'far:** kandidat Ja'far al-Sarraj adalah dugaan awal yang telah digantikan oleh identifikasi kontekstual lebih kuat sebagai Ja'far bin Ahmad bin Faris.
+8. **Umar dan Baqiyyah:** jalur Umar dari Tsaur terbukti pada sejumlah sumber, tetapi belum ditemukan bukti eksplisit Baqiyyah menerima hadis malam Id dari Umar. Daftar guru/murid dan hasil pencarian negatif tetap terbatas.
+
+### Hasil audit kronologi
+
+- Catatan perkembangan merupakan **log historis campuran**, bukan dokumen kesimpulan otoritatif tunggal.
+- Dokumen tematik terbaru (khususnya 10, 14, 15, dan 16) serta koreksi pada 00–04 harus dibaca sebagai pembaruan atas ringkasan lama.
+- Entri kronologi yang mengulang temuan dapat dipertahankan sebagai jejak penelitian, tetapi jangan diduplikasi ke Proyek A sebagai fakta baru.
+- Untuk migrasi, ambil data sumber/rijal dari dokumen tematik yang paling lengkap dan mutakhir, lalu tautkan entri kronologi sebagai asal-usul bila diperlukan.
+- Analisis hipotesis Baqiyyah–Umar, checklist, dan kesimpulan tetap berada di Proyek B.
+
+**Status audit kronologi:** pemetaan fungsi dan supersesi utama selesai pada tingkat entri. Verifikasi ulang kutipan sumber saat ekstraksi masih terbuka.
+
+### Status migrasi setelah audit kronologi
+
+- [x] Audit tingkat bagian dokumen 01–16.
+- [x] Audit entri kronologis catatan-perkembangan.md dan tandai koreksi/supersesi utama.
+- [ ] Buat daftar data sumber primer yang siap dimigrasikan ke Proyek A.
+- [ ] Buat daftar data rijal bersama yang siap dirujuk silang.
+- [ ] Verifikasi ulang teks Arab dan metadata sumber untuk setiap data yang benar-benar dimigrasikan.
+- [ ] Susun inventaris jalur Proyek A secara mandiri.
