@@ -137,3 +137,15 @@ Sumber primer baru: al-Daraqutni, al-‘Ilal no. 2703 (https://shamela.ws/book/9
 Ibn Hajar membandingkan jalur Ubadah melalui Umar dengan jalur Ibn Majah melalui Baqiyyah dan menyebut ‘an‘anah Baqiyyah. Al-Albani menduga Umar mungkin guru yang digugurkan Baqiyyah, tetapi redaksinya «فلا أستبعد» dan «يمكن أن يكون» menunjukkan kemungkinan. Belum ditemukan bukti sanad eksplisit bahwa Baqiyyah menerima hadis ini dari Umar. Jangan mengubah hipotesis menjadi fakta.
 
 Tahap 2 tetap berjalan; tahap 3 dan 4 diperbarui sebagian; tahap 5–7 belum dimulai. Lanjutkan pencarian sumber primer/rijal, khususnya bukti spesifik hubungan Baqiyyah–Umar dan jalur Makhul/Mu‘adz. Jangan menulis artikel final.
+
+
+## Pembaruan handoff 2026-12-27: audit tambahan Umar, Baqiyyah, dan Abu Humayd
+
+Dokumen terbaru: [12-audit-umar-baqiyyah-dan-abu-humayd.md](12-audit-umar-baqiyyah-dan-abu-humayd.md).
+
+Temuan:
+- Al-Bayhaqi, *al-Sunan al-Kubra* 19/469, no. 19474–19475, memuat bukti sama‘ eksplisit Baqiyyah dari Tsaur pada hadis lain, serta jalur Umar dari Tsaur pada hadis lain. Ini bukan bukti Baqiyyah menerima hadis malam Id dari Umar.
+- Al-Dhahabi, *Mizan al-I'tidal* 3/229, menyebut Umar lemah dan banyak meriwayatkan kemungkaran, tetapi tidak menganggap ia sengaja membuat kebatilan.
+- Pencarian «أبو حميد» dalam salinan *ما لم ينشر من الأمالي الشجرية* tidak menemukan hasil. Salinan tersebut bukan *Tartib al-Amali al-Khamisiyyah* no. 1617. Identitas Abu Humayd tetap belum diketahui.
+
+Tugas selanjutnya: identifikasi Abu Humayd dari teks sanad al-Syajari dan biografi Ja'far bin Ahmad; lanjutkan pencarian bukti spesifik hubungan Baqiyyah–Umar. Tahap 2 tetap berjalan, tahap 3–4 sebagian, tahap 5–7 belum selesai.
