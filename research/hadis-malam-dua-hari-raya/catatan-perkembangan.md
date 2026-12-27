@@ -312,3 +312,10 @@ Diperiksa langsung *al-Jarh wa al-Ta‘dil* Ibn Abi Hatim 8/104, *Tahdhib al-Kam
 Hasilnya menunjukkan penilaian beragam: Abu Hatim «صدوق», al-Nasa'i «صالح», Salih bin Muhammad menyebut ikhtilat/kekeliruan dan hadis munkar, sedangkan Ibn Hajar menilainya «صدوق له أوهام وكان يدلس». Ibn Hibban menukil ungkapan Abu Zur‘ah «كان صفوان بن صالح ومحمد بن المصفى يسويان الحديث»; makna teknis ungkapan ini belum ditetapkan.
 
 Sanad Ibn Majah menggunakan «حدثنا بقية» pada sambungan Muhammad kepada Baqiyyah, sehingga tadlis Muhammad tidak menjadi masalah tekstual pada sambungan itu. Rincian disimpan dalam dokumen 09.
+
+
+## 2026-12-27 — Perbandingan jalur Umar bin Harun
+
+Ditemukan dan dibaca langsung jalur al-Isfahani no. 373 yang memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada hadis dua malam Id. Ini adalah jalur paralel yang paling relevan terhadap dugaan al-Albani. Jalur al-Daraqutni no. 2703 berbeda: Umar → Jarir → Tsaur → Makhul, dengan bentuk mahfuz mauquf dari Makhul. Jalur al-Tabarani no. 159 melalui Umar dan Tsaur menuju Ubadah juga berbeda dari jalur Ibn Majah yang menyebut Abu Umamah.
+
+Pencarian frasa Baqiyyah dari Umar belum menemukan sanad eksplisit Baqiyyah → Umar → Tsaur. Karena itu, jalur Umar pada al-Isfahani menjadikan hipotesis al-Albani relevan, tetapi tidak membuktikan bahwa Baqiyyah menerima darinya. Kesamaan guru dan rangkaian sesudah Tsaur masih dapat dijelaskan dengan kemungkinan keduanya menerima secara terpisah dari Tsaur. Rincian dicatat dalam dokumen 11.
