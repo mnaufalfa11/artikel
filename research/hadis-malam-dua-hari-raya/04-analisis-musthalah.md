@@ -310,3 +310,8 @@ Pembedaan sanad menghasilkan kesimpulan lebih presisi. Jalur al-Isfahani no. 373
 Jalur al-Isfahani memberi dasar faktual bagi kemungkinan yang diajukan al-Albani: Umar adalah perawi hadis yang sama dari Tsaur dengan rangkaian setelah Tsaur yang sama. Tetapi ia tidak membuktikan bahwa Baqiyyah menerima hadis itu dari Umar. Tidak ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur. Dua perawi dapat meriwayatkan secara terpisah dari Tsaur. Karena itu, hipotesis Umar sebagai perantara yang digugurkan tetap kemungkinan yang layak diuji, bukan fakta yang telah terbukti.
 
 Al-Albani no. 521 menggunakan «فلا أستبعد» dan no. 5163 menyebut «يمكن أن يكون بقية تلقاه عنه». Rumusan ini sendiri mempertahankan sifat ihtimal. Jangan menulis seolah-olah al-Albani telah menemukan sanad eksplisit Baqiyyah dari Umar.
+
+
+## Catatan audit struktur dan status (2026-12-27)
+
+Dokumen ini telah memuat analisis tentang ‘an‘anah Baqiyyah, tingkat keempat Ibn Hajar, kemungkinan Umar sebagai perantara, dan batas mutaba‘at/syawahid. Namun, beberapa heading/subbagian berulang akibat pembaruan bertahap. Pengulangan tersebut perlu dirapikan pada penyuntingan akhir, tetapi tidak mengubah status ilmiah: Tahap 4 masih diperbarui sebagian dan belum menjadi kesimpulan final. Gunakan koreksi terbaru dokumen 08 dan 10 mengenai bukti sama‘ Baqiyyah; *Syu‘ab al-Iman* 6/489 tidak dihitung sebagai bukti mapan.
