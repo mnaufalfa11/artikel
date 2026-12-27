@@ -269,3 +269,17 @@ Ia menyebut variasi lain: Muhammad bin Humayr dari Tsaur dengan bentuk Tsaur dar
 - Riwayat larangan daging kuda dalam *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* al-Bayhaqi 19/469 tetap menjadi bukti tekstual yang lebih kuat bahwa Baqiyyah pernah menyatakan menerima langsung dari Tsaur pada riwayat lain; lafaz itu disampaikan melalui dua murid/jalur transmisi berbeda.
 - Akan tetapi, bukti tersebut tetap bukan sama‘ pada hadis dua malam Id. Selain itu, al-Bayhaqi menilai sanad riwayat daging kuda tersebut mudtarib. Bukti hubungan langsung Baqiyyah–Tsaur harus dibedakan dari penilaian kualitas riwayat daging kuda dan dari status sanad Ibn Majah no. 1782.
 - Kesimpulan yang seimbang: hubungan langsung Baqiyyah–Tsaur mempunyai dukungan tekstual yang nyata pada riwayat lain, tetapi sanad hadis Ibn Majah tetap mu‘an‘an. Tidak ada bukti bahwa Umar bin Harun menjadi perantara pada hadis malam Id.
+
+
+## Pembaruan sesi 2026-12-27: perbandingan khusus jalur Umar pada hadis dua malam Id
+
+- [x] Membaca langsung al-Isfahani no. 373, 1/314: Umar bin Harun → Tsaur → Khalid → Abu Umamah pada hadis dua malam Id.
+- [x] Membaca langsung al-Daraqutni no. 2703, 12/269: memisahkan jalur Umar → Jarir → Tsaur → Makhul yang dinilai mahfuz mauquf dari Makhul.
+- [x] Membaca langsung Ibn Hajar, *Nata'ij al-Afkar* 5/77: jalur Umar melalui Tsaur dan Khalid menuju Ubadah, serta perbandingannya dengan jalur Ibn Majah dari Abu Umamah.
+- [x] Membaca langsung al-Albani no. 521 dan 5163 untuk memastikan redaksi dugaan Umar sebagai guru Baqiyyah yang digugurkan.
+- [x] Menelusuri frasa «بقية عن عمر بن هارون» dan variasinya dalam teks Shamela; belum ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur untuk hadis ini.
+- [x] Memisahkan fakta jalur Umar dari inferensi bahwa Baqiyyah menerima hadis darinya.
+- [ ] Menelusuri sumber lebih awal/varian lain untuk jalur Umar → Tsaur → Khalid → Abu Umamah.
+- [ ] Menelusuri contoh sanad eksplisit Baqiyyah dari Umar bin Harun pada hadis lain.
+
+**Hasil sementara:** jalur al-Isfahani membuktikan Umar juga meriwayatkan hadis dua malam Id dari Tsaur → Khalid → Abu Umamah. Hal ini membuat Umar kandidat yang mungkin dalam hipotesis al-Albani, tetapi tidak membuktikan Baqiyyah menerima darinya. Jalur al-Daraqutni (Makhul) dan jalur al-Tabarani melalui Ubadah adalah varian berbeda. Hipotesis pengguguran Umar tetap belum terkonfirmasi. Rincian ada di [11-perbandingan-jalur-umar-dan-dugaan-tadlis.md](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md).
