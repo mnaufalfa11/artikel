@@ -1,5 +1,12 @@
 ## 2026-12-27
 
+### Pencarian frasa langsung Baqiyyah–Umar bin Harun
+
+- Frasa «بقية عن عمر بن هارون», «بقية حدثنا عمر بن هارون», «بقية حدثني عمر بن هارون», dan «بقية عمر بن هارون» tidak menghasilkan kecocokan persis di korpus Shamela yang tersedia.
+- Hasil pencarian longgar mengandung Baqiyyah → Umar bin Musa, bukan Umar bin Harun.
+- Memisahkan jalur al-Syajari no. 1636 (Umar → Dharr → Khalid → 'Ubadah) dari no. 1617 (Umar → Tsaur → Khalid → Abu Umamah).
+- Mencatat hasil di dokumen 14, 11, matriks, status, dan catatan perkembangan.
+
 ### Audit identitas Abu Humayd pada al-Syajari no. 1617
 
 - Menguatkan identifikasi Ja'far sebagai Ja'far bin Ahmad bin Faris melalui perbandingan no. 1617, 1621, dan 1635.
