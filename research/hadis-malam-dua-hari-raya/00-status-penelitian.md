@@ -472,7 +472,7 @@ Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) me
 - [x] Membaca *Mizan al-I'tidal* 4/182 no. 8763 untuk al-Mundhir bin Muhammad bin al-Mundhir: https://shamela.ws/book/1692/2212.
 - [x] Membaca *Su'alat al-Hakim li al-Daraqutni* hlm. 157 no. 234 yang menyebut al-Mundhir al-Qabusi «متروك»: https://shamela.ws/book/5950/73.
 - [x] Membaca *Lisan al-Mizan* 8/153–154; Ibn Hajar menganggap al-Qabusi kemungkinan orang yang sama dengan al-Mundhir bin Muhammad bin al-Mundhir: https://shamela.ws/book/36357/4335.
-- [x] Menemukan sanad lain untuk Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi dalam *al-Tawalat* 2/656 no. 179: https://shamela.ws/book/30195/640.
+- [x] Menemukan varian nama «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam *al-Tawalat* 2/656 no. 179; al-Targhib no. 373 menulis «أحمد بن محمد عثمان»: https://shamela.ws/book/30195/640.
 - [ ] Menemukan penilaian rijal khusus Ahmad bin Muhammad bin Uthman al-Sayd al-Kufi.
 - [x] Mengidentifikasi Ahmad bin Musa al-Asadi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi; al-Daraqutni menilainya «صدوق».
 
