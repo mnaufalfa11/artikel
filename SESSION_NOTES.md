@@ -1,3 +1,10 @@
+## Tambahan lanjutan — 2026-12-27
+
+- Pencarian frasa persis «بقية عن عمر بن هارون», «بقية حدثنا عمر بن هارون», «بقية حدثني عمر بن هارون», dan «بقية عمر بن هارون» tidak menemukan halaman cocok pada korpus Shamela yang tersedia.
+- Pencarian longgar menghasilkan contoh Baqiyyah → Umar bin Musa, bukan Umar bin Harun.
+- Dibedakan jalur al-Syajari no. 1636: Ahmad bin Yahya → Hamid bin Yahya → Jarir → Umar bin Harun → Dharr bin Yazid → Khalid bin Ma'dan → 'Ubadah. Ini bukan jalur no. 1617 (Umar → Tsaur → Khalid → Abu Umamah) dan tidak membuktikan Baqiyyah menerima dari Umar.
+- Hasil dicatat pada dokumen 14, 11, matriks sanad, status, dan catatan perkembangan.
+
 ## Lanjutan penelitian hadis malam dua hari raya — 2026-12-27
 
 - Perbandingan al-Syajari no. 1617, 1621, dan 1635 memperkuat identifikasi Ja'far pada no. 1617 sebagai Ja'far bin Ahmad bin Faris al-Asbahani secara kontekstual.
