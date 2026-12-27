@@ -227,3 +227,62 @@ Temuan ini memperkuat keberadaan seorang Abu Humayd al-Himsi dalam jaringan peri
 - [ ] Teruskan pencarian sanad eksplisit Baqiyyah → Umar bin Harun pada hadis ini.
 
 **Status tahap tidak berubah:** Tahap 2 berjalan; Tahap 3–4 diperbarui sebagian; Tahap 5–7 belum dimulai.
+
+
+## 2026-12-27 — Identifikasi kuat Abu Humayd pada jalur no. 294
+
+Pemeriksaan lanjutan menemukan bukti yang jauh lebih kuat daripada kecocokan kunyah dan nisbah saja.
+
+### 1. Identitas Abu Humayd al-‘Awhi dalam kitab rijal
+
+*Al-Kamal fi Asma' al-Rijal* 3/95–96, no. 1383, menyebut:
+
+~~~arabic
+أَحْمَدُ بْنُ مُحَمَّدِ بْنِ الْمُغِيرَةِ بْنِ سِنَانَ الْحِمْصِيُّ، أَبُو حُمَيْدٍ الْعَوْهِيُّ
+~~~
+
+Pada 3/96–97, al-Mizzi menyebut guru-gurunya, termasuk Musa bin Ayyub al-Nasibi. Rujukan: https://shamela.ws/book/3722/431.
+
+*Mustakhraj Abi 'Awanah* 1/370, no. 223, menyebut «أبو حميد العوهي الأزدي الحمصي». Catatan editor mengidentifikasikannya sebagai Ahmad bin Muhammad bin Sayyar, dan mengutip variasi nama yang disebut al-Mizzi: Ahmad bin Muhammad bin al-Mughira bin Sinan, atau Ahmad bin Muhammad bin Ma'ruf bin Sinan, atau Ahmad bin Muhammad bin Sayyar. Rujukan: https://shamela.ws/book/18144/681.
+
+Penguat yang sangat jelas terdapat pada *Syu'ab al-Iman* 3/264, catatan hadis di halaman itu menyebut secara eksplisit: «أبو حميد هو أحمد بن محمد بن المغيرة بن سنان» dan mengaitkannya dengan *Tahdhib al-Kamal* 1/472. Rujukan: https://shamela.ws/book/10660/1421.
+
+### 2. Kecocokan dengan Abu Humayd pada no. 294
+
+*Mustakhraj Abi 'Awanah* 18/123, no. 10163, meriwayatkan:
+
+~~~arabic
+حَدَّثَنَا أَبُو حُمَيْدٍ الْعَوْهِيُّ، حَدَّثَنَا مُوسَى بْنُ أَيُّوبَ
+~~~
+
+Rujukan: https://shamela.ws/book/18144/11910.
+
+Ini cocok dengan sanad *Tartib al-Amali al-Khamisiyyah* 1/79 no. 294 dan paralelnya pada *Tabaqat al-Muhaddithin* Abu al-Shaykh 4/208, yang menyebut:
+
+~~~arabic
+أَبُو حُمَيْدٍ الْحِمْصِيُّ، قَالَ: ثَنَا مُوسَى بْنُ أَيُّوبَ
+~~~
+
+Rujukan: https://shamela.ws/book/9392/69 dan https://shamela.ws/book/4182/1894.
+
+Dengan gabungan identitas eksplisit dalam kitab rijal, penyebutan kunyah dan nisbah al-'Awhi al-Azdi al-Himsi, serta kesamaan guru Musa bin Ayyub, identifikasi Abu Humayd pada no. 294 sebagai Ahmad bin Muhammad bin al-Mughira (dengan varian nama yang disebut sumber) dapat dinilai **kuat**. Ini bukan lagi semata-mata dugaan berdasarkan kunyah.
+
+### 3. Apakah Abu Humayd no. 1617 orang yang sama?
+
+Belum dapat dipastikan. Al-Syajari no. 1617 hanya menyebut «أبو حميد» tanpa nama atau nisbah, lalu menyebut ia meriwayatkan dari Umar bin Harun. Adapun daftar guru Ahmad bin Muhammad al-Mughira dalam *Tahdhib al-Kamal* 1/472–473 mencakup Ahmad bin Salih, Bisyir bin Syu'aib, Haywah bin Syuraih, Sulaim bin 'Utsman, Abu Haywah Syuraih bin Yazid, 'Abd al-Salam bin Muhammad al-Hadrami, 'Abd al-Quddus bin al-Hajjaj, 'Utsman bin Sa'id bin Kathir bin Dinar, Muhammad bin al-Mubarak al-Suri, Muhammad bin al-Mutawakkil, al-Mu'afa bin 'Imran, Mu'awiyah bin Hafsh, Musa bin Ayyub, Mu'ammal bin Isma'il, Mu'ammal bin Iyhab, Yahya bin Sa'id al-'Attar, dan Yahya bin Salih al-Wahazi. Umar bin Harun **tidak tercantum** dalam daftar ini.
+
+Ketiadaan nama Umar dalam daftar guru tersebut merupakan indikasi negatif yang relevan, tetapi tidak otomatis membuktikan bahwa Ahmad al-Mughira tidak pernah meriwayatkan darinya. Daftar guru dalam kitab rijal tidak mesti mencakup seluruh guru seseorang. Sampai sekarang, pencarian di Shamela belum menemukan sanad eksplisit Ahmad al-Mughira → Umar bin Harun.
+
+Ja'far bin Ahmad bin Faris pada sanad no. 1617 memiliki biografi tersendiri dalam *Tabaqat al-Muhaddithin* 3/346 no. 401, wafat di al-Karkh tahun 289 H: https://shamela.ws/book/4182/1231. Ini membuat pertemuan kronologis dengan Ahmad al-Mughira (wafat sekitar 264 H menurut sumber rijal) mungkin, tetapi biografi yang dibaca tidak menyebut Ahmad al-Mughira sebagai gurunya. Kemungkinan kronologis bukan bukti sama'.
+
+### 4. Pembaruan kesimpulan
+
+- **No. 294:** Abu Humayd al-Himsi sangat kuat teridentifikasi sebagai Ahmad bin Muhammad bin al-Mughira al-Himsi/al-'Awhi.
+- **No. 1617:** identitas Abu Humayd masih belum terkonfirmasi. Ahmad al-Mughira adalah kandidat yang masuk akal secara kunyah, nisbah umum, dan kronologi, tetapi hubungan periwayatannya dari Umar bin Harun belum terbukti; nama Umar juga tidak ada dalam daftar guru yang dicantumkan al-Mizzi.
+- Karena itu, penilaian «ثقة» yang dinukil al-Nasa'i dan Ibn Abi Hatim untuk Ahmad al-Mughira hanya boleh diterapkan bila identitas Abu Humayd no. 1617 terbukti sama dengannya.
+- Tidak ada perubahan pada persoalan utama Baqiyyah → Umar bin Harun: sanad eksplisit untuk hadis ini masih belum ditemukan.
+
+Tugas berikutnya:
+- [ ] Cari sumber lain yang menyebut guru-guru Ahmad al-Mughira atau sanad langsung darinya untuk menguji hubungan dengan Umar bin Harun.
+- [ ] Telusuri sumber awal bagi Ja'far bin Ahmad bin Faris dan jaringan guru-muridnya; jangan mengasumsikan Ahmad al-Mughira sebagai gurunya.
+- [ ] Lanjutkan pencarian sanad eksplisit Baqiyyah → Umar bin Harun pada hadis ini.
