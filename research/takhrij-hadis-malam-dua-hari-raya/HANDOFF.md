@@ -63,7 +63,7 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 
 ## Tugas aktif berikutnya
 
-1. Tuntaskan identitas Abu Humayd pada A-03; uji apakah ia sama dengan Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira bin Sayyar. Sampai ada penghubung sanad eksplisit, jangan samakan.
+1. Tuntaskan identitas Abu Humayd pada A-03. Guru sebelumnya «Ja'far bin Ahmad» sudah sangat kuat diidentifikasi sebagai Ja'far bin Ahmad bin Faris melalui *Tarikh Asbahan*. Namun Abu Humayd tanpa nisbah pada no.1617 belum terbukti sebagai Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira. Cari penghubung sanad eksplisit; jangan samakan hanya berdasarkan kunyah.
 2. Tuntaskan identitas dan jarh wa ta'dil Ahmad bin Muhammad Uthman al-Sayd al-Kufi pada A-02; bedakan kemungkinan paralel «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dari identitas yang belum terbukti.
 3. Selesaikan audit perawi A-01, khususnya Muhammad bin al-Mushaffa dan Baqiyyah, dengan merujuk kembali data Proyek B dan memeriksa ulang sumber asal.
 4. Periksa kesinambungan A-02 dan A-03 pada Umar bin Harun, serta identitas Abu Humayd dan Ahmad bin Yahya pada A-03/A-04.
