@@ -1,3 +1,12 @@
+## Lanjutan penelitian hadis malam dua hari raya — 2026-12-27
+
+- Perbandingan al-Syajari no. 1617, 1621, dan 1635 memperkuat identifikasi Ja'far pada no. 1617 sebagai Ja'far bin Ahmad bin Faris al-Asbahani secara kontekstual.
+- Abu Humayd al-Himsi/Ahmad bin Muhammad bin al-Mughira terbukti ada dalam sejumlah sumber (antara lain *Tahdhib al-Kamal* 1/472–473, *Tafsir al-Tabari* 4/516, dan *Tahdhib al-Athar* Musnad Umar no. 204), tetapi belum terbukti sebagai Abu Humayd pada sanad no. 1617. Daftar guru al-Mizzi tidak mencantumkan Umar bin Harun.
+- Ditemukan Abu Humayd al-Khurasani dalam *al-Ibanah al-Kubra* 4/294; belum ada hubungan dengan Ja'far atau Umar bin Harun. Jangan samakan tokoh-tokoh hanya karena kunyah sama.
+- Dokumen baru: `research/hadis-malam-dua-hari-raya/15-audit-identitas-abu-humayd-pada-jalur-al-syajari-1617.md`. README, status, matriks sanad, dokumen 12, dan catatan perkembangan diperbarui.
+- Kesimpulan: identitas Abu Humayd no. 1617 belum terverifikasi; ta'dil Ahmad al-Mughira tidak boleh dipindahkan kepadanya. Hipotesis Baqiyyah menggugurkan Umar tetap belum terbukti.
+- Langkah berikutnya: telusuri sumber rijal dan jalur paralel yang dapat menghubungkan Ja'far dengan Abu Humayd bernama lengkap, atau Abu Humayd dengan Umar bin Harun secara eksplisit.
+
 ## Lanjutan audit pencarian Baqiyyah dari perawi bernama Umar — 2026-12-27
 
 - Menelusuri hasil pencarian «بقية + عمر» dan membaca langsung beberapa halaman yang memuat Baqiyyah meriwayatkan dari Umar bin Musa, Umar al-Dimashqi, serta Umar bin Ja'tham.
