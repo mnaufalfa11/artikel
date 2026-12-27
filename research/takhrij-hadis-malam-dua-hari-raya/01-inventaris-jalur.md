@@ -211,3 +211,214 @@ Sumber yang tercatat: Ibn al-Jawzi, *al-'Ilal al-Mutanahiyah* no. 934; Ibn 'Asak
 - [ ] Menyusun matriks sanad lengkap dan analisis derajat berdasarkan keseluruhan bukti.
 
 **Batas kesimpulan saat ini:** ini inventaris kerja berdasarkan sumber yang telah dibaca dan arsip yang diwariskan. Belum lengkap, belum merupakan takhrij final, dan tidak menetapkan derajat hadis secara mandiri.
+
+## E. Pembacaan lanjutan: riwayat empat malam dari Mu'adz
+
+### B-04a — Ibn al-Jawzi, al-'Ilal al-Mutanahiyah no. 934
+
+Pada 2/77–78, no. 934, sanad yang dicantumkan:
+
+```arabic
+ظَاهِرُ بْنُ طَاهِرٍ
+← أَبُو سَعْدٍ الْكَمْرُوذِيُّ
+← ابْنُ سَعِيدٍ الْبَصْرِيُّ
+← مُحَمَّدُ بْنُ إِدْرِيسَ
+← سُوَيْدُ بْنُ سَعِيدٍ
+← عَبْدُ الرَّحِيمِ بْنُ زَيْدٍ الْعَمِّيُّ
+← أَبِيهِ زَيْدٍ الْعَمِّيِّ
+← وَهْبِ بْنِ مُنَبِّهٍ
+← مُعَاذِ بْنِ جَبَلٍ
+← النَّبِيِّ ﷺ
+```
+
+Matan pada halaman lanjutan 2/78:
+
+```arabic
+مَنْ أَحْيَا اللَّيَالِيَ الْأَرْبَعَ وَجَبَتْ لَهُ الْجَنَّةُ: لَيْلَةَ التَّرْوِيَةِ، وَلَيْلَةَ عَرَفَةَ، وَلَيْلَةَ النَّحْرِ، وَلَيْلَةَ الْفِطْرِ
+```
+
+Sumber: Ibn al-Jawzi, *al-'Ilal al-Mutanahiyah fi al-Ahadith al-Wahiyah*, 2/77–78, no. 934. [Halaman 77](https://shamela.ws/book/7351/560), [halaman 78](https://shamela.ws/book/7351/561).
+
+Ibn al-Jawzi menyatakan pada akhir riwayat: «هذا حديث لا يصح», kemudian menukil dari Yahya: «عبد الرحيم كذاب» dan dari al-Nasa'i: «متروك الحديث». Nama Yahya tidak saya perluas menjadi nama tertentu tanpa pemeriksaan atribusi tambahan.
+
+### B-04b — Ibn 'Asakir, Tarikh Dimashq
+
+Sanad pada 43/93:
+
+```arabic
+إِسْحَاقُ إِبْرَاهِيمُ بْنُ مُحَمَّدٍ الْمُطَهِّرِيُّ
+← أَبُو مُحَمَّدٍ عَبْدُ اللهِ بْنُ أَبِي يَحْيَى
+← أَبُو يَعْقُوبَ الْبَحْرِيُّ الْجُرْجَانِيُّ
+← عَلِيُّ بْنُ نَصِيرٍ
+← سُوَيْدُ بْنُ سَعِيدٍ
+← عَبْدُ الرَّحِيمِ بْنُ زَيْدٍ الْعَمِّيُّ
+← أَبِيهِ
+← وَهْبِ بْنِ مُنَبِّهٍ
+← مُعَاذِ بْنِ جَبَلٍ
+← النَّبِيِّ ﷺ
+```
+
+Matan menyebut «من أحيا الليالي الأربع وجبت له الجنة» dan empat malam yang sama. Sumber: Ibn 'Asakir, *Tarikh Dimashq*, 43/93. [Halaman Shamela](https://shamela.ws/book/71/19666).
+
+### B-04c — Ibn Qudamah, Fadl Yawm al-Tarwiyah wa 'Arafah no. 15
+
+Sanad sebagaimana teks:
+
+```arabic
+أَبُو عَمْرٍو أَحْمَدُ بْنُ مُحَمَّدٍ الشِّيرَجِيُّ
+← أَبُو لَبِيدٍ مُحَمَّدُ بْنُ إِدْرِيسَ
+← سُوَيْدُ بْنُ سَعِيدٍ
+← عَبْدُ الرَّحِيمِ بْنُ زَيْدٍ الْعَمِّيُّ
+← أَبِيهِ
+← وَهْبِ بْنِ مُنَبِّهٍ
+← مُعَاذِ بْنِ جَبَلٍ
+← النَّبِيِّ ﷺ
+```
+
+Matan sama dengan B-04a. Sumber: Ibn Qudamah, *Fadl Yawm al-Tarwiyah wa 'Arafah*, no. 15, halaman digital 16 (penomoran cetak tidak tercantum pada hasil baca). [Halaman Shamela](https://shamela.ws/book/30317/16).
+
+### Hasil komparasi tiga sumber
+
+Ketiga kitab memuat jalur yang sama pada inti sanad: **Suwayd bin Sa'id → 'Abd al-Rahim bin Zayd al-'Ammi → ayahnya, Zayd al-'Ammi → Wahb bin Munabbih → Mu'adz bin Jabal**. Perbedaan terletak pada para perawi di atas Suwayd dan bentuk penulisan sebagian nama. Karena inti sanadnya bertemu pada Suwayd, tiga pencantuman ini tidak boleh dihitung sebagai tiga jalur independen setelah titik tersebut.
+
+Riwayat ini menyebut empat malam, bukan hanya dua malam Id. Adanya malam Fitri sebagai salah satu dari empat malam tidak cukup untuk menjadikannya syahid bagi hadis Ibn Majah no. 1782. Riwayat empat malam harus dinilai sebagai sanad dan matan tersendiri.
+
+## F. Audit rijal awal jalur empat malam
+
+### 'Abd al-Rahim bin Zayd al-'Ammi
+
+Sumber yang dibaca langsung:
+
+1. Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 5/339–340, entri no. 1603. [Halaman 339](https://shamela.ws/book/2170/2428), [halaman 340](https://shamela.ws/book/2170/2429).
+2. Al-Mizzi, *Tahdhib al-Kamal*, 18/34–35, no. 3406. [Halaman 34](https://shamela.ws/book/3722/9068), [halaman 35](https://shamela.ws/book/3722/9069).
+3. Al-Nasa'i, *al-Du'afa' wa al-Matrukun*, hlm. 68, no. 368. [Halaman Shamela](https://shamela.ws/book/10805/58).
+4. Ibn Hajar, *Taqrib al-Tahdhib*, hlm. 354, no. 4055. [Halaman Shamela](https://shamela.ws/book/8609/280).
+5. Al-Dhahabi, *Mizan al-I'tidal*, 2/605, no. 5030. [Halaman Shamela](https://shamela.ws/book/1692/1272).
+
+Di antara penilaian yang tertulis:
+- Yahya bin Ma'in: «ليس بشيء»; dalam nukilan lain disebut «كذاب».
+- Al-Juzajani: «غير ثقة».
+- Abu Zur'ah: «واهي، ضعيف الحديث».
+- Abu Hatim: «ترك حديثه، منكر الحديث، كان يفسد أباه يحدث عنه بالطامات».
+- Al-Bukhari: «تركوه».
+- Abu Dawud: «ضعيف».
+- Al-Nasa'i: «متروك الحديث».
+- Ibn Hajar dalam *al-Taqrib*: «متروك كذبه ابن معين».
+
+Kutipan-kutipan ini adalah penilaian para kritikus sebagaimana tercantum dalam sumber masing-masing, bukan penilaian yang dibuat dalam inventaris ini.
+
+### Zayd al-'Ammi, ayah 'Abd al-Rahim
+
+Biografi Zayd pada *Tahdhib al-Kamal* 10/57–59 mencantumkan kedua putranya, 'Abd al-Rahman dan 'Abd al-Rahim, secara terpisah. Pada halaman 58–59 al-Mizzi menukil antara lain:
+- Yahya bin Ma'in dalam satu riwayat: «لا شيء».
+- Abu Zur'ah: «ليس بقوي، واهي الحديث، ضعيف».
+- Abu Hatim: «ضعيف الحديث، يكتب حديثه ولا يحتج به».
+- Al-Nasa'i: «ضعيف».
+
+Sumber: al-Mizzi, *Tahdhib al-Kamal*, 10/57–59, [halaman 57](https://shamela.ws/book/3722/4830), [halaman 58](https://shamela.ws/book/3722/4831), [halaman 59](https://shamela.ws/book/3722/4832).
+
+### Pembedaan 'Abd al-Rahim dan 'Abd al-Rahman
+
+Jalur empat malam pada Ibn al-Jawzi, Ibn 'Asakir, dan Ibn Qudamah menulis **عبد الرحيم بن زيد**. Sementara al-Isfahani no. 374 menulis **عبد الرحمن بن زيد** pada varian lima malam. Al-Mizzi menyebut 'Abd al-Rahman dan 'Abd al-Rahim sebagai dua putra Zayd yang berbeda. Karena itu, penilaian rijal 'Abd al-Rahim tidak boleh dipindahkan kepada 'Abd al-Rahman. Identitas serta penilaian khusus 'Abd al-Rahman pada varian lima malam tetap memerlukan audit tersendiri.
+
+### Batas penilaian jalur empat malam
+
+Tiga sumber yang dibaca menguatkan bahwa matan empat malam diriwayatkan melalui inti sanad yang sama. Akan tetapi, sanad tersebut memiliki 'Abd al-Rahim bin Zayd yang mendapat jarh sangat keras, ayahnya Zayd al-'Ammi yang juga dinilai lemah, serta Suwayd bin Sa'id yang perlu dipertimbangkan kritik dan perubahan hafalannya. Jangan menyebut tiga sumber itu sebagai tiga jalur independen yang saling menguatkan; ketiganya bertemu pada inti sanad yang sama.
+
+## G. Koreksi dan audit ulang bukti sama' Baqiyyah dari Tsaur
+
+Pertanyaan di bagian ini terbatas: apakah pernah ada riwayat lain yang mencatat Baqiyyah menyatakan sama' langsung dari Tsaur? Jawabannya harus membedakan setiap riwayat dan mutu transmisi redaksinya.
+
+### G-01 — Syu'ab al-Iman 6/489: klaim sama' yang tidak terjaga
+
+Teks *Syu'ab al-Iman* al-Bayhaqi, edisi al-Rushd, memuat sanad:
+
+```arabic
+مُحَمَّدُ بْنُ الْحَارِثِ الصَّيَّادُ
+← هِشَامُ بْنُ عَبْدِ الْمَلِكِ أَبُو التَّقِيِّ
+← بَقِيَّةُ
+← ثَوْرُ بْنُ يَزِيدَ
+← خَالِدُ بْنُ مَعْدَانَ
+← مُعَاذُ بْنُ جَبَلٍ
+```
+
+Pada redaksi halaman itu, Hisham Abu al-Taqi meriwayatkan dari Baqiyyah dengan lafaz «حدثني ثور بن يزيد». Matan adalah hadis tentang sebaik-baik penghasilan para pedagang, bukan hadis malam Id. Sumber: al-Bayhaqi, *Syu'ab al-Iman*, edisi al-Rushd, 6/489. [Halaman Shamela](https://shamela.ws/book/10660/3270).
+
+Namun, Ibn Abi Hatim membahas riwayat yang sama pada *al-'Ilal*, no. 1151, 3/636–637. Setelah menyebut riwayat Abu Taqi dari Baqiyyah dengan klaim «حدثني ثور», Abu Hatim berkata:
+
+```arabic
+هَذَا حَدِيثٌ بَاطِلٌ، وَلَمْ يَضْبِطْ أَبُو تَقِيٍّ، عَنْ بَقِيَّةَ، وَكَانَ بَقِيَّةُ لَا يَذْكُرُ الْخَبَرَ فِي مِثْلِ هَذَا
+```
+
+Sumber: Ibn Abi Hatim, *al-'Ilal*, no. 1151, 3/636–637. [Halaman 636](https://shamela.ws/book/1350/1874), [halaman 637](https://shamela.ws/book/1350/1875).
+
+Catatan kaki editor pada edisi yang dibaca menjelaskan bahwa Baqiyyah tidak menyatakan sama' dari Tsaur pada hadis ini, tetapi meriwayatkannya dengan 'an'anah; Abu Taqi keliru menisbatkan lafaz sama' kepadanya. **Penjelasan ini adalah komentar editor, bukan teks Abu Hatim.** Hasil verifikasi kutipan memastikan pemisahan tersebut.
+
+**Kesimpulan G-01:** jangan memakai *Syu'ab al-Iman* 6/489 sebagai bukti sama' Baqiyyah dari Tsaur yang mapan. Sumber kritik yang lebih langsung justru menyatakan bahwa lafaz sama' yang dibawa Abu Taqi tidak terjaga pada riwayat tersebut.
+
+### G-02 — Al-Tamhid 6/552–553: hadis larangan daging kuda
+
+Ibn 'Abd al-Barr memuat sanad:
+
+```arabic
+سَعِيدُ بْنُ نَصْرٍ
+← قَاسِمُ بْنُ أَصْبَغَ
+← ابْنُ وَضَّاحٍ
+← مُوسَى بْنُ مُعَاوِيَةَ
+← بَقِيَّةُ
+← ثَوْرُ بْنُ يَزِيدَ
+← صَالِحُ بْنُ يَحْيَى بْنِ الْمِقْدَامِ
+← أَبِيهِ
+← جَدِّهِ
+← خَالِدِ بْنِ الْوَلِيدِ
+```
+
+Pada sanad ini Baqiyyah menyatakan «قال حدثني ثور بن يزيد». Matan berkaitan larangan daging kuda, bagal, keledai, dan hewan buas bertaring. Sumber: Ibn 'Abd al-Barr, *al-Tamhid*, edisi Basyar, 6/552. [Halaman 552](https://shamela.ws/book/236/3709).
+
+Pada halaman berikutnya Ibn 'Abd al-Barr menyatakan:
+
+```arabic
+وَهَذَا حَدِيثٌ لَا تَقُومُ بِهِ حُجَّةٌ، لِضَعْفِ إِسْنَادِهِ
+```
+
+Catatan kaki edisi menjelaskan kelemahannya: Baqiyyah lemah, Salih bin Yahya bin al-Miqdam lemah, dan ayah Salih tidak dikenal. Sumber: *al-Tamhid* 6/553. [Halaman 553](https://shamela.ws/book/236/3710).
+
+**Kesimpulan G-02:** terdapat lafaz sama' yang dinisbatkan kepada Baqiyyah dalam riwayat lain, tetapi sanad riwayat itu sendiri dinilai tidak dapat menjadi hujah oleh Ibn 'Abd al-Barr dan catatan edisi menjelaskan sebab-sebab kelemahannya.
+
+### G-03 — Al-Bayhaqi, al-Sunan al-Kubra 9/550–551: jalur sama' dan varian lain
+
+Al-Bayhaqi meriwayatkan jalur yang juga memuat:
+
+```arabic
+مُحَمَّدُ بْنُ الْمُصَفَّى
+← بَقِيَّةُ
+← حَدَّثَنِي ثَوْرُ بْنُ يَزِيدَ
+← صَالِحُ بْنُ يَحْيَى بْنِ الْمِقْدَامِ
+← أَبِيهِ
+← جَدِّهِ
+← خَالِدِ بْنِ الْوَلِيدِ
+```
+
+Sumber: al-Bayhaqi, *al-Sunan al-Kubra*, edisi al-'Ilmiyyah, 9/550, no. 19446. [Halaman Shamela](https://shamela.ws/book/7861/22119).
+
+Pada halaman yang sama al-Bayhaqi menyebut varian lain melalui Umar bin Harun dari Tsaur, dengan susunan perawi setelah Tsaur yang berbeda, lalu menyimpulkan:
+
+```arabic
+فَهَذَا إِسْنَادٌ مُضْطَرِبٌ، وَمَعَ اضْطِرَابِهِ مُخَالِفٌ لِحَدِيثِ الثِّقَاتِ
+```
+
+Ini penilaian al-Bayhaqi terhadap sanad hadis larangan daging kuda tersebut. Karena itu, lafaz sama' Baqiyyah tetap tercatat sebagai bentuk periwayatan pada riwayat lain, tetapi tidak boleh dipotong dari kritik al-Bayhaqi terhadap idtirab sanadnya.
+
+### G-04 — Ibn 'Adi, al-Kamil 5/517–518: riwayat dengan atribusi yang bermasalah
+
+Pada biografi 'Abd al-Rahman bin al-Harith yang dijuluki Jahdar, Ibn 'Adi memuat riwayat dengan lafaz «حدثنا بقية، حدثنا ثور بن يزيد» pada hadis lain dari Tsaur. Dalam uraian yang sama Ibn 'Adi mengatakan bahwa dua hadis yang dinisbatkan kepada Baqiyyah itu telah diriwayatkan oleh orang lain dari Baqiyyah, sementara Jahdar mencurinya. Sumber: Ibn 'Adi, *al-Kamil fi Du'afa' al-Rijal*, 5/517–518. [Halaman 517](https://shamela.ws/book/12579/2633), [halaman 518](https://shamela.ws/book/12579/2634).
+
+Catatan ini tidak boleh disajikan sebagai bukti bersih tanpa menilai lebih lanjut jalur yang dicuri dan siapa perawi lain yang benar-benar meriwayatkannya. Untuk sementara, ia hanya dicatat sebagai laporan tambahan yang memerlukan verifikasi sumber paralel.
+
+### Kesimpulan sementara audit sama'
+
+1. Bukti dari *Syu'ab al-Iman* 6/489 tidak terjaga karena Abu Hatim mengkritik ketepatan periwayatan Abu Taqi; penjelasan bahwa Baqiyyah meriwayatkan dengan 'an'anah terdapat pada catatan editor.
+2. *Al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 9/550 memuat lafaz sama' Baqiyyah dari Tsaur pada hadis lain tentang daging kuda. Namun, Ibn 'Abd al-Barr menilai sanadnya tidak dapat menjadi hujah dan al-Bayhaqi menyebut sanadnya mudtarib serta menyelisihi riwayat para perawi tsiqah.
+3. Contoh dari *al-Kamil* Ibn 'Adi memerlukan pelacakan jalur paralel karena pembawanya, Jahdar, dituduh mencuri hadis.
+4. Semua contoh di atas adalah riwayat lain, bukan hadis Ibn Majah no. 1782.
+5. Maka, hubungan sama' Baqiyyah–Tsaur pada riwayat lain memiliki beberapa catatan tekstual, tetapi **tidak menghapus masalah 'an'anah pada hadis Ibn Majah**. Kaidah tingkat keempat Ibn Hajar mensyaratkan pernyataan sama' eksplisit pada riwayat yang sedang dinilai.
