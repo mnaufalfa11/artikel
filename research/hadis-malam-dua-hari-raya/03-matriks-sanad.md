@@ -219,3 +219,11 @@ Jalur al-Isfahani membuat hipotesis Umar sebagai perantara yang mungkin digugurk
 ### Sumber lebih awal bagi jalur Umar
 
 Al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/book/9392/445), juga memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada matan malam Id. Jalur sebelum Umar melalui Ja‘far bin Ahmad → Abu Humayd, berbeda dari jalur al-Isfahani yang melalui al-Mundhir bin Muhammad → Ahmad bin Musa al-Asadi. Ini menguatkan keberadaan jalur Umar dari Tsaur dalam lebih dari satu transmisi, tetapi tidak menunjukkan Baqiyyah menerima hadis dari Umar. Identitas Abu Humayd masih perlu diperiksa.
+
+
+## Koreksi ringkasan rijal dan status bukti (audit 2026-12-27)
+
+1. **Hāmid bin Yahya al-Balkhi:** ringkasan awal yang menyebut penilaian rijalnya masih perlu ditelusuri telah diperbarui. Ibn Abi Hatim, *al-Jarh wa al-Ta‘dil* 3/301, no. 1338, menukil penilaian Abu Hatim «صدوق». Gunakan status terbaru ini pada jalur J-04.
+2. **Bukti sama‘ Baqiyyah:** *Syu‘ab al-Iman* 6/489 tidak dihitung sebagai bukti sama‘ yang mapan setelah kritik Abu Hatim dalam *al-‘Ilal* Ibn Abi Hatim no. 1151. Bukti tekstual yang masih dipertimbangkan berasal dari *al-Tamhid* 6/552 dan *al-Sunan al-Kubra* 19/469 pada riwayat lain; al-Bayhaqi menilai sanad riwayat itu mudtarib.
+3. **Batas penerapan:** semua contoh tersebut adalah riwayat lain. Sanad Ibn Majah no. 1782 tetap memuat «عن ثور» dan belum ditemukan sama‘ khusus untuk hadis malam Id.
+4. **Status matriks:** pemetaan jalur telah berkembang, tetapi dokumen ini belum merupakan inventaris final seluruh jalur dan belum dapat dipakai untuk menetapkan penguatan atau vonis akhir.
