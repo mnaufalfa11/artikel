@@ -328,3 +328,12 @@ Koreksi yang wajib dibawa ke sesi berikutnya:
 Penelusuran sumber lain menemukan nama lengkap Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj dalam *al-Muttafiq wa al-Muftariq* 1/614 dan *Juz' bi-Intikhab Abi Tahir al-Salafi* halaman 2. Ia merupakan kandidat untuk Ja'far dalam sanad al-Syajari, tetapi belum terbukti sebagai orang yang sama karena hubungan periwayatannya dari Abdullah bin Muhammad bin Ja'far bin Hayyan belum ditemukan. Jangan menyamakan dengan Ja'far bin Ahmad bin Faris pada sanad no. 1621 yang berbeda.
 
 Pencarian «أبو حميد عمر بن هارون» di korpus Shamela menghasilkan 12 halaman, tetapi belum memberikan identitas lengkap Abu Humayd. Status Tahap 2 tetap berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
+
+
+## Pembaruan 2026-12-27 — Identifikasi Ja'far bin Ahmad
+
+Pembacaan *Tabaqat al-Muhaddithin bi-Asbahan* karya Abu al-Shaykh (3/346, no. 401; https://shamela.ws/book/4182/1231) menemukan biografi Ja'far bin Ahmad bin Faris, wafat di al-Karkh tahun 289 H. Tepat setelah biografi itu, Abu al-Shaykh meriwayatkan beberapa berita dengan sanad «حدثنا جعفر بن أحمد». Karena sanad al-Syajari no. 1617 juga melewati Abu al-Shaykh sebelum «جعفر بن أحمد», identifikasi kontekstual paling kuat bagi Ja'far tersebut adalah Ja'far bin Ahmad bin Faris. Ini tetap perlu dirumuskan sebagai identifikasi kuat, bukan kepastian mutlak dari redaksi ringkas no. 1617.
+
+Nama Abu Muhammad Ja'far bin Ahmad bin al-Husayn al-Sarraj yang ditemukan pada sumber lain bukan lagi kandidat utama; belum ada bukti penghubung ke sanad no. 1617.
+
+Identitas Abu Humayd belum ditemukan. Beberapa tokoh lain dengan kunyah Abu Humayd terdaftar dalam *al-Kuna wa al-Asma* al-Dulabi, termasuk Ahmad bin Muhammad bin al-Mughira al-Himsi dan Qatadah bin al-Fudayl. Tidak ada dasar menyamakan mereka dengan Abu Humayd dalam sanad ini. Status Tahap 2 tetap berjalan; Tahap 3–4 sebagian; Tahap 5–7 belum dimulai.
