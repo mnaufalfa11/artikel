@@ -725,3 +725,15 @@ Teks al-Isfahani no.373 menulis dengan jelas «المنذر بن محمد بن �
 - «متروك» dalam *Su'alat al-Hakim* no.234, dan laporan pertanyaan al-Barqani.
 
 Ibn Hajar menilai dua entri Mizan itu sebagai pengulangan untuk orang yang sama. Karena ada perbedaan nukilan penilaian, semuanya dicatat dengan sumber dan atribusinya; jangan menghapus satu nukilan atau memindahkan satu penilaian tanpa menyebut perbedaan sumber.
+
+### Bukti nasab langsung tambahan untuk al-Mundhir A-02
+
+Pembacaan langsung al-Mizzi, *Tahdhib al-Kamal*, 31/521, [book 3722, page 17070](https://shamela.ws/book/3722/17070), pada biografi Yahya bin Muhammad bin 'Abbad bin Hani' al-Syajari, menyebut salah satu muridnya:
+
+```arabic
+مُحَمَّدُ بْنُ الْمُنْذِرِ بْنِ سَعِيدِ بْنِ أَبِي الْجَهْمِ الْقَابُوسِيُّ، وَالِدُ الْمُنْذِرِ بْنِ مُحَمَّدٍ
+```
+
+Ini merupakan bukti nasab langsung bahwa Muhammad bin al-Mundhir bin Sa'id bin Abi al-Jahm al-Qabusi adalah ayah dari al-Mundhir bin Muhammad. Bentuk nama itu cocok dengan perawi A-02 yang ditulis al-Isfahani «المنذر بن محمد بن المنذر», dan menguatkan identifikasi keluarga al-Qabusi secara independen dari tarjih Ibn Hajar «فيما أرى».
+
+Batasnya: teks *Tahdhib al-Kamal* ini memberi hubungan nasab, bukan penilaian langsung terhadap al-Mundhir pada A-02. Penilaian al-Daraqutni yang berbeda tetap harus dicatat dari sumber masing-masing: «ليس بالقوي», «مجهول», dan «متروك/متروك الحديث». Di halaman yang sama Abu Hatim menilai Yahya bin Muhammad bin 'Abbad «ضعيف الحديث»; itu adalah penilaian terhadap Yahya, bukan terhadap al-Mundhir, dan tidak boleh dipindahkan kepadanya.
