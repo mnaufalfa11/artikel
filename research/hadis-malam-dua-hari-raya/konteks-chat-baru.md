@@ -170,3 +170,12 @@ Seluruh berkas dalam folder riset telah dicocokkan. Hasil dan koreksi sinkronisa
 - *Tartib al-Amali* al-Syajari 1/79 no. 294 juga menyebut «Abu Humayd al-Himsi» dalam sanad berbeda. Ahmad al-Mughira menjadi kandidat yang perlu diuji, tetapi belum terbukti sebagai Abu Humayd pada no. 1617.
 - Belum ditemukan hubungan periwayatan eksplisit Ahmad al-Mughira → Umar bin Harun. Jangan menyamakan keduanya hanya berdasarkan kunyah dan nisbah.
 - Status Abu Humayd pada sanad no. 1617 tetap belum teridentifikasi.
+
+
+## Pembaruan handoff 2026-12-27 — Paralel Abu Humayd al-Himsi
+
+Sumber yang dibaca langsung: *Tabaqat al-Muhaddithin bi-Asbahan* Abu al-Shaykh 4/208 (https://shamela.ws/book/4182/1894). Terdapat sanad «هبة الله → أبو طالب → أبو حميد الحمصي → موسى بن أيوب → ضمرة → ابن شوذب». Jalur yang sama muncul pada *Tartib al-Amali al-Khamisiyyah* al-Syajari 1/79 no. 294 (https://shamela.ws/book/9392/69). Biografi Hibat Allah di halaman sebelumnya menyebut Abu Talib sebagai salah satu gurunya.
+
+**Batas penting:** ini mengonfirmasi Abu Humayd al-Himsi pada sanad no. 294, tetapi tidak membuktikan ia sama dengan Abu Humayd tanpa nisbah pada sanad al-Syajari no. 1617 (2/69), yang meriwayatkan dari Umar bin Harun. Ahmad bin Muhammad bin al-Mughira al-Himsi tetap kandidat saja; ta'dil «صدوق ثقة» tidak boleh dilekatkan ke Abu Humayd no. 1617. Nama lengkap Abu Talib juga belum diketahui.
+
+Tugas berikutnya: identifikasi Abu Talib; cari hubungan Ja'far bin Ahmad bin Faris dengan Abu Humayd bernama lengkap; uji langsung apakah Ahmad al-Mughira meriwayatkan dari Umar bin Harun; lanjutkan pencarian jalur Baqiyyah → Umar untuk hadis ini. Tahap 2 tetap berjalan, Tahap 3–4 sebagian, Tahap 5–7 belum dimulai. Rincian ada di dokumen 12.
