@@ -214,3 +214,8 @@ Sighat «حدثنا بقية» dalam sanad Ibn Majah secara eksplisit menyatakan
 3. **Al-Tabarani, al-Mu‘jam al-Awsat no. 159; dibahas Ibn Hajar, Nata’ij al-Afkar 5/77** (https://shamela.ws/book/30108/1978): Umar → Tsaur → Khalid → Ubadah. Ini juga berbeda dari jalur Ibn Majah yang menyebut Abu Umamah.
 
 Jalur al-Isfahani membuat hipotesis Umar sebagai perantara yang mungkin digugurkan lebih relevan untuk diuji, karena Umar memang meriwayatkan hadis yang sama dari Tsaur dengan rangkaian sesudah Tsaur yang sama. Namun, belum ditemukan sanad eksplisit Baqiyyah → Umar → Tsaur. Kesamaan jalur setelah Tsaur tidak membuktikan bahwa Baqiyyah menerima dari Umar; keduanya mungkin meriwayatkan secara terpisah dari Tsaur. Al-Albani sendiri memakai rumusan kemungkinan «يمكن أن يكون» pada no. 5163. Rincian: [11-perbandingan-jalur-umar-dan-dugaan-tadlis.md](11-perbandingan-jalur-umar-dan-dugaan-tadlis.md).
+
+
+### Sumber lebih awal bagi jalur Umar
+
+Al-Syajari, *Tartib al-Amali al-Khamisiyyah* 2/69, no. 1617 (https://shamela.ws/book/9392/445), juga memuat Umar bin Harun → Tsaur → Khalid → Abu Umamah pada matan malam Id. Jalur sebelum Umar melalui Ja‘far bin Ahmad → Abu Humayd, berbeda dari jalur al-Isfahani yang melalui al-Mundhir bin Muhammad → Ahmad bin Musa al-Asadi. Ini menguatkan keberadaan jalur Umar dari Tsaur dalam lebih dari satu transmisi, tetapi tidak menunjukkan Baqiyyah menerima hadis dari Umar. Identitas Abu Humayd masih perlu diperiksa.
