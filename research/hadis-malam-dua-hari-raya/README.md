@@ -56,7 +56,7 @@ Penelusuran sumber primer telah memisahkan varian al-Daraqutni tentang Makhul ya
 - [Audit riwayat Baqiyyah dari Tsaur](08-audit-riwayat-baqiyyah-dari-tsaur.md)
 
 ### Pembaruan 2026-12-27
-Audit tambahan menemukan bukti sama‘ eksplisit Baqiyyah dari Tsaur pada riwayat lain dalam *Syu‘ab al-Iman* 6/489. Ibn ‘Adi juga mencatat riwayat Ibn Musaffa dari Baqiyyah dari Tsaur pada hadis lain. Temuan ini menguatkan adanya hubungan periwayatan langsung secara umum, tetapi tidak mengubah sanad Ibn Majah yang tetap mu‘an‘an dan tidak membuktikan Umar sebagai perantara yang digugurkan.
+Audit tambahan mengonfirmasi bahwa riwayat *Syu‘ab al-Iman* 6/489 yang semula dianggap bukti sama‘ ternyata dikritik Abu Hatim: lafaz sama‘ dari Tsaur yang dinisbatkan Abu Taqi tidak terjaga. Bukti lain terdapat pada riwayat larangan daging kuda dalam *al-Sunan al-Kubra* al-Bayhaqi 19/469 dan *al-Tamhid* 6/552; al-Bayhaqi tetap menilai sanad riwayat itu mudtarib. Semua ini hanya menunjukkan hubungan periwayatan langsung pada riwayat lain, bukan sama‘ pada hadis Ibn Majah no. 1782 dan bukan bukti Umar sebagai perantara yang digugurkan.
 
 
 - [Audit Muhammad bin al-Mushaffa](09-audit-muhammad-bin-al-mushaffa.md)
