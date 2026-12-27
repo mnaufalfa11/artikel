@@ -191,3 +191,85 @@ Keterangan-keterangan ini menguatkan identitas dan aktivitas periwayatannya. Nam
 
 Periwayatan A-04 dari Hāmid bin Yahya tidak boleh disamakan dengan rute lain yang menyebut Yahya bin Sulayman. Banyaknya murid al-Tabarani atau jumlah riwayat seorang guru tidak dengan sendirinya menjadi ta'dil eksplisit.
 
+## 7. Audit kesinambungan jalur al-Tabarani no. 159 dan jarh Umar bin Harun
+
+### 7.1 Sumber utama sanad A-04
+
+| Kitab | Lokasi | Hasil baca langsung |
+|---|---|---|
+| Al-Tabarani, *al-Mu'jam al-Awsat* | 1/57, no. 159; [book 28171, page 160](https://shamela.ws/book/28171/160) | Sanad dan matan lengkap; disebut «عن رجل وهو عمر بن هارون البلخي»; penutup: «لم يرو هذا الحديث عن ثور إلا عمر بن هارون، تفرد به جرير». |
+| Ibn Abi Hatim, *al-Marasīl* | hlm. 52, no. 183; [book 6046, page 51](https://shamela.ws/book/6046/51) | Abu Hatim: «خالد بن معدان لم يصح سماعه من عبادة بن الصامت». |
+| Al-Mizzi, *Tahdhib al-Kamal* | 8/168–169; [page 3880](https://shamela.ws/book/3722/3880), [page 3881](https://shamela.ws/book/3722/3881) | Pada biografi Khalid, al-Mizzi menyebut ia meriwayatkan dari 'Ubadah, lalu: «ولم يذكر سماعا منه». Ia juga menyebut Thawr bin Yazid sebagai salah seorang perawi dari Khalid. |
+| Al-Mizzi, *Tahdhib al-Kamal* | 14/184; [book 3722, page 7113](https://shamela.ws/book/3722/7113) | Dalam daftar murid 'Ubadah bin al-Samit tertulis Khalid bin Ma'dan, disertai: «وقيل: لم يسمع منه». |
+| Ibn Ahmad? No; Ahmad bin Hanbal, *al-Musnad*, edisi al-Risalah | 37/425, no. 22765; [book 25794, page 18930](https://shamela.ws/book/25794/18930) | Riwayat lain dari 'Ubadah melalui Bahir bin Sa'd → Khalid bin Ma'dan. Catatan editor menilai sanad lemah dan mengutip masalah sama' Khalid dari 'Ubadah. Pernyataan ini berada di catatan editor, bukan teks Ahmad. |
+
+### 7.2 Batas redaksi kritik Abu Hatim
+
+Teks primer *al-Marasīl* no. 183:
+
+```arabic
+سَمِعْتُ أَبِي يَقُولُ خَالِدُ بْنُ مَعْدَانَ لَمْ يَصِحْ سَمَاعُهُ مِنْ عُبَادَةَ بْنِ الصَّامِتِ
+```
+
+Terjemah: “Aku mendengar ayahku berkata: Sama' Khalid bin Ma'dan dari 'Ubadah bin al-Samit tidak terbukti sahih/terkonfirmasi.”
+
+Redaksi ini tidak sama dengan pernyataan tegas «لم يسمع» (“ia tidak mendengar”). Abu Hatim menyatakan sama'-nya tidak terbukti sahih/terkonfirmasi. Al-Mizzi menukil pula: «وقيل: لم يسمع منه» (“dan dikatakan ia tidak mendengar darinya”). Dua redaksi ini harus tetap dibedakan.
+
+Catatan kaki editor *Musnad Ahmad* no. 22765 menyebut pula Abu Nu'aym al-Asbahani menambahkan «ولم يلقه» (“dan ia tidak bertemu dengannya”), dengan rujukan kepada *Tuhfat al-Ashraf* 4/248. Namun halaman *Tuhfat al-Ashraf* yang diperiksa hanya memuat kepala entri Khalid dari 'Ubadah tanpa kutipan pernyataan tersebut. Karena sumber asal perkataan Abu Nu'aym belum ditemukan langsung, klaim ini dicatat **sebagai atribusi editor modern yang belum berhasil diverifikasi**, bukan sebagai kutipan langsung Abu Nu'aym.
+
+### 7.3 Teks sanad al-Tabarani dan titik tafarrud
+
+Al-Tabarani, *al-Mu'jam al-Awsat* 1/57 no.159, menulis:
+
+```arabic
+أَحْمَدُ بْنُ يَحْيَى بْنِ خَالِدِ بْنِ حَيَّانَ
+← حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ
+← جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ
+← عَنْ رَجُلٍ وَهُوَ عُمَرُ بْنُ هَارُونَ الْبَلْخِيُّ
+← ثَوْرُ بْنُ يَزِيدَ
+← خَالِدُ بْنُ مَعْدَانَ
+← عُبَادَةُ بْنُ الصَّامِتِ
+```
+
+Matan secara eksplisit marfu':
+
+```arabic
+مَنْ صَلَّى لَيْلَةَ الْفِطْرِ وَالْأَضْحَى، لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ
+```
+
+Al-Tabarani menyatakan: «لم يرو هذا الحديث عن ثور إلا عمر بن هارون، تفرد به جرير». Pernyataan ini adalah keterangan tafarrud dalam sumber, bukan ta'dil terhadap Umar atau bukti kesahihan sanad.
+
+### 7.4 Jarh terhadap Umar bin Harun al-Balkhi
+
+Sumber primer yang dibaca langsung:
+
+1. Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 6/140–141, no. 765; [page 2644](https://shamela.ws/book/2170/2644), [page 2645](https://shamela.ws/book/2170/2645).
+2. Al-Mizzi, *Tahdhib al-Kamal*, 21/526–531, no. 4317; [pages 11174–11178](https://shamela.ws/book/3722/11174).
+3. Al-Nasa'i, *al-Du'afa' wa al-Matrukun*, hlm. 84, no. 475; [book 10805, page 74](https://shamela.ws/book/10805/74).
+
+Kutipan dan penilaian:
+- Al-Nasa'i: «عمر بن هارون البلخي متروك الحديث».
+- Yahya bin Ma'in dalam riwayat al-Duri: «ليس بشيء».
+- Yahya bin Ma'in dalam nukilan lain: «ليس هو ثقة»; pada riwayat lain disebut «يكذب» dan «كذاب خبيث».
+- Abu Hatim: «هو ضعيف الحديث».
+- Ibn al-Mubarak mengecam periwayatan Umar dari Ja'far bin Muhammad karena Umar meriwayatkan darinya setelah Ja'far wafat; Ibn al-Mubarak meninggalkan hadisnya.
+- Al-Daraqutni: «ضعيف»; al-Juzajani: «لم يقنع الناس بحديثه»; al-Saji: «فيه ضعف».
+- Al-Mizzi juga merekam pembahasan dan penilaian berbeda yang dinukil dari Ahmad dan al-Tirmidhi. Catatan tersebut tidak menghapus kumpulan jarh kuat di atas.
+
+Penilaian-penilaian ini ditulis dengan atribusi kepada kritikus masing-masing. Tidak ada penilaian mandiri yang dibuat hanya dari pengumpulan kutipan tersebut.
+
+### 7.5 Perawi lain pada lapisan atas sanad A-04
+
+- **Jarir bin 'Abd al-Hamid:** Ibn Hajar, *Tahdhib al-Tahdhib*, 2/584–585, [page 1685](https://shamela.ws/book/1278/1685) dan [page 1686](https://shamela.ws/book/1278/1686), menukil Ibn Sa'd «كان ثقة كثير العلم», Ibn 'Ammar «حجة», Ibn Ma'in dan al-Nasa'i «ثقة», serta Abu Khaythama «لم يكن يدلس». Data ini mendukung Jarir sebagai perawi kuat dan bukan mudallis menurut Abu Khaythama.
+- **Hāmid bin Yahya al-Balkhi:** Ibn Abi Hatim, *al-Jarh wa al-Ta'dil*, 3/301, no.1338, [page 1259](https://shamela.ws/book/2170/1259), menyebut identitasnya «حامد بن يحيى البلخي وهو ابن يحيى بن هانئ» dan penilaian Abu Hatim «صدوق».
+- **Ahmad bin Yahya bin Khalid bin Hayyan:** identitasnya telah diperiksa pada *al-Mu'jam al-Saghir* al-Tabarani 1/48 no.43, *Tarikh al-Islam* al-Dhahabi 6/904 dan 22/88, *Tabaqat al-Hanabilah* 1/84, serta *al-Ikmal* Ibn Makula 2/186. Identitas dan beberapa guru/murid terpetakan, tetapi ta'dil eksplisit belum ditemukan.
+
+### 7.6 Evaluasi sementara A-04
+
+A-04 mempunyai beberapa masalah yang berbeda dan tidak boleh diringkas menjadi satu:
+1. **Umar bin Harun** berada pada sanad dan mendapat jarh sangat berat, termasuk «متروك الحديث» dari al-Nasa'i, «ليس بشيء» dari Ibn Ma'in, dan «ضعيف الحديث» dari Abu Hatim.
+2. **Khalid bin Ma'dan → 'Ubadah**: menurut Abu Hatim, sama'-nya tidak terbukti sahih; al-Mizzi menukil pula pendapat «لم يسمع منه». Ini membuat kesinambungan sanad tidak terkonfirmasi.
+3. **Ahmad bin Yahya** teridentifikasi, tetapi penilaian jarh wa ta'dil eksplisit belum ditemukan.
+4. **Jarir dan Hāmid** memiliki penilaian yang baik, tetapi hal itu tidak mengangkat perawi yang mendapat jarh berat pada lapisan sanad di bawahnya.
+
+Maka A-04 tidak dapat diperlakukan sebagai mutaba'ah kuat bagi A-01. Status ini merupakan evaluasi awal sanad A-04, bukan kesimpulan akhir seluruh hadis.
