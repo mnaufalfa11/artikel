@@ -1,5 +1,11 @@
 ## 2026-12-27
 
+### Audit pencarian Baqiyyah dari perawi bernama Umar
+
+- Memeriksa langsung beberapa contoh Baqiyyah meriwayatkan dari Umar bin Musa, Umar al-Dimashqi, dan Umar bin Ja'tham.
+- Memisahkan mereka dari Umar bin Harun al-Balkhi; belum ditemukan sanad eksplisit Baqiyyah dari Umar bin Harun.
+- Mencatat hasil dan batas pencarian pada dokumen 14, status penelitian, dan catatan perkembangan.
+
 ### Audit hubungan Baqiyyah dan Umar bin Harun dalam kitab rijal
 
 - Membaca daftar guru Baqiyyah dan daftar murid Umar bin Harun dalam *Tahdhib al-Kamal*.
