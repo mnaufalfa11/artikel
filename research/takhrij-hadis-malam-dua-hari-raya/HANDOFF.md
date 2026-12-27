@@ -45,3 +45,4 @@ Lihat [dokumen hubungan dua proyek](../HUBUNGAN-PROYEK-HADIS.md) untuk aturan pe
 2. Lanjutkan dengan pembacaan ulang sumber empat malam dari Mu'adz dan sumber bukti sama' Baqiyyah dari Tsaur yang belum masuk register final.
 3. Setelah verifikasi, lengkapi register sumber primer bersama dengan metadata dan asal-usul arsip.
 4. Baru kemudian bangun matriks sanad mandiri Proyek A, tanpa menyalin kesimpulan analitis Proyek B.
+- [02-sumber-primer.md](02-sumber-primer.md) telah dibuat dan memuat sumber yang dibaca langsung, termasuk al-Bayhaqi edisi al-'Ilmiyyah 3/445 no. 6293 untuk jalur Abu al-Darda.
