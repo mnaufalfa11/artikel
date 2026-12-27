@@ -320,3 +320,57 @@ Pada A-04, dua persoalan perlu dipisahkan:
 Dengan demikian, A-04 tidak hanya bermasalah karena jarh Umar bin Harun, tetapi juga karena sama' Khalid dari 'Ubadah tidak terkonfirmasi. Jarir dan Hāmid yang memiliki penilaian baik tidak menghilangkan dua persoalan itu.
 
 **Status matriks:** pembaruan ini menambah pemetaan riwayat terkait, tetapi belum menyusun kesimpulan derajat keseluruhan hadis. Pengujian mutaba'ah/syawahid tetap menunggu seluruh jalur relevan selesai diperiksa.
+
+## 11. Klarifikasi rijal perawi A-03 dan A-02 (2026-12-27)
+
+### A-03a — Abu Humayd al-Himsi pada al-Syajari no.294
+
+Identitas ini kini sangat kuat:
+- Al-Syajari 1/79 no.294 menulis «أبو حميد الحمصي» dan sanadnya berlanjut kepada Musa bin Ayyub.
+- Al-Mizzi, *Tahdhib al-Kamal* 1/472–473 no.99, menyebut Abu Humayd al-'Awahi al-Himsi dengan variasi nama Ahmad bin Muhammad bin al-Mughira bin Sinan, Ahmad bin Muhammad bin Ma'ruf bin Sinan, dan Ahmad bin Muhammad bin Sayyar. Daftar gurunya mencantumkan Musa bin Ayyub al-Nusaybi.
+- Ibn Abi Hatim, *al-Jarh wa al-Ta'dil* 2/72 no.135, menyebut «أحمد بن محمد بن سيار الحمصي أبو حميد» dan menilai: «كتبت عنه وهو صدوق ثقة».
+- Al-Mizzi, *Tahdhib al-Kamal* 33/265, kembali menyebut: «أبو حميد العوهي الحمصي، اسمه: أحمد بن محمد بن المغيرة».
+
+**Status A-03a:** identitas Abu Humayd al-Himsi pada no.294 sangat kuat sebagai Ahmad bin Muhammad bin al-Mughira/al-Sayyar. Penilaian Ibn Abi Hatim berlaku atas perawi ini.
+
+### A-03b — Abu Humayd tanpa nisbah pada al-Syajari no.1617
+
+Sanad no.1617 (2/69) hanya menyebut:
+```arabic
+جَعْفَرُ بْنُ أَحْمَدَ
+← أَبُو حُمَيْدٍ
+← عُمَرُ بْنُ هَارُونَ
+← ثَوْرُ بْنُ يَزِيدَ
+```
+
+Pencarian terarah di kitab-kitab yang tersedia menemukan bahwa:
+- Frasa «أبو حميد» pada *Tartib al-Amali al-Khamisiyyah* hanya muncul dalam dua konteks yang relevan: no.294 dengan nisbah al-Himsi, dan no.1617 tanpa nisbah.
+- Pencarian global frasa sekitar «أبو حميد عمر بن هارون» pada korpus yang tersedia mengembalikan 12 halaman; satu-satunya kecocokan relevan untuk perawi hadis malam Id adalah al-Syajari no.1617.
+- Daftar guru Abu Humayd al-'Awahi al-Himsi dalam *Tahdhib al-Kamal* 1/472–473 tidak mencantumkan Umar bin Harun; daftar muridnya juga tidak mencantumkan Ja'far bin Ahmad bin Faris. Daftar biografi tidak selalu lengkap, maka hasil ini tidak menafikan hubungan secara mutlak.
+
+**Status A-03b:** tetap mubham. Ahmad bin Muhammad bin al-Mughira adalah kandidat yang dikenal sebagai Abu Humayd al-Himsi, tetapi belum ditemukan penghubung sanad atau biografi yang memastikan ia adalah perawi no.1617. Jangan menisbatkan ta'dil «صدوق ثقة» kepadanya.
+
+### A-02 — nama senama dan batas identifikasi
+
+Perawi pada al-Isfahani no.373 tertulis «أحمد بن محمد عثمان الصيدلاني الكوفي». *Al-Tawalat* no.179 mempunyai bentuk dekat «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam sanad berbeda. Belum ditemukan bukti eksplisit bahwa dua bentuk nama itu satu orang.
+
+Nama senama yang berhasil diperiksa:
+| Nama | Sumber | Pembeda |
+|---|---|---|
+| Ahmad bin Muhammad bin Uthman al-Nahrawani | *Tarikh Baghdad* 5/272 no.2758 | Nisbah al-Nahrawani |
+| Ahmad bin Muhammad bin Uthman al-Dimashqi | *al-Jarh wa al-Ta'dil* 2/72 no.137 | Nisbah al-Dimashqi; disebut saduq |
+| Ahmad bin Muhammad bin Uthman al-Thaqafi | *Tartib al-Amali* 1/67 no.240 dan 2/135 no.1864 | Nisbah al-Thaqafi |
+| Muhammad bin Ahmad bin Abi al-'Ala al-Sadusi al-Saydalani al-Kufi | *Tarikh al-Islam* 30/342 | Nama awal dan patronimik berbeda |
+
+**Status A-02:** identitas rijal belum terkonfirmasi; tidak ada jarh/ta'dil khusus yang dapat dinisbatkan kepadanya dalam sumber yang diperiksa. Jangan menyamakan ia dengan nama senama di atas.
+
+### Pembaruan status rijal inti
+
+| Jalur | Perawi | Identitas | Penilaian | Kesimpulan status |
+|---|---|---|---|---|
+| A-02 | Ahmad bin Muhammad Uthman al-Sayd al-Kufi | Bentuk dekat ditemukan pada *al-Tawalat* no.179, tetapi identitas dua penyebutan belum dipastikan | Belum ditemukan penilaian khusus | Majhul al-'ayn belum diputuskan dalam matriks ini; status identitas/ta'dil belum selesai |
+| A-03 no.294 | Abu Humayd al-Himsi | Sangat kuat sebagai Ahmad bin Muhammad bin al-Mughira/al-Sayyar | Ibn Abi Hatim: «صدوق ثقة» | Identitas dan penilaian tersedia |
+| A-03 no.1617 | Abu Humayd | Mubham; kandidat al-Himsi belum terbukti | Belum dapat mengambil hukum kandidat | Belum teridentifikasi |
+| A-04 | Ahmad bin Yahya bin Khalid bin Hayyan | Identitas, kunyah, nisbah, guru dan murid diketahui | Ta'dil khusus belum ditemukan | Identitas jelas; jarh/ta'dil khusus belum selesai |
+
+**Catatan istilah:** tabel tidak menetapkan hukum istilah «مجهول العين» bagi A-02 atau A-03 no.1617. Tabel hanya menyatakan bahwa identitas individual belum dipastikan. Penetapan jahalah secara teknis menunggu audit jumlah perawi yang meriwayatkan darinya dan kaidah ulama yang relevan.
