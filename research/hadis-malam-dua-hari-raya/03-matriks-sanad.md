@@ -275,3 +275,8 @@ Pencarian longgar (near) «بقية عن عمر بن هارون» menghasilkan 2
 Sebagai pembeda, al-Syajari no. 1636 (2/73, https://shamela.ws/book/9392/449) menyebut jalur Ahmad bin Yahya → Hamid bin Yahya → Jarir → «رجل وهو عمر بن هارون» → Dharr bin Yazid → Khalid bin Ma'dan → 'Ubadah bin al-Samit. Ini jalur Umar bin Harun yang berbeda dari no. 1617: perawi setelah Umar ialah Dharr bin Yazid, bukan Tsaur bin Yazid; sahabatnya 'Ubadah, bukan Abu Umamah. Jalur ini tidak menghubungkan Baqiyyah dengan Umar.
 
 **Hasil terbatas:** pencarian frasa eksplisit tidak menemukan bukti Baqiyyah meriwayatkan dari Umar bin Harun. Hasil nihil hanya berlaku pada korpus Shamela yang tersedia dan bentuk frasa yang dicari; tidak membuktikan ketiadaan mutlak. Hipotesis al-Albani tetap mungkin sebagai dugaan, tetapi belum terbukti.
+
+
+### Catatan audit tambahan untuk sanad al-Syajari no. 1617 (2026-12-27)
+
+Perawi «أبو حميد» pada sanad no. 1617 belum dapat dipastikan sebagai Ahmad bin Muhammad bin al-Mughira al-Himsi. *Syu'ab al-Iman* 3/264 (https://shamela.ws/book/10660/1421) dan *Tahdhib al-Kamal* 1/472–473 (https://shamela.ws/book/3722/431) membuktikan adanya perawi bernama Ahmad bin Muhammad bin al-Mughira yang dikenal dengan kunyah Abu Humayd. Namun daftar guru yang disebut al-Mizzi tidak mencantumkan Umar bin Harun, dan belum ditemukan bukti bahwa Ja'far bin Ahmad bin Faris meriwayatkan darinya. Karena itu, baris perawi Abu Humayd pada jalur ini tetap diberi status **identitas belum terverifikasi**, bukan otomatis dinilai berdasarkan biografi al-Himsi.
