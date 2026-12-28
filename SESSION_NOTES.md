@@ -165,3 +165,12 @@ Berkas yang diperbarui:
 - Al-Safadi 3/92 menukil Abu Hayyan tentang asal-usul Maghribi, kelahiran di Bahsyim awal Syawal 608 H, dan pertumbuhan di Dallash.
 - Al-Safadi 3/93 memperkirakan wafat sekitar 696/697 H dengan redaksi «وأظن». Ini berbeda dari al-Adfuwi dan al-Suyuti yang menyebut 695 H. Perbedaan belum diselesaikan dan harus dicatat dalam sintesis.
 - Riwayat Abu Hayyan berkaitan dengan transmisi syair al-Bushiri, bukan hadis Nabi.
+
+
+## Penelitian biografi al-Bushiri — kontrol homonim sanad (2026-12-28)
+
+- Dokumen baru: `research/fakta-biografi-al-bushiri/03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
+- Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri (w. 599 H) dibedakan dari Muhammad bin Sa'id al-Bushiri صاحب البردة (lahir 608 H).
+- *Tabaqat al-Syafi'iyyah* 1/43 dan *Mu'jam al-Shuyukh* al-Dhahabi 1/114 memuat Hibatullah/Abu al-Qasim al-Busiri dalam sanad. *Al-Nujum al-Zahirah* 6/182 memberikan identitas dan tahun wafat 599 H.
+- *Mu'jam al-Shuyukh* 1/106 dan *Tarikh al-Islam* 52/244 menyebut jaringan «أصحاب البوصيري» dalam biografi ahli hadis. Ini bukan bukti bahwa penyair Burdah adalah guru hadis.
+- Status Muhammad bin Sa'id tetap terbuka; bukti spesialisasi fikih/hadis belum ditemukan dalam sumber yang diperiksa.
