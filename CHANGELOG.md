@@ -196,3 +196,13 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Memeriksa *Tabaqat al-Syafi'iyyah* 1/43, *Mu'jam al-Shuyukh* al-Dhahabi 1/106 dan 1/114, *Tarikh al-Islam* 52/244, *Tadhkirat al-Huffaz* 4/188, serta *al-Nujum al-Zahirah* 6/182.
 - Menetapkan bahwa «أصحاب البوصيري» dalam biografi ahli hadis yang diperiksa adalah jaringan periwayatan tokoh lebih awal; bukan bukti bahwa pengarang Burdah menjadi guru hadis.
 - Memperbarui checklist, pemeriksaan keilmuan, README, catatan perkembangan, dan konteks chat.
+
+
+## 2026-12-28
+
+### Audit langsung al-Badr al-Safir dan kontrol homonim internal
+- Membaca entri 402 al-Bushiri pada al-Badr al-Safir 2/784–785 dan 2/794 melalui MCP Shamela.
+- Mencatat nama lengkap, asal, tempat tumbuh, aktivitas, kelahiran Selasa awal Syawal 608 H, dan wafat 695 H.
+- Memastikan redaksi «أنشدني البوصيري إجازة» adalah ijazah transmisi syair, bukan ijazah hadis.
+- Memeriksa hasil pencarian «البوصيري» dalam kitab yang sama; penyebutan sebagai guru hadis pada biografi orang yang wafat 502 H dan lahir 557/558 H merujuk kepada tokoh lain, bukan penyair Burdah yang lahir 608 H.
+- Menambahkan dokumen 04 tahqiq biografi al-Adfuwi dan memperbarui status, catatan perkembangan, konteks chat baru, README, serta dokumen kontrol homonim.
