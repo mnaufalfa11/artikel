@@ -29,6 +29,7 @@ Apa yang dapat dibuktikan tentang pendidikan, guru, penguasaan ilmu syar'i, peri
 - [Konteks untuk percakapan baru](konteks-chat-baru.md)
 - [Panduan melanjutkan penelitian](panduan-perintah-chat.md)
 - [Audit transmisi Burdah dan penyebutan أصحاب البوصيري](10-audit-jaringan-hadis-dan-sama-burdah.md)
+- [Audit ṭabaqāt Syafi‘iyyah](12-audit-tabaqat-syafiiyyah.md)
 
 ## Status saat ini
 Audit biografi berjalan. Sumber yang telah diperiksa mencakup Fawat al-Wafayat, al-Wafi bi al-Wafayat, Mu'jam al-Shuyukh al-Kabir, al-Badr al-Safir, al-Durar al-Kaminah, Husn al-Muhadarah, al-Muqaffa al-Kabir, dan Masalik al-Absar. Reputasi Muhammad bin Sa'id sebagai penyair/adib, pekerjaan di diwan, dan transmisi Burdah telah didukung sumber. Pemeriksaan pendidikan fikih/hadis, guru, pengajaran, fatwa, serta karya nonpuitis masih perlu dilanjutkan.
