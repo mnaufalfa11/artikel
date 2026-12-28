@@ -24,7 +24,7 @@ Apakah Muhammad bin Sa'id al-Bushiri (penyair Burdah) termasuk ulama dalam penge
 - [x] Ibn Hajar, al-Durar al-Kaminah, 3/333; 4/43; 4/472 (penyebutan transmisi Burdah).
 - [x] Al-Suyuti, Husn al-Muhadarah, 1/570.
 - [ ] Memeriksa sumber biografi Mesir dan sumber sezaman lain yang relevan.
-- [ ] Menuntaskan audit teks penuh Fawat dan al-Wafi serta merekam perbedaan redaksi.
+- [x] Membaca entri al-Bushiri secara berurutan dalam Fawat 3/362–369 dan al-Wafi 3/88–93 serta merekam perbedaan redaksi.
 
 **Status:** enam sumber telah diperiksa pada bagian relevan; audit biografi belum menyeluruh.
 
