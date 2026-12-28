@@ -83,3 +83,14 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - *Tadhkirat al-Huffaz* 4/188 menyebut Abu Isa Abdullah ibn Allan sebagai «خاتمة أصحاب البوصيري».
 - Rincian kutipan dan tautan disimpan dalam `03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
 - Kesimpulan sementara tidak berubah: reputasi sastra Muhammad bin Sa'id terbukti; spesialisasi fikih/hadis belum terbukti maupun tertolak.
+
+
+## 2026-12-28 — Pembacaan terarah al-Badr al-Safir dan audit homonim internal
+
+- Membaca entri 402 al-Bushiri pada al-Badr al-Safir 2/784–785 dan 2/794: https://shamela.ws/book/30063/776, /777, /786.
+- Al-Adfuwi menyebut nama lengkap محمد بن سعيد بن حماد بن محسن بن عبد الله الصنهاجي المحتد، الشرف البوصيري; lahir di Bahsyim, tumbuh di Dallash, menetap di Kairo, dan aktif dalam lingkungan pelayanan/administrasi.
+- Al-Adfuwi menyebut «وكان شاعرًا مجيدًا أديبًا», lahir Selasa awal Syawal 608 H, dan wafat di al-Bimaristan al-Mansuri, Kairo, pada 695 H.
+- «أنشدني البوصيري إجازةً» muncul dalam konteks qasidah «أمن تذكر جيران بذي سلم»: ini ijazah transmisi syair, bukan ijazah hadis. Abu Hayyan juga meriwayatkan syairnya.
+- Pencarian «البوصيري» dalam kitab yang sama menemukan dua entri yang menyebut al-Bushiri sebagai guru hadis, tetapi kronologi membuktikan tokoh tersebut berbeda: seorang wafat 502 H, seorang lagi lahir 557/558 H. Keduanya tidak mungkin belajar dari penyair Burdah yang lahir 608 H.
+- Rujukan kontrol: https://shamela.ws/book/30063/892 dan https://shamela.ws/book/30063/1100.
+- Langkah berikutnya: identifikasi guru Muhammad bin Sa'id dari sumber yang menyebut nama lengkapnya; uji kronologi tiap guru; cari bukti pengajaran, fatwa, sama'at/ijazat hadis, dan karya non-puitis. Pertahankan perbedaan tanggal wafat: al-Adfuwi/al-Suyuti 695 H, al-Safadi memperkirakan sekitar 696/697 H.
