@@ -187,3 +187,12 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Memperluas rentang rujukan al-Wafi menjadi 3/88–93. Al-Safadi 3/93 memperkirakan wafat sekitar 696/697 H dengan redaksi «وأظن», sedangkan al-Adfuwi dan al-Suyuti menyebut 695 H.
 - Mencatat perbedaan tanggal wafat sebagai khilaf sumber, bukan menghapus salah satu riwayat.
 - Mempertegas bahwa riwayat Abu Hayyan tentang al-Bushiri berkaitan dengan transmisi syair, bukan periwayatan hadis Nabi.
+
+
+## 2026-12-28 — Audit homonim al-Busiri dalam sanad
+
+- Menambahkan `research/fakta-biografi-al-bushiri/03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
+- Memisahkan Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri (w. 599 H) dari Muhammad bin Sa'id al-Bushiri صاحب البردة (lahir 608 H).
+- Memeriksa *Tabaqat al-Syafi'iyyah* 1/43, *Mu'jam al-Shuyukh* al-Dhahabi 1/106 dan 1/114, *Tarikh al-Islam* 52/244, *Tadhkirat al-Huffaz* 4/188, serta *al-Nujum al-Zahirah* 6/182.
+- Menetapkan bahwa «أصحاب البوصيري» dalam biografi ahli hadis yang diperiksa adalah jaringan periwayatan tokoh lebih awal; bukan bukti bahwa pengarang Burdah menjadi guru hadis.
+- Memperbarui checklist, pemeriksaan keilmuan, README, catatan perkembangan, dan konteks chat.
