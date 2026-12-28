@@ -62,13 +62,49 @@ Buku harus menjawab:
 5. Tempat tumbuh dan perpindahan
 6. Kronologi awal kehidupan
 
-### Bab III — Keluarga, Pendidikan, dan Pembentukan Intelektual
-1. Informasi tentang keluarga dan kedua orang tua
-2. Lingkungan pendidikan awal
-3. Guru yang teridentifikasi secara eksplisit
-4. Fikih, hadis, qiraat, bahasa, dan sastra: apa yang dapat dibuktikan?
-5. Sama'at dan ijazat: membedakan objek hadis dan objek puisi
-6. Batas pengetahuan tentang pendidikan al-Bushiri
+### Bab III — Riwayat Pendidikan dan Pembentukan Intelektual
+Bab ini harus menjadi rekonstruksi tersendiri tentang perjalanan belajar al-Bushiri. Jangan cukup menulis bahwa ia "mempelajari ilmu-ilmu agama, bahasa, dan sastra di Kairo". Setiap guru, tempat belajar, disiplin ilmu, dan bentuk hubungan belajar harus ditelusuri serta diuji secara terpisah.
+
+1. **Pendidikan masa kanak-kanak:** tempat belajar pertama, guru awal, pendidikan keluarga/lingkungan, belajar membaca dan menulis, serta laporan tentang hafalan Al-Qur'an. Bedakan tradisi atau dugaan biografis dari bukti eksplisit.
+2. **Perpindahan untuk menuntut ilmu:** kronologi perpindahan dari tempat tumbuh ke Kairo atau tempat lain; usia/tahun jika tersedia; alasan perpindahan; dan hubungan perpindahan dengan pekerjaan serta keadaan ekonomi.
+3. **Tempat dan majelis belajar:** masjid, madrasah, kuttab, zawiyah, rumah ulama, halaqah, atau majelis tertentu. Untuk setiap tempat, identifikasi sumber dan apakah sumber menyebut kehadiran al-Bushiri secara langsung.
+4. **Daftar guru (الشيوخ):** nama lengkap, kunyah/laqab, nisbah, tahun hidup, bidang keahlian, tempat dan perkiraan masa pertemuan, bentuk hubungan (membaca, mendengar, belajar, menerima ijazah, suhbah/tarbiyah), kutipan sumber, serta status kepastian. Guru harus dibedakan dari tokoh sezaman, patron, pejabat, syaikh tarekat, dan orang yang hanya memberinya ijazah atas puisi.
+5. **Matriks guru per disiplin:** guru Al-Qur'an/qiraat; hadis; fikih dan usul fikih; tafsir; bahasa Arab, nahwu, sharaf, dan balaghah; sastra dan syair; sejarah/sirah; serta tasawuf. Jangan mengisi bidang dengan nama guru hanya berdasarkan dugaan atau afiliasi umum.
+6. **Kurikulum dan kitab yang dipelajari:** judul kitab/matn, pengarang, bidang, guru yang membacakan atau mengajarkan, metode belajar, dan bukti tekstual. Catat hanya bila sumber menyebutnya; jangan merekonstruksi kurikulum standar zaman itu sebagai fakta personal.
+7. **Metode transmisi ilmu:** sama', qira'ah/ard, munawalah, mukatabah, ijazah, hafalan, mulazamah, dan bentuk lain. Jelaskan objeknya: hadis, kitab, qasidah, atau disiplin tertentu. Ijazah Burdah tidak otomatis berarti ijazah hadis atau hubungan murid dalam seluruh ilmu.
+8. **Riwayat hadis dan sanad:** apakah al-Bushiri menerima atau meriwayatkan hadis; nama guru dan murid hadis; kitab atau juz yang didengar; bentuk tahammul dan ada tidaknya sanad. Periksa apakah nama yang ditemukan benar-benar Muhammad bin Sa'id pengarang Burdah, bukan tokoh senama.
+9. **Pembelajaran bahasa dan sastra:** bagaimana ia memperoleh kemampuan menulis, mengarang, mengkritik, dan menggubah syair; bukti tentang guru sastra atau latihan kepenulisan; serta hubungan antara pendidikan dan pekerjaan administratifnya.
+10. **Hubungan dengan tasawuf dan tarekat:** bedakan pertemuan, persahabatan, suhbah, baiat/intisab, bimbingan spiritual, dan hubungan guru-murid formal. Afiliasi kepada seorang syaikh tidak dengan sendirinya membuktikan bahwa seluruh ilmu al-Bushiri dipelajari darinya.
+11. **Guru spiritual dan jaringan Shadhiliyyah:** teliti laporan hubungan dengan Abu al-Hasan al-Shadhili dan Abu al-Abbas al-Mursi. Uji kronologi pertemuan, kemungkinan talaqqi, bentuk hubungan, dan sumber paling awal; jangan menyebut seseorang sebagai guru langsung sebelum bukti mendukungnya.
+12. **Aktivitas mengajar dan murid:** nama murid yang dapat diidentifikasi, disiplin yang diajarkan, lokasi majelis/kuttab, masa pengajaran, dan bukti bahwa hubungan itu benar-benar hubungan belajar. Pisahkan murid ilmu dari penerima riwayat puisi atau ijazah Burdah.
+13. **Ijazah, sama'at, dan catatan manuskrip:** telusuri manuskrip, samā'āt, ijazat, catatan kepemilikan, dan kolofon yang dapat menghubungkan al-Bushiri dengan guru, murid, atau kitab tertentu.
+14. **Penilaian tingkat keilmuan:** simpulkan secara terpisah apa yang terbukti tentang kompetensi bahasa/sastra, fikih, hadis, tafsir, qiraat, dan tasawuf. Jangan memberi gelar spesialis yang tidak didukung bukti.
+15. **Rekonstruksi kronologis pendidikan:** sajikan tabel tahun/masa, tempat, guru, disiplin, aktivitas, sumber, dan tingkat kepastian.
+16. **Kesenjangan bukti:** uraikan bidang yang tidak memiliki keterangan, pencarian yang telah dilakukan, dan batas kesimpulan. Ketiadaan nama guru dalam satu kitab tarajim tidak membuktikan bahwa ia tidak pernah memiliki guru.
+
+### Standar pencatatan setiap guru atau relasi belajar
+Untuk setiap nama yang diajukan sebagai guru, buat satu entri dengan unsur berikut:
+- Nama sebagaimana tertulis dalam sumber, beserta varian nama.
+- Identitas dan kontrol homonim.
+- Tahun lahir/wafat jika dapat diverifikasi.
+- Bidang keilmuan guru.
+- Bukti eksplisit hubungan dengan al-Bushiri.
+- Bentuk hubungan dan disiplin yang dipelajari.
+- Tempat serta kronologi hubungan.
+- Kutipan Arab lengkap dan konteks sebelum/sesudahnya.
+- Kitab, pengarang, jilid/halaman, tautan Syamilah, dan status pemeriksaan.
+- Apakah sumber primer, sezaman, belakangan, nukilan, atau sumber modern.
+- Status: terverifikasi, didukung sebagian, diperselisihkan, belum terverifikasi, atau keliru.
+- Catatan apakah sumber lain independen atau sekadar mengulang sumber yang sama.
+
+### Kategori bukti hubungan guru-murid
+- **Eksplisit:** sumber secara jelas menyatakan أخذ عن، قرأ على، سمع من، تفقه على يده، لازمه, atau redaksi setara dengan konteks yang tegas.
+- **Kuat tetapi tidak langsung:** ada bukti pertemuan dan transmisi ilmu tertentu, tetapi redaksi tidak menyebut hubungan guru-murid secara langsung.
+- **Hubungan spiritual/suhbah:** ada bukti suhbah, intisab, atau bimbingan tarekat, tetapi belum tentu pengajaran disiplin formal.
+- **Hubungan transmisi karya:** ada bukti sama'/ijazah/riwayat atas Burdah atau karya sastra, bukan otomatis pendidikan agama.
+- **Tidak terbukti:** hanya sezaman, berada di kota yang sama, disebut bersama, atau dinisbatkan oleh sumber modern tanpa bukti awal.
+
+Hasil bab ini harus dapat menjawab secara jujur: siapa guru yang benar-benar diketahui, apa yang dipelajari dari masing-masing guru, apa yang hanya mungkin, dan apa yang tidak dapat kita ketahui dari sumber yang tersedia.
 
 ### Bab IV — Pekerjaan, Kehidupan Sosial, dan Lingkungan Pemerintahan
 1. Penulisan dan administrasi (kitabah/tasarruf)
@@ -164,7 +200,9 @@ Direktori naskah buku belum dibuat dalam tahap ini; terlebih dahulu selesaikan a
 
 Berdasarkan dossier saat ini:
 - Selesaikan pertentangan tempat lahir Bahsyim/Dallash dengan melacak sumber yang lebih awal dan ketergantungan al-Maqrizi/al-Suyuti.
-- Telusuri pendidikan dan guru Muhammad bin Sa'id secara eksplisit.
+- Telusuri pendidikan dan guru Muhammad bin Sa'id secara eksplisit dengan membuat register individual setiap guru, matriks guru per disiplin, daftar kitab yang dipelajari, tempat/majelis belajar, metode tahammul, serta bukti murid dan aktivitas mengajar.
+- Uji secara terpisah laporan hafalan Al-Qur'an, belajar di Kairo/masjid atau kuttab, hubungan dengan tokoh Shadhiliyyah, dan klaim belajar hadis/sirah. Jangan mengubah keterangan ensiklopedis modern menjadi fakta sebelum menemukan sumber klasiknya.
+- Telusuri manuskrip, samā'āt, ijazat, dan sanad yang mungkin menyimpan nama guru atau murid yang tidak dicatat dalam biografi ringkas.
 - Periksa sumber administrasi untuk memperjelas jabatan di al-Sharqiyyah/Bilbeis.
 - Audit karya yang dinisbatkan kepadanya dan pisahkan karya puisi dari karya ilmiah.
 - Telusuri riwayat penyusunan Burdah dengan kritik sumber, terutama kisah populer yang belum memiliki sandaran awal.
@@ -181,3 +219,29 @@ Berdasarkan dossier saat ini:
 - Target penerbitan dan format akhir.
 
 Keputusan tersebut ditunda sampai peta sumber dan cakupan bukti lebih matang.
+
+
+## 9. Protokol khusus penelitian pendidikan dan guru
+
+Penelitian pendidikan harus dilakukan sebagai jalur kerja prioritas, bukan menunggu bab lain selesai. Urutan pencarian:
+
+1. Baca ulang seluruh entri al-Bushiri dalam sumber tarajim yang telah terdaftar, bukan hanya potongan yang membahas tempat lahir atau pekerjaan.
+2. Cari redaksi eksplisit tentang guru, belajar, mendengar, membaca, mulazamah, ijazah, pengajaran, dan murid; catat konteks penuh.
+3. Telusuri setiap nama guru yang ditemukan secara individual untuk memastikan identitas, masa hidup, bidang ilmu, dan kemungkinan pertemuan kronologis.
+4. Telusuri sumber sezaman dan lebih awal yang mungkin tidak menyusun daftar guru secara formal, termasuk karya al-Bushiri sendiri, puisi, manuskrip, catatan sama', dan ijazah.
+5. Bandingkan sumber klasik dengan penelitian modern hanya untuk menemukan petunjuk. Setiap klaim modern harus ditarik kembali ke sumber yang dikutipnya.
+6. Jangan menyimpulkan "tidak mempunyai guru" hanya karena kitab biografi yang diperiksa tidak menyebutkan nama guru.
+7. Jika daftar guru tidak dapat direkonstruksi, buku harus menyajikan keterbatasan dokumentasi tersebut secara terbuka, disertai bukti pencarian dan batas sumber.
+
+### Daftar pertanyaan penelitian pendidikan yang wajib dijawab
+- Di mana al-Bushiri memperoleh pendidikan dasar?
+- Apakah hafalan Al-Qur'annya dilaporkan oleh sumber awal atau hanya disimpulkan oleh penulis modern?
+- Kapan ia pergi ke Kairo dan di mana ia menghadiri pelajaran?
+- Apakah ada guru bernama yang secara eksplisit disebut oleh sumber klasik?
+- Siapa guru bahasa, sastra, fikih, hadis, tafsir, dan qiraatnya, jika ada?
+- Apa hubungan sebenarnya dengan Abu al-Hasan al-Shadhili dan Abu al-Abbas al-Mursi?
+- Adakah bukti ia belajar hadis melalui sama' atau qira'ah dan memiliki sanad?
+- Adakah bukti ia mengajar Al-Qur'an di kuttab, dan apakah ia mengajar ilmu lain?
+- Siapa muridnya dalam pengertian talaqqi ilmu, bukan sekadar penerima ijazah Burdah?
+- Adakah catatan manuskrip atau ijazah yang dapat melengkapi informasi dalam kitab tarajim?
+- Apa yang dapat dan tidak dapat disimpulkan tentang tingkat keilmuannya?
