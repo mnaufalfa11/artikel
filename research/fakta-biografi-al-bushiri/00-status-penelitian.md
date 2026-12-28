@@ -92,3 +92,14 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Menemukan atau memastikan batas bukti tentang sama'at/ijazat hadis, pengajaran, fatwa, dan karya non-puitis.
 
 **Catatan:** Ijazah yang disebut eksplisit oleh al-Adfuwi adalah ijazah syair, bukan ijazah hadis. Status faqih/muhaddits spesialis masih belum terbukti maupun tertolak.
+
+
+## Pembaruan: al-Maqrizi dan homonim nama lengkap
+- [x] Memeriksa *al-Muqaffa al-Kabir* 5/352–353 untuk entri khusus «البوصيري صاحب البردة».
+- [x] Mencatat variasi nasab dan perbedaan tempat lahir: Bahsyim menurut al-Adfuwi/al-Safadi, Dallash menurut al-Maqrizi.
+- [x] Mencatat variasi tahun lahir menurut al-Maqrizi: 608, 609, atau 610 H; al-Adfuwi menyebut Selasa awal Syawal 608 H.
+- [x] Mengidentifikasi dua perawi bernama serupa yang berbeda: Abu Salim al-Juludi dan Abu Ishaq al-Ansari al-Harrani.
+- [ ] Audit seluruh varian nasab dan tanggal lahir/wafat melalui sumber awal lain.
+- [ ] Telusuri guru dan aktivitas keilmuan Muhammad bin Sa'id berdasarkan sumber yang mengidentifikasi dirinya secara eksplisit.
+
+**Catatan:** al-Maqrizi menguatkan status penyair/pegawai administrasi dan wafat 695 H. Ungkapan «غزارة فضله» bersifat umum dan tidak menetapkan spesialisasi fikih atau hadis.
