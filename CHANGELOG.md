@@ -257,3 +257,11 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Memperjelas bahwa redaksi tersebut belum membuktikan periwayatan hadis langsung dari Muhammad bin Sa'id. Al-Barzali tidak menyebut al-Bushiri secara langsung dalam daftar guru Ibn al-Dafufi.
 - Mengonfirmasi tiga bukti sama' langsung Burdah dari al-Bushiri dalam *al-Durar al-Kaminah* 3/333, 4/43, dan 4/472. Ini transmisi puisi, bukan hadis Nabi.
 - Menambahkan dokumen 10 dan memperbarui dokumen 06, status, catatan perkembangan, konteks chat baru, README, serta SESSION_NOTES.
+
+
+## 2026-12-28 — Koreksi identifikasi «أصحاب البوصيري»
+- Mencabut inferensi sebelumnya yang mengaitkan jaringan «أصحاب البوصيري» dalam biografi Ibn al-Dafuwi dengan Muhammad bin Sa'id صاحب البردة.
+- Membaca *Tadhkirat al-Huffaz* 4/188: https://shamela.ws/book/1583/982; al-Dhahabi menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks huffaz.
+- Membaca *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44: https://shamela.ws/book/6739/39–40; sanad hadis eksplisit melalui Hibatullah bin Ali al-Busiri.
+- Memperbaiki inferensi kronologi: Ibn al-Dafuwi (lahir 620 H) dapat menerima dari murid-murid Hibatullah yang masih hidup setelah wafat gurunya. Jadi frasa «أصحاب البوصيري» sangat mungkin merujuk murid Hibatullah, bukan Muhammad bin Sa'id.
+- Memperbarui dokumen 06, 10, checklist, catatan perkembangan, konteks chat baru, README, dan SESSION_NOTES.
