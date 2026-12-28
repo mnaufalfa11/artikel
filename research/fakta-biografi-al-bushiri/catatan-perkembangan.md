@@ -106,3 +106,14 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Al-Maqrizi menyebut wafat pada 695 H di al-Maristan al-Mansuri, sejalan dengan al-Adfuwi/al-Suyuti.
 - Pencarian nama «محمد بن سعيد بن حماد» juga menghasilkan perawi lain: Abu Salim al-Juludi (al-Sam'ani, *al-Ansab* 3/309–310: https://shamela.ws/book/12317/1173–1174) dan Abu Ishaq al-Ansari al-Harrani (al-Maqdisi, *al-Kamal* 2/228: https://shamela.ws/book/90/708). Keduanya bukan penyair Burdah.
 - Dokumen baru: 05-audit-al-maqrizi-dan-homonim-nama.md. Langkah berikutnya: audit varian identitas/kronologi dari sumber awal lain, lalu telusuri guru dan aktivitas keilmuan yang secara eksplisit dinisbatkan kepada Muhammad bin Sa'id al-Sanhaji.
+
+
+## 2026-12-28 — Audit guru dan jaringan transmisi al-Bushiri
+
+- Dokumen baru: 06-audit-guru-dan-jaringan-transmisi.md.
+- Membaca al-Adfuwi, *al-Badr al-Safir* 2/784–785 dan 2/794. Entri 402 tidak mencantumkan daftar guru fikih/hadis/qiraat; yang disebut eksplisit ialah ijazah syair kepada Sadr al-Din Muhammad bin Muhammad al-Maydomi dan transmisi puisi melalui Abu Hayyan.
+- Membaca al-Safadi, *al-Wafi* 3/88–93: https://shamela.ws/book/6677/598–603. Al-Safadi menyebut al-Sahib Zayn al-Din Ya'qub ibn al-Zubayr pernah mengusulkan/meminta puisi pujian Nabi; ini hubungan patronase sastra, bukan bukti hubungan guru fikih/hadis. Abu Hayyan menyampaikan nasab dan puisi al-Bushiri.
+- Membaca Ibn Shakir, *Fawat al-Wafayat* 3/362–369: https://shamela.ws/book/1003/1248–1253. Bagian yang dibaca menekankan pekerjaan administrasi dan puisi; tidak memberi daftar guru al-Bushiri.
+- Membaca al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113: https://shamela.ws/book/12531/93. Redaksi «أنشدني قاضي طرابلس أحمد بن أبي بكر، أنشدنا الأديب شرف الدين البوصيري لنفسه» adalah jalur transmisi syair al-Bushiri kepada al-Dhahabi melalui Ahmad bin Abi Bakr, bukan daftar guru al-Bushiri.
+- Pencarian «أنشدني البوصيري» menghasilkan dua halaman dalam al-Adfuwi, keduanya konteks puisi. Pencarian «البوصيري سمع» dalam al-Adfuwi menghasilkan empat entri tokoh lain; diuji kronologi dan identitasnya, sehingga tidak boleh dipakai untuk menyimpulkan bahwa penyair Burdah adalah guru hadis mereka.
+- Langkah berikutnya: periksa *Husn al-Muhadarah* dan sumber sejarah Mesir lain; cari bukti pendidikan/pengajaran Al-Qur'an dari sumber primer; tetap pisahkan sanad syair dari sanad hadis.
