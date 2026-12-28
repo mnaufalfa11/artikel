@@ -71,3 +71,15 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Al-Safadi 3/93 memperkirakan wafat «في سنة ست وتسعين أو سبع وتسعين وست مائة أو ما حولهما» (sekitar 696/697 H), dengan kata «أظن» yang menunjukkan dugaan.
 - Al-Adfuwi dan al-Suyuti menyebut wafat 695 H. Catat sebagai perbedaan riwayat, jangan memilih satu angka tanpa menjelaskan sumber dan tingkat kepastian.
 - Abu Hayyan merupakan mata rantai transmisi syair al-Bushiri; jangan mengubah riwayat puisi menjadi periwayatan hadis.
+
+
+## 2026-12-28 — Kontrol homonim al-Busiri dalam sanad
+
+- Menelusuri «البوصيري» dalam *Tabaqat al-Syafi'iyyah al-Kubra*; hasil yang dibaca menunjukkan penyebutan tokoh-tokoh al-Busiri lain dalam sanad, bukan identifikasi langsung Muhammad bin Sa'id صاحب البردة.
+- *Tabaqat al-Syafi'iyyah* 1/43 menyebut Hibatullah bin Ali al-Busiri dalam sanad.
+- *Mu'jam al-Shuyukh* al-Dhahabi 1/114 menyebut Abu al-Qasim al-Busiri dalam sanad hadis.
+- *Al-Nujum al-Zahirah* Ibn Taghribirdi 6/182 mengidentifikasi Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri, wafat 599 H. Ia berbeda dari Muhammad bin Sa'id al-Bushiri yang lahir 608 H.
+- *Mu'jam al-Shuyukh* 1/106 dan *Tarikh al-Islam* 52/244 menyebut Ibn al-Daqūqi mendengar dari «أصحاب البوصيري». Ini jaringan murid/perawi tokoh lebih awal, bukan bukti bahwa penyair Burdah adalah guru hadis.
+- *Tadhkirat al-Huffaz* 4/188 menyebut Abu Isa Abdullah ibn Allan sebagai «خاتمة أصحاب البوصيري».
+- Rincian kutipan dan tautan disimpan dalam `03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
+- Kesimpulan sementara tidak berubah: reputasi sastra Muhammad bin Sa'id terbukti; spesialisasi fikih/hadis belum terbukti maupun tertolak.
