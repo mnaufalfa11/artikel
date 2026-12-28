@@ -238,3 +238,15 @@ Berkas yang diperbarui:
 - Pengantar tahqiq *al-Muntakhab min Hadith Shuyukh Baghdad* (dinisbatkan kepada Abu Hayyan), halaman 40–41: https://shamela.ws/book/30100/36–37. Nama al-Bushiri tercantum di bawah «وممن كتبت عنهم من مشاهير الأدباء», yaitu kelompok sastrawan yang darinya Abu Hayyan menulis/mengambil bahan sastra, bukan daftar guru sama'/qira'ah. Jangan simpulkan sanad hadis.
 - Al-Dhahabi, *Tadhkirat al-Huffaz* 4/143: https://shamela.ws/book/1583/937, menyebut Ibn Dihya mendengar dari «البوصيري» tanpa nama lengkap/kunyah. Identitas tidak terkunci; karena ada tokoh Hibatullah al-Busiri yang lebih awal, jangan gunakan sebagai bukti bahwa penyair Burdah adalah guru hadis.
 - Kesimpulan: status penyair/adib dan pegawai diwan semakin kuat; klaim mengajar Al-Qur'an, guru fikih/hadis, periwayatan hadis Nabi, fatwa, dan karya non-puitis masih belum terverifikasi.
+
+
+## 2026-12-28 — Audit jaringan hadis dan sama' Burdah
+
+- Dokumen baru: `10-audit-jaringan-hadis-dan-sama-burdah.md`.
+- Al-Safadi, *al-Wafi* 7/107: https://shamela.ws/book/6677/1679, dan al-Dhahabi, *Tarikh al-Islam* 52/244: https://shamela.ws/book/12397/23976, menyebut Ibn al-Dafufi (lahir 620 H, wafat 695 H) mendengar dari «أصحاب البوصيري» setelah sejumlah guru lain.
+- Al-Barzali, *al-Muqtafi* 3/288: https://shamela.ws/book/1161/1243, menyebut guru Ibn al-Dafufi tanpa menyebut al-Bushiri secara langsung. Ibn Taghribirdi, *al-Manhal al-Safi* 1/375: https://shamela.ws/book/23156/359, meringkas redaksi menjadi «من البوصيري»; jangan menganggapnya saksi independen dari sumber yang lebih awal.
+- Karena Ibn al-Dafufi lahir 620 H, jaringan «أصحاب البوصيري» di sini tidak mungkin jaringan Hibatullah al-Busiri (w. 598/599 H). Ini mengarah pada Muhammad bin Sa'id atau lingkaran yang dinisbatkan kepadanya, tetapi tidak membuktikan Ibn al-Dafufi mendengar hadis langsung darinya.
+- Ibn Hajar, *al-Durar al-Kaminah* 3/333, 4/43, 4/472: https://shamela.ws/book/30171/1336, /1547, /1976, mencatat beberapa orang menerima dan meriwayatkan Burdah melalui sama' langsung dari pengarangnya.
+- Koreksi metodologis: sama' Burdah adalah transmisi puisi, bukan sama' hadis Nabi. Bukti jaringan hadis «أصحاب البوصيري» harus dipisahkan dari bukti transmisi qasidah.
+- Kesimpulan terbaru: transmisi sastra langsung terbukti; ada indikasi jaringan hadis terkait «أصحاب البوصيري»; periwayatan hadis langsung oleh Muhammad bin Sa'id dan statusnya sebagai muhaddits spesialis belum terbukti.
+- Langkah berikutnya: telusuri anggota jaringan «أصحاب البوصيري» dan cari sanad yang menyebut Muhammad bin Sa'id secara eksplisit.
