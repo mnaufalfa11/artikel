@@ -99,3 +99,38 @@ Contoh:
 - Telusuri karya-karya al-Adfuwi dan sumber lain untuk mencari guru fikih/hadis yang disebut dengan nama lengkap.
 - Cari bukti sama' hadis, ijazah hadis, pengajaran, fatwa, atau karya non-puitis yang secara eksplisit dinisbatkan kepada Muhammad bin Sa'id.
 - Jangan campuradukkan sanad Hibatullah al-Busiri dengan biografi penyair Burdah.
+
+
+## 8. Pembacaan *al-Badr al-Safir* dan kontrol homonim internal
+
+Al-Adfuwi, *al-Badr al-Safir 'an Anas al-Musafir*, entri 402, jilid 2, hlm. 784–785 dan 794:
+- https://shamela.ws/book/30063/776
+- https://shamela.ws/book/30063/777
+- https://shamela.ws/book/30063/786
+
+Identitas:
+> محمد بن سعيد بن حماد بن محسن بن عبد الله الصنهاجي المحتد، الشرف البوصيري
+
+Al-Adfuwi menyebutnya «وكان شاعرًا مجيدًا أديبًا», lahir di Bahsyim, tumbuh di Dallash, menetap di Kairo, lahir Selasa awal Syawal 608 H, dan wafat di al-Bimaristan al-Mansuri pada 695 H.
+
+Redaksi:
+> أنشدنا المسند صدر الدين محمد بن محمد الميدومي، أنشدني البوصيري إجازةً
+
+Konteksnya adalah qasidah «أمن تذكر جيران بذي سلم». Ini ijazah transmisi syair, bukan ijazah hadis. Abu Hayyan juga berkata:
+> وأنشدني شيخنا العلامة أبو حيان محمد الأندلسي، قال: أنشدني البوصيري لنفسه
+
+Ini transmisi puisi, bukan hadis Nabi.
+
+### Dua kontrol homonim dari kitab yang sama
+
+1. Al-Adfuwi, entri 460, Muhammad bin Umar al-Syaibani, 2/900:
+> وسمع الحديث بمصر من البوصيري، والأرتاحي...
+   
+   Tokoh ini lahir 557/558 H dan wafat 631 H, sebelum kelahiran penyair Burdah pada 608 H. Jadi guru hadis yang disebut bukan Muhammad bin Sa'id. https://shamela.ws/book/30063/892
+
+2. Al-Adfuwi, entri 556, Yahya bin Ali al-Qurasyi al-'Aththar, 2/1108:
+> وسمع من أبيه علي المذكور، وعمه عبد الرحمن، وأبي الطاهر ابن ياسين، ومن البوصيري...
+   
+   Tokoh ini wafat 502 H, jauh sebelum Muhammad bin Sa'id lahir. Jadi al-Bushiri yang disebut sebagai gurunya adalah tokoh lain. https://shamela.ws/book/30063/1100
+
+Kesimpulan: penyebutan nisbah «البوصيري» saja tidak cukup untuk identifikasi. Perlu nama lengkap dan uji kronologi. Ijazah eksplisit yang ditemukan untuk Muhammad bin Sa'id adalah ijazah syair; statusnya sebagai muhaddits atau faqih spesialis tetap belum terbukti dari bukti yang diperiksa.
