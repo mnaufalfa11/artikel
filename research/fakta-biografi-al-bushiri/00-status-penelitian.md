@@ -269,3 +269,11 @@ Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10
 - [ ] Memperluas pencarian dengan variasi ejaan Arab, Turki, Inggris, dan Indonesia.
 
 **Catatan metodologis:** sumber lemah dan populer tetap diinventarisasi sebagai petunjuk penelitian, tetapi tidak otomatis menjadi bukti. Sumber yang salah identifikasi juga dicatat dengan label yang jelas agar tidak mencemari biografi objek utama.
+
+
+## Pembaruan: register kitab Maktabah Syamilah (2026-12-28)
+- [x] Membuat `14-register-kitab-syamilah.md` sebagai inventaris tersendiri kitab klasik yang ditemukan/digunakan.
+- [x] Memisahkan kitab yang memuat informasi langsung tentang Muhammad bin Sa‘id dari kitab untuk kontrol homonim/jaringan tokoh lain.
+- [x] Mencatat judul, pengarang, ID Syamilah, lokasi halaman, tautan, dan fungsi bukti sejauh data sudah tersedia.
+- [ ] Audit kelengkapan register terhadap seluruh catatan penelitian dan tambahkan sumber baru setiap kali ditemukan.
+- [ ] Lengkapi data edisi, tahun wafat pengarang, dan status pembacaan pada setiap entri.
