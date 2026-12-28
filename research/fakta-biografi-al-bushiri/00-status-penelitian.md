@@ -81,3 +81,14 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [x] Memastikan bahwa penyebutan «أصحاب البوصيري» dalam biografi Ibn al-Daqūqi tidak membuktikan bahwa penyair Burdah adalah guru hadis.
 
 **Status:** penyebutan sanad yang semula berpotensi dianggap bukti keilmuan Muhammad bin Sa'id ternyata merujuk pada tokoh al-Busiri yang lebih awal. Status keilmuan Muhammad bin Sa'id tetap terbuka; bukti sebagai muhaddits/fakih spesialis belum ditemukan.
+
+
+## Pembaruan setelah audit langsung al-Adfuwi
+- [x] Membaca entri 402 al-Badr al-Safir 2/784–785 dan 2/794 secara berurutan.
+- [x] Memastikan redaksi «أنشدني البوصيري إجازة» berada dalam konteks transmisi qasidah.
+- [x] Memeriksa penyebutan «البوصيري» pada biografi lain dalam kitab yang sama dan menguji kronologi.
+- [x] Menggugurkan dua kemungkinan salah atribusi: guru hadis pada entri tokoh yang wafat 502 H dan pada tokoh yang lahir 557/558 H bukan Muhammad bin Sa'id (lahir 608 H).
+- [ ] Menelusuri identitas guru-guru Muhammad bin Sa'id sendiri dari sumber yang menyebut nama lengkapnya.
+- [ ] Menemukan atau memastikan batas bukti tentang sama'at/ijazat hadis, pengajaran, fatwa, dan karya non-puitis.
+
+**Catatan:** Ijazah yang disebut eksplisit oleh al-Adfuwi adalah ijazah syair, bukan ijazah hadis. Status faqih/muhaddits spesialis masih belum terbukti maupun tertolak.
