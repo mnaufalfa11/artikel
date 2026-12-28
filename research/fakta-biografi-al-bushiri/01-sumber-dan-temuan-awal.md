@@ -12,10 +12,10 @@ Objek penelitian adalah penyair Burdah: **شرف الدين أبو عبد الل
 Ibn Shakir menyebut nama/nasab, asal nisbah, aktivitas penulisan/administrasi, dan reputasi puitis al-Bushiri. Bagian yang diperiksa belum membuktikan bahwa ia faqih atau muhaddits spesialis.
 
 ## 3. Al-Safadi, al-Wafi bi al-Wafayat
-- Rujukan: 3/88–92.
+- Rujukan: 3/88–93.
 - https://shamela.ws/book/6677/598
 - https://shamela.ws/book/6677/599
-- https://shamela.ws/book/6677/602
+- https://shamela.ws/book/6677/602 dan https://shamela.ws/book/6677/603
 
 Al-Safadi menilai syairnya:
 > وشعره في غاية الحسن واللطافة عذب الألفاظ منسجم التركيب
@@ -105,3 +105,20 @@ Ia menyebut al-Bushiri صاحب البردة, lahir di Dallash, berasal dari Mag
 4. Jangan menyamakan ijazah/sama' Burdah dengan ijazah/sama' hadis.
 5. Jangan mengidentifikasi tokoh yang hanya disebut «البوصيري» tanpa konteks yang memastikan ia صاحب البردة.
 6. Jangan mengubah hasil pencarian terbatas menjadi klaim ketiadaan mutlak.
+
+
+## 10. Pembacaan lanjutan entri Ibn Shakir dan al-Safadi
+
+### Ibn Shakir, Fawat al-Wafayat 3/362–369
+- Halaman yang dibaca: https://shamela.ws/book/1003/1248 sampai https://shamela.ws/book/1003/1255.
+- Entri Ibn Shakir menunjukkan bahwa al-Bushiri bekerja dalam «صناعة الكتابة والتصرف» dan pernah «باشر الشرقية ببلبيس». Fokus panjang entri adalah syair-syairnya, termasuk satire atas para pejabat dan qasidah pujian Nabi ﷺ.
+- Ibn Shakir menukil kisah sakit lumpuh yang kemudian dikaitkan dengan penyusunan Burdah dan kisah mimpi. Kisah ini dicatat sebagai riwayat biografi yang dinukil, bukan fakta medis atau bukti keilmuan.
+- Ibn Shakir tidak menyebut dalam halaman yang dibaca bahwa al-Bushiri adalah faqih atau muhaddits. Ini tetap ketiadaan keterangan dalam entri, bukan bukti bahwa ia tidak belajar ilmu syar'i.
+
+### Al-Safadi, al-Wafi bi al-Wafayat 3/88–93
+- Halaman yang dibaca: https://shamela.ws/book/6677/598 sampai https://shamela.ws/book/6677/603.
+- Al-Safadi menyebut asal nisbah gabungan dari Bوصير dan دلاص, pekerjaan kitabah/administrasi di al-Sharqiyyah, dan reputasi syairnya.
+- Pada 3/92 ia menukil Abu Hayyan yang menjelaskan asal-usul Maghribi al-Bushiri, kelahiran di Bahsyim pada awal Syawal 608 H, dan pertumbuhan di Dallash.
+- Pada 3/93 al-Safadi menukil Abu Hayyan tentang syair al-Bushiri, lalu menyatakan: «وأظن وفاته كانت في سنة ست وتسعين أو سبع وتسعين وست مائة أو ما حولهما». Ini dugaan al-Safadi sendiri tentang wafat sekitar 696 atau 697 H, bukan tanggal yang ia nyatakan dengan kepastian.
+- Dengan demikian terdapat perbedaan: al-Adfuwi dan al-Suyuti menyebut wafat 695 H, sedangkan al-Safadi secara eksplisit menyatakan perkiraan 696/697 H atau sekitar itu. Perbedaan ini harus tetap ditampilkan, tidak boleh dihapus. Keterangan al-Adfuwi dan al-Suyuti lebih tegas, tetapi bukan alasan untuk menyembunyikan perkiraan al-Safadi.
+- Al-Safadi juga menukil Abu Hayyan sebagai sumber transmisi syair al-Bushiri. Ia menyebut bahwa Abu Hayyan meriwayatkan syair al-Bushiri, dan dirinya memperoleh riwayat syair tersebut melalui Abu Hayyan. Konteksnya transmisi puisi, bukan hadis Nabi.
