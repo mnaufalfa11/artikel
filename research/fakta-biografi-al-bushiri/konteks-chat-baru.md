@@ -118,3 +118,14 @@ Dokumen baru: `08-audit-tempat-lahir-dan-pengajaran-quran.md`.
 - Klaim bahwa Muhammad bin Sa'id al-Bushiri mengajar Al-Qur'an kepada anak-anak belum terverifikasi. Pencarian Shamela yang dilakukan tidak menemukan pernyataan yang secara jelas mengidentifikasi penyair Burdah sebagai pengajar.
 - Belum ditemukan karya non-puitis yang dapat diatribusikan dengan aman kepadanya. Waspadai homonim al-Busiri, khususnya tokoh yang wafat 840 H.
 - Posisi keilmuan tetap: penyair/adib dan pegawai administrasi terbukti; status spesialis fikih/hadis, pengajar Al-Qur'an, dan penulis karya non-puitis belum terbukti maupun tertolak.
+
+
+## Posisi penelitian terbaru — *Masalik al-Absar* dan Abu Hayyan (2026-12-28)
+
+Dokumen baru: `09-audit-masalik-dan-relasi-abu-hayyan.md`.
+
+- Ibn Fadl Allah al-Umari, *Masalik al-Absar* 18/232–235, https://shamela.ws/book/30189/6507–6510, menyebut al-Bushiri «الدلاصي ثم البوصيري», penyair besar, penggubah pujian nabawi, dan pegawai di diwan kesultanan.
+- Catatan kaki editor pada 18/232 menyebut Bahsyim, tetapi bukan teks utama al-Umari. Teks utama yang dibaca tidak secara eksplisit menetapkan tempat lahir.
+- Dalam daftar Abu Hayyan yang dimuat pada pengantar tahqiq *al-Muntakhab min Hadith Shuyukh Baghdad*, nama al-Bushiri ada di bawah judul «وممن كتبت عنهم من مشاهير الأدباء», kelompok sastrawan yang darinya Abu Hayyan menulis/mengambil bahan sastra. Bukan daftar guru sama'/qira'ah. Jangan jadikan ini sanad hadis.
+- Penyebutan «البوصيري» dalam biografi Ibn Dihya pada *Tadhkirat al-Huffaz* 4/143 tidak menyertakan nama lengkap/kunyah; identitasnya belum dapat dipastikan. Jangan atribusikan kepada penyair Burdah.
+- Kesimpulan: reputasi sastra dan pekerjaan diwan terkonfirmasi oleh sumber abad kedelapan. Klaim pengajaran Al-Qur'an dan spesialisasi fikih/hadis tetap belum terbukti dari sumber yang diperiksa.
