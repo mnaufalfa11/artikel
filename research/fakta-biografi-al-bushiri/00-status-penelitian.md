@@ -291,3 +291,12 @@ Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10
 - [ ] Menguji secara independen rincian jabatan administratif al-Bushiri di Bilbeis.
 
 **Hasil:** tempat lahir tetap diperselisihkan: Bahsyim menurut al-Adfuwi dan Abu Hayyan yang dinukil al-Safadi; Dallash menurut al-Maqrizi dan al-Suyuti. Ibn Shakir tentang asal orang tua tidak menetapkan tempat lahir. Profil pekerjaan penulisan/administrasi semakin kuat, tetapi rincian jabatan formal belum sepenuhnya teridentifikasi. Lihat dokumen 15.
+
+
+## 2026-12-28 — Peralihan dossier penelitian menuju rancangan buku ilmiah
+
+- Membuat dokumen `16-rancangan-buku-penelitian-ilmiah.md` sebagai kerangka awal buku tentang kehidupan, aktivitas, dan karya Muhammad bin Sa'id al-Bushiri.
+- Mengubah orientasi penulisan dari biografi singkat/penilaian status keilmuan menjadi rekonstruksi biografi historis yang mencakup identitas, keluarga, geografi, pendidikan, pekerjaan, kehidupan sosial, aktivitas sastra, Burdah, transmisi, penerimaan, karya lain, wafat, dan warisan.
+- Memisahkan dossier penelitian (`research/fakta-biografi-al-bushiri/`) dari direktori naskah buku yang kelak direncanakan di `book/fakta-biografi-al-bushiri/`). Direktori naskah belum dibuat; penulisan final menunggu konsolidasi bukti.
+- Menetapkan bahwa sumber lemah/populer tetap dicatat sebagai petunjuk dengan status verifikasi, sedangkan register kitab hanya memuat kitab yang teksnya benar-benar dipakai mendukung, menguji, atau membantah klaim.
+- Menetapkan kebutuhan untuk melacak independensi sumber dan mempertahankan konflik sumber, bukan menyatukan perbedaan secara paksa.
