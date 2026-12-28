@@ -103,3 +103,16 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Telusuri guru dan aktivitas keilmuan Muhammad bin Sa'id berdasarkan sumber yang mengidentifikasi dirinya secara eksplisit.
 
 **Catatan:** al-Maqrizi menguatkan status penyair/pegawai administrasi dan wafat 695 H. Ungkapan «غزارة فضله» bersifat umum dan tidak menetapkan spesialisasi fikih atau hadis.
+
+
+## Pembaruan: audit guru dan jaringan transmisi
+- [x] Membaca ulang entri al-Adfuwi 402 (2/784–785, 794) secara langsung.
+- [x] Membaca entri al-Safadi, *al-Wafi* 3/88–93, termasuk keterangan patronase sastra dan transmisi puisi melalui Abu Hayyan.
+- [x] Membaca entri Ibn Shakir, *Fawat al-Wafayat* 3/362–369.
+- [x] Membaca al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113 untuk jalur transmisi puisi melalui Qadi Tripoli Ahmad bin Abi Bakr.
+- [x] Menguji hasil «البوصيري سمع» di *al-Badr al-Safir*; konteksnya bukan bukti guru hadis bagi penyair Burdah.
+- [ ] Menelusuri *Husn al-Muhadarah* dan sumber biografi Mesir lain untuk data pendidikan/guru.
+- [ ] Mencari bukti primer pengajaran Al-Qur'an kepada anak-anak dan memisahkannya dari klaim sumber modern.
+- [ ] Menemukan atau memastikan batas bukti tentang sama'at/ijazat hadis, pengajaran fikih/hadis, fatwa, dan karya non-puitis.
+
+**Hasil sementara:** sumber yang dibaca mengungkap transmisi syair dari al-Bushiri kepada orang lain, tetapi belum memberikan nama guru fikih/hadis/qiraat yang ia pelajari. Jangan menyamakan penerima ijazah syair dengan guru al-Bushiri.
