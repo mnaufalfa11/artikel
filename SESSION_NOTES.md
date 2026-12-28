@@ -157,3 +157,11 @@ Berkas yang diperbarui:
 - Al-Adfuwi menyebut «وله ديوان شعر» dan penyebaran Burdah di kalangan ahli ilmu dan sastra. Bukti ini menguatkan reputasi sastra, belum membuktikan spesialisasi fikih/hadis.
 - File status, temuan sumber, pemeriksaan keilmuan, catatan perkembangan, konteks chat baru, README, CHANGELOG, dan SESSION_NOTES diperbarui.
 - Langkah berikutnya: audit penuh Fawat al-Wafayat dan al-Wafi bi al-Wafayat, lalu telusuri guru, pendidikan, sama'at hadis, pengajaran/fatwa, dan karya non-puitis. Jangan simpulkan ketiadaan mutlak dari pencarian terbatas.
+
+
+### Lanjutan audit biografi al-Bushiri — 2026-12-28
+- Membaca entri Ibn Shakir dalam Fawat al-Wafayat 3/362–369 (https://shamela.ws/book/1003/1248–1255) dan al-Safadi dalam al-Wafi bi al-Wafayat 3/88–93 (https://shamela.ws/book/6677/598–603).
+- Keduanya menonjolkan kitabah/administrasi dan syair al-Bushiri. Tidak ada keterangan eksplisit pada bagian yang dibaca bahwa ia faqih, mufti, pengajar fikih, atau muhaddits spesialis.
+- Al-Safadi 3/92 menukil Abu Hayyan tentang asal-usul Maghribi, kelahiran di Bahsyim awal Syawal 608 H, dan pertumbuhan di Dallash.
+- Al-Safadi 3/93 memperkirakan wafat sekitar 696/697 H dengan redaksi «وأظن». Ini berbeda dari al-Adfuwi dan al-Suyuti yang menyebut 695 H. Perbedaan belum diselesaikan dan harus dicatat dalam sintesis.
+- Riwayat Abu Hayyan berkaitan dengan transmisi syair al-Bushiri, bukan hadis Nabi.
