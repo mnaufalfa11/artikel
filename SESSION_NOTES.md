@@ -259,3 +259,17 @@ Berkas yang diperbarui:
 - Bukti kontrol: al-Dhahabi, *Tadhkirat al-Huffaz* 4/188, https://shamela.ws/book/1583/982, menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks huffaz; al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44, https://shamela.ws/book/6739/39–40, mencantumkan sanad hadis melalui Hibatullah bin Ali al-Busiri.
 - Maka «أصحاب البوصيري» dalam biografi Ibn al-Dafuwi sangat mungkin murid-murid Hibatullah, bukan murid Muhammad bin Sa'id صاحب البردة. Penggunaan biografi Ibn al-Dafuwi sebagai bukti jaringan murid hadis penyair Burdah dicabut.
 - Bukti sama' Burdah langsung dari Muhammad bin Sa'id tetap sah sebagai transmisi sastra, bukan hadis.
+
+
+## Pembaruan 2026-12-28: audit nasab, asal geografis, dan aktivitas administratif
+
+- [x] Membaca langsung al-Adfuwi, *al-Badr al-Safir*, entri 402, 2/784–785: nama/nasab, kelahiran Bahsyim, pertumbuhan di Dallash, serta redaksi tentang asal nisbah.
+- [x] Membaca langsung Ibn Shakir, *Fawat al-Wafayat* 3/362: salah satu orang tua berasal dari Abu Sir dan yang lain dari Dallash; ia menyebut variasi nisbah al-Dallashiri dan popularitas nisbah al-Bushiri.
+- [x] Membaca langsung al-Suyuti, *Husn al-Muhadarah* 1/570: menyebut Dallash sebagai tempat lahir.
+- [x] Membaca langsung Ibn Shakir, *Fawat* 3/362, dan al-Safadi, *al-Wafi* 3/89: pekerjaan penulisan/administrasi dan tugas di al-Sharqiyyah, Bilbeis. Redaksi al-Safadi mengandung «وأظنه», sehingga unsur dugaan harus dipertahankan.
+- [x] Membaca al-Adfuwi, *al-Badr al-Safir* 2/785: memuji tokoh terpandang, berpindah-pindah dalam pekerjaan/pelayanan, dan menetap di Kairo.
+- [x] Membuat dokumen 15 yang memisahkan tempat lahir, tempat tumbuh, asal orang tua, variasi nisbah, dan pekerjaan administratif.
+- [ ] Menelusuri sumber lebih awal di balik riwayat tempat lahir Dallash menurut al-Maqrizi/al-Suyuti dan Bahsyim menurut al-Adfuwi/Abu Hayyan.
+- [ ] Menguji secara independen rincian jabatan administratif al-Bushiri di Bilbeis.
+
+**Hasil:** tempat lahir tetap diperselisihkan: Bahsyim menurut al-Adfuwi dan Abu Hayyan yang dinukil al-Safadi; Dallash menurut al-Maqrizi dan al-Suyuti. Ibn Shakir tentang asal orang tua tidak menetapkan tempat lahir. Profil pekerjaan penulisan/administrasi semakin kuat, tetapi rincian jabatan formal belum sepenuhnya teridentifikasi. Lihat dokumen 15.
