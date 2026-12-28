@@ -137,3 +137,14 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Menelusuri sumber yang mengaitkan al-Bushiri dengan pengajaran Al-Qur'an, pendidikan, atau karya non-puitis.
 
 **Hasil:** tempat lahir masih diperselisihkan: Bahsyim menurut Abu Hayyan yang dinukil al-Safadi dan al-Adfuwi; Dallash menurut al-Maqrizi dan al-Suyuti. Klaim pengajaran Al-Qur'an belum terverifikasi. Lihat dokumen 08.
+
+
+## Pembaruan: *Masalik al-Absar* dan relasi Abu Hayyan
+- [x] Membaca entri al-Bushiri dalam Ibn Fadl Allah al-Umari, *Masalik al-Absar* 18/232–235.
+- [x] Memastikan teks utama al-Umari menyebut «الدلاصي ثم البوصيري», reputasi syair, pujian nabawi, dan pekerjaan di diwan kesultanan.
+- [x] Memisahkan catatan kaki editor yang menyebut Bahsyim dari teks utama al-Umari; jangan menisbatkan catatan kaki itu sebagai ucapan langsung al-Umari.
+- [x] Memeriksa konteks nama al-Bushiri dalam daftar Abu Hayyan: ia berada di bawah judul «وممن كتبت عنهم من مشاهير الأدباء», bukan pada daftar guru sama'/qira'ah.
+- [x] Menandai penyebutan «البوصيري» dalam biografi Ibn Dihya di *Tadhkirat al-Huffaz* sebagai belum terkunci identitasnya; jangan atribusikan kepada penyair Burdah tanpa nama lengkap/kunyah.
+- [ ] Melanjutkan pemeriksaan sumber Mesir abad kedelapan dan sumber yang lebih awal untuk pendidikan, guru, dan tempat lahir.
+
+**Hasil:** bukti profil sastra/administrasi makin kuat. Bukti pengajaran Al-Qur'an dan spesialisasi hadis/fiqih belum ditemukan. Lihat dokumen 09.
