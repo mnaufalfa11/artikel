@@ -139,3 +139,13 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Menguji klaim bahwa al-Bushiri mengajar Al-Qur'an kepada anak-anak. Pencarian gabungan nama, Al-Qur'an, dan anak-anak; pencarian frasa «يعلّم الصبيان القرآن»; serta pencarian «الصبيان» pada empat sumber biografi tidak memberikan bukti yang mengidentifikasi penyair Burdah sebagai pengajar Al-Qur'an.
 - Pencarian karya non-puitis juga belum menemukan karya yang dapat diatribusikan secara aman kepada Muhammad bin Sa'id صاحب البردة. Hasil yang mengarah ke tokoh al-Busiri lain tidak boleh diatribusikan kepadanya.
 - Kesimpulan dibatasi: klaim pengajaran Al-Qur'an dan karya non-puitis belum terverifikasi, bukan terbukti tidak ada.
+
+
+## 2026-12-28 — Audit *Masalik al-Absar* dan relasi Abu Hayyan
+
+- Dokumen baru: `09-audit-masalik-dan-relasi-abu-hayyan.md`.
+- Membaca Ibn Fadl Allah al-Umari, *Masalik al-Absar* 18/232–235: https://shamela.ws/book/30189/6507–6510. Al-Umari menyebut «محمد بن سعيد الدلاصي ثم البوصيري», memuji kepiawaian syairnya, menyebut pujian nabawi/Burdah, serta pekerjaan di diwan kesultanan.
+- Catatan kaki edisi modern pada 18/232 menyebut Bahsyim sebagai tempat lahir, tetapi itu catatan editor yang merangkum sumber biografi, bukan redaksi teks utama al-Umari. Teks utama yang dibaca tidak secara eksplisit menyatakan tempat lahir.
+- Membaca pengantar tahqiq *al-Muntakhab min Hadith Shuyukh Baghdad* (dinisbatkan kepada Abu Hayyan), halaman 40–41: https://shamela.ws/book/30100/36–37. Nama al-Bushiri berada di bawah judul «وممن كتبت عنهم من مشاهير الأدباء» (sastrawan terkenal yang darinya ia menulis/mengambil bahan), bukan dalam daftar guru yang diriwayatkan melalui sama' atau qira'ah. Ini bukti relasi sastra, bukan bukti sanad hadis.
+- Memeriksa al-Dhahabi, *Tadhkirat al-Huffaz* 4/143: https://shamela.ws/book/1583/937. Penyebutan «سمع بمصر من البوصيري وطبقته» ada dalam biografi Ibn Dihya tanpa nama lengkap/kunyah. Karena ada tokoh al-Busiri lebih awal (Hibatullah, w. 598/599 H), dan identitas tidak terkunci, penyebutan ini tidak dipakai sebagai bukti guru hadis penyair Burdah.
+- Kesimpulan: status penyair/adib dan pegawai diwan semakin kuat. Bukti pengajaran Al-Qur'an, guru fikih/hadis, sama' hadis Nabi, fatwa, dan karya non-puitis belum terverifikasi.
