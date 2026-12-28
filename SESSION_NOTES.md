@@ -208,3 +208,14 @@ Berkas yang diperbarui:
 - Hasil pencarian «أنشدني البوصيري» hanya dua halaman dalam al-Adfuwi dan keduanya puisi. Pencarian «البوصيري سمع» di al-Adfuwi menghasilkan empat biografi tokoh lain; identitas/kronologinya tidak membuktikan penyair Burdah sebagai guru hadis mereka.
 - Posisi: belum ada guru fikih/hadis/qiraat al-Bushiri yang dapat disebut berdasarkan sumber yang dibaca. Ini bukan bukti bahwa ia tidak pernah belajar ilmu tersebut.
 - Langkah berikutnya: periksa *Husn al-Muhadarah* dan sumber Mesir lain; telusuri bukti pendidikan/pengajaran Al-Qur'an dari sumber primer; pisahkan sanad syair dari sanad hadis.
+
+
+## Serah-terima tambahan: al-Suyuti, *Husn al-Muhadarah* — 2026-12-28
+
+- Dokumen baru: research/fakta-biografi-al-bushiri/07-tahqiq-al-suyuti-husn-al-muhadarah.md.
+- Sumber: al-Suyuti, *Husn al-Muhadarah* 1/570, https://shamela.ws/book/3283/575.
+- Teks al-Suyuti: «الشرف البوصيري صاحب البردة محمد بن سعيد بن حماد الدلاصي المولد المغربي الأصل البوصيري المنشأ. ولد بناحية دلاص في يوم الثلاثاء أول شوال سنة ثمان وستمائة، وبرع في النظم... مات سنة خمس وتسعين وستمائة».
+- Tempat lahir menjadi dua riwayat: Bahsyim menurut al-Adfuwi dan Abu Hayyan yang dinukil al-Safadi; Dallash menurut al-Maqrizi dan al-Suyuti. Ibn Shakir menyebut salah satu orang tua berasal dari Busir dan yang lain dari Dallash, tanpa memutuskan tempat lahir.
+- Tahun 608 H didukung al-Adfuwi, Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi menyebut 608/609/610 H.
+- Entri al-Suyuti tidak menyebut guru fikih/hadis/qiraat, pengajaran, fatwa, atau karya non-puitis. Ini hanya batas data dari entri tersebut.
+- Langkah berikutnya: cari sumber primer independen untuk menguji perbedaan Bahsyim/Dallash dan lanjutkan audit guru/pendidikan.
