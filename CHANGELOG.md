@@ -249,3 +249,11 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Memeriksa daftar Abu Hayyan dan memastikan al-Bushiri masuk kelompok sastrawan yang darinya Abu Hayyan menulis/mengambil bahan, bukan daftar guru hadis.
 - Menandai penyebutan singkat «البوصيري» dalam biografi Ibn Dihya sebagai ambigu, tidak digunakan untuk atribusi kepada penyair Burdah.
 - Menambahkan dokumen 09 dan memperbarui status, catatan perkembangan, README, serta konteks sesi.
+
+
+## 2026-12-28 — Audit jaringan hadis dan sama' Burdah al-Bushiri
+- Memeriksa Ibn al-Dafufi dalam *al-Wafi* 7/107, *Tarikh al-Islam* 52/244, *al-Muqtafi* 3/288, dan *al-Manhal al-Safi* 1/375.
+- Menemukan redaksi «من أصحاب البوصيري» dalam biografi perawi hadis yang lahir 620 H; kronologi mengaitkan jaringan tersebut dengan Muhammad bin Sa'id atau lingkaran yang dinisbatkan kepadanya, bukan Hibatullah al-Busiri yang wafat 598/599 H.
+- Memperjelas bahwa redaksi tersebut belum membuktikan periwayatan hadis langsung dari Muhammad bin Sa'id. Al-Barzali tidak menyebut al-Bushiri secara langsung dalam daftar guru Ibn al-Dafufi.
+- Mengonfirmasi tiga bukti sama' langsung Burdah dari al-Bushiri dalam *al-Durar al-Kaminah* 3/333, 4/43, dan 4/472. Ini transmisi puisi, bukan hadis Nabi.
+- Menambahkan dokumen 10 dan memperbarui dokumen 06, status, catatan perkembangan, konteks chat baru, README, serta SESSION_NOTES.
