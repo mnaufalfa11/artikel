@@ -277,3 +277,12 @@ Ibn al-Shalah wafat 643 H, ketika al-Bushiri masih hidup. Karena itu, hasil penc
 Rincian kutipan, konteks, tautan Shamela, dan batas kesimpulan dicatat dalam [dokumen 12 — Audit ṭabaqāt Syafi‘iyyah](12-audit-tabaqat-syafiiyyah.md).
 
 **Langkah berikutnya:** periksa sumber biografi Mesir abad ketujuh dan kedelapan yang menyebut Muhammad bin Sa‘id secara eksplisit, khususnya untuk guru fikih, afiliasi mazhab, dan kegiatan belajarnya.
+
+
+## 2026-12-28 — Pembuatan inventaris sumber daring
+
+- Dokumen baru: `13-inventaris-sumber-daring.md`.
+- Mengumpulkan tautan TDV İslâm Ansiklopedisi, al-Mawsu‘ah al-‘Arabiyyah, artikel Mamluk Studies Review, HAYULA, AJISS, entri akademik Hillenbrand, Oxford Academic, Kementerian Wakaf Mesir, katalog manuskrip Walters Art Museum, Al-Madina Institute, Safahat/Hindawi, dan repositori UIN Alauddin.
+- Setiap sumber diberi keterangan jenis, isi klaim yang terlihat, dan penilaian awal. Inventaris bukan pengesahan fakta; klaim harus dilacak ke sumber yang dirujuk.
+- Dicatat beberapa variasi tanggal wafat (694, 695, 696 H) sebagai masalah yang belum diselesaikan, bukan dipilih salah satunya tanpa audit.
+- Langkah berikutnya: audit bibliografi dan catatan kaki sumber-sumber daring, cari tautan langsung untuk referensi klasik/modern yang disebut TDV, dan telusuri klaim populer yang tidak memiliki rujukan jelas.
