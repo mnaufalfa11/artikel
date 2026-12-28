@@ -60,3 +60,14 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 3. Cari bukti sama'at/ijazah hadis, bukan hanya transmisi syair.
 4. Inventarisasi karya non-puitis dan periksa nisbahnya.
 5. Jangan simpulkan ketiadaan mutlak dari pencarian terbatas.
+
+
+## 2026-12-28 — Audit penuh *Fawat al-Wafayat* dan *al-Wafi bi al-Wafayat*
+
+- Membaca entri Ibn Shakir, *Fawat al-Wafayat* 3/362–371 (halaman entri al-Bushiri 3/362–369): https://shamela.ws/book/1003/1248–1255.
+- Membaca entri al-Safadi, *al-Wafi bi al-Wafayat* 3/88–93: https://shamela.ws/book/6677/598–603.
+- Kedua entri menonjolkan kitabah/administrasi dan syair; belum ada keterangan eksplisit dalam bagian yang dibaca bahwa al-Bushiri faqih, mufti, pengajar fikih, atau muhaddits spesialis.
+- Al-Safadi 3/92 menukil Abu Hayyan tentang asal Maghribi, kelahiran di Bahsyim awal Syawal 608 H, dan pertumbuhan di Dallash.
+- Al-Safadi 3/93 memperkirakan wafat «في سنة ست وتسعين أو سبع وتسعين وست مائة أو ما حولهما» (sekitar 696/697 H), dengan kata «أظن» yang menunjukkan dugaan.
+- Al-Adfuwi dan al-Suyuti menyebut wafat 695 H. Catat sebagai perbedaan riwayat, jangan memilih satu angka tanpa menjelaskan sumber dan tingkat kepastian.
+- Abu Hayyan merupakan mata rantai transmisi syair al-Bushiri; jangan mengubah riwayat puisi menjadi periwayatan hadis.
