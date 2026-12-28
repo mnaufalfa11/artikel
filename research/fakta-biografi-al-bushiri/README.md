@@ -43,3 +43,5 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 
 ## Dokumen tahqiq terbaru
 - 04 — Tahqiq biografi al-Bushiri dalam al-Adfuwi: teks biografi, tanggal lahir/wafat, ijazah syair, dan kontrol homonim.
+
+- 05 — Audit al-Maqrizi dan homonim nama Muhammad bin Sa'id bin Hammad: perbedaan nasab/tempat/tahun lahir, pekerjaan, wafat, serta perawi bernama serupa.
