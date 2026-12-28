@@ -12,3 +12,8 @@ Gunakan perintah berikut dalam percakapan baru:
 5. Bedakan fakta, dugaan, dan hasil pencarian negatif.
 6. Perbarui catatan perkembangan dan konteks chat baru.
 7. Jangan menyatakan penelitian selesai sebelum seluruh tahap audit dan sintesis dilakukan.
+
+
+## Koreksi identifikasi yang wajib dipertahankan
+
+Sebelum memakai «أصحاب البوصيري» sebagai bukti biografi Muhammad bin Sa'id صاحب البردة, periksa dokumen 10 dan 11. Penelitian terbaru mengidentifikasi kelompok tersebut sebagai murid/lingkaran periwayatan Hibatullah Abu al-Qasim al-Busiri (w. 599 H), bukan jaringan murid pengarang Burdah. Bukti murid langsung Hibatullah antara lain Maki bin Umar bin Ni'mah (548–634 H), yang mendengar darinya menurut Al-Takmilah al-Mundhiri 3/450–451.
