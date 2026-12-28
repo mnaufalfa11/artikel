@@ -34,3 +34,8 @@ Apakah al-Bushiri dapat disebut sebagai ulama dalam pengertian ahli ilmu syar'i,
 ## Prinsip pembaruan
 
 Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menandai tahap selesai hanya karena hasil pencarian menemukan nama atau kutipan; baca konteks sumber dan pastikan identitas tokoh yang dimaksud.
+
+
+## Dokumen tambahan
+
+- `03-tahqiq-nama-al-bushiri-dalam-sanad.md` — audit homonim al-Busiri dalam sanad dan tabaqat, termasuk identifikasi Hibatullah bin Ali al-Busiri (w. 599 H).
