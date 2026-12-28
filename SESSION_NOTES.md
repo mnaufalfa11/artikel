@@ -282,3 +282,10 @@ Berkas yang diperbarui:
 - Memisahkan dossier penelitian (`research/fakta-biografi-al-bushiri/`) dari direktori naskah buku yang kelak direncanakan di `book/fakta-biografi-al-bushiri/`). Direktori naskah belum dibuat; penulisan final menunggu konsolidasi bukti.
 - Menetapkan bahwa sumber lemah/populer tetap dicatat sebagai petunjuk dengan status verifikasi, sedangkan register kitab hanya memuat kitab yang teksnya benar-benar dipakai mendukung, menguji, atau membantah klaim.
 - Menetapkan kebutuhan untuk melacak independensi sumber dan mempertahankan konflik sumber, bukan menyatukan perbedaan secara paksa.
+
+
+## 2026-12-28 — Perincian penelitian pendidikan dan guru
+
+Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab khusus **Riwayat Pendidikan dan Pembentukan Intelektual**, dengan rincian pendidikan awal, tempat/majelis belajar, register guru individual, matriks guru per disiplin, kurikulum/kitab yang dipelajari, metode tahammul dan transmisi, sanad hadis, pendidikan bahasa-sastra, hubungan tasawuf/Shadhiliyyah, aktivitas mengajar, murid, manuskrip/sama'at/ijazat, kronologi pendidikan, dan batas bukti. Ditambahkan standar pencatatan setiap guru, kategori bukti hubungan guru-murid, protokol pencarian, serta daftar pertanyaan penelitian wajib. Hubungan spiritual, patronase, dan ijazah Burdah tidak boleh otomatis disamakan dengan hubungan guru-murid dalam ilmu agama.
+
+**Tugas prioritas berikutnya:** lakukan audit sumber klasik di Maktabah Syamilah untuk menemukan bukti eksplisit tentang guru dan pendidikan Muhammad bin Sa'id sendiri; jangan mengisi nama guru dari dugaan atau mengutip ensiklopedia modern sebagai fakta tanpa melacak sumber awalnya.
