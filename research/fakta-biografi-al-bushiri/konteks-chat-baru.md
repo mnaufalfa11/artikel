@@ -149,3 +149,17 @@ Dokumen baru: `10-audit-jaringan-hadis-dan-sama-burdah.md`.
 - Bukti: al-Dhahabi, *Tadhkirat al-Huffaz* 4/188, https://shamela.ws/book/1583/982, menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks huffaz; al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44, https://shamela.ws/book/6739/39–40, menyajikan sanad hadis melalui Hibatullah bin Ali al-Busiri.
 - Ibn al-Dafuwi lahir 620 H, tetapi dapat menerima dari murid Hibatullah yang masih hidup pada masanya. Jadi kronologi tidak mengalihkan referen al-Bushiri kepada Muhammad bin Sa'id.
 - Sama' Burdah dari Muhammad bin Sa'id tetap bukti transmisi sastra saja.
+
+
+## Koreksi dan posisi terbaru — 2026-12-28
+
+Dokumen yang harus dibaca untuk subpenelitian jaringan «أصحاب البوصيري»: 10-audit-jaringan-hadis-dan-sama-burdah.md dan 11-verifikasi-ashab-hibatullah-al-bushiri.md.
+
+Kesimpulan yang berlaku sekarang:
+1. «أصحاب البوصيري» dalam konteks biografi huffaz dan Ibn al-Dafuwi paling kuat merujuk kepada murid/lingkaran periwayatan Hibatullah Abu al-Qasim al-Busiri (w. 599 H).
+2. Bukti murid langsung: Maki bin Umar bin Ni'mah (548–634 H), yang disebut mendengar dari Hibatullah dalam Al-Takmilah al-Mundhiri 3/450–451; serta Yahya bin Ali al-Misri menurut kutipan Al-Istidrāk Ibn Nuqtah pada catatan edisi Al-Ikmāl 4/212.
+3. Al-Dhahabi menyebut Abu Isa Abdullah bin Allan sebagai «خاتمة أصحاب البوصيري» dalam Tadhkirat al-Huffaz 4/188.
+4. Jangan gunakan jaringan ini sebagai bukti bahwa Muhammad bin Sa'id pengarang Burdah adalah guru hadis.
+5. Sama' Burdah langsung dari Muhammad bin Sa'id tetap bukti transmisi sastra, bukan periwayatan hadis Nabi.
+
+Langkah berikutnya: telusuri biografi lengkap Abu Isa Abdullah bin Allan untuk menguji identitas, tanggal wafat, guru, dan bentuk hubungannya dengan Hibatullah. Setelah itu lanjutkan pencarian guru dan kegiatan keilmuan Muhammad bin Sa'id dari sumber yang mengunci identitasnya.
