@@ -236,3 +236,14 @@ Penyebutan «أصحاب البوصيري» dalam Tadhkirat al-Huffaz 4/188 tidak
 **Tahap aktif kembali ke tujuan utama:** identifikasi guru Muhammad bin Sa'id; pendidikan fikih dan hadis; sama'at/ijazat hadis yang benar-benar berobjek hadis; pengajaran, fatwa, jabatan ilmiah; karya nonpuitis; serta penilaian ulama atas kapasitas keilmuannya.
 
 Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10-audit-jaringan-hadis-dan-sama-burdah.md. Dokumen 11 hanya catatan disambiguasi, bukan tahapan penelitian aktif.
+
+
+## Pembaruan 2026-12-28: audit daftar al-Safadi dan Abu Hayyan
+
+- [x] Memeriksa konteks penyebutan Muhammad bin Sa'id dalam *A'yan al-'Asr* 5/344–346.
+- [x] Memeriksa konteks daftar yang sama dalam *al-Muntakhab min Hadith Shuyukh Baghdad* karya Abu Hayyan, hlm. 39–42.
+- [x] Memastikan al-Bushiri tercantum di bawah judul «وممن كتبت عنه من مشاهير الأدباء», bukan di bawah daftar guru nahwu atau kategori guru hadis yang terpisah.
+- [x] Mencabut kemungkinan inferensi bahwa al-Safadi mendengar hadis dari al-Bushiri hanya berdasarkan kalimat umum «وجملة الذين سمعت منهم نحو من أربع مئة شخص وخمسين».
+- [ ] Melanjutkan pencarian sumber yang menyebut guru atau hubungan belajar Muhammad bin Sa'id secara eksplisit.
+
+**Hasil:** kedua sumber menguatkan posisi al-Bushiri sebagai sastrawan terkenal yang darinya Abu Hayyan/al-Safadi mengambil bahan sastra. Keduanya tidak membuktikan bahwa ia guru hadis atau nahwu, dan tidak menyebut siapa guru fikih/hadis al-Bushiri. Lihat dokumen 06 bagian 10.
