@@ -159,3 +159,12 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Menemukan sanad hadis yang secara eksplisit menyebut Muhammad bin Sa'id dengan nama lengkap atau kunyah Abu Abdullah.
 
 **Koreksi kesimpulan:** ada indikasi jaringan hadis yang terkait dengan Muhammad bin Sa'id melalui «أصحاب البوصيري», tetapi belum terbukti ia sendiri meriwayatkan hadis secara langsung. Sama' langsung yang jelas dalam Ibn Hajar adalah sama' qasidah Burdah, bukan hadis Nabi. Jangan menyebutnya muhaddits spesialis berdasarkan bukti ini.
+
+
+## Koreksi identifikasi «أصحاب البوصيري» (2026-12-28)
+
+- [x] Membaca ulang *Tadhkirat al-Huffaz* 4/188: https://shamela.ws/book/1583/982. Al-Dhahabi menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks tabaqat huffaz.
+- [x] Membaca *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44: https://shamela.ws/book/6739/39–40. Sanad hadis eksplisit melewati «هبة الله بن علي البوصيري» lalu Mursyid bin Yahya.
+- [x] Mengoreksi inferensi kronologi: Ibn al-Dafuwi lahir 620 H, tetapi dapat menerima riwayat dari murid-murid Hibatullah yang masih hidup setelah 620 H.
+
+**Koreksi kesimpulan:** «أصحاب البوصيري» dalam biografi Ibn al-Dafuwi sangat mungkin berarti murid-murid Hibatullah Abu al-Qasim al-Busiri (w. 598/599 H), bukan murid Muhammad bin Sa'id صاحب البردة. Entri Ibn al-Dafuwi tidak lagi dipakai sebagai bukti jaringan murid hadis pengarang Burdah. Bukti sama' Burdah dari Muhammad bin Sa'id tetap merupakan transmisi puisi.
