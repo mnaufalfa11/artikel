@@ -219,3 +219,13 @@ Berkas yang diperbarui:
 - Tahun 608 H didukung al-Adfuwi, Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi menyebut 608/609/610 H.
 - Entri al-Suyuti tidak menyebut guru fikih/hadis/qiraat, pengajaran, fatwa, atau karya non-puitis. Ini hanya batas data dari entri tersebut.
 - Langkah berikutnya: cari sumber primer independen untuk menguji perbedaan Bahsyim/Dallash dan lanjutkan audit guru/pendidikan.
+
+
+## Serah-terima penelitian al-Bushiri — audit tempat lahir dan pengajaran (2026-12-28)
+
+- Dokumen baru: `research/fakta-biografi-al-bushiri/08-audit-tempat-lahir-dan-pengajaran-quran.md`.
+- Al-Safadi, *al-Wafi* 3/92–93, https://shamela.ws/book/6677/602–603, menukil Abu Hayyan yang menyebut kelahiran di Bahsyim, Selasa awal Syawal 608 H.
+- Al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353, https://shamela.ws/book/145334/2156–2157, dan al-Suyuti, *Husn al-Muhadarah* 1/570, https://shamela.ws/book/3283/575, menyebut Dallash. Belum dapat dipastikan apakah keduanya independen.
+- Audit klaim bahwa al-Bushiri mengajar Al-Qur'an kepada anak-anak belum menemukan bukti yang jelas mengidentifikasi penyair Burdah sebagai pengajar. Pencarian frasa persis dan pencarian pada sumber biografi relevan tidak boleh ditafsirkan sebagai bukti mutlak ketiadaan.
+- Belum ditemukan karya non-puitis yang aman diatribusikan kepada Muhammad bin Sa'id صاحب البردة.
+- Langkah berikutnya: lacak sumber awal yang digunakan al-Maqrizi/al-Suyuti untuk Dallash; cari bukti pendidikan/pengajaran dan karya non-puitis dari sumber yang menyebut nama lengkapnya; terus kontrol homonim.
