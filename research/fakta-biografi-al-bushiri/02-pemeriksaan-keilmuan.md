@@ -65,3 +65,10 @@ Temuan: al-Adfuwi menyebut «وله ديوان شعر». Burdah dan qasidah hamz
 - Al-Safadi, al-Wafi bi al-Wafayat 3/88–93, menukil Abu Hayyan tentang asal-usul, kelahiran, dan syair al-Bushiri. Ini memperjelas jaringan sastra.
 - Al-Safadi memperkirakan wafat sekitar 696/697 H dengan redaksi «وأظن». Ini berbeda dari tanggal 695 H yang dinyatakan al-Adfuwi dan al-Suyuti. Perbedaan tersebut belum diselesaikan.
 - Perlu membedakan sama'/riwayat syair dari periwayatan hadis. Al-Safadi menyebut Abu Hayyan meriwayatkan syair al-Bushiri, bukan bahwa al-Bushiri meriwayatkan hadis.
+
+
+## H. Kontrol homonim dalam sanad dan tabaqat
+
+Penyebutan «البوصيري» dalam sanad ahli hadis harus diperiksa satu per satu. *Tabaqat al-Syafi'iyyah* 1/43 dan *Mu'jam al-Shuyukh* al-Dhahabi 1/114 menyebut Hibatullah bin Ali al-Busiri atau Abu al-Qasim al-Busiri dalam sanad. Ibn Taghribirdi, *al-Nujum al-Zahirah* 6/182, mengidentifikasi Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri yang wafat pada 599 H. Ia jelas bukan Muhammad bin Sa'id al-Bushiri, yang lahir pada 608 H.
+
+Al-Dhahabi, *Mu'jam al-Shuyukh* 1/106 dan *Tarikh al-Islam* 52/244, menyebut ahli hadis Ibn al-Daqūqi mendengar dari «أصحاب البوصيري». Ini merujuk kepada jaringan murid/perawi al-Busiri yang lebih awal, bukan bukti bahwa penyair Burdah adalah guru hadis. Rincian kutipan Arab dan tautan halaman dicatat dalam `03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
