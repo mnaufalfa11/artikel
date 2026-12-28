@@ -233,3 +233,11 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Membaca entri al-Bushiri dalam *Husn al-Muhadarah* 1/570 dan mencatat keterangan tempat lahir Dallash, Selasa awal Syawal 608 H, keunggulan syair, dan wafat 695 H.
 - Membandingkan riwayat tempat lahir Bahsyim (al-Adfuwi/Abu Hayyan melalui al-Safadi) dengan Dallash (al-Maqrizi/al-Suyuti); perbedaan tetap terbuka.
 - Menambahkan dokumen 07-tahqiq-al-suyuti-husn-al-muhadarah.md dan memperbarui README, status, catatan perkembangan, konteks chat baru, serta SESSION_NOTES.
+
+
+## 2026-12-28 — Audit tempat lahir dan pengajaran Al-Qur'an al-Bushiri
+- Membaca laporan Abu Hayyan yang dinukil al-Safadi, *al-Wafi* 3/92–93, tentang kelahiran di Bahsyim.
+- Membandingkan dengan al-Maqrizi dan al-Suyuti yang menyebut Dallash; pertentangan tetap terbuka dan independensi sumber belum dipastikan.
+- Menguji klaim pengajaran Al-Qur'an kepada anak-anak melalui pencarian Shamela dan pemeriksaan sumber biografi; belum ditemukan bukti yang mengidentifikasi Muhammad bin Sa'id صاحب البردة sebagai pengajar.
+- Belum ditemukan karya non-puitis yang dapat diatribusikan secara aman kepadanya.
+- Menambahkan dokumen 08 dan memperbarui status, catatan perkembangan, README, dan konteks sesi.
