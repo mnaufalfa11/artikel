@@ -241,3 +241,11 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Menguji klaim pengajaran Al-Qur'an kepada anak-anak melalui pencarian Shamela dan pemeriksaan sumber biografi; belum ditemukan bukti yang mengidentifikasi Muhammad bin Sa'id صاحب البردة sebagai pengajar.
 - Belum ditemukan karya non-puitis yang dapat diatribusikan secara aman kepadanya.
 - Menambahkan dokumen 08 dan memperbarui status, catatan perkembangan, README, dan konteks sesi.
+
+
+## 2026-12-28 — Audit *Masalik al-Absar* dan relasi Abu Hayyan
+- Membaca entri al-Bushiri dalam *Masalik al-Absar* 18/232–235; menguatkan status penyair, pujian nabawi, dan pegawai diwan.
+- Memisahkan catatan kaki editor tentang Bahsyim dari redaksi utama al-Umari.
+- Memeriksa daftar Abu Hayyan dan memastikan al-Bushiri masuk kelompok sastrawan yang darinya Abu Hayyan menulis/mengambil bahan, bukan daftar guru hadis.
+- Menandai penyebutan singkat «البوصيري» dalam biografi Ibn Dihya sebagai ambigu, tidak digunakan untuk atribusi kepada penyair Burdah.
+- Menambahkan dokumen 09 dan memperbarui status, catatan perkembangan, README, serta konteks sesi.
