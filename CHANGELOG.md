@@ -169,3 +169,14 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Temuan awal menguatkan reputasi al-Bushiri صاحب البردة sebagai penyair/adib dan penulis; belum membuktikan atau menafikan statusnya sebagai ulama spesialis.
 - Menetapkan batas penelitian: tidak menjadikan kritik 'Alawi al-Saqqaf sebagai dasar biografi; memisahkan Muhammad bin Sa'id صاحب البردة dari Ahmad bin Abi Bakr البوصيري صاحب مصباح الزجاجة.
 - Langkah berikutnya: menelusuri *al-Badr al-Safir* al-Adfuwi, guru, murid, sama'at/ijazah, periwayatan, aktivitas pengajaran, dan karya non-puitis.
+
+
+## 2026-12-28
+
+### Lanjutan penelitian fakta biografi al-Bushiri
+- Membaca entri no. 402 dalam al-Badr al-Safir karya al-Adfuwi, jilid 2, hlm. 784–794; menambahkan tautan halaman Shamela dan kutipan Arab.
+- Menguatkan tanggal lahir 608 H dan wafat 695 H melalui al-Adfuwi dan al-Suyuti, Husn al-Muhadarah 1/570.
+- Membaca penyebutan Burdah dalam al-Durar al-Kaminah Ibn Hajar 3/333, 4/43, dan 4/472; mencatat bahwa sama'/hadath di konteks itu adalah transmisi qasidah, bukan hadis Nabi.
+- Membedakan ijazah qasidah yang disebut al-Adfuwi dari ijazah hadis; tidak menyimpulkan al-Bushiri muhaddits dari transmisi Burdah.
+- Memperbarui inventaris sumber, checklist, analisis keilmuan, konteks chat baru, dan catatan perkembangan.
+- Kesimpulan tetap sementara: reputasi sebagai penyair/adib dan jaringan transmisi sastra terbukti; status faqih/muhaddits spesialis belum terbukti maupun tertolak.
