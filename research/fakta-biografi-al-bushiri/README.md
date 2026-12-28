@@ -59,3 +59,12 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 - `09-audit-masalik-dan-relasi-abu-hayyan.md` — pembacaan Ibn Fadl Allah al-Umari, konteks daftar sastrawan Abu Hayyan, dan kontrol atribusi penyebutan al-Bushiri dalam biografi Ibn Dihya.
 
 - `10-audit-jaringan-hadis-dan-sama-burdah.md` — audit jaringan «أصحاب البوصيري» melalui biografi Ibn al-Dafufi dan bukti sama' langsung Burdah dari pengarangnya.
+
+
+## Pembaruan 2026-12-28: verifikasi «أصحاب البوصيري»
+
+- Dokumen baru: [11-verifikasi-ashab-hibatullah-al-bushiri.md](11-verifikasi-ashab-hibatullah-al-bushiri.md).
+- Bukti langsung bahwa Maki bin Umar bin Ni'mah (548–634 H) mendengar dari Hibatullah al-Busiri terdapat dalam Al-Takmilah al-Mundhiri 3/450–451.
+- Yahya bin Ali al-Misri al-Attar al-Zabadi juga disebut mendengar dari Hibatullah dalam kutipan Al-Istidrāk Ibn Nuqtah yang dicantumkan pada catatan edisi Al-Ikmāl Ibn Makula 4/212.
+- Frasa «أصحاب البوصيري» dalam Tadhkirat al-Huffaz dan biografi Ibn al-Dafuwi paling kuat merujuk kepada jaringan murid Hibatullah (w. 599 H), bukan Muhammad bin Sa'id pengarang Burdah.
+- Dokumen 10 telah ditulis ulang agar tidak lagi mempertahankan kesimpulan lama yang keliru.
