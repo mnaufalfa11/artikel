@@ -223,3 +223,16 @@ Penelusuran lanjutan menguatkan bahwa «أصحاب البوصيري» dalam *Tad
 ### Batas kesimpulan
 
 Penelitian ini mengidentifikasi jaringan Hibatullah al-Busiri. Ia tidak otomatis membuktikan bahwa Muhammad bin Sa'id al-Bushiri صاحب البردة adalah muhaddits, faqih, atau guru hadis. Bukti sama' Burdah dari Muhammad bin Sa'id tetap berada dalam kategori transmisi sastra.
+
+
+## Koreksi ruang lingkup penelitian — 2026-12-28
+
+**Objek penelitian tetap dan hanya:** Muhammad bin Sa'id bin Hammad al-Sanhaji al-Bushiri, pengarang Qasidat al-Burdah.
+
+Cabang pencarian «أصحاب البوصيري» yang mengarah kepada Hibatullah Abu al-Qasim al-Busiri (w. 598/599 H) bukan bagian dari tujuan penelitian. Hasil tersebut hanya dipertahankan sebagai catatan kontrol homonim. Penelitian tentang biografi Abdullah bin Allan, murid-murid Hibatullah, guru-guru Hibatullah, dan jaringan periwayatan Hibatullah dihentikan. Jangan masukkan murid-murid Hibatullah ke dalam daftar murid atau jaringan Muhammad bin Sa'id.
+
+Penyebutan «أصحاب البوصيري» dalam Tadhkirat al-Huffaz 4/188 tidak dapat dipakai sebagai bukti bahwa Muhammad bin Sa'id memiliki jaringan murid hadis. Bukti sama' Burdah dari Muhammad bin Sa'id tetap relevan sebagai transmisi sastra, bukan periwayatan hadis Nabi.
+
+**Tahap aktif kembali ke tujuan utama:** identifikasi guru Muhammad bin Sa'id; pendidikan fikih dan hadis; sama'at/ijazat hadis yang benar-benar berobjek hadis; pengajaran, fatwa, jabatan ilmiah; karya nonpuitis; serta penilaian ulama atas kapasitas keilmuannya.
+
+Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10-audit-jaringan-hadis-dan-sama-burdah.md. Dokumen 11 hanya catatan disambiguasi, bukan tahapan penelitian aktif.
