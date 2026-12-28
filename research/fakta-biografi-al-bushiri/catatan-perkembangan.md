@@ -94,3 +94,15 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Pencarian «البوصيري» dalam kitab yang sama menemukan dua entri yang menyebut al-Bushiri sebagai guru hadis, tetapi kronologi membuktikan tokoh tersebut berbeda: seorang wafat 502 H, seorang lagi lahir 557/558 H. Keduanya tidak mungkin belajar dari penyair Burdah yang lahir 608 H.
 - Rujukan kontrol: https://shamela.ws/book/30063/892 dan https://shamela.ws/book/30063/1100.
 - Langkah berikutnya: identifikasi guru Muhammad bin Sa'id dari sumber yang menyebut nama lengkapnya; uji kronologi tiap guru; cari bukti pengajaran, fatwa, sama'at/ijazat hadis, dan karya non-puitis. Pertahankan perbedaan tanggal wafat: al-Adfuwi/al-Suyuti 695 H, al-Safadi memperkirakan sekitar 696/697 H.
+
+
+## 2026-12-28 — Audit al-Maqrizi dan homonim nama lengkap
+
+- Membaca al-Maqrizi, *al-Muqaffa al-Kabir*, 5/352–353: https://shamela.ws/book/145334/2156 dan /2157.
+- Al-Maqrizi memberi entri khusus «البوصيري صاحب البردة», mencatat dua varian nasab, asal keluarga dari Qal'at Hammad/Banu Habnun, ayah dari Busir dan ibu dari Dallash.
+- Berbeda dari al-Adfuwi/al-Safadi yang menyebut Bahsyim sebagai tempat lahir, al-Maqrizi menyebut «الدلاصي المولد» dan «مولده بناحية دلاص». Jangan menyatukan kedua keterangan tanpa penjelasan.
+- Al-Maqrizi mencatat tiga pendapat tahun lahir: 608, 609, atau 610 H. Al-Adfuwi menyebut Selasa awal Syawal 608 H; al-Safadi juga menukil 608 H. Variasi harus dipertahankan.
+- Al-Maqrizi menulis «وبرع في النظم» dan menyebut pekerjaan «صناعة الكتابة الديوانية» serta tugas administrasi di al-Sharqiyyah/Bilbays. Ini memperkuat status penyair dan penulis/pegawai diwan, bukan bukti otomatis spesialisasi ilmu syar'i.
+- Al-Maqrizi menyebut wafat pada 695 H di al-Maristan al-Mansuri, sejalan dengan al-Adfuwi/al-Suyuti.
+- Pencarian nama «محمد بن سعيد بن حماد» juga menghasilkan perawi lain: Abu Salim al-Juludi (al-Sam'ani, *al-Ansab* 3/309–310: https://shamela.ws/book/12317/1173–1174) dan Abu Ishaq al-Ansari al-Harrani (al-Maqdisi, *al-Kamal* 2/228: https://shamela.ws/book/90/708). Keduanya bukan penyair Burdah.
+- Dokumen baru: 05-audit-al-maqrizi-dan-homonim-nama.md. Langkah berikutnya: audit varian identitas/kronologi dari sumber awal lain, lalu telusuri guru dan aktivitas keilmuan yang secara eksplisit dinisbatkan kepada Muhammad bin Sa'id al-Sanhaji.
