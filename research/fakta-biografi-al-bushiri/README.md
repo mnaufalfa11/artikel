@@ -49,3 +49,7 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 - 06 — Audit guru dan jaringan transmisi: memisahkan guru al-Bushiri dari penerima ijazah/transmisi syairnya serta menguji penyebutan «البوصيري» dalam sanad orang lain.
 
 - 07 — Tahqiq al-Suyuti dalam *Husn al-Muhadarah*: keterangan lahir/wafat dan perbandingan riwayat tempat lahir Bahsyim versus Dallash.
+
+
+## Dokumen tahqiq terbaru
+- `08-audit-tempat-lahir-dan-pengajaran-quran.md` — perbandingan laporan Bahsyim dan Dallash, serta audit klaim pengajaran Al-Qur'an dan karya non-puitis.
