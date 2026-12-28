@@ -134,3 +134,14 @@ Ibn Hajar, *al-Durar al-Kaminah*:
 - 4/472: https://shamela.ws/book/30171/1976 — Yusuf bin Muhammad al-Mashhadi «وحضر في الخامسة على البوصيري قصيدته المعروفة بالبردة وهو آخر من حدث عنه بها بالسماع».
 
 Ketiganya merupakan bukti sama' dan transmisi qasidah Burdah dari pengarangnya, bukan hadis Nabi. Karena itu, kesimpulan audit diperjelas: transmisi sastra langsung terbukti; jaringan «أصحاب البوصيري» dalam biografi perawi hadis terindikasi; periwayatan hadis langsung oleh Muhammad bin Sa'id dan spesialisasi hadisnya belum terbukti.
+
+
+## 9. Koreksi identifikasi «أصحاب البوصيري»
+
+Analisis pada addendum sebelumnya yang mengaitkan «أصحاب البوصيري» dengan Muhammad bin Sa'id صاحب البردة harus dicabut. Konteks menunjukkan yang dimaksud sangat mungkin murid-murid Hibatullah Abu al-Qasim al-Busiri (w. 598/599 H), seorang muhaddits/musnid Mesir.
+
+- Al-Dhahabi, *Tadhkirat al-Huffaz* 4/188: https://shamela.ws/book/1583/982, menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks tabaqat huffaz dan wafat 672 H.
+- Al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44: https://shamela.ws/book/6739/39–40, mencantumkan sanad hadis melalui «هبة الله بن علي البوصيري» lalu Mursyid bin Yahya. Ini menguatkan bahwa Hibatullah adalah tokoh hadis yang memiliki murid dan jaringan periwayatan.
+- Ibn al-Dafuwi lahir 620 H. Hal ini tidak menafikan ia menerima riwayat dari murid-murid Hibatullah yang masih hidup pada masanya. Jangan menyimpulkan bahwa nama «al-Bushiri» dalam frasa tersebut pasti Muhammad bin Sa'id.
+
+**Koreksi:** hapus penggunaan biografi Ibn al-Dafuwi sebagai bukti jaringan murid hadis Muhammad bin Sa'id. Pertahankan hanya bukti sama' Burdah dari Muhammad bin Sa'id sebagai transmisi puisi.
