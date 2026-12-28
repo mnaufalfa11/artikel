@@ -18,7 +18,7 @@ Apakah Muhammad bin Sa'id al-Bushiri (penyair Burdah) termasuk ulama dalam penge
 
 ## Tahap 2. Audit sumber biografi awal
 - [x] Ibn Shakir, Fawat al-Wafayat, 3/362 dst.
-- [x] Al-Safadi, al-Wafi bi al-Wafayat, 3/88–92.
+- [x] Al-Safadi, al-Wafi bi al-Wafayat, 3/88–93.
 - [x] Al-Dhahabi, Mu'jam al-Shuyukh al-Kabir, 1/113.
 - [x] Al-Adfuwi, al-Badr al-Safir, entri 402, 2/784–794.
 - [x] Ibn Hajar, al-Durar al-Kaminah, 3/333; 4/43; 4/472 (penyebutan transmisi Burdah).
