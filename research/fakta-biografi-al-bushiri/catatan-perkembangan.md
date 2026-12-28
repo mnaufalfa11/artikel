@@ -286,3 +286,11 @@ Rincian kutipan, konteks, tautan Shamela, dan batas kesimpulan dicatat dalam [do
 - Setiap sumber diberi keterangan jenis, isi klaim yang terlihat, dan penilaian awal. Inventaris bukan pengesahan fakta; klaim harus dilacak ke sumber yang dirujuk.
 - Dicatat beberapa variasi tanggal wafat (694, 695, 696 H) sebagai masalah yang belum diselesaikan, bukan dipilih salah satunya tanpa audit.
 - Langkah berikutnya: audit bibliografi dan catatan kaki sumber-sumber daring, cari tautan langsung untuk referensi klasik/modern yang disebut TDV, dan telusuri klaim populer yang tidak memiliki rujukan jelas.
+
+
+## 2026-12-28 — Register kitab Maktabah Syamilah
+
+- Audit dokumen yang ada menunjukkan rujukan kitab klasik sudah tersebar dalam dokumen tahqiq dan catatan perkembangan, tetapi belum tersusun sebagai satu register mandiri.
+- Dibuat dokumen `14-register-kitab-syamilah.md` berisi inventaris awal kitab yang digunakan, ID Syamilah, lokasi halaman, tautan, fungsi bukti, dan pemisahan antara sumber langsung tentang Muhammad bin Sa‘id dengan kitab kontrol homonim.
+- Register ini bukan klaim bahwa seluruh kitab telah dibaca penuh. Status pembacaan dibedakan antara pencarian, pembacaan cuplikan, dan pembacaan konteks.
+- Setiap kitab baru wajib ditambahkan ke register agar daftar sumber tetap menjadi peta audit penelitian.
