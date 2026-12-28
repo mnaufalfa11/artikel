@@ -103,10 +103,10 @@ Pernyataan sebelumnya bahwa belum ditemukan jaringan hadis yang berkaitan dengan
 ## 4. Kesimpulan sementara
 
 1. Muhammad bin Sa'id al-Bushiri adalah penyair yang qasidah Burdah-nya didengar dan diriwayatkan langsung oleh beberapa orang.
-2. Terdapat jaringan yang disebut «أصحاب البوصيري» dalam biografi perawi hadis yang hidup sezaman dengannya. Hubungan tepat antara jaringan itu dan pribadi al-Bushiri perlu ditelusuri lebih lanjut.
-3. Jangan mengubah bukti sama' Burdah menjadi bukti periwayatan hadis Nabi.
-4. Jangan menyatakan bahwa al-Bushiri tidak memiliki hubungan dengan ilmu hadis; bukti jaringan yang baru ditemukan membuat pernyataan mutlak semacam itu tidak tepat.
-5. Namun, bukti yang tersedia belum menetapkan bahwa ia sendiri seorang muhaddits atau faqih spesialis.
+2. Frasa «أصحاب البوصيري» dalam biografi Ibn al-Dafuwi sangat mungkin merujuk kepada murid-murid Hibatullah Abu al-Qasim al-Busiri (w. 598/599 H), seorang muhaddits dan musnid Mesir.
+3. Tahun lahir Ibn al-Dafuwi (620 H) tidak membantah identifikasi itu: ia dapat menerima hadis dari murid-murid Hibatullah yang masih hidup, bukan harus bertemu Hibatullah sendiri.
+4. Bukti ini tidak boleh dipakai untuk menyatakan bahwa Muhammad bin Sa'id صاحب البردة memiliki jaringan murid hadis. Itu adalah atribusi yang tidak terbukti.
+5. Sama' Burdah dari Muhammad bin Sa'id kepada sejumlah orang tetap merupakan transmisi puisi, bukan periwayatan hadis Nabi.
 
 ## 5. Tahap berikutnya
 
@@ -115,3 +115,22 @@ Pernyataan sebelumnya bahwa belum ditemukan jaringan hadis yang berkaitan dengan
 3. Bandingkan pemakaian istilah «أصحاب» pada sumber-sumber tersebut; jangan mengasumsikan bahwa istilah itu selalu berarti murid langsung.
 4. Periksa apakah sumber lebih awal selain al-Safadi dan al-Dhahabi memuat daftar guru Ibn al-Dafufi.
 5. Lanjutkan audit pengajaran Al-Qur'an, fikih, fatwa, dan karya non-puitis dengan batas bukti yang sama.
+
+
+## Koreksi identifikasi «أصحاب البوصيري» (2026-12-28)
+
+Koreksi penting terhadap analisis sebelumnya: identifikasi «أصحاب البوصيري» sebagai jaringan Muhammad bin Sa'id صاحب البردة adalah keliru dan tidak didukung konteks. Pembacaan yang jauh lebih kuat ialah bahwa frasa tersebut menunjuk murid-murid Hibatullah Abu al-Qasim al-Busiri (w. 598/599 H), muhaddits dan musnid Mesir.
+
+### Bukti pengendali
+
+1. Al-Dhahabi, *Tadhkirat al-Huffaz* 4/188, https://shamela.ws/book/1583/982, menyebut Abu Isa Abdullah bin Abd al-Wahid bin Muhammad bin Abd al-Wahid bin Allan al-Ansari al-Misri sebagai «خاتمة أصحاب البوصيري». Konteksnya adalah catatan wafat tahun 672 H dalam kitab tabaqat al-huffaz. Ini penggunaan «أصحاب البوصيري» untuk lingkungan ahli hadis, bukan penyair Burdah.
+2. Al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44, https://shamela.ws/book/6739/39–40, memuat sanad hadis yang secara eksplisit melalui «هبة الله بن علي البوصيري» lalu «مرشد بن يحيى». Ini mengunci Hibatullah sebagai tokoh periwayatan hadis.
+3. Ibn Khallikan, *Wafayat al-A'yan*, entri Hibatullah al-Busiri, https://shamela.ws/book/1000/2379 (tautan salinan teks); dan al-Dhahabi, *Siyar A'lam al-Nubala'*, entri Hibatullah (lihat pencarian Shamela), mengenalkannya sebagai Abu al-Qasim Hibatullah bin Ali al-Busiri, pemilik sama'at dan riwayat serta musnid Mesir.
+4. Al-Dhahabi, *Tarikh al-Islam* 52/244, https://shamela.ws/book/12397/23976, dan al-Safadi, *al-Wafi* 7/107, https://shamela.ws/book/6677/1679, menyebut Ibn al-Dafuwi (lahir 620 H) mengambil riwayat dari guru-guru, lalu «ومن بعدهم من أصحاب البوصيري». Tahun lahir Ibn al-Dafuwi tidak menafikan murid Hibatullah sebagai guru-gurunya: murid-murid Hibatullah dapat hidup melewati 620 H dan mengajar generasi sesudahnya.
+
+### Kesimpulan yang direvisi
+
+- «أصحاب البوصيري» dalam konteks biografi muhaddits ini sangat mungkin murid-murid Hibatullah al-Busiri, bukan murid Muhammad bin Sa'id pengarang Burdah.
+- Frasa «من بعدهم» menjelaskan generasi guru yang lebih kemudian bagi Ibn al-Dafuwi; tidak menjadikan Ibn al-Dafuwi sendiri murid langsung Hibatullah.
+- Jangan lagi memakai entri Ibn al-Dafuwi sebagai bukti adanya jaringan murid hadis Muhammad bin Sa'id صاحب البردة.
+- Bukti sama' langsung Burdah dari Muhammad bin Sa'id tetap sah, tetapi itu transmisi sastra.
