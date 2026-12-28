@@ -117,3 +117,14 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Membaca al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113: https://shamela.ws/book/12531/93. Redaksi «أنشدني قاضي طرابلس أحمد بن أبي بكر، أنشدنا الأديب شرف الدين البوصيري لنفسه» adalah jalur transmisi syair al-Bushiri kepada al-Dhahabi melalui Ahmad bin Abi Bakr, bukan daftar guru al-Bushiri.
 - Pencarian «أنشدني البوصيري» menghasilkan dua halaman dalam al-Adfuwi, keduanya konteks puisi. Pencarian «البوصيري سمع» dalam al-Adfuwi menghasilkan empat entri tokoh lain; diuji kronologi dan identitasnya, sehingga tidak boleh dipakai untuk menyimpulkan bahwa penyair Burdah adalah guru hadis mereka.
 - Langkah berikutnya: periksa *Husn al-Muhadarah* dan sumber sejarah Mesir lain; cari bukti pendidikan/pengajaran Al-Qur'an dari sumber primer; tetap pisahkan sanad syair dari sanad hadis.
+
+
+## 2026-12-28 — Tahqiq entri al-Suyuti dalam *Husn al-Muhadarah*
+
+- Dokumen baru: 07-tahqiq-al-suyuti-husn-al-muhadarah.md.
+- Membaca al-Suyuti, *Husn al-Muhadarah* 1/570: https://shamela.ws/book/3283/575; konteks lanjutan 1/571: https://shamela.ws/book/3283/576.
+- Al-Suyuti menyebut «الدلاصي المولد المغربي الأصل البوصيري المنشأ», lahir di wilayah Dallash pada Selasa awal Syawal 608 H, unggul dalam syair, dan wafat 695 H.
+- Tempat lahir sekarang memiliki dua kelompok riwayat: Bahsyim menurut al-Adfuwi dan keterangan Abu Hayyan yang dinukil al-Safadi; Dallash menurut al-Maqrizi dan al-Suyuti. Ibn Shakir menyebut asal salah satu orang tua dari Busir dan yang lain dari Dallash tanpa memutuskan tempat lahir.
+- Tahun 608 H didukung al-Adfuwi, Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi menyebut 608/609/610 H.
+- Entri al-Suyuti hanya memuji keunggulan syair dan tidak menyebut guru fikih/hadis/qiraat, pengajaran, fatwa, atau karya non-puitis. Ketiadaan keterangan pada entri ini bukan bukti ketiadaan mutlak.
+- Langkah berikutnya: cari sumber primer independen untuk menguji tempat lahir Bahsyim/Dallash, lalu lanjutkan audit pendidikan dan guru.
