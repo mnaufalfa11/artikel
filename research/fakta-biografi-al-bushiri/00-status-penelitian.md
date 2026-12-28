@@ -259,3 +259,13 @@ Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10
 - [ ] Melanjutkan audit sumber biografi Mesir abad ketujuh/kedelapan.
 
 **Hasil sementara:** belum ditemukan biografi eksplisit Muhammad bin Sa‘id pengarang Burdah dalam tiga kitab tersebut. Hasil «البوصيري» yang muncul dalam al-Subki merujuk kepada tokoh lain; jangan dipakai untuk mengklaim guru, murid, atau status keilmuan pengarang Burdah. Ketiadaan entri tidak membuktikan bahwa ia bukan Syafi‘i. Lihat dokumen 12.
+
+
+## Pembaruan: inventaris sumber daring (2026-12-28)
+- [x] Membuat `13-inventaris-sumber-daring.md` untuk mencatat situs dan tautan yang menyajikan informasi tentang Muhammad bin Sa'id al-Bushiri.
+- [x] Mengelompokkan sumber akademik/ensiklopedia, institusi/katalog manuskrip, artikel populer, dan repositori universitas.
+- [x] Mencatat klaim awal, identitas tokoh, tingkat sumber, dan catatan verifikasi; mencatat pula varian tahun wafat 694/695/696 H.
+- [ ] Memeriksa catatan kaki setiap sumber sekunder dan melacak sumber asal klaim.
+- [ ] Memperluas pencarian dengan variasi ejaan Arab, Turki, Inggris, dan Indonesia.
+
+**Catatan metodologis:** sumber lemah dan populer tetap diinventarisasi sebagai petunjuk penelitian, tetapi tidak otomatis menjadi bukti. Sumber yang salah identifikasi juga dicatat dengan label yang jelas agar tidak mencemari biografi objek utama.
