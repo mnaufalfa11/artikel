@@ -53,3 +53,7 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 
 ## Dokumen tahqiq terbaru
 - `08-audit-tempat-lahir-dan-pengajaran-quran.md` — perbandingan laporan Bahsyim dan Dallash, serta audit klaim pengajaran Al-Qur'an dan karya non-puitis.
+
+
+## Dokumen tahqiq terbaru
+- `09-audit-masalik-dan-relasi-abu-hayyan.md` — pembacaan Ibn Fadl Allah al-Umari, konteks daftar sastrawan Abu Hayyan, dan kontrol atribusi penyebutan al-Bushiri dalam biografi Ibn Dihya.
