@@ -1,0 +1,115 @@
+# Audit Guru dan Jaringan Transmisi Muhammad bin Sa'id al-Bushiri
+
+## Tujuan
+Memeriksa apakah sumber biografi yang mengidentifikasi Muhammad bin Sa'id al-Sanhaji, penyair Burdah, menyebut guru-guru atau aktivitas belajarnya secara eksplisit. Pencarian juga menguji apakah penyebutan «البوصيري» sebagai guru hadis dalam biografi tokoh lain dapat dikaitkan kepadanya.
+
+## 1. Al-Adfuwi: entri khusus penyair Burdah
+
+Al-Adfuwi, *al-Badr al-Safir 'an Anas al-Musafir*, entri 402, jilid 2, hlm. 784–785 dan 794:
+- https://shamela.ws/book/30063/776
+- https://shamela.ws/book/30063/777
+- https://shamela.ws/book/30063/786
+
+Pada awal entri, al-Adfuwi menyebut nama lengkap Muhammad bin Sa'id bin Hammad bin Muhsin bin Abdullah al-Sanhaji dan mengidentifikasinya sebagai «الشرف البوصيري». Bagian biografi yang dibaca menyebut asal, tempat tumbuh, reputasi sebagai penyair/adib, pekerjaan dan tempat tinggal, serta karya-karya puisi. Tidak disebutkan daftar guru fikih, hadis, qiraat, atau ilmu lain yang ia pelajari.
+
+### Transmisi syair yang benar-benar disebut
+Pada hlm. 785:
+> أنشدنا المسند صدر الدين محمد بن محمد الميدومي، أنشدني البوصيري إجازةً
+
+Konteks langsung setelahnya adalah bait-bait qasidah «أمن تذكر جيران بذي سلم». Dengan demikian:
+- Muhammad bin Muhammad al-Maydomi menyampaikan syair dengan jalur ijazah dari al-Bushiri.
+- Kata «المسند» adalah sifat bagi Sadr al-Din al-Maydomi dalam susunan kalimat tersebut; tidak boleh dipindahkan menjadi gelar al-Bushiri.
+- Ini bukti ijazah transmisi syair, bukan ijazah hadis.
+
+Pada hlm. 794:
+> وأنشدني شيخنا العلامة أبو حيان محمد الأندلسي، قال: أنشدني البوصيري لنفسه
+
+Abu Hayyan menyampaikan puisi al-Bushiri kepada al-Adfuwi. Ini juga jalur transmisi syair, bukan bukti bahwa al-Bushiri mengambil ilmu atau hadis dari Abu Hayyan.
+
+## 2. Al-Safadi: keterangan hubungan dengan patron dan Abu Hayyan
+
+Al-Safadi, *al-Wafi bi al-Wafayat*, jilid 3, hlm. 88–93:
+- https://shamela.ws/book/6677/598
+- https://shamela.ws/book/6677/599
+- https://shamela.ws/book/6677/600
+- https://shamela.ws/book/6677/601
+- https://shamela.ws/book/6677/602
+- https://shamela.ws/book/6677/603
+
+Al-Safadi menyebut:
+> كنت قد نظمت قصايد في مدح رسول الله ﷺ منها ما كان اقترحه عليّ الصاحب زين الدين يعقوب بن الزبير
+
+Keterangan ini menunjukkan bahwa al-Bushiri pernah diminta atau didorong oleh al-Sahib Zayn al-Din Ya'qub ibn al-Zubayr untuk menggubah puisi pujian kepada Nabi. Itu hubungan patronase/permintaan sastra, bukan bukti bahwa Ya'qub ibn al-Zubayr adalah guru fikih atau hadis al-Bushiri.
+
+Al-Safadi juga menukil Abu Hayyan yang menyampaikan nasab, tempat/tanggal lahir, dan beberapa puisi al-Bushiri. Redaksi yang terlihat dalam rangkaian itu adalah transmisi syair. Tidak ada daftar guru keilmuan al-Bushiri dalam bagian yang diperiksa.
+
+## 3. Ibn Shakir al-Kutubi: biografi berfokus pada pekerjaan dan puisi
+
+Ibn Shakir, *Fawat al-Wafayat*, jilid 3, hlm. 362–369:
+- https://shamela.ws/book/1003/1248
+- https://shamela.ws/book/1003/1249
+- https://shamela.ws/book/1003/1250
+- https://shamela.ws/book/1003/1251
+- https://shamela.ws/book/1003/1252
+- https://shamela.ws/book/1003/1253
+
+Bagian yang dibaca menjelaskan nasab, pekerjaan «صناعة الكتابة والتصرف», tugas di wilayah al-Sharqiyyah/Bilbays, dan sejumlah besar puisinya. Ibn Shakir menukil keterangan dari Fath al-Din Ibn Sayyid al-Nas tentang peristiwa terkait keledai milik al-Bushiri, tetapi itu bukan informasi tentang hubungan belajar. Tidak ditemukan daftar guru atau pernyataan eksplisit bahwa al-Bushiri belajar hadis/fikih dari seseorang pada bagian yang diperiksa.
+
+## 4. Al-Dhahabi: transmisi puisi melalui Ahmad bin Abi Bakr
+
+Al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir*, jilid 1, hlm. 113:
+- https://shamela.ws/book/12531/93
+
+Redaksi:
+> أنشدني قاضي طرابلس أحمد بن أبي بكر، أنشدنا الأديب شرف الدين البوصيري لنفسه
+
+Konteksnya adalah bait-bait al-Bushiri tentang bantahan terhadap doktrin trinitas. Rantai yang ditunjukkan ialah al-Dhahabi menerima syair dari Qadi Tripoli Ahmad bin Abi Bakr, yang menyampaikan syair al-Bushiri. Ini jalur transmisi puisi dari al-Bushiri kepada orang lain, bukan daftar guru al-Bushiri.
+
+## 5. Kontrol homonim: «سمع من البوصيري» bukan otomatis penyair Burdah
+
+Pencarian «البوصيري سمع» dalam *al-Badr al-Safir* menghasilkan empat halaman. Dua yang dibaca:
+
+### A. Ali bin Abdullah bin Umar, Ibn al-Qasri
+Al-Adfuwi, *al-Badr al-Safir*, 2/588:
+https://shamela.ws/book/30063/580
+
+Teks menyebut:
+> وسمع الحديث من أبي الحسن شجاع بن محمد المدلجي، وأبي القاسم البوصيري
+
+Tokoh ini lahir pada 572 H dan wafat pada 661 H. Karena ia wafat ketika Muhammad bin Sa'id al-Bushiri baru berusia sekitar 53 tahun, secara kronologis mungkin saja mereka hidup sezaman, tetapi penyebutan «أبي القاسم البوصيري» tidak mengidentifikasi Muhammad bin Sa'id: kunyahnya berbeda dari identitas penyair Burdah (Abu Abdullah), dan konteks jaringan perawi al-Busiri yang telah diteliti sebelumnya mengarah kepada Abu al-Qasim Hibatullah bin Ali al-Busiri. Karena itu, penyebutan ini tidak boleh dipindahkan kepada penyair Burdah tanpa bukti identitas tambahan.
+
+### B. Isa bin Umar al-Makhzumi, Ibn al-Khashshab
+Al-Adfuwi, *al-Badr al-Safir*, 2/672:
+https://shamela.ws/book/30063/664
+
+Teks menyebut:
+> وسمع الحديث من أصحاب البوصيري
+
+Biografi yang sama mencatat wafat pada 641 H. Ini lebih awal daripada wafatnya penyair Burdah pada 695 H, sehingga «أصحاب البوصيري» di sini tidak mungkin menjadi murid-murid Muhammad bin Sa'id yang hidup kemudian. Penyebutan ini merujuk kepada jaringan al-Busiri yang lebih awal, bukan bukti tentang guru atau murid penyair Burdah.
+
+Dua halaman lain dalam hasil pencarian:
+- Entri Muhammad bin Umar al-Syaibani, 2/900: https://shamela.ws/book/30063/892. Tokoh itu lahir 557/558 H, sebelum penyair Burdah lahir pada 608 H.
+- Entri Yahya bin Ali al-'Aththar, 2/1108: https://shamela.ws/book/30063/1100. Tokoh itu wafat 502 H, jauh sebelum penyair Burdah lahir.
+
+## 6. Hasil audit sementara
+
+### Yang terbukti
+1. Al-Bushiri adalah penyair/adib dan penulis/pegawai administrasi.
+2. Ia menerima permintaan/patronase sastra dari al-Sahib Zayn al-Din Ya'qub ibn al-Zubayr untuk menggubah puisi.
+3. Ia memberikan ijazah untuk transmisi qasidahnya kepada Sadr al-Din Muhammad ibn Muhammad al-Maydomi.
+4. Abu Hayyan dan Qadi Tripoli Ahmad ibn Abi Bakr menjadi perantara transmisi puisi al-Bushiri dalam sumber yang diperiksa.
+
+### Yang belum terbukti
+1. Nama guru fikih al-Bushiri.
+2. Nama guru hadis atau qiraat al-Bushiri.
+3. Sama'at atau ijazah hadis yang ia terima.
+4. Pengajaran hadis/fikih atau fatwa yang secara eksplisit dinisbatkan kepadanya.
+5. Karya fikih, hadis, atau karya keilmuan non-puitis yang dapat dipastikan sebagai tulisannya.
+
+Pernyataan “belum ditemukan” dibatasi pada sumber dan pencarian yang disebut di atas. Ini bukan bukti bahwa al-Bushiri tidak pernah belajar ilmu agama.
+
+## 7. Tahap lanjutan
+1. Periksa sumber-sumber biografi lain yang menyebut nama lengkapnya, terutama *Husn al-Muhadarah* karya al-Suyuti dan karya sejarah Mesir yang sezaman/berdekatan.
+2. Telusuri karya atau daftar riwayat yang mungkin mencatat transmisi qasidah, dengan memisahkan sanad syair dari sanad hadis.
+3. Cari bukti pengajaran Al-Qur'an atau pendidikan anak-anak secara independen; jangan mengambilnya dari biografi modern tanpa sumber awal.
+4. Pertahankan kesimpulan terbatas sampai ditemukan teks primer yang menyebut guru atau aktivitas keilmuan secara eksplisit.
