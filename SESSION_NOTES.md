@@ -196,3 +196,15 @@ Berkas yang diperbarui:
 - «غزارة فضله» dalam al-Maqrizi adalah ungkapan umum, bukan bukti bahwa ia faqih atau muhaddits spesialis.
 - Nama serupa yang muncul dalam pencarian rijal: Abu Salim al-Juludi, al-Sam'ani *al-Ansab* 3/309–310, dan Abu Ishaq al-Ansari al-Harrani, al-Maqdisi *al-Kamal* 2/228. Keduanya berbeda dari penyair Burdah.
 - Lanjutkan dengan audit sumber awal tentang varian nasab/tempat/tahun lahir, lalu cari guru dan aktivitas keilmuan yang secara eksplisit dinisbatkan kepada Muhammad bin Sa'id al-Sanhaji.
+
+
+## Serah-terima: audit guru dan jaringan transmisi al-Bushiri — 2026-12-28
+
+- Dokumen baru: research/fakta-biografi-al-bushiri/06-audit-guru-dan-jaringan-transmisi.md.
+- Al-Adfuwi, *al-Badr al-Safir* 2/784–785 dan 2/794 (https://shamela.ws/book/30063/776, /777, /786): entri 402 tidak menyebut daftar guru fikih/hadis/qiraat. Ijazah yang disebut adalah ijazah syair kepada Sadr al-Din Muhammad bin Muhammad al-Maydomi. Abu Hayyan menyampaikan puisi al-Bushiri.
+- Al-Safadi, *al-Wafi* 3/88–93 (https://shamela.ws/book/6677/598–603): al-Sahib Zayn al-Din Ya'qub ibn al-Zubayr mengusulkan puisi pujian Nabi; ini patronase sastra, bukan bukti guru agama. Abu Hayyan menyampaikan puisi dan data nasab/kelahiran.
+- Ibn Shakir, *Fawat al-Wafayat* 3/362–369 (https://shamela.ws/book/1003/1248–1253): uraian yang dibaca menekankan pekerjaan administrasi dan puisi; tidak ada daftar guru.
+- Al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113 (https://shamela.ws/book/12531/93): Qadi Tripoli Ahmad bin Abi Bakr menyampaikan puisi al-Bushiri kepada al-Dhahabi. Ini transmisi syair dari al-Bushiri, bukan guru al-Bushiri.
+- Hasil pencarian «أنشدني البوصيري» hanya dua halaman dalam al-Adfuwi dan keduanya puisi. Pencarian «البوصيري سمع» di al-Adfuwi menghasilkan empat biografi tokoh lain; identitas/kronologinya tidak membuktikan penyair Burdah sebagai guru hadis mereka.
+- Posisi: belum ada guru fikih/hadis/qiraat al-Bushiri yang dapat disebut berdasarkan sumber yang dibaca. Ini bukan bukti bahwa ia tidak pernah belajar ilmu tersebut.
+- Langkah berikutnya: periksa *Husn al-Muhadarah* dan sumber Mesir lain; telusuri bukti pendidikan/pengajaran Al-Qur'an dari sumber primer; pisahkan sanad syair dari sanad hadis.
