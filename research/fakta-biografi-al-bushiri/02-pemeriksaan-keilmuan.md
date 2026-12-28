@@ -57,3 +57,11 @@ Temuan: al-Adfuwi menyebut «وله ديوان شعر». Burdah dan qasidah hamz
 **Bukti lemah:** inferensi dari syair religius, pujian umum, pekerjaan administratif, ijazah puisi, atau hasil pencarian tanpa konteks.
 
 **Bukti negatif terbatas:** sumber biografi tidak menyebut guru atau spesialisasi. Ini hanya berarti keterangan itu tidak ditemukan dalam sumber tersebut, bukan bukti ketiadaan mutlak.
+
+
+## Tambahan setelah audit penuh dua entri awal
+
+- Ibn Shakir, Fawat al-Wafayat 3/362–369, menonjolkan pekerjaan kitabah/administrasi dan syair al-Bushiri. Tidak ada keterangan eksplisit pada bagian yang dibaca tentang jabatan fatwa, pengajaran fikih, atau spesialisasi hadis.
+- Al-Safadi, al-Wafi bi al-Wafayat 3/88–93, menukil Abu Hayyan tentang asal-usul, kelahiran, dan syair al-Bushiri. Ini memperjelas jaringan sastra.
+- Al-Safadi memperkirakan wafat sekitar 696/697 H dengan redaksi «وأظن». Ini berbeda dari tanggal 695 H yang dinyatakan al-Adfuwi dan al-Suyuti. Perbedaan tersebut belum diselesaikan.
+- Perlu membedakan sama'/riwayat syair dari periwayatan hadis. Al-Safadi menyebut Abu Hayyan meriwayatkan syair al-Bushiri, bukan bahwa al-Bushiri meriwayatkan hadis.
