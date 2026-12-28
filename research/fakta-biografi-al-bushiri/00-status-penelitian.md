@@ -126,3 +126,14 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Melanjutkan pemeriksaan sumber awal untuk guru, pendidikan, pengajaran, dan karya non-puitis.
 
 **Catatan kronologi:** 608 H didukung al-Adfuwi, riwayat Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi mencatat 608/609/610 H. Jangan menghilangkan varian yang dicatat al-Maqrizi.
+
+
+## Pembaruan: audit tempat lahir dan klaim pengajaran Al-Qur'an
+- [x] Membaca langsung laporan Abu Hayyan tentang kelahiran Bahsyim dalam al-Safadi, *al-Wafi* 3/92–93.
+- [x] Membaca laporan Dallash dalam al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353, dan al-Suyuti, *Husn al-Muhadarah* 1/570.
+- [x] Menguji klaim bahwa al-Bushiri mengajar Al-Qur'an kepada anak-anak melalui pencarian Shamela dan pemeriksaan empat sumber biografi.
+- [x] Memisahkan hasil yang menyebut guru lain atau tokoh al-Busiri lain dari biografi Muhammad bin Sa'id صاحب البردة.
+- [ ] Menemukan sumber awal independen untuk menyelesaikan pertentangan Bahsyim/Dallash.
+- [ ] Menelusuri sumber yang mengaitkan al-Bushiri dengan pengajaran Al-Qur'an, pendidikan, atau karya non-puitis.
+
+**Hasil:** tempat lahir masih diperselisihkan: Bahsyim menurut Abu Hayyan yang dinukil al-Safadi dan al-Adfuwi; Dallash menurut al-Maqrizi dan al-Suyuti. Klaim pengajaran Al-Qur'an belum terverifikasi. Lihat dokumen 08.
