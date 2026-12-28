@@ -116,3 +116,13 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Menemukan atau memastikan batas bukti tentang sama'at/ijazat hadis, pengajaran fikih/hadis, fatwa, dan karya non-puitis.
 
 **Hasil sementara:** sumber yang dibaca mengungkap transmisi syair dari al-Bushiri kepada orang lain, tetapi belum memberikan nama guru fikih/hadis/qiraat yang ia pelajari. Jangan menyamakan penerima ijazah syair dengan guru al-Bushiri.
+
+
+## Pembaruan: tahqiq al-Suyuti
+- [x] Membaca entri khusus al-Bushiri dalam *Husn al-Muhadarah* 1/570 dan konteks halaman berikutnya.
+- [x] Mencatat bahwa al-Suyuti menyebut Dallash sebagai tempat lahir, Selasa awal Syawal 608 H, keunggulan syair, dan wafat 695 H.
+- [x] Membandingkan tempat lahir: Bahsyim menurut al-Adfuwi/Abu Hayyan melalui al-Safadi; Dallash menurut al-Maqrizi/al-Suyuti.
+- [ ] Menelusuri sumber yang dapat menguji perbedaan Bahsyim dan Dallash secara independen.
+- [ ] Melanjutkan pemeriksaan sumber awal untuk guru, pendidikan, pengajaran, dan karya non-puitis.
+
+**Catatan kronologi:** 608 H didukung al-Adfuwi, riwayat Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi mencatat 608/609/610 H. Jangan menghilangkan varian yang dicatat al-Maqrizi.
