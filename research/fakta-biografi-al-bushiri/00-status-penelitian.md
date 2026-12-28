@@ -72,3 +72,12 @@ Apakah Muhammad bin Sa'id al-Bushiri (penyair Burdah) termasuk ulama dalam penge
 
 ## Catatan penting
 Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat ijazah dalam konteks qasidah; Ibn Hajar menyebut transmisi Burdah melalui sama'. Ini bukti jaringan sastra, bukan bukti periwayatan hadis atau spesialisasi fikih/hadis. Ketiadaan keterangan dalam sumber yang dibaca bukan bukti ketiadaan mutlak.
+
+
+## Temuan tambahan: kontrol homonim dalam sanad
+
+- [x] Memeriksa penyebutan «البوصيري» dan «أصحاب البوصيري» dalam Tabaqat al-Syafi'iyyah, Mu'jam al-Shuyukh, Tarikh al-Islam, Tadhkirat al-Huffaz, dan al-Nujum al-Zahirah.
+- [x] Memisahkan Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri (w. 599 H) dari Muhammad bin Sa'id al-Bushiri صاحب البردة (lahir 608 H).
+- [x] Memastikan bahwa penyebutan «أصحاب البوصيري» dalam biografi Ibn al-Daqūqi tidak membuktikan bahwa penyair Burdah adalah guru hadis.
+
+**Status:** penyebutan sanad yang semula berpotensi dianggap bukti keilmuan Muhammad bin Sa'id ternyata merujuk pada tokoh al-Busiri yang lebih awal. Status keilmuan Muhammad bin Sa'id tetap terbuka; bukti sebagai muhaddits/fakih spesialis belum ditemukan.
