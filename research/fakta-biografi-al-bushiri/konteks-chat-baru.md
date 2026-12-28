@@ -106,3 +106,15 @@ Dokumen: 07-tahqiq-al-suyuti-husn-al-muhadarah.md.
 - Entri al-Suyuti tidak mencantumkan guru fikih/hadis/qiraat atau kegiatan mengajar/berfatwa.
 
 Langkah berikutnya: cari sumber primer independen untuk perbedaan Bahsyim/Dallash dan teruskan audit pendidikan/guru.
+
+
+## Posisi penelitian terbaru — audit tempat lahir dan pengajaran (2026-12-28)
+
+Dokumen baru: `08-audit-tempat-lahir-dan-pengajaran-quran.md`.
+
+- Al-Safadi, *al-Wafi* 3/92–93, https://shamela.ws/book/6677/602–603, menukil Abu Hayyan: al-Bushiri lahir di Bahsyim, Selasa awal Syawal 608 H.
+- Al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353, https://shamela.ws/book/145334/2156–2157, dan al-Suyuti, *Husn al-Muhadarah* 1/570, https://shamela.ws/book/3283/575, menyebut Dallash.
+- Pertentangan Bahsyim/Dallash belum dapat diselesaikan. Jangan menganggap al-Maqrizi dan al-Suyuti sebagai dua saksi independen sebelum sumber mereka dilacak.
+- Klaim bahwa Muhammad bin Sa'id al-Bushiri mengajar Al-Qur'an kepada anak-anak belum terverifikasi. Pencarian Shamela yang dilakukan tidak menemukan pernyataan yang secara jelas mengidentifikasi penyair Burdah sebagai pengajar.
+- Belum ditemukan karya non-puitis yang dapat diatribusikan dengan aman kepadanya. Waspadai homonim al-Busiri, khususnya tokoh yang wafat 840 H.
+- Posisi keilmuan tetap: penyair/adib dan pegawai administrasi terbukti; status spesialis fikih/hadis, pengajar Al-Qur'an, dan penulis karya non-puitis belum terbukti maupun tertolak.
