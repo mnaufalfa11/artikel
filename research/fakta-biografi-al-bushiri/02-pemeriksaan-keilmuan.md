@@ -1,61 +1,40 @@
 # Pemeriksaan Keilmuan al-Bushiri
 
-Dokumen ini adalah daftar kerja untuk menguji apakah al-Bushiri memiliki latar keilmuan syar'i yang dapat dibuktikan. Belum ada kesimpulan final.
+Dokumen ini menguji apakah Muhammad bin Sa'id al-Bushiri صاحب البردة memiliki latar keilmuan syar'i yang dapat dibuktikan. Status masih terbuka.
 
 ## A. Guru dan pendidikan
+Cari keterangan eksplisit mengenai guru fikih, hadis, bahasa, nahwu, balaghah, dan sastra; kitab yang dipelajari; majelis ilmu; serta perjalanan ilmiah. Nama yang hanya muncul berdekatan dalam hasil pencarian tidak boleh dianggap sebagai guru.
 
-Cari keterangan eksplisit mengenai:
-- guru fikih dan kitab yang dipelajari;
-- guru hadis dan periwayatan;
-- guru bahasa, nahwu, balaghah, dan sastra;
-- majelis ilmu, halaqah, atau institusi tempat ia belajar;
-- perjalanan ilmiah dan hubungan dengan ulama sezaman.
-
-Setiap nama guru harus dipastikan identitasnya. Jangan mengambil nama yang hanya muncul berdekatan dalam hasil pencarian.
+Temuan: al-Adfuwi menukil Abu Hayyan al-Andalusi berkata «أنشدني البوصيري لنفسه», yakni Abu Hayyan mendengar al-Bushiri membacakan syairnya. Ini bukti hubungan sastra, bukan bukti Abu Hayyan adalah guru ilmu syar'i al-Bushiri.
 
 ## B. Murid dan transmisi ilmu
+Cari murid, perawi hadis, sama'at, ijazah, dan majelis pengajaran. Bedakan transmisi syair/Burdah dari transmisi hadis.
 
-Cari:
-- orang yang belajar langsung kepadanya;
-- orang yang meriwayatkan hadis atau syair darinya;
-- sama'at, ijazah, dan catatan transmisi;
-- bukti ia mengajar atau memiliki majelis.
+Temuan terverifikasi:
+- Al-Adfuwi, al-Badr al-Safir 2/785: «أنشدنا المسند صدر الدين محمد بن محمد الميدومي، أنشدني البوصيري إجازةً». Konteksnya ijazah qasidah/syair.
+- Ibn Hajar, al-Durar al-Kaminah 3/333: «وحدث بالبردة بسماعه من البوصيري ناظمها». Ini tentang penyampaian Burdah berdasarkan pendengaran langsung.
+- Ibn Hajar, al-Durar al-Kaminah 4/472: «حضر ... على البوصيري قصيدته المعروفة بالبردة وهو آخر من حدث عنه بها بالسماع». Ini juga tentang sama' qasidah.
 
-Perlu dibedakan antara transmisi syair, transmisi teks Burdah, dan periwayatan hadis.
+Batas: kata «حدث» terikat objek «بالبردة» dan «قصيدته المعروفة بالبردة». Jadi bukan bukti bahwa al-Bushiri meriwayatkan hadis Nabi. Temuan ini menguatkan reputasi dan jaringan transmisi sastra, belum membuktikan bahwa ia muhaddits.
 
 ## C. Jabatan dan aktivitas
+Telusuri apakah ia pernah menjadi faqih, mufti, qadhi, khatib, atau pengajar. Pekerjaan administrasi/kitabah tidak sama dengan jabatan ilmiah, tetapi tidak menafikan kemungkinan memiliki ilmu agama.
 
-Telusuri apakah ia pernah:
-- menjadi faqih, mufti, qadhi, khatib, atau pengajar;
-- memegang jabatan administrasi/kitabah;
-- bekerja sebagai penulis diwan atau pegawai pemerintahan.
-
-Jabatan administratif tidak sama dengan jabatan ilmiah, tetapi juga tidak menafikan kemungkinan seseorang memiliki ilmu agama.
+Temuan: al-Adfuwi menyebutnya memuji para pembesar dan «تقلَّب في الخدم», serta menetap di Kairo. Belum ditemukan keterangan eksplisit tentang jabatan fatwa, qadha, atau pengajaran.
 
 ## D. Karya
+Inventarisasi karya puisi, syarah/komentar, karya keagamaan non-puitis, karya bahasa/sastra, dan karya yang nisbahnya belum pasti.
 
-Inventarisasi semua karya yang dinisbatkan kepadanya, lalu klasifikasikan:
-1. puisi dan qasidah;
-2. syarah atau komentar;
-3. karya keagamaan non-puitis;
-4. karya bahasa/sastra;
-5. karya yang nisbahnya belum pasti.
+Temuan: al-Adfuwi menyebut «وله ديوان شعر». Burdah dan qasidah hamziyyah disebut eksplisit. Karya ilmiah non-puitis belum diaudit.
 
-Untuk setiap karya, catat saksi manuskrip atau sumber bibliografi yang menisbatkannya. Jangan menganggap judul yang disebut dalam katalog modern otomatis autentik.
+## E. Sumber prioritas lanjutan
+1. Fawat al-Wafayat Ibn Shakir, baca entri penuh dan konteks.
+2. Al-Wafi bi al-Wafayat al-Safadi, baca entri penuh dan konteks.
+3. Tabaqat Syafi'iyyah dan tarajim Mesir yang memuat nama lengkap/nisbah yang terkonfirmasi.
+4. Al-Durar al-Kaminah Ibn Hajar, telusuri penyebutan lain yang relevan dan pastikan identitas.
+5. Karya bibliografi yang mencatat karya non-puitis al-Bushiri.
 
-## E. Sumber yang harus diperiksa
-
-Prioritas awal:
-1. *al-Badr al-Safir* karya al-Adfuwi, karena penting untuk biografi tokoh Mesir dan dekat dengan masa hidup al-Bushiri.
-2. *al-Wafi bi al-Wafayat* al-Safadi, baca entri penuh dan seluruh konteks.
-3. *Fawat al-Wafayat* Ibn Shakir, baca entri penuh dan konteks.
-4. *Mu'jam al-Shuyukh* al-Dhahabi, telusuri seluruh penyebutan yang benar-benar merujuk kepada penyair صاحب البردة.
-5. *al-Durar al-Kaminah* Ibn Hajar.
-6. *Husn al-Muhadarah* al-Suyuti, dengan perhatian khusus pada potensi homonim Ahmad al-Bushiri.
-7. Kitab-kitab tabaqat Syafi'iyyah dan tarajim Mesir yang memuat nama lengkap atau nisbah yang dapat dipastikan.
-
-## F. Kata kunci Arab untuk pencarian
-
+## F. Kata kunci Arab
 - البوصيري
 - شرف الدين البوصيري
 - محمد بن سعيد بن حماد
@@ -68,15 +47,13 @@ Prioritas awal:
 - سماع البوصيري
 - إجازة البوصيري
 - البوصيري الفقيه
-
-Hasil pencarian hanya pintu masuk. Baca halaman dan konteks sebelum menganggap temuan relevan.
+- البوصيري الحديث
 
 ## G. Standar bukti
+**Bukti kuat:** sumber awal menyebut guru/kitab/ilmu tertentu, periwayatan hadis teridentifikasi, fatwa, pengajaran, atau karya ilmiah autentik.
 
-**Bukti kuat:** teks sumber awal secara eksplisit menyebut guru, belajar kitab/ilmu tertentu, meriwayatkan hadis, mengajar, berfatwa, atau memiliki karya ilmiah yang autentik.
+**Bukti menengah:** beberapa sumber independen menyebut reputasi ilmiah atau hubungan belajar konsisten.
 
-**Bukti menengah:** beberapa sumber independen menyebut reputasi ilmiah atau hubungan belajar yang konsisten, tetapi detailnya belum lengkap.
+**Bukti lemah:** inferensi dari syair religius, pujian umum, pekerjaan administratif, ijazah puisi, atau hasil pencarian tanpa konteks.
 
-**Bukti lemah:** inferensi dari syair religius, pujian umum, pekerjaan administratif, atau kemunculan nama dalam hasil pencarian tanpa konteks.
-
-**Bukti negatif terbatas:** suatu sumber biografi tidak menyebut guru atau spesialisasi tertentu. Ini hanya berarti keterangan itu tidak ditemukan dalam sumber tersebut, bukan bukti ketiadaan mutlak.
+**Bukti negatif terbatas:** sumber biografi tidak menyebut guru atau spesialisasi. Ini hanya berarti keterangan itu tidak ditemukan dalam sumber tersebut, bukan bukti ketiadaan mutlak.
