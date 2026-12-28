@@ -225,3 +225,14 @@ Penelusuran lanjutan menguatkan bahwa «أصحاب البوصيري» dalam *Tad
 ### Batas kesimpulan
 
 Penelitian ini mengidentifikasi jaringan Hibatullah al-Busiri. Ia tidak otomatis membuktikan bahwa Muhammad bin Sa'id al-Bushiri صاحب البردة adalah muhaddits, faqih, atau guru hadis. Bukti sama' Burdah dari Muhammad bin Sa'id tetap berada dalam kategori transmisi sastra.
+
+
+## 8. Audit lanjutan atas Abu Isa Abdullah bin Allan
+
+Pada sesi lanjutan 28 Desember 2026, pencarian nama «عبد الله بن علان» dan variasi «عبد الواحد بن علان» dilakukan pada korpus Shamela yang tersedia, termasuk *Tarikh al-Islam*, *Siyar A'lam al-Nubala'*, *Mu'jam al-Shuyukh al-Kabir*, *Al-Mu'jam al-Mukhtass bi al-Muhaddithin*, *Dhayl Tadhkirat al-Huffaz*, *Tabaqat al-Shafi'iyyah*, dan *Al-Durar al-Kaminah*.
+
+Hasil yang teridentifikasi secara pasti tetap kutipan al-Dhahabi dalam *Tadhkirat al-Huffaz* 4/188. Pencarian ini belum menghasilkan biografi mandiri yang dapat dipastikan milik Abu Isa Abdullah bin Abd al-Wahid bin Muhammad bin Abd al-Wahid bin Allan al-Ansari al-Misri. Hasil yang hanya menyebut «ابن علان» atau «المسلم بن علان» tanpa rangkaian nama lengkap tidak boleh disamakan dengannya.
+
+**Batas hasil negatif:** ini hanya berarti biografi mandiri belum ditemukan dalam hasil pencarian korpus yang tersedia dan dengan variasi kata yang diuji. Ini bukan bukti bahwa biografi tersebut tidak ada dalam sumber lain atau dalam bagian kitab yang belum terindeks/diunduh.
+
+Langkah berikutnya untuk tokoh ini: cari sumber-sumber wafayat Mesir pada rentang 670–675 H dan indeks sanad/sama'at yang menyebut rangkaian nasab lengkapnya; jangan menambahkan identitas guru atau tahun wafat selain yang dapat dibuktikan.
