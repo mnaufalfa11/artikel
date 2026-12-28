@@ -158,3 +158,14 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Menemukan varian nama «أحمد بن محمد بن عثمان الصيدلاني الكوفي» dalam *al-Tawalat* 2/656; al-Targhib no. 373 menulis «أحمد بن محمد عثمان», sehingga identitas belum dipastikan dan status rijalnya belum ditemukan. Mengidentifikasi Ahmad bin Musa al-Asadi sebagai Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi melalui *al-Ansab*, *Syu'ab al-Iman*, dan *Su'alat al-Hakim*; al-Daraqutni menilainya «صدوق».
 - Kesimpulan J-06: sangat lemah sebagai jalur mandiri karena al-Mundhir dan Umar bin Harun memiliki kritik sangat keras. Tidak menjadi penguat kuat bagi jalur Ibn Majah.
 - Memperbarui README penelitian, matriks sanad, status, catatan perkembangan, SESSION_NOTES.md, dan CHANGELOG.md.
+
+
+## 2026-12-28
+
+### Pembentukan penelitian fakta biografi al-Bushiri
+- Membuat folder `research/fakta-biografi-al-bushiri/` sebagai proyek penelitian mandiri.
+- Menambahkan README, status/checklist, inventaris sumber awal, agenda pemeriksaan keilmuan, catatan perkembangan, konteks chat baru, dan panduan perintah.
+- Mencatat temuan awal dari Ibn Shakir al-Kutubi, *Fawat al-Wafayat* 3/362 dst.; al-Safadi, *al-Wafi bi al-Wafayat* 3/88–92; dan al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113.
+- Temuan awal menguatkan reputasi al-Bushiri صاحب البردة sebagai penyair/adib dan penulis; belum membuktikan atau menafikan statusnya sebagai ulama spesialis.
+- Menetapkan batas penelitian: tidak menjadikan kritik 'Alawi al-Saqqaf sebagai dasar biografi; memisahkan Muhammad bin Sa'id صاحب البردة dari Ahmad bin Abi Bakr البوصيري صاحب مصباح الزجاجة.
+- Langkah berikutnya: menelusuri *al-Badr al-Safir* al-Adfuwi, guru, murid, sama'at/ijazah, periwayatan, aktivitas pengajaran, dan karya non-puitis.
