@@ -265,3 +265,17 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Membaca *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44: https://shamela.ws/book/6739/39–40; sanad hadis eksplisit melalui Hibatullah bin Ali al-Busiri.
 - Memperbaiki inferensi kronologi: Ibn al-Dafuwi (lahir 620 H) dapat menerima dari murid-murid Hibatullah yang masih hidup setelah wafat gurunya. Jadi frasa «أصحاب البوصيري» sangat mungkin merujuk murid Hibatullah, bukan Muhammad bin Sa'id.
 - Memperbarui dokumen 06, 10, checklist, catatan perkembangan, konteks chat baru, README, dan SESSION_NOTES.
+
+
+## Pembaruan 2026-12-28: audit nasab, asal geografis, dan aktivitas administratif
+
+- [x] Membaca langsung al-Adfuwi, *al-Badr al-Safir*, entri 402, 2/784–785: nama/nasab, kelahiran Bahsyim, pertumbuhan di Dallash, serta redaksi tentang asal nisbah.
+- [x] Membaca langsung Ibn Shakir, *Fawat al-Wafayat* 3/362: salah satu orang tua berasal dari Abu Sir dan yang lain dari Dallash; ia menyebut variasi nisbah al-Dallashiri dan popularitas nisbah al-Bushiri.
+- [x] Membaca langsung al-Suyuti, *Husn al-Muhadarah* 1/570: menyebut Dallash sebagai tempat lahir.
+- [x] Membaca langsung Ibn Shakir, *Fawat* 3/362, dan al-Safadi, *al-Wafi* 3/89: pekerjaan penulisan/administrasi dan tugas di al-Sharqiyyah, Bilbeis. Redaksi al-Safadi mengandung «وأظنه», sehingga unsur dugaan harus dipertahankan.
+- [x] Membaca al-Adfuwi, *al-Badr al-Safir* 2/785: memuji tokoh terpandang, berpindah-pindah dalam pekerjaan/pelayanan, dan menetap di Kairo.
+- [x] Membuat dokumen 15 yang memisahkan tempat lahir, tempat tumbuh, asal orang tua, variasi nisbah, dan pekerjaan administratif.
+- [ ] Menelusuri sumber lebih awal di balik riwayat tempat lahir Dallash menurut al-Maqrizi/al-Suyuti dan Bahsyim menurut al-Adfuwi/Abu Hayyan.
+- [ ] Menguji secara independen rincian jabatan administratif al-Bushiri di Bilbeis.
+
+**Hasil:** tempat lahir tetap diperselisihkan: Bahsyim menurut al-Adfuwi dan Abu Hayyan yang dinukil al-Safadi; Dallash menurut al-Maqrizi dan al-Suyuti. Ibn Shakir tentang asal orang tua tidak menetapkan tempat lahir. Profil pekerjaan penulisan/administrasi semakin kuat, tetapi rincian jabatan formal belum sepenuhnya teridentifikasi. Lihat dokumen 15.
