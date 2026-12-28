@@ -29,7 +29,7 @@ Apakah al-Bushiri dapat disebut sebagai ulama dalam pengertian ahli ilmu syar'i,
 
 ## Status saat ini
 
-**Tahap awal / eksplorasi sumber.** Tiga sumber telah diperiksa melalui MCP Shamela: *Wafayat al-Wafayat*? Tidak; sumber yang benar adalah *Fawat al-Wafayat* karya Ibn Shakir al-Kutubi, *al-Wafi bi al-Wafayat* karya al-Safadi, dan *Mu'jam al-Shuyukh al-Kabir* karya al-Dhahabi. Temuan awal lebih kuat menunjukkan reputasi al-Bushiri sebagai penyair dan adib. Pemeriksaan khusus atas pendidikan fikih, hadis, guru, murid, dan karya non-puitis belum selesai.
+**Audit biografi berjalan.** Enam sumber telah diperiksa pada bagian relevan: *Fawat al-Wafayat*, *al-Wafi bi al-Wafayat*, *Mu'jam al-Shuyukh al-Kabir*, *al-Badr al-Safir*, *al-Durar al-Kaminah*, dan *Husn al-Muhadarah*. Reputasi sebagai penyair/adib dan transmisi Burdah telah didukung. Pemeriksaan pendidikan fikih/hadis dan karya non-puitis belum selesai.
 
 ## Prinsip pembaruan
 
