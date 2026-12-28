@@ -3,76 +3,72 @@
 **Judul kerja:** Fakta Biografi Muhammad bin Sa'id al-Bushiri dan Verifikasi Kedudukan Ilmiahnya  
 **Status umum:** Berjalan; kesimpulan belum final.  
 **Repository:** https://github.com/mnaufalfa11/artikel  
-**Folder:** `research/fakta-biografi-al-bushiri/`
+**Folder:** research/fakta-biografi-al-bushiri/
 
 ## Pertanyaan inti
-
 Apakah Muhammad bin Sa'id al-Bushiri (penyair Burdah) termasuk ulama dalam pengertian ahli ilmu syar'i? Jika ya, bidang apa yang dapat dibuktikan? Jika bukti yang tersedia hanya menguatkan statusnya sebagai penyair/adib/penulis, apa batas kesimpulan yang sah?
 
 ## Tahap 1. Identifikasi tokoh dan kontrol homonim
 - [x] Menentukan objek penelitian: شرف الدين أبو عبد الله محمد بن سعيد بن حماد الصنهاجي البوصيري، صاحب البردة.
-- [x] Menetapkan bahwa objek bukan أحمد بن أبي بكر البوصيري صاحب مصباح الزجاجة (w. 840 H).
-- [ ] Memeriksa variasi nama, kunyah, nisbah, dan tanggal wafat dari beberapa sumber awal.
-- [ ] Menyusun identitas prosopografis yang stabil berdasarkan sumber primer.
+- [x] Memisahkan objek dari أحمد بن أبي بكر البوصيري صاحب مصباح الزجاجة (w. 840 H).
+- [x] Memeriksa variasi nama dan tanggal lahir/wafat dari beberapa sumber.
+- [ ] Menyusun identitas prosopografis final dengan audit seluruh variasi.
 
-**Status:** identifikasi awal selesai; rincian biografi masih perlu verifikasi silang.
+**Status:** identitas utama dan tanggal lahir 608 H/wafat 695 H mendapat penguat dari al-Adfuwi dan al-Suyuti; audit variasi belum final.
 
 ## Tahap 2. Audit sumber biografi awal
-- [x] Membaca entri al-Bushiri dalam *Fawat al-Wafayat* Ibn Shakir al-Kutubi, 3/362 dan konteks lanjutannya.
-- [x] Membaca entri al-Bushiri dalam *al-Wafi bi al-Wafayat* al-Safadi, 3/88–92.
-- [x] Membaca penyebutan al-Bushiri oleh al-Dhahabi dalam *Mu'jam al-Shuyukh al-Kabir*, 1/113.
-- [ ] Menemukan dan membaca entri pada *al-Badr al-Safir* karya al-Adfuwi.
-- [ ] Memeriksa *al-Durar al-Kaminah* Ibn Hajar dan *Husn al-Muhadarah* al-Suyuti untuk membedakan صاحب البردة dari homonim.
+- [x] Ibn Shakir, Fawat al-Wafayat, 3/362 dst.
+- [x] Al-Safadi, al-Wafi bi al-Wafayat, 3/88–92.
+- [x] Al-Dhahabi, Mu'jam al-Shuyukh al-Kabir, 1/113.
+- [x] Al-Adfuwi, al-Badr al-Safir, entri 402, 2/784–794.
+- [x] Ibn Hajar, al-Durar al-Kaminah, 3/333; 4/43; 4/472 (penyebutan transmisi Burdah).
+- [x] Al-Suyuti, Husn al-Muhadarah, 1/570.
 - [ ] Memeriksa sumber biografi Mesir dan sumber sezaman lain yang relevan.
-- [ ] Mencatat edisi, nomor jilid/halaman cetak, dan tautan halaman digital secara konsisten.
+- [ ] Menuntaskan audit teks penuh Fawat dan al-Wafi serta merekam perbedaan redaksi.
 
-**Status:** sebagian. Tiga sumber telah diperiksa; pencarian lanjutan belum selesai.
+**Status:** enam sumber telah diperiksa pada bagian relevan; audit biografi belum menyeluruh.
 
 ## Tahap 3. Verifikasi latar keilmuan
 - [ ] Mengidentifikasi guru-guru al-Bushiri dari sumber eksplisit.
 - [ ] Memeriksa apakah ia belajar fikih dan mazhab tertentu.
-- [ ] Memeriksa apakah ia belajar hadis, meriwayatkan hadis, atau memiliki sama'at/ijazat.
+- [ ] Memeriksa apakah ia belajar hadis, meriwayatkan hadis, atau memiliki sama'at/ijazat hadis.
+- [x] Mengidentifikasi bukti ijazah/sama' dalam transmisi syair Burdah dan membedakannya dari periwayatan hadis.
 - [ ] Memeriksa apakah ia mengajar, berfatwa, atau menduduki jabatan ilmiah.
-- [ ] Mengidentifikasi murid dan orang yang meriwayatkan darinya.
-- [ ] Memisahkan bukti langsung dari inferensi berdasarkan lingkungan sosialnya.
+- [ ] Mengidentifikasi murid dan orang yang meriwayatkan ilmu darinya.
 
-**Status:** belum dikerjakan secara sistematis.
+**Status:** bukti transmisi sastra ditemukan; bukti spesialisasi ilmu syar'i belum cukup.
 
 ## Tahap 4. Audit karya dan kompetensi
 - [ ] Menginventarisasi karya yang dinisbatkan kepadanya.
+- [x] Mengonfirmasi penyebutan Diwan syair oleh al-Adfuwi.
 - [ ] Memisahkan karya puisi dari karya ilmiah non-puitis.
 - [ ] Memeriksa bukti kepengarangan dan nisbah karya.
-- [ ] Menilai apakah syair-syair keagamaannya membuktikan pengetahuan khusus atau hanya kompetensi sastra dan retorika.
 - [ ] Memeriksa sumber yang menyebut penguasaan bahasa, sastra, fikih, hadis, atau ilmu lain secara eksplisit.
 
-**Status:** belum dikerjakan.
+**Status:** karya puisi terkonfirmasi; karya ilmiah non-puitis belum diaudit.
 
 ## Tahap 5. Analisis istilah dan kategori
-- [ ] Menentukan makna «عالم» dan «أديب» dalam konteks sumber biografi yang digunakan.
+- [ ] Menentukan makna «عالم» dan «أديب» dalam konteks sumber biografi.
 - [ ] Membedakan penyair, sastrawan, penulis administratif, penuntut ilmu, perawi, faqih, dan ulama spesialis.
 - [ ] Menghindari dikotomi palsu: seseorang dapat menjadi adib sekaligus memiliki ilmu syar'i.
 - [ ] Menilai setiap predikat berdasarkan bukti, bukan reputasi atau polemik belakangan.
 
-**Status:** belum dikerjakan.
+**Status:** belum dimulai secara sistematis.
 
 ## Tahap 6. Sintesis dan kesimpulan
-- [ ] Menyusun fakta yang terkonfirmasi.
-- [ ] Menyusun fakta yang masih diperselisihkan.
-- [ ] Menyebutkan hal yang tidak ditemukan dan batas pencariannya.
+- [ ] Menyusun fakta terkonfirmasi, fakta yang diperselisihkan, dan batas pencarian.
 - [ ] Menjawab pertanyaan utama secara proporsional.
 - [ ] Menyediakan kutipan Arab, terjemahan, dan tautan sumber.
 
 **Status:** belum dimulai.
 
 ## Tahap 7. Audit akhir
-- [ ] Memeriksa ulang identitas semua tokoh dan homonim.
-- [ ] Memeriksa setiap kutipan terhadap halaman sumber.
-- [ ] Memeriksa ketepatan atribusi dan nomor halaman.
-- [ ] Memastikan kritik 'Alawi al-Saqqaf tidak menjadi dasar kesimpulan biografi.
+- [ ] Memeriksa ulang identitas dan homonim.
+- [ ] Memeriksa setiap kutipan, atribusi, dan nomor halaman.
+- [ ] Memastikan kritik 'Alawi al-Saqqaf tidak menjadi dasar kesimpulan.
 - [ ] Menyusun naskah akhir hanya setelah tahap bukti selesai.
 
 **Status:** belum dimulai.
 
 ## Catatan penting
-
-Status centang hanya menunjukkan pekerjaan yang benar-benar telah dilakukan. Tiga sumber awal mendukung penyebutan al-Bushiri sebagai penyair/adib, tetapi belum cukup untuk menafikan atau memastikan statusnya sebagai ulama spesialis. Hasil negatif pencarian tidak boleh dinaikkan menjadi klaim ketiadaan mutlak.
+Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat ijazah dalam konteks qasidah; Ibn Hajar menyebut transmisi Burdah melalui sama'. Ini bukti jaringan sastra, bukan bukti periwayatan hadis atau spesialisasi fikih/hadis. Ketiadaan keterangan dalam sumber yang dibaca bukan bukti ketiadaan mutlak.
