@@ -206,3 +206,13 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Memastikan redaksi «أنشدني البوصيري إجازة» adalah ijazah transmisi syair, bukan ijazah hadis.
 - Memeriksa hasil pencarian «البوصيري» dalam kitab yang sama; penyebutan sebagai guru hadis pada biografi orang yang wafat 502 H dan lahir 557/558 H merujuk kepada tokoh lain, bukan penyair Burdah yang lahir 608 H.
 - Menambahkan dokumen 04 tahqiq biografi al-Adfuwi dan memperbarui status, catatan perkembangan, konteks chat baru, README, serta dokumen kontrol homonim.
+
+
+## 2026-12-28
+
+### Audit al-Maqrizi dan homonim nama lengkap al-Bushiri
+- Membaca al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353 untuk entri «البوصيري صاحب البردة».
+- Mencatat perbedaan tempat lahir (Bahsyim menurut al-Adfuwi/al-Safadi; Dallash menurut al-Maqrizi) dan tiga pendapat tahun lahir menurut al-Maqrizi (608/609/610 H).
+- Mencatat pekerjaan penulisan diwan/administrasi dan wafat 695 H.
+- Memisahkan perawi bernama serupa, Abu Salim al-Juludi dan Abu Ishaq al-Ansari al-Harrani, dari penyair Burdah.
+- Menambahkan dokumen 05-audit-al-maqrizi-dan-homonim-nama.md dan memperbarui status, catatan perkembangan, konteks chat baru, README, serta SESSION_NOTES.
