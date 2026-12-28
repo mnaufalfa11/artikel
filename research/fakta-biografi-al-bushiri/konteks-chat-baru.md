@@ -70,3 +70,14 @@ Dokumen terbaru: 04 — tahqiq biografi al-Adfuwi dan kontrol homonim di dalam a
 - Dua penyebutan al-Bushiri sebagai guru hadis pada biografi orang yang wafat 502 H dan lahir 557/558 H tidak mungkin merujuk kepada penyair Burdah yang lahir 608 H.
 
 Langkah berikutnya: identifikasi guru Muhammad bin Sa'id dari sumber yang menyebut nama lengkapnya, verifikasi kronologi tiap guru, lalu cari bukti pengajaran, fatwa, sama'at/ijazat hadis, dan karya non-puitis. Jangan mengubah ijazah syair menjadi ijazah hadis atau menyimpulkan ketiadaan mutlak dari pencarian terbatas.
+
+
+## Tambahan terbaru: al-Maqrizi dan homonim nama lengkap
+
+Dokumen: 05 — audit al-Maqrizi dan homonim nama Muhammad bin Sa'id bin Hammad.
+- Al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353: https://shamela.ws/book/145334/2156, /2157.
+- Al-Maqrizi menyebut al-Bushiri «الدلاصي المولد» dan mencatat tempat lahir di Dallash; al-Adfuwi/al-Safadi menyebut Bahsyim. Tahun lahir menurut al-Maqrizi memiliki tiga pendapat: 608, 609, 610 H; al-Adfuwi menyebut Selasa awal Syawal 608 H.
+- Al-Maqrizi menguatkan keunggulan puisi, pekerjaan penulisan diwan/administrasi, dan wafat 695 H. «غزارة فضله» adalah ungkapan umum, bukan bukti spesialisasi fikih/hadis.
+- Nama serupa dalam kitab rijal yang harus dipisahkan: Abu Salim al-Juludi (al-Sam'ani, *al-Ansab* 3/309–310) dan Abu Ishaq al-Ansari al-Harrani (al-Maqdisi, *al-Kamal* 2/228). Keduanya bukan penyair Burdah.
+
+Tahap berikutnya: audit sumber awal untuk menyelesaikan varian tempat/tahun lahir dan nasab; kemudian identifikasi guru/aktivitas keilmuan Muhammad bin Sa'id hanya dari sumber yang mengunci identitasnya.
