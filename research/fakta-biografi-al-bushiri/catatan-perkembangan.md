@@ -258,3 +258,22 @@ Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10
 - Kalimat «وجملة الذين سمعت منهم نحو من أربع مئة شخص وخمسين» adalah jumlah keseluruhan yang didengar al-Safadi; tidak boleh dianggap berlaku otomatis untuk setiap nama dalam daftar sastrawan.
 - Kesimpulan: daftar ini menguatkan reputasi sastra dan relasi pengambilan bahan sastra dari al-Bushiri, tetapi bukan bukti bahwa ia guru hadis, guru nahwu, atau bahwa ia sendiri memiliki guru fikih/hadis yang teridentifikasi.
 - Tahap berikutnya: lanjutkan pencarian sumber primer yang menyebut hubungan belajar Muhammad bin Sa'id secara eksplisit; jangan mengubah frasa «كتبت عنه» menjadi sama' hadis.
+
+
+## 2026-12-28 — Audit ṭabaqāt Syafi‘iyyah
+
+Pemeriksaan dilakukan melalui MCP Maktabah Syamilah terhadap tiga kitab:
+
+1. *Ṭabaqāt al-Syāfi‘iyyah al-Kubrā* karya al-Subki (book ID 6739).
+2. *Ṭabaqāt al-Syāfi‘iyyah* karya Ibn Qadhi Syuhbah (book ID 6736).
+3. *Ṭabaqāt al-Fuqahā’ al-Syāfi‘iyyah* karya Ibn al-Shalah (book ID 6741).
+
+Pencarian memakai nama lengkap «محمد بن سعيد بن حماد» serta variasi «محمد بن سعيد», «البوصيري», dan «الصنهاجي». Konteks hasil «البوصيري» pada al-Subki dibaca langsung. Penyebutan yang ditemukan merujuk kepada tokoh lain, termasuk Hibatullah al-Bushiri, bukan Muhammad bin Sa‘id pengarang Burdah. Dalam Ibn Qadhi Syuhbah 2/85 ditemukan Muhammad bin Sa‘id al-Dubaythi al-Wasithi (lahir 558 H), yang jelas berbeda dari al-Bushiri: nama ayah dan nasabnya berbeda, begitu pula nisbah dan tahun lahirnya.
+
+Ibn al-Shalah wafat 643 H, ketika al-Bushiri masih hidup. Karena itu, hasil pencarian nihil dalam kitabnya hanya bernilai terbatas dan bukan bukti bahwa al-Bushiri bukan Syafi‘i.
+
+**Kesimpulan:** belum ditemukan biografi eksplisit pengarang Burdah dalam tiga kitab ṭabaqāt yang diperiksa. Belum ada dasar positif dari sumber-sumber ini untuk menetapkan statusnya sebagai faqih Syafi‘i. Tidak adanya entri juga tidak membuktikan bahwa ia bukan pengikut mazhab Syafi‘i.
+
+Rincian kutipan, konteks, tautan Shamela, dan batas kesimpulan dicatat dalam [dokumen 12 — Audit ṭabaqāt Syafi‘iyyah](12-audit-tabaqat-syafiiyyah.md).
+
+**Langkah berikutnya:** periksa sumber biografi Mesir abad ketujuh dan kedelapan yang menyebut Muhammad bin Sa‘id secara eksplisit, khususnya untuk guru fikih, afiliasi mazhab, dan kegiatan belajarnya.
