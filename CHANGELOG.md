@@ -180,3 +180,10 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Membedakan ijazah qasidah yang disebut al-Adfuwi dari ijazah hadis; tidak menyimpulkan al-Bushiri muhaddits dari transmisi Burdah.
 - Memperbarui inventaris sumber, checklist, analisis keilmuan, konteks chat baru, dan catatan perkembangan.
 - Kesimpulan tetap sementara: reputasi sebagai penyair/adib dan jaringan transmisi sastra terbukti; status faqih/muhaddits spesialis belum terbukti maupun tertolak.
+
+
+### Audit lanjutan biografi al-Bushiri
+- Membaca berurutan entri al-Bushiri dalam Fawat al-Wafayat 3/362–369 dan al-Wafi bi al-Wafayat 3/88–93.
+- Memperluas rentang rujukan al-Wafi menjadi 3/88–93. Al-Safadi 3/93 memperkirakan wafat sekitar 696/697 H dengan redaksi «وأظن», sedangkan al-Adfuwi dan al-Suyuti menyebut 695 H.
+- Mencatat perbedaan tanggal wafat sebagai khilaf sumber, bukan menghapus salah satu riwayat.
+- Mempertegas bahwa riwayat Abu Hayyan tentang al-Bushiri berkaitan dengan transmisi syair, bukan periwayatan hadis Nabi.
