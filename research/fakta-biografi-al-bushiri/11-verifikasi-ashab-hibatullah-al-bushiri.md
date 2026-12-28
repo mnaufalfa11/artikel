@@ -101,3 +101,14 @@ Dengan demikian, penggunaan frasa «أصحاب البوصيري» untuk menjelas
 - Menambah nama murid Hibatullah hanya jika ada teks yang menyebut sama', qira'ah, atau bentuk transmisi lain secara eksplisit.
 - Memeriksa apakah ada sumber yang menyebut Hibatullah dengan nama lengkap dan gelar berbeda, untuk mencegah homonim.
 - Mempertahankan pemisahan proyek: penelitian Hibatullah sebagai kontrol identitas jaringan hadis, sedangkan penelitian utama tetap menilai fakta keilmuan Muhammad bin Sa'id al-Bushiri pengarang Burdah.
+
+
+## 8. Audit lanjutan atas Abu Isa Abdullah bin Allan
+
+Pada sesi lanjutan 28 Desember 2026, pencarian nama «عبد الله بن علان» dan variasi «عبد الواحد بن علان» dilakukan pada korpus Shamela yang tersedia, termasuk *Tarikh al-Islam*, *Siyar A'lam al-Nubala'*, *Mu'jam al-Shuyukh al-Kabir*, *Al-Mu'jam al-Mukhtass bi al-Muhaddithin*, *Dhayl Tadhkirat al-Huffaz*, *Tabaqat al-Shafi'iyyah*, dan *Al-Durar al-Kaminah*.
+
+Hasil yang teridentifikasi secara pasti tetap kutipan al-Dhahabi dalam *Tadhkirat al-Huffaz* 4/188. Pencarian ini belum menghasilkan biografi mandiri yang dapat dipastikan milik Abu Isa Abdullah bin Abd al-Wahid bin Muhammad bin Abd al-Wahid bin Allan al-Ansari al-Misri. Hasil yang hanya menyebut «ابن علان» atau «المسلم بن علان» tanpa rangkaian nama lengkap tidak boleh disamakan dengannya.
+
+**Batas hasil negatif:** ini hanya berarti biografi mandiri belum ditemukan dalam hasil pencarian korpus yang tersedia dan dengan variasi kata yang diuji. Ini bukan bukti bahwa biografi tersebut tidak ada dalam sumber lain atau dalam bagian kitab yang belum terindeks/diunduh.
+
+Langkah berikutnya untuk tokoh ini: cari sumber-sumber wafayat Mesir pada rentang 670–675 H dan indeks sanad/sama'at yang menyebut rangkaian nasab lengkapnya; jangan menambahkan identitas guru atau tahun wafat selain yang dapat dibuktikan.
