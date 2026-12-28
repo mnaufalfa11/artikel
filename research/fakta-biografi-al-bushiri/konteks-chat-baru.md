@@ -21,7 +21,7 @@ Apakah Muhammad bin Sa'id bin Hammad al-Bushiri, penyair Burdah, termasuk ulama 
 ## Posisi terakhir
 Telah diperiksa langsung:
 1. Ibn Shakir, Fawat al-Wafayat 3/362 dst.
-2. Al-Safadi, al-Wafi bi al-Wafayat 3/88–92.
+2. Al-Safadi, al-Wafi bi al-Wafayat 3/88–93.
 3. Al-Dhahabi, Mu'jam al-Shuyukh al-Kabir 1/113.
 4. Al-Adfuwi, al-Badr al-Safir 2/784–794, entri 402.
 5. Ibn Hajar, al-Durar al-Kaminah 3/333; 4/43; 4/472.
@@ -44,3 +44,10 @@ Tanggal lahir 608 H dan wafat 695 H dikuatkan oleh al-Adfuwi dan al-Suyuti. Al-A
 - catatan-perkembangan.md
 - konteks-chat-baru.md
 - panduan-perintah-chat.md
+
+
+### Catatan tambahan dari audit dua biografi utama
+- Ibn Shakir, Fawat al-Wafayat 3/362–369, dan al-Safadi, al-Wafi bi al-Wafayat 3/88–93, telah dibaca pada entri al-Bushiri secara berurutan.
+- Al-Safadi menukil Abu Hayyan tentang kelahiran 608 H, asal-usul, dan syair. Pada 3/93 ia memperkirakan wafat sekitar 696/697 H («وأظن»). Ini berbeda dari al-Adfuwi dan al-Suyuti yang menyebut 695 H.
+- Perbedaan tanggal wafat belum diselesaikan; dalam naskah akhir harus disebutkan sebagai perbedaan sumber.
+- Kedua biografi tetap lebih menonjolkan sastra dan pekerjaan kitabah/administrasi. Tidak ditemukan keterangan eksplisit tentang spesialisasi fikih/hadis dalam bagian yang dibaca.
