@@ -39,3 +39,7 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 ## Dokumen tambahan
 
 - `03-tahqiq-nama-al-bushiri-dalam-sanad.md` — audit homonim al-Busiri dalam sanad dan tabaqat, termasuk identifikasi Hibatullah bin Ali al-Busiri (w. 599 H).
+
+
+## Dokumen tahqiq terbaru
+- 04 — Tahqiq biografi al-Bushiri dalam al-Adfuwi: teks biografi, tanggal lahir/wafat, ijazah syair, dan kontrol homonim.
