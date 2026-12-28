@@ -30,3 +30,9 @@ Struktur dua proyek telah ditetapkan. **Migrasi dan penguraian isi dokumen lama 
 ## Hubungan antarproyek
 
 Kedua penelitian saling terhubung melalui [dokumen hubungan proyek](HUBUNGAN-PROYEK-HADIS.md). Data sumber dapat dirujuk silang; analisis, checklist, dan kesimpulan tetap mandiri.
+
+
+## Penelitian fakta biografi al-Bushiri
+Direktori: [fakta-biografi-al-bushiri](fakta-biografi-al-bushiri/)
+
+Penelitian independen mengenai biografi Muhammad bin Sa'id al-Bushiri صاحب البردة dan verifikasi kedudukan ilmiahnya. Jangan menjadikan kritik 'Alawi al-Saqqaf sebagai dasar biografi. Pisahkan ia dari Ahmad bin Abi Bakr al-Bushiri صاحب مصباح الزجاجة. Status awal dan checklist berada di folder proyek.
