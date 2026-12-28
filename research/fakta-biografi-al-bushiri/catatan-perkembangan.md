@@ -34,3 +34,29 @@ Tahap 1 identifikasi awal: sebagian selesai. Tahap 2 audit sumber biografi: seba
 - Tanggal lahir 608 H dan wafat 696/697 H yang muncul dalam ringkasan lisan belum dicatat sebagai fakta final karena perlu transkripsi dan verifikasi silang dari halaman sumber.
 - Penilaian al-Dhahabi «الأديب» merupakan deskripsi positif atas status sastra, bukan vonis bahwa al-Bushiri tidak memiliki ilmu syar'i.
 - Jangan mengutip satu bait atau satu qasidah sebagai bukti yang cukup untuk menetapkan spesialisasi akidah.
+
+
+## 2026-12-28 — Audit al-Adfuwi, Ibn Hajar, dan al-Suyuti
+
+### Sumber dibaca
+1. Al-Adfuwi, al-Badr al-Safir 'an Anas al-Musafir, entri 402, 2/784–794: https://shamela.ws/book/30063/776, /777, /778, /786.
+2. Ibn Hajar, al-Durar al-Kaminah, 3/333; 4/43; 4/472: https://shamela.ws/book/30171/1336, /1547, /1976.
+3. Al-Suyuti, Husn al-Muhadarah, 1/570: https://shamela.ws/book/3283/575.
+
+### Temuan
+- Al-Adfuwi menyebut nama lengkap Muhammad bin Sa'id bin Hammad bin Muhsin bin Abdullah al-Sanhaji al-Bushiri, asal Bahsyim, tumbuh di Dallash, menetap di Kairo, dan menilainya «وكان شاعرًا مجيدًا أديبًا».
+- Al-Adfuwi menyebut lahir awal Syawal 608 H dan wafat di al-Bimaristan al-Mansuri, Kairo, pada 695 H. Al-Suyuti menguatkan tanggal lahir 608 H dan wafat 695 H.
+- Al-Adfuwi menyebut «أنشدني البوصيري إجازةً» dalam konteks ijazah qasidah/syair. Abu Hayyan berkata «أنشدني البوصيري لنفسه», juga transmisi puisi.
+- Ibn Hajar mencatat penyampaian Burdah melalui sama' dari al-Bushiri. Kata «حدث» di konteks ini berarti menyampaikan qasidah, bukan meriwayatkan hadis Nabi.
+- Al-Adfuwi menyebut «وله ديوان شعر» dan penerimaan Burdah di kalangan ahli ilmu dan sastra.
+- Reputasi penyair/adib dan jaringan transmisi sastra semakin kuat; status faqih/muhaddits spesialis belum terbukti maupun tertolak.
+
+### Perubahan status
+Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transmisi puisi/ijazah qasidah. Tahap 4 mengonfirmasi Diwan syair; karya non-puitis belum diaudit. Tahap 5–7 belum selesai.
+
+### Langkah berikutnya
+1. Audit penuh Fawat al-Wafayat dan al-Wafi bi al-Wafayat.
+2. Telusuri guru fikih/hadis dari tabaqat dan tarajim Mesir, dengan identifikasi nama dan kronologi.
+3. Cari bukti sama'at/ijazah hadis, bukan hanya transmisi syair.
+4. Inventarisasi karya non-puitis dan periksa nisbahnya.
+5. Jangan simpulkan ketiadaan mutlak dari pencarian terbatas.
