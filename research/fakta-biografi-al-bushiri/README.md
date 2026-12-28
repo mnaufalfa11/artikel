@@ -47,3 +47,7 @@ Setiap sesi wajib membaca status dan catatan perkembangan, memeriksa checklist, 
 - 09 — Audit Masalik al-Absar dan relasi Abu Hayyan.
 - 10 — Audit transmisi Burdah dan koreksi salah atribusi أصحاب البوصيري.
 - 11 — Catatan koreksi identitas Hibatullah; hanya untuk disambiguasi, bukan cabang penelitian aktif.
+
+
+## Inventaris sumber daring
+- [13 — Inventaris sumber daring tentang Muhammad bin Sa'id al-Bushiri](13-inventaris-sumber-daring.md): daftar awal ensiklopedia, artikel akademik, situs institusi, katalog manuskrip, portal populer, dan repositori; setiap klaim perlu diverifikasi.
