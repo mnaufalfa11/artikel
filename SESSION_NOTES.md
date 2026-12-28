@@ -186,3 +186,13 @@ Berkas yang diperbarui:
 - Dokumen baru: 04-tahqiq-biografi-al-adfuwi.md. Dokumen kontrol homonim 03 diperluas. README, status, catatan perkembangan, konteks chat baru, dan CHANGELOG diperbarui.
 - Posisi penelitian: reputasi sebagai penyair/adib dan transmisi sastra terbukti kuat. Status sebagai faqih/muhaddits spesialis, pengajar, atau mufti belum terbukti dari bukti yang diperiksa; jangan menyimpulkan ketidakadaan mutlak.
 - Langkah berikutnya: telusuri guru yang disebut eksplisit dalam sumber yang menyebut nama lengkap Muhammad bin Sa'id; uji kronologi; periksa karya non-puitis, jabatan ilmiah, fatwa, dan sama'at/ijazat hadis yang benar-benar dinisbatkan kepadanya.
+
+
+## Serah-terima tambahan penelitian al-Bushiri — 2026-12-28
+
+- Dokumen baru 05-audit-al-maqrizi-dan-homonim-nama.md.
+- Al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353: https://shamela.ws/book/145334/2156 dan /2157. Ia memberi entri khusus penyair Burdah, mencatat dua varian nasab, pekerjaan penulisan diwan/administrasi, dan wafat 695 H.
+- Ada perbedaan tempat lahir: al-Adfuwi/al-Safadi menyebut Bahsyim, al-Maqrizi menyebut Dallash. Al-Maqrizi juga mencatat tiga pendapat tahun lahir: 608, 609, atau 610 H; al-Adfuwi menyebut Selasa awal Syawal 608 H.
+- «غزارة فضله» dalam al-Maqrizi adalah ungkapan umum, bukan bukti bahwa ia faqih atau muhaddits spesialis.
+- Nama serupa yang muncul dalam pencarian rijal: Abu Salim al-Juludi, al-Sam'ani *al-Ansab* 3/309–310, dan Abu Ishaq al-Ansari al-Harrani, al-Maqdisi *al-Kamal* 2/228. Keduanya berbeda dari penyair Burdah.
+- Lanjutkan dengan audit sumber awal tentang varian nasab/tempat/tahun lahir, lalu cari guru dan aktivitas keilmuan yang secara eksplisit dinisbatkan kepada Muhammad bin Sa'id al-Sanhaji.
