@@ -129,3 +129,14 @@ Dokumen baru: `09-audit-masalik-dan-relasi-abu-hayyan.md`.
 - Dalam daftar Abu Hayyan yang dimuat pada pengantar tahqiq *al-Muntakhab min Hadith Shuyukh Baghdad*, nama al-Bushiri ada di bawah judul «وممن كتبت عنهم من مشاهير الأدباء», kelompok sastrawan yang darinya Abu Hayyan menulis/mengambil bahan sastra. Bukan daftar guru sama'/qira'ah. Jangan jadikan ini sanad hadis.
 - Penyebutan «البوصيري» dalam biografi Ibn Dihya pada *Tadhkirat al-Huffaz* 4/143 tidak menyertakan nama lengkap/kunyah; identitasnya belum dapat dipastikan. Jangan atribusikan kepada penyair Burdah.
 - Kesimpulan: reputasi sastra dan pekerjaan diwan terkonfirmasi oleh sumber abad kedelapan. Klaim pengajaran Al-Qur'an dan spesialisasi fikih/hadis tetap belum terbukti dari sumber yang diperiksa.
+
+
+## Posisi penelitian terbaru — jaringan hadis dan sama' Burdah (2026-12-28)
+
+Dokumen baru: `10-audit-jaringan-hadis-dan-sama-burdah.md`.
+
+- *Al-Wafi* al-Safadi 7/107 dan *Tarikh al-Islam* al-Dhahabi 52/244 menyebut Ibn al-Dafufi (620–695 H) mengambil hadis dari «أصحاب البوصيري». Karena ia lahir setelah Hibatullah al-Busiri wafat 598/599 H, jaringan ini terkait dengan Muhammad bin Sa'id atau lingkaran yang dinisbatkan kepadanya.
+- Namun, frasa «من أصحاب البوصيري» bukan bukti bahwa Ibn al-Dafufi mendengar hadis langsung dari Muhammad bin Sa'id. *Al-Muqtafi* al-Barzali menyebut guru-guru Ibn al-Dafufi tanpa menyebut al-Bushiri langsung; *al-Manhal al-Safi* tampaknya meringkas biografi yang sama.
+- Ibn Hajar, *al-Durar al-Kaminah* 3/333, 4/43, 4/472, mencatat tiga penerima yang meriwayatkan Burdah melalui sama' langsung dari al-Bushiri. Ini transmisi puisi, bukan hadis Nabi.
+- Koreksi posisi: jaringan hadis yang terkait dengan «أصحاب البوصيري» terindikasi; sama' Burdah langsung terbukti; periwayatan hadis langsung oleh Muhammad bin Sa'id dan status muhaddits spesialis belum terbukti.
+- Jangan mengulang kesimpulan mutlak bahwa tidak ada jaringan hadis yang terkait dengannya. Tetap bedakan jaringan pengikut/lingkaran, guru langsung, dan transmisi puisi.
