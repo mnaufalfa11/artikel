@@ -47,3 +47,5 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 - 05 — Audit al-Maqrizi dan homonim nama Muhammad bin Sa'id bin Hammad: perbedaan nasab/tempat/tahun lahir, pekerjaan, wafat, serta perawi bernama serupa.
 
 - 06 — Audit guru dan jaringan transmisi: memisahkan guru al-Bushiri dari penerima ijazah/transmisi syairnya serta menguji penyebutan «البوصيري» dalam sanad orang lain.
+
+- 07 — Tahqiq al-Suyuti dalam *Husn al-Muhadarah*: keterangan lahir/wafat dan perbandingan riwayat tempat lahir Bahsyim versus Dallash.
