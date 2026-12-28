@@ -148,3 +148,14 @@ Al-Adfuwi dan al-Suyuti menyebut lahir 608 H dan wafat 695 H. Al-Adfuwi mencatat
 - [ ] Melanjutkan pemeriksaan sumber Mesir abad kedelapan dan sumber yang lebih awal untuk pendidikan, guru, dan tempat lahir.
 
 **Hasil:** bukti profil sastra/administrasi makin kuat. Bukti pengajaran Al-Qur'an dan spesialisasi hadis/fiqih belum ditemukan. Lihat dokumen 09.
+
+
+## Koreksi dan temuan baru: jaringan hadis dan sama' Burdah (2026-12-28)
+
+- [x] Memeriksa Ibn al-Dafufi dalam *al-Wafi* 7/107, *Tarikh al-Islam* 52/244, *al-Muqtafi* 3/288, dan *al-Manhal al-Safi* 1/375.
+- [x] Membedakan redaksi «من أصحاب البوصيري» dari «سمع من البوصيري»: sumber al-Safadi dan al-Dhahabi menyebut jaringan/kelompok أصحاب البوصيري; belum membuktikan pendengaran hadis langsung Ibn al-Dafufi dari Muhammad bin Sa'id.
+- [x] Memeriksa tiga bukti sama' langsung Burdah dalam *al-Durar al-Kaminah* 3/333, 4/43, dan 4/472.
+- [ ] Menelusuri identitas dan anggota jaringan «أصحاب البوصيري» dari sumber abad ketujuh/kedelapan.
+- [ ] Menemukan sanad hadis yang secara eksplisit menyebut Muhammad bin Sa'id dengan nama lengkap atau kunyah Abu Abdullah.
+
+**Koreksi kesimpulan:** ada indikasi jaringan hadis yang terkait dengan Muhammad bin Sa'id melalui «أصحاب البوصيري», tetapi belum terbukti ia sendiri meriwayatkan hadis secara langsung. Sama' langsung yang jelas dalam Ibn Hajar adalah sama' qasidah Burdah, bukan hadis Nabi. Jangan menyebutnya muhaddits spesialis berdasarkan bukti ini.
