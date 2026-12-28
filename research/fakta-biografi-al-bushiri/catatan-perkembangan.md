@@ -161,3 +161,12 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Koreksi metodologis: sama' Burdah adalah transmisi puisi, bukan sama' hadis Nabi. Bukti jaringan hadis «أصحاب البوصيري» harus dipisahkan dari bukti transmisi qasidah.
 - Kesimpulan terbaru: transmisi sastra langsung terbukti; ada indikasi jaringan hadis terkait «أصحاب البوصيري»; periwayatan hadis langsung oleh Muhammad bin Sa'id dan statusnya sebagai muhaddits spesialis belum terbukti.
 - Langkah berikutnya: telusuri anggota jaringan «أصحاب البوصيري» dan cari sanad yang menyebut Muhammad bin Sa'id secara eksplisit.
+
+
+## 2026-12-28 — Koreksi identifikasi «أصحاب البوصيري»
+
+- Pengguna mengingatkan bahwa «أصحاب فلان» dalam konteks tabaqat biasanya menunjuk murid-murid/tokoh yang mengambil ilmu langsung dari orang tersebut. Analisis sebelumnya keliru karena menganggap tahun lahir Ibn al-Dafuwi (620 H) menafikan Hibatullah al-Busiri (w. 598/599 H).
+- Koreksi kronologi: Ibn al-Dafuwi tidak harus menjadi murid langsung Hibatullah. Ia mendengar dari murid-murid Hibatullah yang masih hidup pada generasinya.
+- Bukti kontrol: al-Dhahabi, *Tadhkirat al-Huffaz* 4/188, https://shamela.ws/book/1583/982, menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks huffaz; al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44, https://shamela.ws/book/6739/39–40, mencantumkan sanad hadis melalui Hibatullah bin Ali al-Busiri.
+- Maka «أصحاب البوصيري» dalam biografi Ibn al-Dafuwi sangat mungkin murid-murid Hibatullah, bukan murid Muhammad bin Sa'id صاحب البردة. Penggunaan biografi Ibn al-Dafuwi sebagai bukti jaringan murid hadis penyair Burdah dicabut.
+- Bukti sama' Burdah langsung dari Muhammad bin Sa'id tetap sah sebagai transmisi sastra, bukan hadis.
