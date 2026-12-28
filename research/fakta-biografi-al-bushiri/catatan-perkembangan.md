@@ -128,3 +128,14 @@ Tahap 2 audit biografi bertambah signifikan. Tahap 3 baru menemukan bukti transm
 - Tahun 608 H didukung al-Adfuwi, Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi menyebut 608/609/610 H.
 - Entri al-Suyuti hanya memuji keunggulan syair dan tidak menyebut guru fikih/hadis/qiraat, pengajaran, fatwa, atau karya non-puitis. Ketiadaan keterangan pada entri ini bukan bukti ketiadaan mutlak.
 - Langkah berikutnya: cari sumber primer independen untuk menguji tempat lahir Bahsyim/Dallash, lalu lanjutkan audit pendidikan dan guru.
+
+
+## 2026-12-28 — Audit tempat lahir dan klaim pengajaran Al-Qur'an
+
+- Dokumen baru: `08-audit-tempat-lahir-dan-pengajaran-quran.md`.
+- Membaca al-Safadi, *al-Wafi* 3/92–93: https://shamela.ws/book/6677/602 dan /603. Al-Safadi menukil Abu Hayyan yang menyebut al-Bushiri lahir di Bahsyim pada Selasa awal Syawal 608 H.
+- Membandingkan dengan al-Maqrizi, *al-Muqaffa al-Kabir* 5/352–353: https://shamela.ws/book/145334/2156–2157, dan al-Suyuti, *Husn al-Muhadarah* 1/570: https://shamela.ws/book/3283/575. Keduanya menyebut Dallash sebagai tempat lahir.
+- Pertentangan tempat lahir belum terselesaikan. Belum diketahui apakah al-Maqrizi dan al-Suyuti bersandar pada dua kesaksian independen.
+- Menguji klaim bahwa al-Bushiri mengajar Al-Qur'an kepada anak-anak. Pencarian gabungan nama, Al-Qur'an, dan anak-anak; pencarian frasa «يعلّم الصبيان القرآن»; serta pencarian «الصبيان» pada empat sumber biografi tidak memberikan bukti yang mengidentifikasi penyair Burdah sebagai pengajar Al-Qur'an.
+- Pencarian karya non-puitis juga belum menemukan karya yang dapat diatribusikan secara aman kepada Muhammad bin Sa'id صاحب البردة. Hasil yang mengarah ke tokoh al-Busiri lain tidak boleh diatribusikan kepadanya.
+- Kesimpulan dibatasi: klaim pengajaran Al-Qur'an dan karya non-puitis belum terverifikasi, bukan terbukti tidak ada.
