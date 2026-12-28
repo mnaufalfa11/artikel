@@ -247,3 +247,15 @@ Dokumen acuan: README.md, konteks-chat-baru.md, panduan-perintah-chat.md, dan 10
 - [ ] Melanjutkan pencarian sumber yang menyebut guru atau hubungan belajar Muhammad bin Sa'id secara eksplisit.
 
 **Hasil:** kedua sumber menguatkan posisi al-Bushiri sebagai sastrawan terkenal yang darinya Abu Hayyan/al-Safadi mengambil bahan sastra. Keduanya tidak membuktikan bahwa ia guru hadis atau nahwu, dan tidak menyebut siapa guru fikih/hadis al-Bushiri. Lihat dokumen 06 bagian 10.
+
+
+## Pembaruan 2026-12-28: audit ṭabaqāt Syafi‘iyyah
+
+- [x] Memeriksa *Ṭabaqāt al-Syāfi‘iyyah al-Kubrā* karya al-Subki (book ID 6739) dengan variasi nama lengkap, «محمد بن سعيد», «البوصيري», dan «الصنهاجي», serta membaca konteks hasil «البوصيري» yang relevan.
+- [x] Memeriksa *Ṭabaqāt al-Syāfi‘iyyah* karya Ibn Qadhi Syuhbah (book ID 6736) dengan variasi nama yang sama.
+- [x] Mengidentifikasi Muhammad bin Sa‘id al-Dubaythi dalam Ibn Qadhi Syuhbah 2/85 sebagai tokoh berbeda dari pengarang Burdah.
+- [x] Memeriksa *Ṭabaqāt al-Fuqahā’ al-Syāfi‘iyyah* karya Ibn al-Shalah (book ID 6741), dengan catatan bahwa pengarangnya wafat 643 H ketika al-Bushiri masih hidup.
+- [ ] Menemukan sumber eksplisit tentang guru fikih, afiliasi mazhab, atau pendidikan Muhammad bin Sa‘id.
+- [ ] Melanjutkan audit sumber biografi Mesir abad ketujuh/kedelapan.
+
+**Hasil sementara:** belum ditemukan biografi eksplisit Muhammad bin Sa‘id pengarang Burdah dalam tiga kitab tersebut. Hasil «البوصيري» yang muncul dalam al-Subki merujuk kepada tokoh lain; jangan dipakai untuk mengklaim guru, murid, atau status keilmuan pengarang Burdah. Ketiadaan entri tidak membuktikan bahwa ia bukan Syafi‘i. Lihat dokumen 12.
