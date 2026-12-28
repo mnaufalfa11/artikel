@@ -51,3 +51,8 @@ Tanggal lahir 608 H dan wafat 695 H dikuatkan oleh al-Adfuwi dan al-Suyuti. Al-A
 - Al-Safadi menukil Abu Hayyan tentang kelahiran 608 H, asal-usul, dan syair. Pada 3/93 ia memperkirakan wafat sekitar 696/697 H («وأظن»). Ini berbeda dari al-Adfuwi dan al-Suyuti yang menyebut 695 H.
 - Perbedaan tanggal wafat belum diselesaikan; dalam naskah akhir harus disebutkan sebagai perbedaan sumber.
 - Kedua biografi tetap lebih menonjolkan sastra dan pekerjaan kitabah/administrasi. Tidak ditemukan keterangan eksplisit tentang spesialisasi fikih/hadis dalam bagian yang dibaca.
+
+
+## Catatan terbaru: kontrol homonim sanad
+
+Ditemukan tokoh lain bernama Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri, wafat 599 H. Ia muncul dalam sanad hadis pada *Tabaqat al-Syafi'iyyah* dan *Mu'jam al-Shuyukh* al-Dhahabi. Ia bukan Muhammad bin Sa'id al-Bushiri صاحب البردة yang lahir 608 H. Frasa «أصحاب البوصيري» dalam biografi ahli hadis yang diperiksa merujuk kepada jaringan periwayatan al-Busiri lebih awal; jangan gunakan sebagai bukti bahwa penyair Burdah adalah guru hadis. Lihat `03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
