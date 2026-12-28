@@ -94,3 +94,15 @@ Dokumen: 06-audit-guru-dan-jaringan-transmisi.md.
 - Kesimpulan: sampai sumber yang dibaca, belum ada nama guru fikih/hadis/qiraat al-Bushiri yang terbukti. Penyebutan «البوصيري» sebagai guru dalam biografi orang lain perlu diuji identitas dan kronologinya; hasil yang diperiksa mengarah kepada homonim/jaringan al-Busiri yang lebih awal.
 
 Langkah berikutnya: periksa *Husn al-Muhadarah* dan sumber Mesir lain; telusuri bukti pendidikan Al-Qur'an/pengajaran dari sumber primer; pisahkan sanad syair dari sanad hadis.
+
+
+## Tambahan terbaru: al-Suyuti, *Husn al-Muhadarah* (2026-12-28)
+
+Dokumen: 07-tahqiq-al-suyuti-husn-al-muhadarah.md.
+- Al-Suyuti, *Husn al-Muhadarah* 1/570: https://shamela.ws/book/3283/575.
+- Al-Suyuti menyebut tempat lahir Dallash, Selasa awal Syawal 608 H, keunggulan syair, dan wafat 695 H.
+- Perbedaan tempat lahir: Bahsyim menurut al-Adfuwi dan Abu Hayyan yang dinukil al-Safadi; Dallash menurut al-Maqrizi dan al-Suyuti. Jangan diputuskan tanpa bukti tambahan.
+- Tahun 608 H didukung al-Adfuwi, Abu Hayyan melalui al-Safadi, dan al-Suyuti; al-Maqrizi mencatat tiga pendapat 608/609/610 H.
+- Entri al-Suyuti tidak mencantumkan guru fikih/hadis/qiraat atau kegiatan mengajar/berfatwa.
+
+Langkah berikutnya: cari sumber primer independen untuk perbedaan Bahsyim/Dallash dan teruskan audit pendidikan/guru.
