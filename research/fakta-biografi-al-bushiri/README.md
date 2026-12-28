@@ -29,7 +29,7 @@ Apakah al-Bushiri dapat disebut sebagai ulama dalam pengertian ahli ilmu syar'i,
 
 ## Status saat ini
 
-**Audit biografi berjalan.** Enam sumber telah diperiksa pada bagian relevan: *Fawat al-Wafayat*, *al-Wafi bi al-Wafayat*, *Mu'jam al-Shuyukh al-Kabir*, *al-Badr al-Safir*, *al-Durar al-Kaminah*, dan *Husn al-Muhadarah*. Reputasi sebagai penyair/adib dan transmisi Burdah telah didukung. Pemeriksaan pendidikan fikih/hadis dan karya non-puitis belum selesai.
+**Audit biografi berjalan.** Enam sumber telah diperiksa pada bagian relevan: *Fawat al-Wafayat*, *al-Wafi bi al-Wafayat*, *Mu'jam al-Shuyukh al-Kabir*, *al-Badr al-Safir*, *al-Durar al-Kaminah*, dan *Husn al-Muhadarah*. Reputasi sebagai penyair/adib dan transmisi Burdah telah didukung. Pemeriksaan pendidikan fikih/hadis dan karya non-puitis belum selesai. Ditemukan indikasi jaringan hadis «أصحاب البوصيري» serta bukti sama' langsung Burdah; keduanya dipisahkan dan belum membuktikan al-Bushiri sebagai muhaddits spesialis.
 
 ## Prinsip pembaruan
 
@@ -57,3 +57,5 @@ Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menanda
 
 ## Dokumen tahqiq terbaru
 - `09-audit-masalik-dan-relasi-abu-hayyan.md` — pembacaan Ibn Fadl Allah al-Umari, konteks daftar sastrawan Abu Hayyan, dan kontrol atribusi penyebutan al-Bushiri dalam biografi Ibn Dihya.
+
+- `10-audit-jaringan-hadis-dan-sama-burdah.md` — audit jaringan «أصحاب البوصيري» melalui biografi Ibn al-Dafufi dan bukti sama' langsung Burdah dari pengarangnya.
