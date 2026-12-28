@@ -134,3 +134,58 @@ Ini transmisi puisi, bukan hadis Nabi.
    Tokoh ini wafat 502 H, jauh sebelum Muhammad bin Sa'id lahir. Jadi al-Bushiri yang disebut sebagai gurunya adalah tokoh lain. https://shamela.ws/book/30063/1100
 
 Kesimpulan: penyebutan nisbah «البوصيري» saja tidak cukup untuk identifikasi. Perlu nama lengkap dan uji kronologi. Ijazah eksplisit yang ditemukan untuk Muhammad bin Sa'id adalah ijazah syair; statusnya sebagai muhaddits atau faqih spesialis tetap belum terbukti dari bukti yang diperiksa.
+
+
+## 2026-12-28 — Verifikasi langsung jaringan «أصحاب البوصيري»
+
+Penelusuran lanjutan menguatkan bahwa «أصحاب البوصيري» dalam *Tadhkirat al-Huffaz* 4/188 menunjuk kepada lingkungan murid/perawi Abu al-Qasim Hibatullah bin Ali al-Busiri, bukan jaringan Muhammad bin Sa'id al-Busiri صاحب البردة.
+
+### Bukti utama dari sumber Syamilah
+
+1. **Al-Dhahabi, *Tadhkirat al-Huffaz*, 4/188**  
+   https://shamela.ws/book/1583/982  
+   Redaksi:
+   > وخاتمة أصحاب البوصيري أبو عيسى عبد الله بن عبد الواحد بن محمد بن عبد الواحد بن علان الأنصاري المصري  
+   Al-Dhahabi menamai Abu Isa Abdullah bin Abd al-Wahid bin Muhammad bin Abd al-Wahid bin Allan al-Ansari al-Misri sebagai «خاتمة أصحاب البوصيري». Konteksnya adalah tabaqat huffaz. Ini menghubungkan istilah «أصحاب البوصيري» dengan lingkaran periwayatan hadis.
+
+2. **Ibn Taghribirdi, *Al-Nujum al-Zahirah*, 6/182**  
+   https://shamela.ws/book/11988/1923  
+   Dalam peristiwa tahun 599 H, ia menyebut:
+   > وأبو القاسم هبة الله بن علىّ بن مسعود الأنصارىّ البوصيرىّ فى صفر، وله اثنتان وتسعون سنة  
+   Ini mengidentifikasi Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri dan mencatat wafatnya pada Safar 599 H dalam usia 92 tahun.
+
+3. **Al-Mundhiri, *Al-Takmilah li Wafayat al-Naqalah*, 3/450–451, no. 2738**  
+   https://shamela.ws/book/159/2786  
+   Biografi Maki bin Umar bin Ni'mah al-Ru'bi al-Maqdisi menyebut ia lahir Ramadan 548 H dan:
+   > وسمع بمصر ... وأبي القاسم هبة الله بن علي البوصيري  
+   Ini bukti eksplisit bahwa Maki mendengar langsung dari Hibatullah al-Busiri. Maki juga disebut sebagai faqih Hanbali dan pengumpul karya dalam fikih serta bidang lain. Dengan demikian, ada murid langsung Hibatullah yang hidup hingga 634 H, jauh melewati wafat gurunya pada 599 H.
+
+4. **Ibn al-Umadiyah, *Dhayl Takmilat al-Ikmal*, 1/286, no. 362**  
+   https://shamela.ws/book/814/282  
+   Teks:
+   > مَكِّيِّ بن عُمَر بن نِعمة بن يُوسُف الدُّوبِي المَقْدِسِي، حَدَّث بِمصْرَ عن أبي محمد عبد الله بن بَرِّي وأبى القَاسِم هِبَة [الله] ابن سُعُود البُوصيرِيّ  
+   Catatan editor menjelaskan bahwa «هبة الله بن سعود» dinisbatkan kepada nama lengkap Abu al-Qasim Hibatullah bin Ali bin Su'ud al-Busiri. Ini menguatkan identifikasi guru Maki.
+
+5. **Ibn Makula, *Al-Ikmāl*, 4/212, catatan editor atas al-Istidrāk Ibn Nuqtah**  
+   https://shamela.ws/book/843/1859  
+   Catatan tersebut mengutip:
+   > أبو الحسين يحيى بن على المصرى العطار الزبادى ... سمع بمصر من هبة الله بن على البوصيرى  
+   Ini menyebut Yahya bin Ali al-Misri al-Attar al-Zabadi sebagai orang yang mendengar dari Hibatullah di Mesir. Perlu dicatat bahwa redaksi ini berada dalam catatan editor yang mengutip *Al-Istidrāk* Ibn Nuqtah, bukan matan utama Ibn Makula.
+
+6. **Al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra*, 1/43–44**  
+   https://shamela.ws/book/6739/39-40  
+   Terdapat sanad:
+   > أَخْبَرَنَا هِبَةُ اللَّهِ بْنُ عَلِيٍّ الْبُوصِيرِيُّ أَخْبَرَنَا مُرْشِدُ بْنُ يَحْيَى  
+   Ini mengonfirmasi Hibatullah sebagai perawi dalam sanad hadis, dengan Murshid bin Yahya sebagai gurunya pada jalur tersebut.
+
+### Implikasi bagi istilah «أصحاب البوصيري»
+
+- Bukti paling kuat bukan sekadar kesamaan nisbah, melainkan gabungan konteks tabaqat huffaz, identifikasi Hibatullah, dan bukti eksplisit murid-murid yang mendengar langsung darinya.
+- Maki bin Umar (548–634 H) merupakan contoh terverifikasi murid langsung Hibatullah. Yahya bin Ali al-Misri merupakan contoh lain menurut kutipan *Al-Istidrāk* yang dinukil dalam catatan edisi *Al-Ikmāl*.
+- Karena Hibatullah wafat pada 599 H dan murid-muridnya tetap hidup serta meriwayatkan setelahnya, tidak ada masalah kronologis jika generasi berikutnya, seperti Ibn al-Dafuwi (lahir 620 H), menerima riwayat dari «أصحاب البوصيري».
+- Frasa «أصحاب البوصيري» dalam konteks ini paling kuat dipahami sebagai murid/lingkaran periwayatan Hibatullah al-Busiri. Istilah «أصحاب» tidak harus dipaksakan bermakna satu bentuk hubungan yang seragam untuk setiap nama; status sama', qira'ah, dan ijazah tetap harus diperiksa per individu.
+- Kesimpulan lama yang menghubungkan kelompok ini dengan Muhammad bin Sa'id pengarang Burdah dicabut. Tidak boleh memakai biografi Ibn al-Dafuwi atau Abu Isa Ibn Allan sebagai bukti jaringan murid hadis pengarang Burdah.
+
+### Batas kesimpulan
+
+Penelitian ini mengidentifikasi jaringan Hibatullah al-Busiri. Ia tidak otomatis membuktikan bahwa Muhammad bin Sa'id al-Bushiri صاحب البردة adalah muhaddits, faqih, atau guru hadis. Bukti sama' Burdah dari Muhammad bin Sa'id tetap berada dalam kategori transmisi sastra.
