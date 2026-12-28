@@ -113,3 +113,24 @@ Pernyataan “belum ditemukan” dibatasi pada sumber dan pencarian yang disebut
 2. Telusuri karya atau daftar riwayat yang mungkin mencatat transmisi qasidah, dengan memisahkan sanad syair dari sanad hadis.
 3. Cari bukti pengajaran Al-Qur'an atau pendidikan anak-anak secara independen; jangan mengambilnya dari biografi modern tanpa sumber awal.
 4. Pertahankan kesimpulan terbatas sampai ditemukan teks primer yang menyebut guru atau aktivitas keilmuan secara eksplisit.
+
+
+## 8. Addendum: jaringan «أصحاب البوصيري» dan sama' Burdah
+
+Audit lanjutan terhadap *al-Wafi* dan *Tarikh al-Islam* menemukan keterangan baru yang harus memperhalus hasil bagian 5–6.
+
+### Jaringan hadis Ibn al-Dafufi
+- Al-Safadi, *al-Wafi* 7/107: https://shamela.ws/book/6677/1679, menyebut Ibn al-Dafufi (lahir 620 H, wafat 695 H) mendengar dari sejumlah guru, lalu «ومن بعدهم من أصحاب البوصيري».
+- Al-Dhahabi, *Tarikh al-Islam* 52/244: https://shamela.ws/book/12397/23976, memiliki redaksi serupa dan lebih jelas: «ومن بعدهم من أصحاب البوصيري».
+- Al-Barzali, *al-Muqtafi* 3/288: https://shamela.ws/book/1161/1243, menyebut guru Ibn al-Dafufi (Ibn Rawwah, Ibn al-Jumayzi, Ibn al-Habbab, dan lainnya), tanpa menyebut al-Bushiri secara langsung.
+- Ibn Taghribirdi, *al-Manhal al-Safi* 1/375: https://shamela.ws/book/23156/359, meringkas dengan redaksi «ومن بعدهم من البوصيري». Karena rangkaian nama guru dan kronologinya sama, jangan menghitungnya sebagai saksi independen sebelum sumbernya ditelusuri.
+
+Ibn al-Dafufi lahir setelah Hibatullah al-Busiri wafat (598/599 H), sehingga jaringan «أصحاب البوصيري» dalam konteks ini terkait dengan Muhammad bin Sa'id atau lingkaran periwayatan yang dinisbatkan kepadanya. Namun, redaksi «أصحاب» tidak membuktikan bahwa Ibn al-Dafufi sendiri mendengar hadis langsung dari Muhammad bin Sa'id. Jadi, bukti jaringan hadis ada; bukti periwayatan langsung dari al-Bushiri belum ada.
+
+### Sama' Burdah secara langsung
+Ibn Hajar, *al-Durar al-Kaminah*:
+- 3/333: https://shamela.ws/book/30171/1336 — Muhammad bin Ahmad bin Abd al-Wahhab al-'Ala'i «وحدث بالبردة بسماعه من البوصيري ناظمها».
+- 4/43: https://shamela.ws/book/30171/1547 — Muhammad bin Uthman al-Tuzari «وحدث عن البوصيري بالقصيدة الميمية التي يقال لها البردة».
+- 4/472: https://shamela.ws/book/30171/1976 — Yusuf bin Muhammad al-Mashhadi «وحضر في الخامسة على البوصيري قصيدته المعروفة بالبردة وهو آخر من حدث عنه بها بالسماع».
+
+Ketiganya merupakan bukti sama' dan transmisi qasidah Burdah dari pengarangnya, bukan hadis Nabi. Karena itu, kesimpulan audit diperjelas: transmisi sastra langsung terbukti; jaringan «أصحاب البوصيري» dalam biografi perawi hadis terindikasi; periwayatan hadis langsung oleh Muhammad bin Sa'id dan spesialisasi hadisnya belum terbukti.
