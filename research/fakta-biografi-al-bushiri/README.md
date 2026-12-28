@@ -62,3 +62,6 @@ Setiap sesi wajib membaca status dan catatan perkembangan, memeriksa checklist, 
 ## Rencana buku ilmiah
 
 - [16 — Rancangan buku penelitian ilmiah](16-rancangan-buku-penelitian-ilmiah.md): kerangka buku tentang kehidupan, aktivitas, dan karya al-Bushiri; dossier penelitian tetap terpisah dari naskah buku.
+
+
+**Pembaruan struktur pendidikan:** Bab III dalam dokumen 16 telah diperinci menjadi protokol khusus rekonstruksi pendidikan, guru, murid, disiplin ilmu, dan metode transmisi.
