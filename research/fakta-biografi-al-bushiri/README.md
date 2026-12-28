@@ -57,3 +57,8 @@ Setiap sesi wajib membaca status dan catatan perkembangan, memeriksa checklist, 
 - [13 — Inventaris sumber daring tentang Muhammad bin Sa'id al-Bushiri](13-inventaris-sumber-daring.md): daftar awal ensiklopedia, artikel akademik, situs institusi, katalog manuskrip, portal populer, dan repositori; setiap klaim perlu diverifikasi.
 
 - [14 — Register kitab klasik dan referensi Maktabah Syamilah](14-register-kitab-syamilah.md): inventaris kitab, pengarang, ID Syamilah, halaman, tujuan penggunaan, dan status pemeriksaan.
+
+
+## Rencana buku ilmiah
+
+- [16 — Rancangan buku penelitian ilmiah](16-rancangan-buku-penelitian-ilmiah.md): kerangka buku tentang kehidupan, aktivitas, dan karya al-Bushiri; dossier penelitian tetap terpisah dari naskah buku.
