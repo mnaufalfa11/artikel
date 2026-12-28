@@ -145,3 +145,59 @@ Analisis pada addendum sebelumnya yang mengaitkan «أصحاب البوصيري�
 - Ibn al-Dafuwi lahir 620 H. Hal ini tidak menafikan ia menerima riwayat dari murid-murid Hibatullah yang masih hidup pada masanya. Jangan menyimpulkan bahwa nama «al-Bushiri» dalam frasa tersebut pasti Muhammad bin Sa'id.
 
 **Koreksi:** hapus penggunaan biografi Ibn al-Dafuwi sebagai bukti jaringan murid hadis Muhammad bin Sa'id. Pertahankan hanya bukti sama' Burdah dari Muhammad bin Sa'id sebagai transmisi puisi.
+
+
+## 10. Audit konteks daftar al-Safadi dan Abu Hayyan
+
+Pemeriksaan konteks halaman sebelum dan sesudah penyebutan al-Bushiri menemukan bahwa daftar nama dalam *A'yan al-'Asr* al-Safadi dan *al-Muntakhab min Hadith Shuyukh Baghdad* yang dinisbatkan kepada Abu Hayyan tidak boleh dibaca sebagai daftar guru hadis Muhammad bin Sa'id.
+
+### A. Al-Safadi, *A'yan al-'Asr wa A'wan al-Nasr*, 5/344–346
+https://shamela.ws/book/131/3172
+
+Pada 5/344–345, al-Safadi memberi judul kategori:
+
+> وممن كتبت عنه من مشاهير الأدباء
+
+Di bawah kategori ini ia menyebut beberapa sastrawan, termasuk:
+
+> وأبو عبد الله محمد بن سعيد بن حمّاد بن مُحسن الصنهاجي البوصيري
+
+Setelah daftar itu, al-Safadi membuat kategori terpisah:
+
+> وممن أخذت عنه من النحاة
+
+Lalu menyebut sejumlah ahli nahwu, kemudian kategori:
+
+> وممن لقيته من الظاهرية
+
+Baru setelah semua kategori tersebut ia menyatakan:
+
+> وجملة الذين سمعت منهم نحو من أربع مئة شخص وخمسين
+
+**Analisis:** penyebutan Muhammad bin Sa'id berada secara eksplisit di bawah kelompok «مشاهير الأدباء» yang al-Safadi «كتب عنهم». Kalimat tentang sekitar 450 orang yang ia dengar adalah ringkasan umum pada akhir daftar dan tidak dapat secara otomatis dipakai untuk menyatakan bahwa setiap orang dalam daftar sastrawan tersebut merupakan guru hadis atau orang yang didengar hadisnya. Frasa «كتبت عنه» perlu dibaca sebagai pengambilan/penyalinan bahan dari sastrawan, bukan otomatis sama' hadis.
+
+### B. Abu Hayyan, *al-Muntakhab min Hadith Shuyukh Baghdad*, hlm. 40–42
+https://shamela.ws/book/30100/36
+
+Daftar yang sama muncul di bawah judul:
+
+> وممن كتبت عنهم من مشاهير الأدباء
+
+Nama al-Bushiri tercantum sebagai:
+
+> وأبو عبد الله محمد بن سعيد بن حماد بن محسن الصنهاجي البوصيري
+
+Keterangan kaki edisi mengidentifikasikannya sebagai pengarang Burdah dan menyebut wafat 696 H. Daftar ini harus dipisahkan dari bagian sebelumnya yang berisi para perawi/guru, dan dari bagian sesudahnya yang secara eksplisit menyebut:
+
+> وممن أخذت عنه من النحاة
+
+**Analisis:** daftar tersebut menunjukkan bahwa Abu Hayyan menulis/mengambil bahan dari al-Bushiri dalam kapasitasnya sebagai sastrawan terkenal. Ia tidak membuktikan bahwa Abu Hayyan menerima hadis dari al-Bushiri, atau bahwa al-Bushiri adalah guru hadis Abu Hayyan.
+
+### C. Kesimpulan dan batas bukti
+1. Al-Bushiri secara eksplisit ditempatkan sebagai salah seorang sastrawan terkenal yang darinya bahan ditulis/diambil.
+2. Penyebutan itu mendukung reputasi sastranya, bukan statusnya sebagai guru hadis atau guru nahwu.
+3. Jumlah 450 orang yang didengar al-Safadi tidak boleh digeneralisasi kepada setiap nama dalam daftar «مشاهير الأدباء».
+4. Temuan ini tidak menjawab apakah al-Bushiri pernah belajar fikih/hadis dari orang lain.
+5. Tidak ada nama guru fikih/hadis al-Bushiri yang dapat disimpulkan dari dua daftar ini.
+
+**Langkah berikutnya:** lanjutkan pencarian hanya pada sumber yang mengidentifikasi Muhammad bin Sa'id dengan jelas dan menyatakan hubungan belajar/riwayat secara eksplisit. Jangan mengubah daftar «كتبت عنه» menjadi daftar guru atau sanad hadis.
