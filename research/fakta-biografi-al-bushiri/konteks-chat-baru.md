@@ -81,3 +81,16 @@ Dokumen: 05 — audit al-Maqrizi dan homonim nama Muhammad bin Sa'id bin Hammad.
 - Nama serupa dalam kitab rijal yang harus dipisahkan: Abu Salim al-Juludi (al-Sam'ani, *al-Ansab* 3/309–310) dan Abu Ishaq al-Ansari al-Harrani (al-Maqdisi, *al-Kamal* 2/228). Keduanya bukan penyair Burdah.
 
 Tahap berikutnya: audit sumber awal untuk menyelesaikan varian tempat/tahun lahir dan nasab; kemudian identifikasi guru/aktivitas keilmuan Muhammad bin Sa'id hanya dari sumber yang mengunci identitasnya.
+
+
+## Tambahan terbaru: audit guru dan jaringan transmisi (2026-12-28)
+
+Dokumen: 06-audit-guru-dan-jaringan-transmisi.md.
+
+- Al-Adfuwi, *al-Badr al-Safir* 2/784–785 dan 2/794: https://shamela.ws/book/30063/776, /777, /786. Tidak ada daftar guru fikih/hadis/qiraat pada entri khususnya. Ijazah yang disebut ialah ijazah syair kepada Sadr al-Din Muhammad bin Muhammad al-Maydomi.
+- Al-Safadi, *al-Wafi* 3/88–93: https://shamela.ws/book/6677/598–603. Al-Sahib Zayn al-Din Ya'qub ibn al-Zubayr mengusulkan puisi pujian Nabi; itu patronase sastra, bukan bukti guru ilmu agama. Abu Hayyan menyampaikan puisi al-Bushiri.
+- Ibn Shakir, *Fawat al-Wafayat* 3/362–369: https://shamela.ws/book/1003/1248–1253. Biografi berfokus pada administrasi dan puisi.
+- Al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113: https://shamela.ws/book/12531/93. Ahmad bin Abi Bakr menyampaikan puisi al-Bushiri kepada al-Dhahabi. Ini jalur transmisi syair, bukan guru al-Bushiri.
+- Kesimpulan: sampai sumber yang dibaca, belum ada nama guru fikih/hadis/qiraat al-Bushiri yang terbukti. Penyebutan «البوصيري» sebagai guru dalam biografi orang lain perlu diuji identitas dan kronologinya; hasil yang diperiksa mengarah kepada homonim/jaringan al-Busiri yang lebih awal.
+
+Langkah berikutnya: periksa *Husn al-Muhadarah* dan sumber Mesir lain; telusuri bukti pendidikan Al-Qur'an/pengajaran dari sumber primer; pisahkan sanad syair dari sanad hadis.
