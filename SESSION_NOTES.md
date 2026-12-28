@@ -134,3 +134,14 @@ Berkas yang diperbarui:
 - Commit terbaru dokumen 16 setelah koreksi identitas Ahmad bin Musa: f57841d5c57cbf3106314285d0839262395aa607.
 
 - Penguatan identitas Ahmad bin Musa al-Asadi pada J-06: *al-Ansab* 4/226 menyebut Ahmad bin Musa bin Ishaq al-Himar al-Asadi al-Kufi; *Syu'ab al-Iman* 3/534 no. 2073 menyebut Ahmad bin Musa bin Ishaq al-Tamimi, Abu Ja'far, al-Kufi, al-Himar, dan menukil al-Daraqutni «صدوق»; *Su'alat al-Hakim* hlm. 90 no. 19 juga menilai «صدوق». Perbedaan nisbah al-Tamimi/al-Asadi dicatat sebagai variasi sumber.
+
+
+## Penelitian fakta biografi al-Bushiri — 2026-12-28
+
+- Proyek baru dibuat di `research/fakta-biografi-al-bushiri/` pada repository `mnaufalfa11/artikel`, branch `main`.
+- Pertanyaan: apakah Muhammad bin Sa'id bin Hammad al-Bushiri, صاحب البردة, termasuk ulama dalam pengertian ahli ilmu syar'i? Kesimpulan belum final.
+- Batas: jangan menjadikan kritik 'Alawi al-Saqqaf sebagai dasar biografi; utamakan Maktabah Syamilah melalui MCP Shamela; jangan tertukar dengan Ahmad bin Abi Bakr al-Bushiri صاحب مصباح الزجاجة.
+- Sumber yang diperiksa: Ibn Shakir al-Kutubi, *Fawat al-Wafayat* 3/362 dst. (https://shamela.ws/book/1003/1248); al-Safadi, *al-Wafi bi al-Wafayat* 3/88–92 (https://shamela.ws/book/6677/598, /599, /602); al-Dhahabi, *Mu'jam al-Shuyukh al-Kabir* 1/113 (https://shamela.ws/book/12531/93).
+- Temuan awal: ketiganya menguatkan reputasi sebagai penyair/adib dan penulis; belum cukup untuk menetapkan atau menafikan status faqih/muhaddits/ulama spesialis.
+- Tanggal lahir 608 H dan wafat 696/697 H belum dimasukkan sebagai fakta final; perlu pemeriksaan ulang halaman dan perbedaan riwayat.
+- Langkah berikutnya: telusuri *al-Badr al-Safir* al-Adfuwi; lanjutkan audit sumber biografi dan guru/murid/sama'at/ijazah/karya non-puitis. Perbarui checklist dan catatan setelah setiap tahap.
