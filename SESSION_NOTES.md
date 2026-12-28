@@ -145,3 +145,15 @@ Berkas yang diperbarui:
 - Temuan awal: ketiganya menguatkan reputasi sebagai penyair/adib dan penulis; belum cukup untuk menetapkan atau menafikan status faqih/muhaddits/ulama spesialis.
 - Tanggal lahir 608 H dan wafat 696/697 H belum dimasukkan sebagai fakta final; perlu pemeriksaan ulang halaman dan perbedaan riwayat.
 - Langkah berikutnya: telusuri *al-Badr al-Safir* al-Adfuwi; lanjutkan audit sumber biografi dan guru/murid/sama'at/ijazah/karya non-puitis. Perbarui checklist dan catatan setelah setiap tahap.
+
+
+## Lanjutan penelitian fakta biografi al-Bushiri — 2026-12-28
+
+- Membaca langsung al-Badr al-Safir al-Adfuwi, entri no. 402, 2/784–794. Tautan: https://shamela.ws/book/30063/776, /777, /778, /786.
+- Al-Adfuwi menyebut nama lengkap Muhammad bin Sa'id bin Hammad bin Muhsin bin Abdullah al-Sanhaji al-Bushiri, asal Bahsyim, tumbuh di Dallash, dan menilainya «وكان شاعرًا مجيدًا أديبًا».
+- Al-Adfuwi menyebut lahir awal Syawal 608 H dan wafat di al-Bimaristan al-Mansuri, Kairo, pada 695 H. Husn al-Muhadarah al-Suyuti 1/570 menguatkan tanggal 608/695 H.
+- Al-Adfuwi menyebut «أنشدني البوصيري إجازةً» dalam konteks ijazah qasidah/syair. Abu Hayyan berkata «أنشدني البوصيري لنفسه», juga transmisi puisi.
+- Ibn Hajar, al-Durar al-Kaminah 3/333, 4/43, dan 4/472, mencatat transmisi Burdah melalui sama' dari al-Bushiri. Ini transmisi qasidah, bukan periwayatan hadis Nabi. Jangan menyamakan «حدث بالبردة» dengan tahdith hadis.
+- Al-Adfuwi menyebut «وله ديوان شعر» dan penyebaran Burdah di kalangan ahli ilmu dan sastra. Bukti ini menguatkan reputasi sastra, belum membuktikan spesialisasi fikih/hadis.
+- File status, temuan sumber, pemeriksaan keilmuan, catatan perkembangan, konteks chat baru, README, CHANGELOG, dan SESSION_NOTES diperbarui.
+- Langkah berikutnya: audit penuh Fawat al-Wafayat dan al-Wafi bi al-Wafayat, lalu telusuri guru, pendidikan, sama'at hadis, pengajaran/fatwa, dan karya non-puitis. Jangan simpulkan ketiadaan mutlak dari pencarian terbatas.
