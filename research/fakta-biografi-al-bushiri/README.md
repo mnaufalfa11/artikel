@@ -1,70 +1,48 @@
-# Penelitian: Fakta Biografi al-Bushiri
+# Penelitian: Fakta Biografi Muhammad bin Sa'id al-Bushiri
 
-Folder ini mendokumentasikan penelitian independen tentang biografi, latar keilmuan, dan kedudukan ilmiah Muhammad bin Sa'id al-Bushiri (صاحب البردة). Ini adalah arsip penelitian, bukan artikel publikasi dan bukan penilaian final.
+**Objek tunggal:** شرف الدين أبو عبد الله محمد بن سعيد بن حماد الصنهاجي البوصيري، صاحب البردة.
+
+Penelitian ini bertujuan menyusun biografi historis Muhammad bin Sa'id bin Hammad al-Sanhaji al-Bushiri, pengarang Qasidat al-Burdah, serta menguji latar pendidikan dan kedudukan keilmuannya berdasarkan sumber primer.
 
 ## Pertanyaan utama
-
-Apakah al-Bushiri dapat disebut sebagai ulama dalam pengertian ahli ilmu syar'i, atau sumber-sumber biografi yang tersedia lebih kuat menggambarkannya sebagai penyair, sastrawan, dan penulis? Apa bukti pendidikan, guru, murid, periwayatan, karya non-puitis, serta pengakuan ilmiah yang dapat diverifikasi?
+Apa yang dapat dibuktikan tentang pendidikan, guru, penguasaan ilmu syar'i, periwayatan, pengajaran, fatwa, karya, pekerjaan, dan kedudukan ilmiah Muhammad bin Sa'id? Apakah sumber menggambarkannya hanya sebagai penyair/adib, atau juga menunjukkan kapasitas keilmuan lain?
 
 ## Batas penelitian
-
-1. Jangan menjadikan kritik atau penilaian 'Alawi al-Saqqaf sebagai dasar penetapan fakta biografi al-Bushiri.
-2. Utamakan sumber biografi dan tarajim yang lebih awal serta dekat dengan masa hidup al-Bushiri.
-3. Sumber utama penelusuran kitab dilakukan melalui Maktabah Syamilah dengan MCP Shamela; setiap kutipan harus diperiksa pada halaman kitabnya.
-4. Bedakan teks pengarang, kutipan dari tokoh lain, catatan tahqiq, dan komentar peneliti modern.
-5. Bedakan predikat penyair/sastrawan/penulis dari predikat faqih, muhaddits, mufassir, atau ulama yang memiliki spesialisasi syar'i.
-6. Tidak ditemukannya bukti dalam pencarian terbatas tidak membuktikan bahwa bukti itu tidak ada.
-7. Jangan menyimpulkan bahwa al-Bushiri bukan ulama hanya karena satu atau dua biografi ringkas lebih menonjolkan sisi kesusastraannya.
-8. Jangan pula menetapkan statusnya sebagai ulama spesialis hanya berdasarkan syair keagamaan atau pujian umum.
-9. Semua kesimpulan harus menyebutkan jenis bukti, kekuatan bukti, dan keterbatasan korpus yang telah diperiksa.
+1. Objek penelitian hanya Muhammad bin Sa'id bin Hammad al-Sanhaji al-Bushiri, pengarang Burdah.
+2. Jangan mencampuradukkan dirinya dengan Hibatullah bin Ali al-Busiri (w. 598/599 H), Ahmad bin Abi Bakr al-Busiri صاحب مصباح الزجاجة, atau tokoh lain yang memiliki nisbah serupa.
+3. Jangan meneliti biografi, murid, guru, atau jaringan periwayatan Hibatullah. Penyebutan Hibatullah hanya boleh menjadi catatan pembeda identitas apabila diperlukan.
+4. Frasa «أصحاب البوصيري» yang mengarah kepada jaringan Hibatullah tidak relevan sebagai bukti biografi atau jaringan murid Muhammad bin Sa'id. Hentikan cabang penelusuran tersebut.
+5. Sama' atau ijazah atas Qasidat al-Burdah dari Muhammad bin Sa'id tetap relevan sebagai bukti transmisi sastra, tetapi bukan periwayatan hadis Nabi.
+6. Utamakan sumber biografi dan tarajim yang lebih awal serta dekat dengan masa hidup Muhammad bin Sa'id.
+7. Penelusuran kitab diutamakan melalui Maktabah Syamilah dengan MCP Shamela. Periksa teks kitab dan konteksnya, bukan hanya cuplikan hasil pencarian.
+8. Bedakan teks pengarang, kutipan tokoh lain, catatan tahqiq, dan komentar peneliti modern.
+9. Jangan menjadikan kritik 'Alawi al-Saqqaf sebagai dasar penetapan fakta biografi.
+10. Bedakan predikat penyair/sastrawan/penulis dari predikat faqih, muhaddits, mufassir, atau ulama spesialis.
+11. Tidak ditemukannya bukti dalam pencarian terbatas tidak membuktikan bahwa bukti itu tidak ada.
+12. Setiap kesimpulan harus menyebut jenis bukti, kekuatan bukti, dan batas sumber yang telah diperiksa.
 
 ## Peta dokumen
-
 - [Status dan checklist](00-status-penelitian.md)
 - [Inventaris sumber dan temuan biografi awal](01-sumber-dan-temuan-awal.md)
 - [Pemeriksaan latar keilmuan, guru, murid, dan karya](02-pemeriksaan-keilmuan.md)
 - [Catatan perkembangan](catatan-perkembangan.md)
 - [Konteks untuk percakapan baru](konteks-chat-baru.md)
-- [Panduan perintah untuk melanjutkan penelitian](panduan-perintah-chat.md)
+- [Panduan melanjutkan penelitian](panduan-perintah-chat.md)
+- [Audit transmisi Burdah dan penyebutan أصحاب البوصيري](10-audit-jaringan-hadis-dan-sama-burdah.md)
 
 ## Status saat ini
-
-**Audit biografi berjalan.** Enam sumber telah diperiksa pada bagian relevan: *Fawat al-Wafayat*, *al-Wafi bi al-Wafayat*, *Mu'jam al-Shuyukh al-Kabir*, *al-Badr al-Safir*, *al-Durar al-Kaminah*, dan *Husn al-Muhadarah*. Reputasi sebagai penyair/adib dan transmisi Burdah telah didukung. Pemeriksaan pendidikan fikih/hadis dan karya non-puitis belum selesai. Ditemukan bukti sama' langsung Burdah dari Muhammad bin Sa'id. Frasa «أصحاب البوصيري» dalam biografi perawi hadis lebih tepat diidentifikasi sebagai murid-murid Hibatullah al-Busiri (w. 598/599 H), bukan jaringan murid pengarang Burdah.
+Audit biografi berjalan. Sumber yang telah diperiksa mencakup Fawat al-Wafayat, al-Wafi bi al-Wafayat, Mu'jam al-Shuyukh al-Kabir, al-Badr al-Safir, al-Durar al-Kaminah, Husn al-Muhadarah, al-Muqaffa al-Kabir, dan Masalik al-Absar. Reputasi Muhammad bin Sa'id sebagai penyair/adib, pekerjaan di diwan, dan transmisi Burdah telah didukung sumber. Pemeriksaan pendidikan fikih/hadis, guru, pengajaran, fatwa, serta karya nonpuitis masih perlu dilanjutkan.
 
 ## Prinsip pembaruan
+Setiap sesi wajib membaca status dan catatan perkembangan, memeriksa checklist, lalu mengerjakan pertanyaan yang belum terjawab tentang Muhammad bin Sa'id. Catat kutipan Arab persis, terjemahan, identitas tokoh, kitab, jilid/halaman, tautan, konteks, dan batas kesimpulan. Jangan membuat cabang penelitian tentang tokoh homonim setelah identitasnya dipastikan bukan Muhammad bin Sa'id.
 
-Setiap sesi harus memperbarui checklist dan catatan perkembangan. Jangan menandai tahap selesai hanya karena hasil pencarian menemukan nama atau kutipan; baca konteks sumber dan pastikan identitas tokoh yang dimaksud.
-
-
-## Dokumen tambahan
-
-- `03-tahqiq-nama-al-bushiri-dalam-sanad.md` — audit homonim al-Busiri dalam sanad dan tabaqat, termasuk identifikasi Hibatullah bin Ali al-Busiri (w. 599 H).
-
-
-## Dokumen tahqiq terbaru
-- 04 — Tahqiq biografi al-Bushiri dalam al-Adfuwi: teks biografi, tanggal lahir/wafat, ijazah syair, dan kontrol homonim.
-
-- 05 — Audit al-Maqrizi dan homonim nama Muhammad bin Sa'id bin Hammad: perbedaan nasab/tempat/tahun lahir, pekerjaan, wafat, serta perawi bernama serupa.
-
-- 06 — Audit guru dan jaringan transmisi: memisahkan guru al-Bushiri dari penerima ijazah/transmisi syairnya serta menguji penyebutan «البوصيري» dalam sanad orang lain.
-
-- 07 — Tahqiq al-Suyuti dalam *Husn al-Muhadarah*: keterangan lahir/wafat dan perbandingan riwayat tempat lahir Bahsyim versus Dallash.
-
-
-## Dokumen tahqiq terbaru
-- `08-audit-tempat-lahir-dan-pengajaran-quran.md` — perbandingan laporan Bahsyim dan Dallash, serta audit klaim pengajaran Al-Qur'an dan karya non-puitis.
-
-
-## Dokumen tahqiq terbaru
-- `09-audit-masalik-dan-relasi-abu-hayyan.md` — pembacaan Ibn Fadl Allah al-Umari, konteks daftar sastrawan Abu Hayyan, dan kontrol atribusi penyebutan al-Bushiri dalam biografi Ibn Dihya.
-
-- `10-audit-jaringan-hadis-dan-sama-burdah.md` — audit jaringan «أصحاب البوصيري» melalui biografi Ibn al-Dafufi dan bukti sama' langsung Burdah dari pengarangnya.
-
-
-## Pembaruan 2026-12-28: verifikasi «أصحاب البوصيري»
-
-- Dokumen baru: [11-verifikasi-ashab-hibatullah-al-bushiri.md](11-verifikasi-ashab-hibatullah-al-bushiri.md).
-- Bukti langsung bahwa Maki bin Umar bin Ni'mah (548–634 H) mendengar dari Hibatullah al-Busiri terdapat dalam Al-Takmilah al-Mundhiri 3/450–451.
-- Yahya bin Ali al-Misri al-Attar al-Zabadi juga disebut mendengar dari Hibatullah dalam kutipan Al-Istidrāk Ibn Nuqtah yang dicantumkan pada catatan edisi Al-Ikmāl Ibn Makula 4/212.
-- Frasa «أصحاب البوصيري» dalam Tadhkirat al-Huffaz dan biografi Ibn al-Dafuwi paling kuat merujuk kepada jaringan murid Hibatullah (w. 599 H), bukan Muhammad bin Sa'id pengarang Burdah.
-- Dokumen 10 telah ditulis ulang agar tidak lagi mempertahankan kesimpulan lama yang keliru.
+## Dokumen tahqiq yang telah tersedia
+- 03 — Tahqiq nama al-Bushiri dalam sanad dan kontrol homonim.
+- 04 — Tahqiq biografi al-Bushiri dalam al-Adfuwi.
+- 05 — Audit al-Maqrizi dan homonim nama Muhammad bin Sa'id bin Hammad.
+- 06 — Audit guru dan jaringan transmisi.
+- 07 — Tahqiq al-Suyuti dalam Husn al-Muhadarah.
+- 08 — Audit tempat lahir dan klaim pengajaran Al-Qur'an.
+- 09 — Audit Masalik al-Absar dan relasi Abu Hayyan.
+- 10 — Audit transmisi Burdah dan koreksi salah atribusi أصحاب البوصيري.
+- 11 — Catatan koreksi identitas Hibatullah; hanya untuk disambiguasi, bukan cabang penelitian aktif.
