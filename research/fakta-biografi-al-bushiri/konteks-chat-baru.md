@@ -140,3 +140,12 @@ Dokumen baru: `10-audit-jaringan-hadis-dan-sama-burdah.md`.
 - Ibn Hajar, *al-Durar al-Kaminah* 3/333, 4/43, 4/472, mencatat tiga penerima yang meriwayatkan Burdah melalui sama' langsung dari al-Bushiri. Ini transmisi puisi, bukan hadis Nabi.
 - Koreksi posisi: jaringan hadis yang terkait dengan «أصحاب البوصيري» terindikasi; sama' Burdah langsung terbukti; periwayatan hadis langsung oleh Muhammad bin Sa'id dan status muhaddits spesialis belum terbukti.
 - Jangan mengulang kesimpulan mutlak bahwa tidak ada jaringan hadis yang terkait dengannya. Tetap bedakan jaringan pengikut/lingkaran, guru langsung, dan transmisi puisi.
+
+
+## Koreksi terbaru — identitas «أصحاب البوصيري» (2026-12-28)
+
+- Jangan gunakan lagi frasa «ومن بعدهم من أصحاب البوصيري» dalam biografi Ibn al-Dafuwi sebagai bukti jaringan murid hadis Muhammad bin Sa'id صاحب البردة.
+- Dalam konteks ini, «أصحاب البوصيري» sangat mungkin murid-murid Hibatullah Abu al-Qasim al-Busiri (w. 598/599 H), muhaddits dan musnid Mesir.
+- Bukti: al-Dhahabi, *Tadhkirat al-Huffaz* 4/188, https://shamela.ws/book/1583/982, menyebut Abu Isa Abdullah bin Abd al-Wahid sebagai «خاتمة أصحاب البوصيري» dalam konteks huffaz; al-Subki, *Tabaqat al-Shafi'iyyah al-Kubra* 1/43–44, https://shamela.ws/book/6739/39–40, menyajikan sanad hadis melalui Hibatullah bin Ali al-Busiri.
+- Ibn al-Dafuwi lahir 620 H, tetapi dapat menerima dari murid Hibatullah yang masih hidup pada masanya. Jadi kronologi tidak mengalihkan referen al-Bushiri kepada Muhammad bin Sa'id.
+- Sama' Burdah dari Muhammad bin Sa'id tetap bukti transmisi sastra saja.
