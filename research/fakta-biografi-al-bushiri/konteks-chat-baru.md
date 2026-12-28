@@ -56,3 +56,17 @@ Tanggal lahir 608 H dan wafat 695 H dikuatkan oleh al-Adfuwi dan al-Suyuti. Al-A
 ## Catatan terbaru: kontrol homonim sanad
 
 Ditemukan tokoh lain bernama Abu al-Qasim Hibatullah bin Ali bin Mas'ud al-Ansari al-Busiri, wafat 599 H. Ia muncul dalam sanad hadis pada *Tabaqat al-Syafi'iyyah* dan *Mu'jam al-Shuyukh* al-Dhahabi. Ia bukan Muhammad bin Sa'id al-Bushiri صاحب البردة yang lahir 608 H. Frasa «أصحاب البوصيري» dalam biografi ahli hadis yang diperiksa merujuk kepada jaringan periwayatan al-Busiri lebih awal; jangan gunakan sebagai bukti bahwa penyair Burdah adalah guru hadis. Lihat `03-tahqiq-nama-al-bushiri-dalam-sanad.md`.
+
+
+## Posisi terbaru penelitian — 2026-12-28
+
+Dokumen terbaru: 04 — tahqiq biografi al-Adfuwi dan kontrol homonim di dalam al-Badr al-Safir.
+
+- Entri 402, 2/784–785 dan 794: https://shamela.ws/book/30063/776, /777, /786.
+- Nama lengkap: محمد بن سعيد بن حماد بن محسن بن عبد الله الصنهاجي المحتد، الشرف البوصيري.
+- Lahir Selasa awal Syawal 608 H; wafat di al-Bimaristan al-Mansuri, Kairo, tahun 695 H.
+- Al-Adfuwi menyebut «وكان شاعرًا مجيدًا أديبًا».
+- «أنشدني البوصيري إجازة» adalah ijazah transmisi syair, bukan hadis. Abu Hayyan juga meriwayatkan puisinya.
+- Dua penyebutan al-Bushiri sebagai guru hadis pada biografi orang yang wafat 502 H dan lahir 557/558 H tidak mungkin merujuk kepada penyair Burdah yang lahir 608 H.
+
+Langkah berikutnya: identifikasi guru Muhammad bin Sa'id dari sumber yang menyebut nama lengkapnya, verifikasi kronologi tiap guru, lalu cari bukti pengajaran, fatwa, sama'at/ijazat hadis, dan karya non-puitis. Jangan mengubah ijazah syair menjadi ijazah hadis atau menyimpulkan ketiadaan mutlak dari pencarian terbatas.
