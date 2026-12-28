@@ -229,3 +229,12 @@ Berkas yang diperbarui:
 - Audit klaim bahwa al-Bushiri mengajar Al-Qur'an kepada anak-anak belum menemukan bukti yang jelas mengidentifikasi penyair Burdah sebagai pengajar. Pencarian frasa persis dan pencarian pada sumber biografi relevan tidak boleh ditafsirkan sebagai bukti mutlak ketiadaan.
 - Belum ditemukan karya non-puitis yang aman diatribusikan kepada Muhammad bin Sa'id صاحب البردة.
 - Langkah berikutnya: lacak sumber awal yang digunakan al-Maqrizi/al-Suyuti untuk Dallash; cari bukti pendidikan/pengajaran dan karya non-puitis dari sumber yang menyebut nama lengkapnya; terus kontrol homonim.
+
+
+## Serah-terima penelitian al-Bushiri — *Masalik al-Absar* dan Abu Hayyan (2026-12-28)
+
+- Dokumen baru: `research/fakta-biografi-al-bushiri/09-audit-masalik-dan-relasi-abu-hayyan.md`.
+- Ibn Fadl Allah al-Umari, *Masalik al-Absar* 18/232–235: https://shamela.ws/book/30189/6507–6510. Teks utama menyebut «محمد بن سعيد الدلاصي ثم البوصيري», penyair dengan pujian nabawi/Burdah, serta pegawai di diwan kesultanan. Catatan kaki editor yang menyebut Bahsyim bukan ucapan langsung al-Umari.
+- Pengantar tahqiq *al-Muntakhab min Hadith Shuyukh Baghdad* (dinisbatkan kepada Abu Hayyan), halaman 40–41: https://shamela.ws/book/30100/36–37. Nama al-Bushiri tercantum di bawah «وممن كتبت عنهم من مشاهير الأدباء», yaitu kelompok sastrawan yang darinya Abu Hayyan menulis/mengambil bahan sastra, bukan daftar guru sama'/qira'ah. Jangan simpulkan sanad hadis.
+- Al-Dhahabi, *Tadhkirat al-Huffaz* 4/143: https://shamela.ws/book/1583/937, menyebut Ibn Dihya mendengar dari «البوصيري» tanpa nama lengkap/kunyah. Identitas tidak terkunci; karena ada tokoh Hibatullah al-Busiri yang lebih awal, jangan gunakan sebagai bukti bahwa penyair Burdah adalah guru hadis.
+- Kesimpulan: status penyair/adib dan pegawai diwan semakin kuat; klaim mengajar Al-Qur'an, guru fikih/hadis, periwayatan hadis Nabi, fatwa, dan karya non-puitis masih belum terverifikasi.
