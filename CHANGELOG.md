@@ -216,3 +216,12 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 - Mencatat pekerjaan penulisan diwan/administrasi dan wafat 695 H.
 - Memisahkan perawi bernama serupa, Abu Salim al-Juludi dan Abu Ishaq al-Ansari al-Harrani, dari penyair Burdah.
 - Menambahkan dokumen 05-audit-al-maqrizi-dan-homonim-nama.md dan memperbarui status, catatan perkembangan, konteks chat baru, README, serta SESSION_NOTES.
+
+
+## 2026-12-28
+
+### Audit guru dan jaringan transmisi al-Bushiri
+- Membaca langsung al-Adfuwi, al-Safadi, Ibn Shakir, dan al-Dhahabi untuk mengidentifikasi apakah ada guru fikih/hadis/qiraat al-Bushiri yang disebut eksplisit.
+- Mengidentifikasi jalur transmisi syair melalui Sadr al-Din al-Maydomi, Abu Hayyan, dan Qadi Tripoli Ahmad bin Abi Bakr; tidak mengubahnya menjadi sanad hadis atau daftar guru al-Bushiri.
+- Menguji penyebutan «البوصيري» sebagai guru hadis dalam entri lain al-Adfuwi dan memisahkan homonim/jaringan perawi lebih awal.
+- Menambahkan dokumen 06-audit-guru-dan-jaringan-transmisi.md dan memperbarui README, status, catatan perkembangan, konteks chat baru, serta SESSION_NOTES.
