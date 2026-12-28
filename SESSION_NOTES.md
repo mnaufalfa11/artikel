@@ -174,3 +174,15 @@ Berkas yang diperbarui:
 - *Tabaqat al-Syafi'iyyah* 1/43 dan *Mu'jam al-Shuyukh* al-Dhahabi 1/114 memuat Hibatullah/Abu al-Qasim al-Busiri dalam sanad. *Al-Nujum al-Zahirah* 6/182 memberikan identitas dan tahun wafat 599 H.
 - *Mu'jam al-Shuyukh* 1/106 dan *Tarikh al-Islam* 52/244 menyebut jaringan «أصحاب البوصيري» dalam biografi ahli hadis. Ini bukan bukti bahwa penyair Burdah adalah guru hadis.
 - Status Muhammad bin Sa'id tetap terbuka; bukti spesialisasi fikih/hadis belum ditemukan dalam sumber yang diperiksa.
+
+
+## Serah-terima penelitian biografi al-Bushiri — 2026-12-28
+
+- Proyek: research/fakta-biografi-al-bushiri/ pada mnaufalfa11/artikel.
+- Audit al-Adfuwi: al-Badr al-Safir, entri 402, 2/784–785 dan 2/794. Rujukan: https://shamela.ws/book/30063/776, /777, /786.
+- Al-Adfuwi mencatat Muhammad bin Sa'id bin Hammad bin Muhsin bin Abdullah al-Sanhaji al-Bushiri lahir Selasa awal Syawal 608 H di Bahsyim, tumbuh di Dallash, menetap di Kairo, dan wafat 695 H di al-Bimaristan al-Mansuri.
+- «أنشدني البوصيري إجازة» adalah ijazah untuk meriwayatkan qasidah. Abu Hayyan juga menyampaikan syair al-Bushiri. Jangan menyebut ini ijazah atau periwayatan hadis.
+- Dua entri lain dalam al-Adfuwi menyebut al-Bushiri sebagai guru hadis, tetapi satu tokohnya wafat 502 H dan satu lagi lahir 557/558 H. Keduanya mendahului kelahiran penyair Burdah pada 608 H, sehingga merupakan homonim.
+- Dokumen baru: 04-tahqiq-biografi-al-adfuwi.md. Dokumen kontrol homonim 03 diperluas. README, status, catatan perkembangan, konteks chat baru, dan CHANGELOG diperbarui.
+- Posisi penelitian: reputasi sebagai penyair/adib dan transmisi sastra terbukti kuat. Status sebagai faqih/muhaddits spesialis, pengajar, atau mufti belum terbukti dari bukti yang diperiksa; jangan menyimpulkan ketidakadaan mutlak.
+- Langkah berikutnya: telusuri guru yang disebut eksplisit dalam sumber yang menyebut nama lengkap Muhammad bin Sa'id; uji kronologi; periksa karya non-puitis, jabatan ilmiah, fatwa, dan sama'at/ijazat hadis yang benar-benar dinisbatkan kepadanya.
