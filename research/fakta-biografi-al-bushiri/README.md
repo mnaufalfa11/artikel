@@ -30,9 +30,12 @@ Apa yang dapat dibuktikan tentang pendidikan, guru, penguasaan ilmu syar'i, peri
 - [Panduan melanjutkan penelitian](panduan-perintah-chat.md)
 - [Audit transmisi Burdah dan penyebutan أصحاب البوصيري](10-audit-jaringan-hadis-dan-sama-burdah.md)
 - [Audit ṭabaqāt Syafi‘iyyah](12-audit-tabaqat-syafiiyyah.md)
+- [Audit nasab, asal geografis, dan aktivitas administratif](15-audit-nasab-asal-geografis-dan-aktivitas-administratif.md)
 
 ## Status saat ini
 Audit biografi berjalan. Sumber yang telah diperiksa mencakup Fawat al-Wafayat, al-Wafi bi al-Wafayat, Mu'jam al-Shuyukh al-Kabir, al-Badr al-Safir, al-Durar al-Kaminah, Husn al-Muhadarah, al-Muqaffa al-Kabir, dan Masalik al-Absar. Reputasi Muhammad bin Sa'id sebagai penyair/adib, pekerjaan di diwan, dan transmisi Burdah telah didukung sumber. Pemeriksaan pendidikan fikih/hadis, guru, pengajaran, fatwa, serta karya nonpuitis masih perlu dilanjutkan.
+
+**Temuan terbaru:** al-Adfuwi menyebut Bahsyim sebagai tempat lahir dan Dallash sebagai tempat tumbuh; al-Suyuti menyebut Dallash sebagai tempat lahir; Ibn Shakir menyebut asal kedua orang tua dari Abu Sir dan Dallash serta variasi nisbah al-Dallashiri. Keterangan-keterangan ini harus dipisahkan; tempat lahir masih diperselisihkan. Ibn Shakir dan al-Safadi juga menyebut pekerjaan penulisan/administrasi al-Bushiri di al-Sharqiyyah, Bilbeis. Rincian dan batas kesimpulan ada pada dokumen 15.
 
 ## Prinsip pembaruan
 Setiap sesi wajib membaca status dan catatan perkembangan, memeriksa checklist, lalu mengerjakan pertanyaan yang belum terjawab tentang Muhammad bin Sa'id. Catat kutipan Arab persis, terjemahan, identitas tokoh, kitab, jilid/halaman, tautan, konteks, dan batas kesimpulan. Jangan membuat cabang penelitian tentang tokoh homonim setelah identitasnya dipastikan bukan Muhammad bin Sa'id.
@@ -47,7 +50,8 @@ Setiap sesi wajib membaca status dan catatan perkembangan, memeriksa checklist, 
 - 09 — Audit Masalik al-Absar dan relasi Abu Hayyan.
 - 10 — Audit transmisi Burdah dan koreksi salah atribusi أصحاب البوصيري.
 - 11 — Catatan koreksi identitas Hibatullah; hanya untuk disambiguasi, bukan cabang penelitian aktif.
-
+- 12 — Audit ṭabaqāt Syafi‘iyyah.
+- 15 — Audit nasab, asal geografis, dan aktivitas administratif.
 
 ## Inventaris sumber daring
 - [13 — Inventaris sumber daring tentang Muhammad bin Sa'id al-Bushiri](13-inventaris-sumber-daring.md): daftar awal ensiklopedia, artikel akademik, situs institusi, katalog manuskrip, portal populer, dan repositori; setiap klaim perlu diverifikasi.
