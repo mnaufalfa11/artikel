@@ -298,3 +298,91 @@ Karena itu, berita-berita Al-Qur’an tentang berbagai peristiwa ...
 5. Penjelasan tentang huruf *sīn* (س) sebagai penanda masa depan merupakan keterangan pengarang. Pada tahap verifikasi, contoh-contoh ayat yang dimaksud perlu diperiksa satu per satu.
 6. Pengarang menggunakan istilah “tabir tempat” ketika membahas penyingkapan isi batin manusia. Terjemahan mempertahankan kerangka istilah tersebut agar alur argumentasinya tidak diubah.
 7. Klaim bahwa ilmu pengetahuan belum mampu menjangkau rahasia batin manusia adalah pernyataan pengarang dalam konteks argumentasinya, bukan kesimpulan ilmiah yang diverifikasi oleh penerjemah.
+
+
+### Page_id 16
+
+Berita tentang peristiwa-peristiwa yang akan datang itu menyentuh langsung persoalan keimanan dan dapat mengguncang agama sampai ke dasarnya, terutama jika ternyata apa yang diramalkan Al-Qur’an tidak benar.
+
+Karena itu, pihak yang menyampaikan Al-Qur’an harus benar-benar mengetahui bahwa peristiwa tersebut akan terjadi pada masa depan. Siapakah manusia yang mampu memastikan apa yang akan terjadi pada dirinya satu jam mendatang? Apalagi jika yang dibicarakan adalah beberapa hari atau beberapa tahun kemudian?
+
+Jawabannya: tidak seorang pun. Kemampuan manusia dalam menentukan dan mengendalikan peristiwa sangat terbatas. Masa depan dan tempat-tempat yang belum dijangkaunya tertutup dari pengetahuan manusia.
+
+Misalnya, jika saya mengatakan bahwa setahun lagi saya akan membangun sebuah gedung di tempat ini, saya tidak dapat menjamin bahwa saya masih hidup satu jam dari sekarang. Karena itu, saya tidak dapat memastikan apakah saya akan berada di tempat tersebut atau tidak.
+
+Kedua, pemerintah, misalnya, mungkin saja membangun rumah sakit di tempat ini. Atau mungkin di tempat ini akan didirikan pasar atau dibangun jalan. Jadi, saya tidak dapat memastikan sesuatu yang bersifat material akan terjadi setelah suatu rentang waktu tertentu.
+
+Akan tetapi, pihak yang mampu menyatakan hal itu dengan pasti adalah pihak yang memiliki kekuasaan untuk mewujudkannya. Dialah yang dapat memastikan bahwa sesuatu akan terjadi setelah jangka waktu tertentu. Yang memiliki kemampuan tersebut adalah Allah Yang Mahatinggi.
+
+Jika yang dibicarakan adalah peristiwa yang akan terjadi ribuan tahun kemudian, hal itu berada di luar kemampuan seluruh manusia. Al-Qur’an telah memberitakan apa yang akan terjadi beberapa tahun kemudian dan apa yang akan terjadi ribuan tahun kemudian. Yang menyampaikan berita tersebut adalah Zat Yang Mahakuasa dan mengetahui dengan pasti bahwa hal itu akan terjadi, yaitu Allah Yang Mahatinggi.
+
+Perhatikan firman Allah:
+
+“Golongan itu pasti akan dikalahkan dan mereka akan berbalik mundur.”
+
+Surah Al-Qamar ini turun di Makkah, ketika kaum Muslimin masih sedikit dan berada dalam keadaan lemah. Bahkan, Umar bin al-Khaththab pernah berkata, “Pasukan mana yang akan dikalahkan itu, sementara kita sendiri tidak mampu melindungi diri?”
+
+Dengan demikian, Al-Qur’an meramalkan bahwa Islam akan menang di Makkah.
+
+### Page_id 17
+
+Al-Qur’an memberitakan bahwa kelompok orang yang berkumpul untuk memerangi Islam di Makkah itu akan dikalahkan dan berbalik mundur. Kapan berita itu disampaikan? Pada saat kaum Muslimin masih sedikit, lemah, dan tidak mampu melindungi diri mereka sendiri.
+
+Al-Qur’an menyampaikan berita tersebut sebagai suatu kepastian, dengan keyakinan bahwa Allah yang menyampaikan firman itu akan mewujudkannya.
+
+Setelah itu, kita menemukan hal yang mengagumkan. Al-Walid bin al-Mughirah, musuh Islam yang sangat keras, terkenal karena kesombongan, sikap membangkang, dan keras kepalanya. Al-Qur’an menyatakan tentang orang ini:
+
+“Kelak akan Kami beri tanda pada belalainya.”
+
+Artinya, ia akan terbunuh setelah menerima pukulan pada hidungnya. Bahkan, Al-Qur’an menyebutkan letak pukulan tersebut. Kemudian, dalam Perang Badar, kita melihat bahwa ia benar-benar diberi tanda pada belalainya, yakni dipukul pada hidungnya.
+
+Siapakah yang mampu menentukan letak dan tempat suatu pukulan? Siapakah yang mampu memastikan apa yang akan terjadi bahkan satu jam kemudian?
+
+### Peristiwa Masa Depan dan Tantangan Al-Qur’an
+
+Selanjutnya, kita beralih kepada ayat yang lain. Rasulullah ﷺ datang dan membacakan:
+
+“Binasalah kedua tangan Abu Lahab dan benar-benar binasalah dia. Tidaklah berguna baginya hartanya dan apa yang dia usahakan. Kelak dia akan masuk ke dalam api yang bergejolak. Begitu pula istrinya, pembawa kayu bakar, yang di lehernya terdapat tali dari sabut.”
+
+Ini adalah ayat-ayat Al-Qur’an. Tentang siapa ayat-ayat ini berbicara? Tentang paman Rasulullah sendiri. Tentang siapa lagi? Tentang musuh Islam.
+
+Bukankah Abu Lahab dapat menggunakan ayat ini untuk memerangi Islam? Bukankah ia dapat menjadikannya senjata untuk menyerang Al-Qur’an dan agama ini?
+
+Ayat tersebut menyatakan kepadanya, “Wahai Abu Lahab, engkau akan mati dalam keadaan kafir dan musyrik, dan engkau akan disiksa di dalam neraka.”
+
+Sebenarnya, cukup bagi Abu Lahab untuk mendatangi kelompok Muslim mana pun lalu berkata, “Aku bersaksi bahwa tidak ada tuhan selain Allah dan aku bersaksi bahwa Muhammad adalah utusan Allah.”
+
+### Page_id 18
+
+Ia dapat mengucapkan kalimat itu dengan berpura-pura dan untuk mencari muka. Kemudian ia berdiri di tengah-tengah mereka dan berkata, “Muhammad telah memberitahukan kepada kalian bahwa aku akan mati dalam keadaan kafir. Ia mengatakan bahwa berita ini disampaikan kepadanya dari Allah. Sekarang aku menyatakan keislamanku untuk membuktikan kepada kalian bahwa Muhammad adalah pendusta.”
+
+Seandainya Abu Lahab memiliki sedikit saja kecerdasan, menurut pengarang, ia dapat melakukan hal tersebut. Akan tetapi, bahkan pemikiran seperti itu tidak berani terlintas dalam benaknya. Ia tetap kafir dan musyrik, lalu meninggal dalam keadaan kafir.
+
+Ramalan bahwa Abu Lahab akan mati dalam keadaan kafir bukanlah perkara yang mudah dipastikan. Banyak orang musyrik yang kemudian memperoleh petunjuk dan masuk Islam, seperti Khalid bin al-Walid, Amr bin al-Ash, Umar bin al-Khaththab, dan yang lainnya. Mereka sebelumnya musyrik, kemudian masuk Islam.
+
+Lalu, bagaimana mungkin dapat diramalkan bahwa Abu Lahab secara khusus tidak akan masuk Islam, bahkan sekadar berpura-pura, dan bahwa ia akan meninggal dalam keadaan kafir?
+
+Di sinilah letak kemukjizatannya: Al-Qur’an memberitakan apa yang akan dilakukan oleh seorang musuh dan menantangnya dalam perkara yang sebenarnya berada dalam wilayah pilihan manusia. Abu Lahab sebenarnya dapat saja mengucapkan pernyataan keislaman itu. Namun, terdapat kepastian bahwa hal tersebut tidak akan terjadi.
+
+Mengapa? Karena Zat yang menurunkan Al-Qur’an mengetahui bahwa gagasan untuk mendustakan Al-Qur’an dengan cara seperti itu tidak akan muncul dalam pikiran Abu Lahab.
+
+Adakah kemukjizatan yang lebih besar daripada ini?
+
+Setelah itu, kita beralih kepada persoalan kedua: apa yang dibawa Al-Qur’an selain berita tentang peperangan pada masa itu, dan apa yang dibawanya bagi bangsa-bangsa selain Arab serta seluruh dunia setelah masa tersebut?
+
+Dengan kata lain, berita apa yang dibawa Al-Qur’an mengenai hukum-hukum Allah di bumi dan ketentuan-ketentuan-Nya, yang pada masa turunnya Al-Qur’an maupun sesudahnya masih merupakan perkara gaib bagi seluruh umat manusia?
+
+Contohnya sangat banyak dan ruang pembahasan tidak memungkinkan untuk menguraikan semuanya. Namun, saya akan berusaha menjelaskan sejumlah contoh yang berkaitan dengan kemukjizatan Al-Qur’an pada masa turunnya, khususnya yang ditujukan kepada bangsa-bangsa selain Arab.
+
+Pada masa itu terdapat dua bangsa besar dengan dua imperium besar di sekitar Jazirah Arab ...
+
+**[Teks berlanjut pada page_id 19; kalimat terakhir belum selesai.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Ayat `سيهزم الجمع ويولون الدبر` merujuk pada QS. Al-Qamar [54]: 45.
+2. Ayat `سنسمه على الخرطوم` merujuk pada QS. Al-Qalam [68]: 16.
+3. Kutipan Surah Al-Masad pada page_id 17–18 adalah QS. Al-Masad [111]: 1–5.
+4. Uraian tentang Al-Walid bin al-Mughirah dan Perang Badar diterjemahkan sebagai argumentasi pengarang. Rincian sejarah dan identifikasi peristiwa perlu diperiksa tersendiri sebelum dijadikan keterangan historis dalam edisi akhir.
+5. Kisah hipotetis tentang Abu Lahab yang dapat berpura-pura masuk Islam merupakan ilustrasi argumentatif pengarang. Jangan mengubahnya menjadi laporan bahwa Abu Lahab pernah benar-benar melakukan tindakan tersebut.
+6. Nama tokoh pada bagian ini ditransliterasikan sebagai Al-Walid bin al-Mughirah, Abu Lahab, Khalid bin al-Walid, Amr bin al-Ash, dan Umar bin al-Khaththab. Konsistensi ejaan akan diperiksa pada penyuntingan akhir.
