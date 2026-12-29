@@ -130,3 +130,5 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - `style.css` cache version dinaikkan menjadi `v=9`.
 - Commit konsolidasi CSS `cda9f6d5754a8e46132eb37c6a134ef45a4eee5a`; penyesuaian kolom footer `04fcd31e206bf08c2ccca7d583b538e7fdeffe23`; cache HTML `23eb0103478788ee3c912c50add0207aa725988b`.
 - Pemeriksaan struktur: kurung kurawal seimbang. Belum ada parser CSS eksternal atau uji browser otomatis; validasi visual tetap diperlukan, terutama footer navigasi artikel.
+- Koreksi akhir konsolidasi: aturan breakpoint khusus <=340px dipertahankan kembali dalam sumber final; commit tambahan `442c77ec0848f702a853fd1e0f510b843365f3a7`. GitHub raw `main/style.css` mengonfirmasi dua blok override akhir sudah tidak ada dan aturan <=340px tetap tersedia.
+- Saat pemeriksaan terakhir, GitHub Pages masih menyajikan HTML/CSS versi sebelumnya (belum memanggil `style.css?v=9`); jangan nyatakan konsolidasi sudah tampil publik sebelum cache/deployment terbarui.
