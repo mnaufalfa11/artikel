@@ -295,3 +295,13 @@ Catatan perubahan proyek Artikel. Entri terbaru diletakkan paling atas.
 Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab khusus **Riwayat Pendidikan dan Pembentukan Intelektual**, dengan rincian pendidikan awal, tempat/majelis belajar, register guru individual, matriks guru per disiplin, kurikulum/kitab yang dipelajari, metode tahammul dan transmisi, sanad hadis, pendidikan bahasa-sastra, hubungan tasawuf/Shadhiliyyah, aktivitas mengajar, murid, manuskrip/sama'at/ijazat, kronologi pendidikan, dan batas bukti. Ditambahkan standar pencatatan setiap guru, kategori bukti hubungan guru-murid, protokol pencarian, serta daftar pertanyaan penelitian wajib. Hubungan spiritual, patronase, dan ijazah Burdah tidak boleh otomatis disamakan dengan hubungan guru-murid dalam ilmu agama.
 
 **Tugas prioritas berikutnya:** lakukan audit sumber klasik di Maktabah Syamilah untuk menemukan bukti eksplisit tentang guru dan pendidikan Muhammad bin Sa'id sendiri; jangan mengisi nama guru dari dugaan atau mengutip ensiklopedia modern sebagai fakta tanpa melacak sumber awalnya.
+
+## 2026-12-29 — Pembenahan identitas dan dokumentasi situs
+
+- Menyeragamkan deskripsi situs sebagai kumpulan tulisan keislaman dan dokumentasi teknis; nama koleksi **Tutorial** tetap dipertahankan.
+- Menghapus penyebutan identitas lama “Arsip Tutorial” dari antarmuka, komentar stylesheet, dan dokumentasi yang diperiksa.
+- Memperbarui README agar menjelaskan lokasi konten dan indeks yang benar.
+- Memperbaiki panduan penambahan dokumen agar menggunakan `articles/index.json`, bukan `docs/index.json`, serta menjelaskan pemisahan folder `articles/` dan `docs/`.
+- Menyeragamkan metadata penulis pada artikel Adab Menuntut Ilmu dan dokumentasi MCP Shamela.
+- Audit ini belum mencakup pengujian visual langsung di browser; validasi fungsional dan audit menyeluruh metadata masih menjadi pekerjaan berikutnya.
+
