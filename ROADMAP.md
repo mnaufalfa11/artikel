@@ -108,3 +108,10 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [x] Pemeriksaan struktur katalog: 12 artikel, ID dan path unik, metadata index/frontmatter konsisten pada field yang diperiksa.
 - [ ] Validasi visual/overflow pada 320px, 390px, 768px, dan 1440px tetap terbuka karena screenshot otomatis belum dapat diperiksa sebagai gambar.
 - [ ] Konsolidasi selector CSS berulang tetap ditunda sampai baseline visual dapat diperiksa.
+
+## Perbaikan navigasi artikel mobile (2026-12-29)
+- [x] Mengidentifikasi kartu navigasi artikel menyempit pada screenshot ponsel.
+- [x] Menyeimbangkan lebar kedua kolom footer dan menghapus batas maksimum kartu yang menyebabkan penyusutan.
+- [x] Menumpuk kartu Sebelumnya/Selanjutnya secara vertikal pada viewport <=600px agar judul memperoleh lebar penuh.
+- [ ] Verifikasi hasil pada GitHub Pages dan ponsel pengguna.
+- [ ] Uji tampilan desktop ditunda sampai pengguna menggunakan komputer.
