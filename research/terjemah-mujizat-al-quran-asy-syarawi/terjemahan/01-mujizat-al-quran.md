@@ -134,3 +134,78 @@ Orang yang terkena sihir tidak tunduk kepada penyihir atas kehendaknya sendiri. 
 4. Pada page_id 9 terdapat kemungkinan salah ketik pada `أداد` (konteks menghendaki `ازداد`) dan `الغناية` (konteks menghendaki `العناية`). Terjemahan mengikuti makna kontekstual; redaksi perlu dibandingkan dengan cetakan.
 5. Uraian mengenai mushaf di Jerman, Jepang, dan Italia merupakan contoh yang dikemukakan pengarang. Kebenaran rincian historisnya belum diverifikasi secara terpisah.
 6. Pernyataan bahwa kitab-kitab sebelum Al-Qur’an berada dalam tanggung jawab pemeliharaan manusia merupakan argumentasi pengarang pada bagian ini. Jangan mengubahnya menjadi kesimpulan penerjemah tanpa pembahasan sumber tersendiri.
+
+
+### Page_id 10
+
+Orang yang terkena sihir tidak akan datang kepada penyihir atas kehendaknya sendiri untuk berkata, “Aku akan mempercayai sihir ini dan mendustakan sihir yang lain.” Sebaliknya, orang yang terkena sihir kehilangan kehendak bebasnya di hadapan penyihir.
+
+Maka, ketika kalian mengatakan bahwa Muhammad adalah penyihir, sementara kalian sendiri tidak beriman kepadanya, hal itu menunjukkan bahwa tuduhan kalian tidak benar.
+
+Kemudian mereka mengatakan bahwa beliau adalah penyair. Padahal Muhammad tidak pernah menggubah syair sepanjang hidupnya, dan kalian mengetahui hal itu. Mengapa tiba-tiba kalian menuduhnya sebagai penyair?
+
+Setelah itu mereka mengatakan bahwa beliau gila. Apakah orang gila memiliki akhlak seperti seseorang yang kalian kenal, sementara kalian sendiri tidak tahu apa yang akan dilakukannya pada menit berikutnya? Apakah orang gila memiliki akhlak yang agung seperti Nabi ﷺ, yang kalian kenal betul akhlaknya dan sebelum diangkat menjadi rasul kalian juluki sebagai al-Amin?
+
+Yang sebenarnya terjadi adalah mereka terpesona dan terperanjat. Mereka adalah para penguasa dan tokoh besar dalam bidang balaghah dan kefasihan, tetapi mereka dihadapkan pada perkataan yang membuat mereka tidak berdaya. Mereka kebingungan. Mereka berkata, “Penyihir!” Mereka berkata, “Orang gila!” Mereka melontarkan berbagai tuduhan yang tidak masuk akal. Karena begitu kuatnya keterkejutan yang mereka alami, mereka kehilangan argumentasi dan nalar.
+
+Al-Qur’an terus melanjutkan tantangannya agar mereka mendatangkan sesuatu yang serupa dengannya. Kemudian tantangan itu ditingkatkan dengan meminta mereka mendatangkan sepuluh surah. Setelah itu tantangannya ditingkatkan lagi dengan meminta mereka mendatangkan satu surah yang serupa dengannya.
+
+Inilah bentuk kemukjizatan Al-Qur’an yang pertama: sebuah mukjizat yang menantang kaum yang kepadanya Al-Qur’an diturunkan melalui bidang yang menjadi keunggulan mereka.
+
+Namun, tantangan Al-Qur’an dan kemukjizatannya tidak hanya ditujukan kepada bangsa Arab. Tantangan itu berlaku bagi seluruh dunia. Karena itu, kemukjizatan bahasa Al-Qur’an merupakan tantangannya kepada bangsa Arab dalam bidang yang mereka kuasai. Akan tetapi, tantangan tersebut tidak hanya ditujukan kepada bangsa Arab. Al-Qur’an diturunkan bagi seluruh bangsa dan seluruh bahasa. Lalu, di manakah bentuk tantangannya bagi bangsa-bangsa selain Arab?
+
+Kitab ini akan tetap ada hingga hari kiamat. Karena itu, ia harus memuat mukjizat bagi seluruh dunia, pada setiap zaman dan tempat.
+
+### Page_id 11
+
+Dari sini kita memahami bahwa Al-Qur’an memiliki berbagai kemukjizatan: pada saat diturunkan, selama proses penurunannya, dan setelah penurunannya. Kemukjizatan itu terus berlangsung hingga hari ini dan akan terus berlangsung sampai hari kiamat, untuk memperlihatkan kepada kita tanda-tanda kekuasaan Allah di bumi.
+
+### Al-Qur’an Menyingkap Tabir Perkara Gaib
+
+Ketika Al-Qur’an datang, ia menantang manusia dalam banyak perkara. Tantangan yang pertama adalah bahwa Al-Qur’an menyingkap tabir perkara gaib, yaitu tabir yang membatasi manusia dari pengetahuan tentang waktu dan tempat.
+
+Bagaimana hal itu terjadi? Tabir perkara gaib ada tiga. Pertama, tabir tempat: berbagai peristiwa terjadi pada saat yang sama, tetapi saya tidak mengetahui apa pun tentangnya karena peristiwa itu berlangsung di tempat lain, sementara saya berada di tempat yang berbeda.
+
+Kemudian ada tabir masa lalu, yaitu sesuatu yang telah tertutup oleh waktu yang telah berlalu sehingga saya tidak menyaksikannya. Ada pula tabir masa depan, yaitu sesuatu yang akan terjadi esok hari, tetapi tertutup dari pengetahuan saya karena berada di masa depan.
+
+Dengan demikian, tabir perkara gaib ada tiga: tabir tempat, tabir masa lalu, dan tabir masa depan.
+
+Jika kita membaca Al-Qur’an, kita akan mendapati bahwa Al-Qur’an menyingkap tabir masa lalu. Al-Qur’an memberitahukan kepada kita apa yang terjadi pada umat-umat terdahulu, meriwayatkan kisah para rasul sebelumnya, dan menceritakan berbagai hal yang tidak diketahui siapa pun.
+
+Siapakah yang menyampaikan berita itu? Seorang nabi yang ummi, yang tidak membaca dan tidak menulis. Ia menceritakan rahasia masa lalu dan menantang orang-orang yang mendustakannya. Allah telah menyingkap baginya tabir masa lalu.
+
+### Page_id 12
+
+Cukuplah kita membaca ungkapan-ungkapan Al-Qur’an yang berbunyi, “Engkau tidak berada di sana ... engkau tidak berada di sana ... engkau tidak berada di sana ...” untuk mengetahui betapa banyak berita tentang perkara gaib masa lalu yang Allah sampaikan kepada Rasul-Nya.
+
+“Engkau tidak berada di sisi barat ketika Kami menetapkan keputusan kepada Musa.”
+
+“Engkau tidak berada di sisi mereka ketika mereka melemparkan pena-pena mereka untuk menentukan siapa di antara mereka yang akan memelihara Maryam.”
+
+Artinya, wahai Muhammad, engkau tidak berada di sana. Akan tetapi, Allah-lah yang memberitahukan hal itu kepadamu dan menyingkap tabir masa lalu bagimu.
+
+“Engkau tidak tinggal bersama penduduk Madyan untuk membacakan ayat-ayat Kami kepada mereka. Engkau juga tidak berada di sisi barat ketika Kami menetapkan perintah kepada Musa, dan engkau tidak berada di sisi Gunung Thur ketika Kami menyeru. Akan tetapi, semua itu merupakan rahmat dari Tuhanmu.”
+
+Dengan demikian, kita melihat bahwa Al-Qur’an menyingkap tabir masa lalu dalam banyak kesempatan. Al-Qur’an memberitahukan kepada Muhammad ﷺ berita yang benar tentang para rasul dan nabi yang mendahuluinya, serta meluruskan hal-hal yang telah diselewengkan dari kitab-kitab samawi yang diturunkan Allah, tetapi kemudian diubah oleh para rahib dan pendeta.
+
+Bahkan, salah satu bentuk kemukjizatan di sini adalah pelurusan terhadap penyimpangan yang terjadi pada kitab-kitab samawi sebelum Al-Qur’an.
+
+Muhammad ﷺ menantang para pendeta Yahudi dan para rahib Nasrani dengan Al-Qur’an. Beliau mengatakan kepada mereka, “Ini berasal dari Allah dan terdapat dalam Taurat atau Injil; sedangkan bagian ini telah kalian selewengkan dari Taurat atau Injil.”
+
+Mereka tidak mampu menghadapi tantangan tersebut dan tidak sanggup memberikan bantahan. Tantangan Al-Qur’an dalam menyingkap tabir masa lalu mencapai rahasia-rahasia paling terperinci dari risalah-risalah samawi terdahulu. Al-Qur’an meluruskan hal-hal tersebut bagi mereka, menjelaskan apa yang telah mereka selewengkan dan sembunyikan, serta menantang mereka untuk mendustakan apa yang disampaikan Al-Qur’an. Namun, mereka tidak mampu melakukannya.
+
+Di antara ayat yang disebutkan dalam pembahasan ini adalah firman Allah dalam Surah Maryam:
+
+“Itulah Isa putra Maryam, perkataan yang benar, yang mereka perselisihkan.”
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. **Tuduhan penyair dan orang gila:** uraian ini merupakan argumentasi pengarang. Redaksi pada page_id 10 di sekitar `هل المجنون يكون على خلق أنك لا تعرف ماذا سيفعل معك في الدقيقة التالية` tampak tidak utuh atau mengalami kerusakan. Terjemahan mempertahankan arah umum argumen, tetapi kalimat tersebut perlu diperiksa pada cetakan.
+2. **Tantangan sepuluh surah dan satu surah:** bagian ini merujuk pada tahapan tantangan Al-Qur’an. Rujukan ayat yang relevan perlu dicatat dalam verifikasi tersendiri; jangan menambahkan nomor ayat tanpa pemeriksaan.
+3. **Tabir gaib:** pengarang mengelompokkan tabir menjadi tabir tempat, masa lalu, dan masa depan. Ini adalah kerangka penjelasan pengarang pada bagian ini.
+4. **Kutipan “Engkau tidak berada di sisi barat ...”:** merujuk pada QS. Al-Qashash [28]: 44.
+5. **Kutipan tentang pena-pena dan Maryam:** merujuk pada QS. Ali ‘Imran [3]: 44.
+6. **Kutipan tentang penduduk Madyan:** merujuk pada QS. Al-Qashash [28]: 45.
+7. **Kutipan tentang Gunung Thur:** merujuk pada QS. Al-Qashash [28]: 46.
+8. **Kutipan “Itulah Isa putra Maryam ...”:** merujuk pada QS. Maryam [19]: 34.
+9. Teks Syamilah pada page_id 11 memuat `قيام السعة`; konteks menunjukkan `قيام الساعة` (hari kiamat). Terjemahan mengikuti makna konteks dan ejaan sumber perlu diperiksa.
