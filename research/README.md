@@ -36,3 +36,9 @@ Kedua penelitian saling terhubung melalui [dokumen hubungan proyek](HUBUNGAN-PRO
 Direktori: [fakta-biografi-al-bushiri](fakta-biografi-al-bushiri/)
 
 Penelitian independen mengenai biografi Muhammad bin Sa'id al-Bushiri صاحب البردة dan verifikasi kedudukan ilmiahnya. Jangan menjadikan kritik 'Alawi al-Saqqaf sebagai dasar biografi. Pisahkan ia dari Ahmad bin Abi Bakr al-Bushiri صاحب مصباح الزجاجة. Status awal dan checklist berada di folder proyek.
+
+
+## Proyek penerjemahan معجزة القرآن
+Direktori: [terjemah-mujizat-al-quran-asy-syarawi](terjemah-mujizat-al-quran-asy-syarawi/)
+
+Proyek mandiri untuk menerjemahkan kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi. Sumber teks kerja adalah Maktabah Syamilah book ID 1120. Jangan tertukar dengan معجزات الرسول. Kerangka, metadata, metode, daftar isi, dan checklist telah dibuat; penerjemahan belum dimulai.
