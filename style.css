@@ -805,6 +805,23 @@ a:hover {
 }
 
 
+@media (max-width: 340px) {
+  .site-brand {
+    gap: 0.4rem;
+    font-size: 0.94rem;
+  }
+
+  .site-brand img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .site-nav-link {
+    padding-inline: 0.35rem;
+    font-size: 0.76rem;
+  }
+}
+
 /* ==========================================================================
    Transisi antarhalaman: fade + slide vertikal yang ringan
    ========================================================================== */
