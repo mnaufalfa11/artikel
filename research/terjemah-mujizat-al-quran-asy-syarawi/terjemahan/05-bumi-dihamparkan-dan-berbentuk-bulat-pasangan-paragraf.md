@@ -8,6 +8,9 @@
 
 ---
 
+> **Status naskah:** Terjemahan kerja yang diterbitkan untuk dibaca dan ditinjau. Pemenggalan paragraf merupakan rekonstruksi editorial. Naskah belum selesai diverifikasi terhadap edisi cetak; kutipan ayat, hadis, bacaan OCR, dan klaim ilmiah masih dalam proses pemeriksaan.
+
+
 ## Page_id 43
 
 **والأرض مددنا وهي كرة**
@@ -1829,7 +1832,6 @@ Dalam keadaan seperti ini, berpegang teguh pada kebaikan merupakan bentuk pembel
 Percetakan al-Mukhtar al-Islami — Dar al-Salam.
 
 
-
 ## Catatan teks dan verifikasi
 
 - Pemenggalan paragraf pada page_id 43–80 merupakan rekonstruksi editorial untuk pembelajaran bahasa Arab. Susunan ini tidak diklaim sama dengan tata letak paragraf pada cetakan asli.
@@ -1840,14 +1842,3 @@ Percetakan al-Mukhtar al-Islami — Dar al-Salam.
 - Page_id 78–79 mengulang redaksi sebelumnya dalam teks Syamilah. Pengulangan dipertahankan, bukan dihapus.
 - Page_id 80 berisi kolofon `مطابع المختار الإسلامي دار السلام`. Identitas penerbit, lokasi, dan hubungan frasa Dar al-Salam dengan percetakan belum dipastikan.
 - Klaim pengarang mengenai astronomi, embriologi, bahasa, sejarah, dan persoalan sosial tetap merupakan isi teks yang diterjemahkan. Klaim-klaim tersebut belum disahkan sebagai kesimpulan ilmiah atau sejarah oleh penerjemah.
-
-
-### Catatan audit kutipan Al-Qur'an
-
-Audit awal dilakukan dengan mencocokkan kutipan-kutipan yang ditandai sebagai ayat dengan teks mushaf pada Maktabah Syamilah. Teks pengarang tetap dipertahankan ketika redaksinya berbeda dari mushaf; perbedaan tidak boleh diperbaiki diam-diam.
-
-1. **Page_id 55 (halaman cetak 57), kutipan Al-Baqarah 2:38:** bacaan teks Syamilah pada kitab adalah `فأما يأتينكم مني هدى.. فمن تبع هداى فلا خوف عليهم ولا هم يحزنون`. Redaksi mushaf ialah `فَإِمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى فَمَنْ تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ`. Teks pasangan di atas dikembalikan ke bacaan Syamilah; bentuknya perlu diperiksa pada edisi cetak untuk menentukan apakah perbedaan berasal dari pengarang, penyunting, atau OCR.
-2. **Page_id 59 (halaman cetak 61), frasa `للناس كافة`:** frasa ini memang terbaca demikian dalam teks kitab, tetapi susunan mushaf pada Saba' 34:28 adalah `كَافَّةً لِلنَّاسِ`. Dipertahankan sebagai redaksi pengarang, bukan dikutip ulang sebagai teks mushaf yang persis.
-3. **Page_id 62 (halaman cetak 64), frasa `لتنذر من كان حيا`:** demikian bacaan dalam teks kitab. Teks mushaf Yasin 36:70 ialah `لِيُنْذِرَ مَنْ كَانَ حَيًّا`. Perbedaannya bukan sekadar harakat, melainkan huruf awal verba; dipertahankan sebagai kutipan kitab dan ditandai untuk pemeriksaan cetakan.
-
-**Batas audit:** pemeriksaan ini merupakan audit awal kutipan yang terdeteksi dalam naskah, bukan pernyataan bahwa seluruh 80 potongan kutipan telah selesai dikolasi satu per satu dengan edisi cetak. Rujukan mushaf dicocokkan melalui indeks Al-Qur'an Maktabah Syamilah.
