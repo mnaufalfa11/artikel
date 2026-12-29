@@ -67,3 +67,13 @@
 - Temuan kolofon memperbarui catatan bibliografi: ada keterangan percetakan, tetapi fungsi “Dar al-Salam” dan identitas penerbit belum dipastikan.
 - Status proyek berpindah dari penerjemahan awal ke verifikasi dan penyuntingan. Belum ada klaim bahwa naskah final telah selesai.
 - Pekerjaan verifikasi berikutnya: audit ayat dan terjemahannya, takhrij hadis/nukilan, pemeriksaan redaksi OCR, serta audit ilmiah atas klaim biologi/fisika/astronomi dan sejarah.
+
+
+## 2026-12-29 — Rekonstruksi pasangan paragraf bagian ketiga
+
+- Membuat berkas `terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md` untuk bagian `آيات الله في الأرض`, page_id 33–35.
+- Setiap paragraf Arab langsung diikuti terjemahan Indonesianya; paragraf dipendekkan secara editorial agar sesuai untuk bahan bacaan pembelajar bahasa Arab.
+- Teks Arab dicocokkan dengan pembacaan Syamilah. Pada page_id 33 terdapat bacaan janggal `أصفر من الذرة`; berkas menandai rekonstruksi kontekstual `أصغر من الذرة` dan mempertahankan catatan bahwa cetakan perlu diperiksa.
+- Catatan penerjemah dan verifikasi dipisahkan dari teks bacaan, termasuk klaim biologi dan penafsiran ayat.
+- Status: format pasangan paragraf bagian ketiga selesai; belum merupakan verifikasi ilmiah atau penyuntingan final.
+- Langkah berikutnya: mengonversi bagian kedua `وشهدوا للقرآن وهم كافرون` (page_id 22–32) ke format yang sama.
