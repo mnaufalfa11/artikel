@@ -1,3 +1,14 @@
+## 2026-12-29 — Pembenahan tampilan awal
+
+- Membatasi kolom baca prosa hingga 780px dan wadah artikel hingga 820px pada desktop.
+- Menaikkan tinggi minimum target sentuh navigasi header menjadi 44px dan menyesuaikan padding/ukuran huruf pada layar sempit.
+- Menyelaraskan tinggi header 68px desktop / 60px ponsel dengan offset scroll heading.
+- Menambahkan penanda menu aktif melalui aria-current.
+- Menambahkan deteksi teks Arab dominan untuk paragraf, item daftar, dan sel tabel; sel Arab diratakan ke kanan. Teks campuran yang dominan Latin tidak dipaksa RTL.
+- Menaikkan versi aset menjadi style.css?v=6 dan app.js?v=7.
+- Sumber branch main memuat perubahan. Pada pemeriksaan terakhir, GitHub Pages masih mengembalikan stylesheet lama; deployment/cache belum dinyatakan terverifikasi.
+- Konsolidasi penuh CSS lama dan validasi visual manual masih terbuka.
+
 ## 2026-12-29 — Audit lanjutan tampilan
 
 - Memeriksa ulang CSS/HTML, rendering landing page, dan aturan tipografi artikel.
