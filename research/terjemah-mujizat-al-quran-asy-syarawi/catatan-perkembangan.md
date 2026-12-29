@@ -20,3 +20,13 @@
 - Menerjemahkan page_id 4–6 dan menyimpannya pada `terjemahan/01-mujizat-al-quran.md`. Bagian utama belum selesai; halaman berikutnya yang perlu diterjemahkan adalah page_id 7.
 - Menambahkan istilah awal ke glosarium dan persoalan redaksi/rujukan ke catatan verifikasi.
 - Rujukan ungkapan “يا نار كوني بردا وسلاما” diidentifikasi sebagai QS. Al-Anbiya’ [21]: 69; verifikasi redaksi tetap masuk tahap pemeriksaan akhir.
+
+
+## 2026-12-29 — Penyelesaian terjemahan bagian pertama
+
+- Menyelesaikan terjemahan bagian `معجزة القرآن` dari page_id 4 sampai 21 dan menyimpannya di `terjemahan/01-mujizat-al-quran.md`.
+- Bagian ini mencakup pembahasan mukjizat para rasul, perbedaan mukjizat Al-Qur’an, tantangan bahasa kepada bangsa Arab, penyingkapan perkara gaib, berita masa depan, dan contoh berita kemenangan Romawi.
+- Menerjemahkan bertahap per tiga halaman untuk menjaga ketelitian dan konteks.
+- Menambahkan catatan rujukan ayat dan masalah teks yang tampak rusak/OCR; sejumlah klaim historis masih perlu verifikasi.
+- Bagian pertama selesai diterjemahkan, tetapi belum melewati penyuntingan dan verifikasi akhir.
+- Langkah berikutnya: mulai bagian `وشهدوا للقرآن وهم كافرون` pada page_id 22.
