@@ -3,7 +3,7 @@
 **Pengarang:** محمد متولي الشعراوي
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120, page_id 22–32.
 
-**Catatan penyunting:** Teks Arab mengikuti bacaan Syamilah. Untuk tahap ini, pasangan disusun per halaman sumber agar kesinambungan teks terjaga. Pemenggalan paragraf pendek dan penyelarasan kalimat demi kalimat masih memerlukan penyuntingan lanjutan. Bagian OCR yang meragukan tidak diperbaiki diam-diam.
+**Catatan penyunting:** Teks Arab mengikuti bacaan Syamilah. Teks telah direkonstruksi menjadi paragraf-paragraf pendek. Setiap paragraf Arab langsung diikuti terjemahan Indonesianya. Pemenggalan merupakan keputusan editorial, bukan klaim tentang tata letak paragraf pada cetakan asli. Bagian OCR yang meragukan tidak diperbaiki diam-diam.
 
 ---
 
