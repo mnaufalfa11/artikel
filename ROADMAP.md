@@ -39,13 +39,17 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbaru
 
 ## Tahap 3: Pengalaman membaca artikel
 
-**Status: Belum dimulai**
+**Status: Fondasi sudah ada, perlu audit dan validasi**
 
-- [ ] Menata tipografi dan lebar kolom bacaan.
-- [ ] Menata metadata artikel.
-- [ ] Menambahkan atau menyempurnakan daftar isi yang dapat dibuka dan ditutup.
-- [ ] Memastikan teks Arab tampil dengan RTL dan font yang sesuai.
-- [ ] Menyediakan navigasi kembali, artikel sebelumnya, dan artikel berikutnya.
+- [x] Tipografi dasar dan lebar kolom bacaan sudah memiliki aturan CSS.
+- [x] Metadata artikel (judul, kategori, tanggal, penulis, deskripsi, tag, dan estimasi baca) sudah ditampilkan.
+- [ ] Meninjau tipografi, hirarki heading, spasi, dan lebar kolom pada perangkat nyata.
+- [x] Daftar isi otomatis untuk artikel yang memiliki sedikitnya dua heading H2/H3.
+- [ ] Menambahkan kontrol buka/tutup daftar isi jika hasil uji menunjukkan diperlukan.
+- [x] Dukungan RTL untuk kutipan Arab dan elemen beratribut lang="ar" sudah tersedia di CSS.
+- [ ] Memvalidasi teks Arab dalam paragraf, tabel, kutipan, dan campuran Latin-Arab.
+- [x] Navigasi artikel sebelumnya/berikutnya tersedia.
+- [x] Tautan Beranda tersedia pada header utama.
 - [ ] Memastikan tampilan nyaman pada ponsel dan desktop.
 
 ## Tahap 4: Fitur tambahan
@@ -53,7 +57,7 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbaru
 **Status: Belum dimulai**
 
 - [ ] Mode terang dan gelap, dengan preferensi yang tersimpan di browser.
-- [ ] Pencarian artikel.
+- [x] Pencarian artikel pada sidebar, mencakup judul, deskripsi, tag, kategori, dan koleksi.
 - [ ] Bookmark lokal.
 - [ ] Pengaturan ukuran huruf.
 - [ ] Berbagi artikel dengan dukungan salin tautan sebagai alternatif.
@@ -71,7 +75,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Selesaikan validasi Tahap 1 dan Tahap 2 terlebih dahulu. Setelah keduanya lolos pemeriksaan, lanjutkan ke Tahap 3 tanpa mengubah konten artikel atau mekanisme pemuatan Markdown yang sudah berfungsi.
+Selesaikan validasi browser Tahap 1 dan Tahap 2 terlebih dahulu. Fondasi Tahap 3 dan pencarian sidebar ternyata sudah ada, sehingga jangan membangunnya ulang; audit dan sempurnakan implementasi yang tersedia setelah validasi dasar lolos. Perbaikan routing dan validasi URL Markdown tercatat pada audit teknis 2026-12-29.
 
 
 ## Catatan publikasi konten (2026-12-27)
