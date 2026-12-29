@@ -3,7 +3,7 @@ title: Fikih Salat Idul Fitri
 category: Fikih
 date: 2026-12-27
 author: Arsip Artikel
-tags: [fikih, salat Idul Fitri, takbiran, hari raya, mazhab Syafi'i]
+tags: ["fikih", "salat Idul Fitri", "takbiran", "hari raya", "mazhab Syafi'i"]
 description: Kesunahan Idul Fitri, ketentuan takbir, tata cara salat dua rakaat, dan hukum makmum masbuk berdasarkan rujukan fikih mazhab Syafi'i.
 ---
 
