@@ -18,3 +18,9 @@ Catat masalah yang ditemukan selama pembacaan dan penerjemahan. Jangan menghapus
 | V-010 | معجزة القرآن, page_id 9 | `أداد` dan `الغناية` kemungkinan salah ketik untuk `ازداد` dan `العناية` | Terbuka | Terjemahan mengikuti konteks; cek cetakan. |
 | V-011 | معجزة القرآن, page_id 19–20 | Generalisasi tentang Persia dan rincian perang Romawi-Persia/taruhan Abu Bakar | Terbuka | Pertahankan sebagai pernyataan pengarang; verifikasi sejarah/riwayat terpisah. |
 | V-012 | معجزة القرآن, page_id 19 | Kutipan `الم غلبت الروم` | Perlu verifikasi | QS. Ar-Rum [30]: 1–5; selaraskan terjemahan ayat pada tahap akhir. |
+
+| V-013 | وشهدوا للقرآن وهم كافرون, page_id 24 | Teks `الانابيب العشرية` berlawanan dengan konteks `الانابيب الشعرية` | Terbuka | Terjemahan menggunakan “pipa kapiler”; cek cetakan. |
+| V-014 | وشهدوا للقرآن وهم كافرون, page_id 28 | Kerusakan OCR pada `فلا تصدوقهم` dan `لم يكونوا موجو ٦ ين` | Terbuka | Terjemahan mengikuti konteks; perlu pembanding cetak. |
+| V-015 | وشهدوا للقرآن وهم كافرون, page_id 30 | Klaim tubuh manusia tersusun dari 16 unsur, oksigen hingga mangan | Terbuka | Verifikasi terhadap sumber ilmiah; jangan menyajikan sebagai konsensus tanpa bukti. |
+| V-016 | وشهدوا للقرآن وهم كافرون, page_id 31–32 | Klaim tentang embriologi dan kesesuaian penelitian modern pada seluruh detail | Terbuka | Perlu telaah sejarah ilmu dan embriologi modern secara terpisah. |
+| V-017 | وشهدوا للقرآن وهم كافرون, page_id 31 | Hubungan `نفخ` dan napas serta penjelasan kematian | Terbuka | Pertahankan sebagai argumentasi pengarang; bukan definisi medis. |
