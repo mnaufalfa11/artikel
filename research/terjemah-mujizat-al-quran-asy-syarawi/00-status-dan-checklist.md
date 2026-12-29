@@ -1,6 +1,6 @@
 # Status dan Checklist
 
-**Status umum:** draf terjemahan bahasa Indonesia page_id 1–80 telah dibuat. Pengantar (page_id 1–3) sudah disajikan Arab–Indonesia. Untuk bagian pertama, berkas kerja pasangan paragraf hasil rekonstruksi editorial telah dibuat untuk page_id 4–14. Paragraf sengaja dipenggal pendek dan setiap teks Arab langsung diikuti terjemahan Indonesianya. Page_id 15–21 masih perlu direkonstruksi dengan pola yang sama. Bagian-bagian berikutnya juga belum dikonversi ke format pasangan paragraf. Verifikasi isi dan penyuntingan final tetap terbuka.
+**Status umum:** draf terjemahan bahasa Indonesia page_id 1–80 telah dibuat. Pengantar (page_id 1–3) sudah disajikan Arab–Indonesia. Untuk bagian pertama, berkas pasangan paragraf hasil rekonstruksi editorial tersedia untuk page_id 4–14. Bagian ketiga, page_id 33–35, juga telah dikonversi ke format pasangan paragraf Arab–Indonesia. Bagian pertama page_id 15–21 dan bagian kedua, keempat, serta kelima masih perlu dikonversi. Paragraf sengaja dipenggal pendek dan setiap teks Arab langsung diikuti terjemahan Indonesianya. Verifikasi isi dan penyuntingan final tetap terbuka.
 
 **Objek:** معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi.  
 **Sumber:** Maktabah Syamilah, book ID 1120, author ID 17.
@@ -22,9 +22,11 @@
 - [x] Membuat catatan verifikasi teks, ayat, hadis, dan klaim ilmiah.
 - [x] Menetapkan format Arab asli diikuti terjemahan untuk setiap paragraf.
 - [x] Menambahkan teks Arab sumber dan terjemahan Indonesia pada berkas bagian pertama (page_id 4–21), dengan susunan per unit halaman.
-- [x] Membuat contoh rekonstruksi paragraf pendek Arab–Indonesia untuk page_id 4–14 di `terjemahan/01-mujizat-al-quran-pasangan-paragraf.md`.
+- [x] Membuat rekonstruksi paragraf pendek Arab–Indonesia untuk page_id 4–14 di `terjemahan/01-mujizat-al-quran-pasangan-paragraf.md`.
+- [x] Membuat rekonstruksi paragraf pendek Arab–Indonesia untuk page_id 33–35 di `terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md`.
 - [ ] Melanjutkan rekonstruksi paragraf pendek untuk page_id 15–21.
-- [ ] Menerapkan format dwibahasa pada empat berkas bagian utama berikutnya.
+- [x] Menerapkan format dwibahasa pada bagian ketiga (page_id 33–35), di `terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md`.
+- [ ] Menerapkan format dwibahasa pada bagian kedua, keempat, dan kelima.
 - [ ] Menyelesaikan satu sistem transliterasi dan penyuntingan konsistensi seluruh naskah.
 
 ## Tahap 3 — Penerjemahan draf
