@@ -454,3 +454,12 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Pada layar <=600px, kedua kartu ditampilkan bertumpuk vertikal agar judul lebih mudah dibaca.
 - Cache stylesheet dinaikkan menjadi `style.css?v=8`.
 - Menunggu verifikasi deployment dan screenshot ulang dari pengguna.
+
+## 2026-12-29 — Konsolidasi stylesheet
+
+- Memindahkan aturan penyegaran halaman artikel ke selector dasar dan breakpoint responsif utama.
+- Menghapus dua blok override akhir yang sebelumnya menimpa aturan `.main-content`, `.article-wrapper`, `.article-header`, `.article-title`, `.toc-container`, `.markdown-body`, header, dan navigasi.
+- Menyatukan aturan responsif artikel, header, TOC, tipografi, serta navigasi artikel pada breakpoint utama.
+- Mempertahankan RTL Arab, navigasi aktif, dan kartu navigasi artikel mobile bertumpuk.
+- Cache stylesheet dinaikkan menjadi `style.css?v=9`.
+- Pemeriksaan kurung kurawal CSS seimbang; uji visual pascakonsolidasi masih diperlukan.
