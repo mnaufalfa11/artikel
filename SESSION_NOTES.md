@@ -486,3 +486,18 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - CSS memiliki beberapa selector berulang/override; brace balance seimbang. Jangan konsolidasikan sebelum baseline visual dapat diperiksa.
 
 **Langkah berikutnya:** validasi tampilan aktual pada 320/390/768/1440px dan uji RTL pada artikel yang memuat paragraf Arab, teks campuran, kutipan, serta tabel. Setelah itu baru putuskan konsolidasi CSS.
+
+## 2026-12-29 — Perbaikan kartu navigasi artikel
+
+Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Selanjutnya terlalu sempit. Judul artikel pecah menjadi banyak baris dan ruang antar-kartu tidak proporsional.
+
+**Perubahan yang sudah di-commit:**
+- `style.css`: footer nav memiliki kolom flex seimbang, `min-width:0`, kartu lebar 100% tanpa max-width 48%; pada <=600px footer menjadi satu kolom dan kartu bertumpuk vertikal.
+- `index.html`: cache stylesheet `style.css?v=8`.
+- Commit CSS: `92b06b0422c643b2dc5d83555e4ae2ca37bba4de`.
+- Commit HTML: `273e6aff49e741e0b2ef08414ccef01e27afc9eb`.
+
+**Validasi yang masih diperlukan:**
+- Pastikan GitHub Pages menyajikan CSS v8.
+- Minta pengguna memuat ulang halaman artikel yang sama dan mengirim screenshot bagian bawah yang memuat navigasi sebelumnya/selanjutnya.
+- Audit desktop tetap ditunda sampai pengguna berada di komputer.
