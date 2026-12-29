@@ -192,6 +192,16 @@
   // Parser Markdown Ringan Tanpa Framework
   // =========================================================================
 
+  // Deteksi teks Arab dominan agar paragraf campuran tidak dipaksa menjadi RTL.
+  function getTextDirectionAttributes(value) {
+    const arabicCount = (String(value || '').match(/[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]/g) || []).length;
+    const latinCount = (String(value || '').match(/[A-Za-z\\u00C0-\\u024F]/g) || []).length;
+    if (arabicCount >= 2 && arabicCount >= latinCount) {
+      return ' lang="ar" dir="rtl" class="arabic-text"';
+    }
+    return '';
+  }
+
   function parseMarkdown(text) {
     state.tocItems = [];
     const codeBlocks = [];
@@ -265,18 +275,25 @@
         const isTask = currentType === 'task-list';
         const listItems = currentBlock.map(item => {
           if (isTask && item.isTask) {
-            return `<li class="task-list-item"><input type="checkbox" class="task-checkbox" ${item.checked ? 'checked' : ''} disabled> <span>${parseInline(item.text)}</span></li>`;
+            const directionAttrs = getTextDirectionAttributes(item.text);
+            return `<li class="task-list-item"><input type="checkbox" class="task-checkbox" ${item.checked ? 'checked' : ''} disabled> <span${directionAttrs}>${parseInline(item.text)}</span></li>`;
           }
-          return `<li>${parseInline(item.text || item)}</li>`;
+          const itemText = item.text || item;
+          const directionAttrs = getTextDirectionAttributes(itemText);
+          return `<li><span${directionAttrs}>${parseInline(itemText)}</span></li>`;
         }).join('');
         blocks.push(`<ul class="${isTask ? 'task-list' : ''}">${listItems}</ul>`);
       } else if (currentType === 'ol') {
-        const listItems = currentBlock.map(item => `<li>${parseInline(item)}</li>`).join('');
+        const listItems = currentBlock.map(item => {
+          const directionAttrs = getTextDirectionAttributes(item);
+          return `<li><span${directionAttrs}>${parseInline(item)}</span></li>`;
+        }).join('');
         blocks.push(`<ol>${listItems}</ol>`);
       } else if (currentType === 'p') {
         const textBlock = currentBlock.join('\n').trim();
         if (textBlock) {
-          blocks.push(`<p>${parseInline(textBlock)}</p>`);
+          const directionAttrs = getTextDirectionAttributes(textBlock);
+          blocks.push(`<p${directionAttrs}>${parseInline(textBlock)}</p>`);
         }
       }
 
@@ -492,7 +509,8 @@
     let thead = '<thead><tr>';
     headerCells.forEach((cell, idx) => {
       const align = alignments[idx] || 'left';
-      thead += `<th style="text-align: ${align}">${parseInline(cell)}</th>`;
+      const directionAttrs = getTextDirectionAttributes(cell);
+      thead += `<th${directionAttrs} style="text-align: ${align}">${parseInline(cell)}</th>`;
     });
     thead += '</tr></thead>';
 
@@ -505,7 +523,8 @@
       headerCells.forEach((_, idx) => {
         const cell = cells[idx] !== undefined ? cells[idx] : '';
         const align = alignments[idx] || 'left';
-        tbody += `<td style="text-align: ${align}">${parseInline(cell)}</td>`;
+        const directionAttrs = getTextDirectionAttributes(cell);
+        tbody += `<td${directionAttrs} style="text-align: ${align}">${parseInline(cell)}</td>`;
       });
       tbody += '</tr>';
     }
@@ -893,18 +912,33 @@
     });
   }
 
+  function updateHeaderNav(activeRoute) {
+    document.querySelectorAll('.site-nav-link[aria-current="page"]').forEach(link => {
+      link.removeAttribute('aria-current');
+    });
+    if (activeRoute === 'beranda' || activeRoute === 'tentang') {
+      const activeLink = document.querySelector(`.site-nav-link[data-nav="${activeRoute}"]`);
+      if (activeLink) activeLink.setAttribute('aria-current', 'page');
+    } else if (activeRoute === 'kategori' && dom.categoryToggle) {
+      dom.categoryToggle.setAttribute('aria-current', 'page');
+    }
+  }
+
   function handleRoute() {
     const routeVersion = ++state.routeVersion;
     const rawHash = window.location.hash.replace(/^#/, '').trim();
     if (!rawHash || rawHash === 'beranda') {
+      updateHeaderNav('beranda');
       renderHomePage();
       return;
     }
     if (rawHash === 'tentang') {
+      updateHeaderNav('tentang');
       renderAboutPage();
       return;
     }
     if (rawHash.startsWith('kategori/')) {
+      updateHeaderNav('kategori');
       const encodedCategory = rawHash.slice('kategori/'.length);
       let category = encodedCategory;
       try {
@@ -916,6 +950,7 @@
       renderCategoryPage(match ? match[0] : category);
       return;
     }
+    updateHeaderNav('artikel');
     const articleViewVisible = dom.appLayout && !dom.appLayout.classList.contains('hidden');
     const targetAnchor = document.getElementById(rawHash);
     if (articleViewVisible && targetAnchor && state.currentArticle) {
