@@ -43,7 +43,7 @@
 ## Tahap 4 — Verifikasi
 - [ ] Membandingkan setiap paragraf terjemahan dengan teks Arab dan, bila mungkin, eksemplar cetak.
 - [ ] Memeriksa ulang penyelarasan Arab–Indonesia per paragraf dan membandingkannya dengan eksemplar cetak bila tersedia.
-- [ ] Menyelesaikan audit seluruh ayat dan menyeragamkan terjemahannya (audit awal telah dimulai; tiga perbedaan redaksi ditemukan pada bagian kelima).
+- [ ] Menyelesaikan audit seluruh ayat dan menyeragamkan terjemahannya (80 potongan bertanda ayat telah dicocokkan; enam redaksi perlu catatan khusus dan pemeriksaan cetak/terjemahan masih terbuka).
 - [ ] Menakhrij hadis dan memverifikasi nukilan yang dinisbatkan kepada ulama.
 - [ ] Memeriksa konsistensi istilah dan transliterasi.
 - [ ] Memverifikasi klaim sejarah, biologi, fisika, astronomi, dan statistik yang disebut pengarang.
@@ -75,3 +75,12 @@
 - [ ] Membaca ulang seluruh page_id 1–80 untuk mendeteksi kutipan yang tidak memakai formula baku.
 - [ ] Melakukan takhrij dan verifikasi atribusi jika ditemukan kutipan yang dapat diidentifikasi.
 - Rincian hasil dan batas pemeriksaan: `verifikasi/02-audit-awal-hadis-dan-nukilan.md`.
+
+
+### Progres pencocokan ayat — 29 Desember 2026
+- [x] Mencocokkan 80 potongan unik bertanda ayat dengan indeks Al-Qur'an riwayat Hafs di Maktabah Syamilah.
+- [x] Memeriksa lokasi ayat untuk kutipan parsial dan kutipan yang muncul berulang.
+- [x] Mencatat enam redaksi yang berupa parafrasa, gabungan ayat, pembalikan urutan, perbedaan huruf, atau penambahan kata; satu perbedaan harakat juga ditandai.
+- [ ] Memeriksa petikan ayat yang tidak memakai penanda kurung ayat.
+- [ ] Memeriksa terjemahan Indonesia setiap kutipan dan membandingkan varian dengan eksemplar cetak.
+- Rincian: `verifikasi/01-audit-kutipan-al-quran.md`.
