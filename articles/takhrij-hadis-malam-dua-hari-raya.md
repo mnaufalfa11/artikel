@@ -3,7 +3,7 @@ title: Takhrij Hadis Menghidupkan Dua Malam Hari Raya
 category: Hadis
 date: 2026-12-27
 author: Arsip Artikel
-tags: [takhrij, hadis daif, Baqiyyah bin al-Walid, malam hari raya, kritik sanad]
+tags: ["takhrij", "hadis daif", "Baqiyyah bin al-Walid", "malam hari raya", "kritik sanad"]
 description: Kajian sanad dan penilaian ulama terhadap hadis من قام ليلتي العيدين محتسبا لله, beserta pemeriksaan jalur-jalur periwayatan dan sebab kelemahannya.
 ---
 
