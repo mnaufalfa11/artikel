@@ -3,8 +3,8 @@ title: Tawassul dan Istighatsah: Tidak Otomatis Syirik
 category: Akidah
 date: 2026-12-25
 author: Wawasan Keislaman
-tags: [tawassul, istighatsah, tauhid, dalil]
-description: Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan istighatsah, disertai batasan agar tidak mencampuradukkan bentuk-bentuk permohonan.
+tags: ["tawassul", "istighatsah", "tauhid", "dalil"]
+description: Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan istighatsah.
 ---
 
 # Tawassul dan Istighatsah: Tidak Otomatis Syirik
