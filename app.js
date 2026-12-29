@@ -21,13 +21,6 @@
 
   // Elemen DOM
   const dom = {
-    sidebar: document.getElementById('sidebar'),
-    sidebarToggle: document.getElementById('sidebar-toggle'),
-    sidebarBackdrop: document.getElementById('sidebar-backdrop'),
-    articleList: document.getElementById('article-list'),
-    articleCount: document.getElementById('article-count'),
-    searchInput: document.getElementById('search-input'),
-    clearSearch: document.getElementById('clear-search'),
     articleWrapper: document.getElementById('article-wrapper'),
     articleHeader: document.getElementById('article-header'),
     articleCategory: document.getElementById('article-category'),
@@ -540,11 +533,6 @@
         siteDescription: data.siteDescription || ''
       };
 
-      if (dom.articleCount) {
-        dom.articleCount.textContent = `${state.articles.length} artikel`;
-      }
-
-      renderSidebar();
       renderCategoryMenu();
       handleRoute();
     } catch (err) {
@@ -554,61 +542,6 @@
       renderError(`Gagal Menginisialisasi Dokumen`, `Tidak dapat memuat berkas index artikel: ${err.message}. Pastikan berkas articles/index.json tersedia.`);
     }
   }
-
-  function renderSidebar(filteredArticles = null) {
-    if (!dom.articleList) return;
-    const articlesToRender = filteredArticles || state.articles;
-
-    if (!articlesToRender.length) {
-      dom.articleList.innerHTML = `
-        <div class="empty-state">
-          <p>Tidak ada artikel yang cocok.</p>
-        </div>
-      `;
-      return;
-    }
-
-    // Kelompokkan artikel menurut koleksi, lalu kategori topikal.
-    const grouped = {};
-    articlesToRender.forEach(art => {
-      const section = art.section || 'Artikel';
-      const cat = art.category || 'Umum';
-      if (!grouped[section]) grouped[section] = {};
-      if (!grouped[section][cat]) grouped[section][cat] = [];
-      grouped[section][cat].push(art);
-    });
-
-    let html = '';
-    for (const [section, categories] of Object.entries(grouped)) {
-      html += `<div class="collection-group">`;
-      html += `<div class="collection-title">${escapeHtml(section)}</div>`;
-      for (const [category, items] of Object.entries(categories)) {
-        html += `<div class="category-group">`;
-        html += `<div class="category-title">${escapeHtml(category)}</div>`;
-        items.forEach(item => {
-          const isActive = state.currentArticle && state.currentArticle.id === item.id;
-          html += `
-            <a href="#${escapeHtml(item.id)}" class="article-link ${isActive ? 'active' : ''}" data-id="${escapeHtml(item.id)}">
-              <div>${escapeHtml(item.title)}</div>
-              ${item.date ? `<span class="article-link-meta">${escapeHtml(item.date)}</span>` : ''}
-            </a>
-          `;
-        });
-        html += `</div>`;
-      }
-      html += `</div>`;
-    }
-
-    dom.articleList.innerHTML = html;
-
-    // Tambahkan event klik untuk otomatis menutup sidebar di perangkat mobile
-    dom.articleList.querySelectorAll('.article-link').forEach(link => {
-      link.addEventListener('click', () => {
-        closeMobileSidebar();
-      });
-    });
-  }
-
 
   function getCategories() {
     const categories = new Map();
@@ -648,8 +581,6 @@
 
   function showLanding(content, title = 'Artikel') {
     document.title = title + ' - Artikel';
-    if (dom.sidebarToggle) dom.sidebarToggle.classList.add('hidden');
-    closeMobileSidebar();
     if (dom.appLayout) dom.appLayout.classList.add('hidden');
     if (dom.landingView) {
       dom.landingView.classList.remove('hidden');
@@ -726,7 +657,6 @@
   }
 
   async function loadArticleById(id, routeVersion) {
-    if (dom.sidebarToggle) dom.sidebarToggle.classList.remove('hidden');
     let article = state.articles.find(a => a.id === id);
     
     // Fallback: pencarian berdasarkan file name atau id
@@ -750,7 +680,6 @@
       playPageTransition(dom.articleWrapper);
     }
     state.currentArticle = article;
-    updateActiveSidebarItem();
 
     // Tampilkan skeleton/loading
     if (dom.markdownBody) {
@@ -912,17 +841,6 @@
     }
   }
 
-  function updateActiveSidebarItem() {
-    if (!dom.articleList || !state.currentArticle) return;
-    dom.articleList.querySelectorAll('.article-link').forEach(link => {
-      if (link.getAttribute('data-id') === state.currentArticle.id) {
-        link.classList.add('active');
-      } else {
-        link.classList.remove('active');
-      }
-    });
-  }
-
   // =========================================================================
   // Interaksi & Event Listeners
   // =========================================================================
@@ -975,66 +893,6 @@
     });
   }
 
-  function setupSearch() {
-    if (!dom.searchInput) return;
-
-    dom.searchInput.addEventListener('input', e => {
-      const q = e.target.value.toLowerCase().trim();
-      if (dom.clearSearch) {
-        dom.clearSearch.classList.toggle('hidden', q === '');
-      }
-
-      if (!q) {
-        renderSidebar();
-        return;
-      }
-
-      const filtered = state.articles.filter(item => {
-        const matchTitle = (item.title || '').toLowerCase().includes(q);
-        const matchDesc = (item.description || '').toLowerCase().includes(q);
-        const matchTags = Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes(q));
-        const matchCat = (item.category || '').toLowerCase().includes(q);
-        const matchSection = (item.section || '').toLowerCase().includes(q);
-        return matchTitle || matchDesc || matchTags || matchCat || matchSection;
-      });
-
-      renderSidebar(filtered);
-    });
-
-    if (dom.clearSearch) {
-      dom.clearSearch.addEventListener('click', () => {
-        dom.searchInput.value = '';
-        dom.clearSearch.classList.add('hidden');
-        renderSidebar();
-        dom.searchInput.focus();
-      });
-    }
-  }
-
-  function setupMobileSidebar() {
-    if (!dom.sidebarToggle) return;
-
-    dom.sidebarToggle.addEventListener('click', () => {
-      const isOpen = dom.sidebar.classList.toggle('open');
-      dom.sidebarBackdrop.classList.toggle('open', isOpen);
-      dom.sidebarToggle.setAttribute('aria-expanded', String(isOpen));
-      dom.sidebarToggle.setAttribute('aria-label', isOpen ? 'Tutup daftar artikel' : 'Buka daftar artikel');
-    });
-
-    if (dom.sidebarBackdrop) {
-      dom.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
-    }
-  }
-
-  function closeMobileSidebar() {
-    if (dom.sidebar) dom.sidebar.classList.remove('open');
-    if (dom.sidebarBackdrop) dom.sidebarBackdrop.classList.remove('open');
-    if (dom.sidebarToggle) {
-      dom.sidebarToggle.setAttribute('aria-expanded', 'false');
-      dom.sidebarToggle.setAttribute('aria-label', 'Buka daftar artikel');
-    }
-  }
-
   function handleRoute() {
     const routeVersion = ++state.routeVersion;
     const rawHash = window.location.hash.replace(/^#/, '').trim();
@@ -1072,8 +930,6 @@
   // =========================================================================
 
   function init() {
-    setupMobileSidebar();
-    setupSearch();
     setupCategoryMenu();
     loadIndexData();
 
