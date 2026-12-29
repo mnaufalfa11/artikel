@@ -123,4 +123,5 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [x] Mempertahankan aturan RTL Arab, navigasi aktif, serta perbaikan kartu navigasi artikel.
 - [x] Menaikkan cache stylesheet menjadi `style.css?v=9`.
 - [ ] Verifikasi visual hasil konsolidasi pada ponsel; desktop tetap menunggu sesi komputer.
-- [ ] Validasi browser dan overflow pada 320px, 390px, 768px, dan 1440px.
+- [ ] Validasi browser dan overflow pada 320px, 390px, 768px, dan 1440px.- [x] Memastikan aturan khusus viewport <=340px tetap dipertahankan pada sumber final (commit `442c77e`).
+- [ ] Menunggu GitHub Pages memuat `style.css?v=9`, lalu verifikasi visual ulang navigasi artikel dan responsivitas ponsel.
