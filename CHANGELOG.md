@@ -462,4 +462,5 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Menyatukan aturan responsif artikel, header, TOC, tipografi, serta navigasi artikel pada breakpoint utama.
 - Mempertahankan RTL Arab, navigasi aktif, dan kartu navigasi artikel mobile bertumpuk.
 - Cache stylesheet dinaikkan menjadi `style.css?v=9`.
-- Pemeriksaan kurung kurawal CSS seimbang; uji visual pascakonsolidasi masih diperlukan.
+- Pemeriksaan kurung kurawal CSS seimbang; uji visual pascakonsolidasi masih diperlukan.- Koreksi akhir mempertahankan aturan navigasi header untuk viewport <=340px (commit `442c77ec0848f702a853fd1e0f510b843365f3a7`).
+- Sumber `main/style.css` terverifikasi telah terkonsolidasi; GitHub Pages belum menyajikan referensi `style.css?v=9` pada pemeriksaan terakhir.
