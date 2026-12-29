@@ -115,3 +115,12 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [x] Menumpuk kartu Sebelumnya/Selanjutnya secara vertikal pada viewport <=600px agar judul memperoleh lebar penuh.
 - [ ] Verifikasi hasil pada GitHub Pages dan ponsel pengguna.
 - [ ] Uji tampilan desktop ditunda sampai pengguna menggunakan komputer.
+
+## Konsolidasi CSS (2026-12-29)
+- [x] Memindahkan aturan efektif penyegaran artikel dari override akhir ke selector dasar.
+- [x] Menggabungkan aturan breakpoint utama untuk layout artikel, header, tipografi, TOC, dan navigasi mobile.
+- [x] Menghapus dua blok override akhir yang menduplikasi aturan dasar/responsif.
+- [x] Mempertahankan aturan RTL Arab, navigasi aktif, serta perbaikan kartu navigasi artikel.
+- [x] Menaikkan cache stylesheet menjadi `style.css?v=9`.
+- [ ] Verifikasi visual hasil konsolidasi pada ponsel; desktop tetap menunggu sesi komputer.
+- [ ] Validasi browser dan overflow pada 320px, 390px, 768px, dan 1440px.
