@@ -30,3 +30,10 @@ Catat masalah yang ditemukan selama pembacaan dan penerjemahan. Jangan menghapus
 | V-020 | آيات الله في الارض, page_id 35 | Klaim bahwa penentuan jenis kelamin sepenuhnya berasal dari laki-laki dan perempuan tidak berperan | Terbuka | Koreksi ilmiah: kontribusi genetik kedua orang tua; mekanisme kromosomal umumnya terkait sperma dan ovum. Pertahankan klaim pengarang hanya sebagai kutipan terjemahan. |
 | V-021 | آيات الله في الارض, page_id 34–35 | Tafsir frasa `ويخلق ما لا تعلمون` sebagai kendaraan modern | Terbuka | Catat sebagai penafsiran pengarang, bukan satu-satunya makna eksplisit ayat. |
 | V-022 | آيات الله في الارض, page_id 33 | Penafsiran `ولا أصغر من ذلك` sebagai sesuatu yang lebih kecil daripada atom | Terbuka | Periksa tafsir dan konteks ayat; jangan otomatis menyamakan dengan partikel subatomik. |
+
+| V-023 | القرآن والعلم, page_id 36 | Penafsiran `والأرض مددناها` sebagai bukti kebulatan bumi | Terbuka | Perlu analisis bahasa dan tafsir, jangan disajikan sebagai makna eksplisit tunggal. |
+| V-024 | القرآن والعلم, page_id 36 | Penjelasan gerak gunung mengikuti rotasi bumi | Terbuka | Periksa konteks QS. An-Naml [27]: 88 dan tafsirnya. |
+| V-025 | القرآن والعلم, page_id 37 | Gagasan bahwa ayat kauniyah sengaja tidak dijelaskan lengkap agar tiap generasi mendapat pemahaman baru | Terbuka | Atribusikan kepada pengarang; periksa sumber tafsir/ulama. |
+| V-026 | القرآن والعلم, page_id 39–40 | Klaim manusia tidak mampu membuat air/sungai dan ilustrasi tantangan kematian | Terbuka | Pertahankan sebagai retorika pengarang; hindari mengubahnya menjadi klaim teknis. |
+| V-027 | القرآن والعلم, page_id 40 | Teks lima perkara gaib rusak pada `بأرض أرض تموت` | Terbuka | Redaksi ayat QS. Luqman [31]: 34 ialah `بأي أرض تموت`. |
+| V-028 | القرآن والعلم, page_id 41–42 | Definisi ilmu sebagai pernyataan faktual, diyakini pasti, dan memiliki bukti | Terbuka | Periksa istilah teknis `تصور` dan `تصديق` dalam tradisi logika. |
