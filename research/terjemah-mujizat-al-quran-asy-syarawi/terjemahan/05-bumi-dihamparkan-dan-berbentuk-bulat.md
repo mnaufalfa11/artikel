@@ -943,3 +943,132 @@ Pemilihan itu bukanlah pilih kasih terhadap waktu, bukan pula pilih kasih terhad
 6. Penjelasan mengenai penurunan Al-Qur’an sekaligus ke langit dunia dan penurunannya secara berangsur-angsur oleh Jibril merupakan pembahasan teologis yang memiliki beberapa riwayat dan penjelasan ulama. Uraian pengarang perlu dibandingkan dengan sumber-sumber tersebut.
 7. Penjelasan tentang kata ganti jamak `إنا` sebagai penunjuk keterkaitan berbagai sifat Allah adalah tafsiran pengarang. Jangan menjadikannya sebagai satu-satunya penjelasan gramatikal atau teologis mengenai bentuk jamak dalam Al-Qur’an.
 8. Frasa pada akhir page_id 69 tentang meluasnya keistimewaan suatu pilihan Allah masih memerlukan pemeriksaan redaksi Arab karena susunannya tidak sepenuhnya jelas.
+
+
+### Page_id 70
+
+Perlakuan istimewa itu bukan karena waktu atau tempatnya sendiri, melainkan karena peristiwa yang terjadi di dalamnya. Yang kita kehendaki dari peristiwa tersebut adalah agar pengaruhnya menyebar dan mencakup seluruh umat manusia.
+
+Ketika Allah Yang Mahatinggi memilih Rasulullah ﷺ, Allah menghendaki agar pilihan tersebut membawa kebaikan bagi seluruh umat manusia.
+
+Ketika Allah memilih para malaikat, Allah menghendaki agar pilihan dan cahaya yang ada pada mereka meluas ke setiap tempat.
+
+Ketika Allah memilih suatu malam, Allah menghendaki agar keistimewaan pilihan itu meluas ke seluruh zaman.
+
+Dengan demikian, seluruh pilihan Allah, baik berupa pemilihan waktu maupun tempat, bertujuan agar pengaruh pilihan tersebut meluas ke setiap zaman, setiap tempat, dan setiap manusia.
+
+Ketika Allah memilih Rasulullah ﷺ dan mengutamakan beliau di atas para rasul lainnya, Allah juga meminta kita untuk mendoakan beliau agar dianugerahi kedudukan yang terpuji, sebagai tambahan kemuliaan bagi beliau.
+
+Namun, sebenarnya ketika kita mendoakan Rasulullah ﷺ, kita juga sedang mendoakan diri kita sendiri. Sebab, ketika Rasulullah ﷺ memperoleh kedudukan yang terpuji, tindakan pertama beliau adalah memberikan syafaat kepada kita pada hari kiamat.
+
+Karena itu, ketika saya mendoakan Rasulullah ﷺ, sesungguhnya saya juga mendoakan diri saya sendiri.
+
+Sekarang kita kembali kepada Lailatulqadar.
+
+Selama Al-Qur’an diturunkan pada malam tersebut dan Al-Qur’an membawa petunjuk Allah bagi seluruh manusia, malam itu tentu layak dimuliakan karena peristiwa yang terjadi di dalamnya.
+
+Ketika seseorang memuliakan suatu waktu, sebenarnya ia memuliakan peristiwa yang terjadi pada waktu tersebut. Waktu itu sendiri bukanlah tujuan utama; yang menjadi perhatian adalah peristiwa yang terjadi di dalamnya.
+
+Ketika seseorang menghidupkan Lailatulqadar, ia melakukannya karena Allah telah memuliakan malam tersebut, sebab malam itu menjadi waktu kelahiran Al-Qur’an.
+
+Dengan demikian, memuliakan malam tersebut berarti memuliakan peristiwa yang terjadi di dalamnya, yaitu turunnya Al-Qur’an.
+
+Seseorang tidak memuliakan suatu peristiwa yang terjadi pada waktu tertentu kecuali karena ia bergembira atas pengaruh dan akibat dari peristiwa itu sendiri.
+
+Karena itu, firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” bermakna bahwa Al-Qur’an dikeluarkan dari Lauh Mahfuz, tempat ia sebelumnya tersembunyi, menuju alam kehidupan agar mulai menjalankan tugasnya.
+
+### Page_id 71
+
+Namun, apakah Lailatulqadar telah ada sebelum Allah memilihnya sebagai malam diturunkannya Al-Qur’an?
+
+Hal itu mungkin saja.
+
+Malam tersebut merupakan waktu penetapan awal berbagai peristiwa. Penurunan ketetapan Allah ke langit dunia berlangsung pada malam itu.
+
+Karena malam tersebut merupakan waktu penetapan berbagai perkara, Allah memilihnya untuk menjadi waktu kelahiran atau penurunan peristiwa terbesar bagi umat manusia, yaitu Al-Qur’an.
+
+Lalu, dari mana malam itu memperoleh nama *Lailatulqadar*?
+
+Apakah malam itu telah memiliki kedudukan yang agung sebelum Al-Qur’an diturunkan, kemudian Allah memilihnya sebagai waktu turunnya ketetapan terbesar?
+
+Ataukah malam itu memperoleh kemuliaannya karena Al-Qur’an diturunkan di dalamnya?
+
+Allah berfirman:
+
+“Pada malam itu turun para malaikat dan Ruh (Jibril) dengan izin Tuhannya untuk mengatur segala urusan.”
+
+Berdasarkan hal tersebut, malam itu mungkin merupakan waktu ketika berbagai manifestasi kebenaran dan karunia Allah diberikan kepada para hamba-Nya.
+
+Kemudian Allah memilihnya sebagai tempat bagi manifestasi kebenaran dan karunia-Nya yang paling agung, yaitu Al-Qur’an.
+
+Dengan demikian, makna *Lailatulqadar* dapat berupa malam kemuliaan dan dapat pula berarti malam penetapan berbagai perkara.
+
+Jika dimaknai sebagai malam kemuliaan, kemuliaan itu diperolehnya karena Al-Qur’an. Jika dimaknai sebagai malam penetapan berbagai perkara, tidak ada halangan untuk memahaminya sebagai waktu penetapan berbagai perkara. Dan sebaik-baik perkara yang ditetapkan pada malam itu adalah Al-Qur’an.
+
+Dengan demikian, Lailatulqadar memperoleh makna *qadr* dari dua sisi: penetapan dan kemuliaan.
+
+Kemudian Allah mengagungkan malam tersebut dengan firman-Nya:
+
+“Dan tahukah engkau apakah malam kemuliaan itu?”
+
+Ungkapan “tahukah engkau” menggunakan bentuk kata kerja lampau. Maknanya, belum ada seorang pun yang memberitahukan kepadamu tentang Lailatulqadar.
+
+Selama Allah menyatakan bahwa belum ada seorang pun yang memberitahukan kepada Nabi-Nya tentang Lailatulqadar, seakan-akan tidak ada yang mengetahui hakikat kemuliaannya kecuali Allah Yang Mahatinggi.
+
+Karena itu, jika engkau ingin mengetahui kemuliaan malam tersebut, dengarkanlah penjelasan dari Allah.
+
+### Page_id 72
+
+### Seribu Bulan
+
+Mengapa Allah menyebut seribu bulan?
+
+Ketika Al-Qur’an menggunakan ungkapan “tahukah engkau” atau “siapakah yang memberitahukan kepadamu”, kita harus memperhatikan satu hal.
+
+Ungkapan *mā adrāka* bermakna bahwa sebelumnya belum ada seorang pun yang memberitahukan kepadamu tentang perkara tersebut. Namun, sekarang Allah akan memberitahukannya kepadamu.
+
+Adapun ungkapan *mā yudrīka*, menurut penjelasan pengarang, menunjukkan bahwa tidak ada seorang pun yang mengetahuinya pada masa lalu dan tidak pula ada yang akan memberitahukannya kepadamu pada masa mendatang.
+
+Dengan demikian, ungkapan *mā yudrīka* menunjukkan perkara yang tidak dapat diketahui atau dipahami manusia, karena termasuk rahasia gaib yang tidak diberitahukan Allah kepadanya.
+
+Adapun jika engkau membaca ungkapan *mā adrāka*, ketahuilah bahwa Allah akan memberitahukan kepadamu.
+
+Jika engkau membaca *mā yudrīka*, ketahuilah bahwa perkara tersebut termasuk rahasia gaib yang tidak diberitahukan Allah kepadamu.
+
+Ungkapan “Dan tahukah engkau apakah malam kemuliaan itu?” digunakan karena kemuliaan malam tersebut sangat agung, sehingga tidak dapat dijangkau oleh kemampuan dan pengetahuan manusia kecuali melalui pemberitahuan Allah.
+
+Hal ini merupakan bentuk pengagungan terhadap Lailatulqadar. Kebaikan yang terdapat di dalamnya terlalu besar untuk dijangkau manusia dengan kemampuan dan pengetahuannya sendiri. Hanya Allah yang mengetahui hakikatnya, karena Dialah yang memilih malam tersebut sebagai waktu turunnya sebaik-baik pemberian.
+
+Kemudian Allah Yang Mahatinggi berfirman:
+
+“Malam kemuliaan itu lebih baik daripada seribu bulan.”
+
+Keutamaan malam tersebut dibandingkan seribu bulan perlu kita renungkan.
+
+Jika satu tahun terdiri dari dua belas bulan, seribu bulan setara dengan sekitar delapan puluh tiga tahun dan empat bulan.
+
+Dengan demikian, Lailatulqadar lebih baik daripada seribu bulan. Namun, apakah malam tersebut lebih utama daripada malam-malam Lailatulqadar yang akan datang?
+
+Artinya, selama kurang lebih delapan puluh tahun mendatang, Lailatulqadar akan berulang sekitar delapan puluh kali. Apakah Lailatulqadar yang sedang kita jalani sekarang lebih baik daripada delapan puluh Lailatulqadar yang akan datang?
+
+Mengapa angka seribu yang dipilih secara khusus?
+
+Allah Yang Mahatinggi berbicara kepada bangsa Arab sesuai dengan pemahaman mereka. Bangsa Arab pada masa itu menganggap seribu sebagai batas tertinggi bilangan. Jika jumlahnya melebihi seribu, mereka akan menyebutnya dengan mengulang kata seribu beberapa kali.
+
+Mereka, misalnya, belum mengenal istilah satu juta atau satu miliar sebagaimana penggunaan angka pada masa sekarang.
+
+Dengan demikian, seribu merupakan puncak bilangan yang dikenal oleh mereka.
+
+Seakan-akan Allah hendak mengatakan, “Sesungguhnya malam Lailatulqadar lebih baik daripada seribu bulan,” yakni lebih baik daripada jumlah terbesar yang mereka kenal.
+
+**[Kalimat berlanjut pada page_id 73.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `تنزل الملائكة والروح فيها بإذن ربهم من كل أمر` merujuk pada QS. Al-Qadr [97]: 4.
+2. Kutipan `ليلة القدر خير من ألف شهر` merujuk pada QS. Al-Qadr [97]: 3.
+3. Pembedaan antara *mā adrāka* dan *mā yudrīka* merupakan penjelasan pengarang. Perlu pemeriksaan nahwu, balaghah, dan tafsir atas pola ungkapan tersebut sebelum dijadikan kaidah mutlak.
+4. Pernyataan bahwa bangsa Arab menganggap seribu sebagai batas tertinggi bilangan memerlukan verifikasi kebahasaan dan sejarah. Jangan menyajikannya sebagai fakta pasti tanpa sumber.
+5. Seribu bulan secara hitungan kalender adalah 83 tahun dan 4 bulan jika satu tahun terdiri dari 12 bulan, bukan tepat 80 tahun. Teks pengarang menggunakan pendekatan sekitar 80 tahun; perbedaan ini dicatat untuk penyuntingan.
+6. Pertanyaan apakah satu Lailatulqadar lebih utama daripada Lailatulqadar pada tahun-tahun berikutnya merupakan pertanyaan retoris pengarang. Jangan mengubahnya menjadi kesimpulan fikih tanpa rujukan.
+7. Penjelasan tentang Lailatulqadar sebagai malam penetapan takdir dan malam kemuliaan perlu dibandingkan dengan penjelasan mufasir dan ulama tentang asal-usul istilah *qadr*.
