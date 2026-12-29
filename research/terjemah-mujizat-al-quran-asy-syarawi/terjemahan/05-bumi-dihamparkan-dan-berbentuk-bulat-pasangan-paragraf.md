@@ -338,173 +338,213 @@ Sebab, Allah telah memberitahukan kepada kita tentang mereka sebelum mereka munc
 
 Saya telah menjelaskan persoalan ini secara terperinci dalam bab kedua.
 
+## Page_id 52
+
+**وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ**
+
+“Kami tidak mengutus engkau melainkan sebagai rahmat bagi seluruh alam.”
+
+### تفسير معنى الآية الكريمة
+
+**شهر رمضان.. هو شهر القرآن.. وهو شهر الرحمة والمغفرة والتسوية.. وهو الشهر الذي نزلت فيه الرسالة على محمد ﷺ وهي رحمة.. رحمة للعالمين.**
+
+Bulan Ramadan adalah bulan Al-Qur’an. Ia merupakan bulan rahmat, ampunan, dan [lafaz التسوية dalam teks Syamilah perlu diperiksa]. Pada bulan inilah risalah diturunkan kepada Muhammad ﷺ, dan risalah itu merupakan rahmat, rahmat bagi seluruh alam.
+
+**مصداقا لقوله ﷾: ﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ﴾.. وهذا الموضوع عن تفسير معنى هذه الآية الكريمة.**
+
+Hal ini sesuai dengan firman Allah, “Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.” Pembahasan ini berkaitan dengan penafsiran makna ayat yang mulia tersebut.
+
+**يلاحظ أن موكب الرسل حين يبعثها الله ﷾ لعباده.. كل رسول يأتي برحمة.**
+
+Kita memperhatikan bahwa rombongan para rasul, ketika Allah mengutus mereka kepada para hamba-Nya, setiap rasul datang membawa rahmat.
+
+**كيف ذلك؟ إذا نظرنا إلى الإنسان الأول.. ونظرنا إلى العالم الآن.. نخرج بحقيقة هامة.**
+
+Bagaimana hal itu dapat dipahami? Jika kita memperhatikan manusia pertama dan membandingkannya dengan keadaan dunia sekarang, kita akan memperoleh suatu kenyataan penting.
+
+**إن الذي يزيد في المستقبل.. إذا رجعت إليه في الماضي يقل.**
+
+Sesuatu yang jumlahnya bertambah pada masa mendatang, jika kita menelusurinya ke masa lalu, jumlahnya akan semakin sedikit.
+
+**فإذا نظرنا إلى السكان مثلا وتكاثرهم.. نجد أنهم في السبعينات قد زادوا عن الستينات.. وفي الستينات زادوا عن الخمسينات والأربعينات.**
+
+Sebagai contoh, jika kita memperhatikan jumlah penduduk dan pertambahannya, kita mendapati bahwa pada tahun 1970-an jumlah penduduk lebih besar daripada tahun 1960-an. Pada tahun 1960-an jumlahnya lebih besar daripada tahun 1950-an dan 1940-an.
+
+**وبذلك يزداد التكاثر مع مرور السنوات.**
+
+Dengan demikian, jumlah penduduk terus bertambah seiring berjalannya waktu.
+
+**فإذا مشينا بخط عكسي.. عكس الزمن.. فإن هذا الخط يجب أن يقل.. ويستمر في النقصان حتى نصل إلى نقطة البداية.**
+
+Jika kita bergerak dengan arah sebaliknya, melawan arah waktu, jumlah tersebut tentu akan semakin berkurang hingga kita mencapai titik awal.
+
+**نقطة لا بد أنه قد بدأ منها هذا التكاثر البشري الذي نشهده.. وهذه النقطة هي بداية الخلق.. أو آدم وحواء.**
+
+Titik itu adalah awal penciptaan, yaitu Adam dan Hawa.
+
+**ذلك أن الرسم البياني التنازلي الذي سنعده عن زيادة السكان لا بد أن يصل بنا إلى نقطة البداية.**
+
+Grafik penurunan jumlah penduduk yang kita susun berdasarkan pertumbuhan populasi tentu akan membawa kita kembali kepada titik awal tersebut.
+
+**ولكي يتكاثر هؤلاء الناس ويزدادوا في العدد.. لا بد أن يكون هناك ذكر وأنثى.. فلو كانت البداية ذكرا بمفرده أو أنثى بمفردها...**
+
+Agar manusia dapat berkembang biak dan jumlahnya bertambah, harus ada laki-laki dan perempuan. Jika awal penciptaan hanya berupa seorang laki-laki atau seorang perempuan saja...
+
+---
+
 ## Page_id 53
 
-**النص العربي**
+**ما حدث هذا التكاثر.. وهذا هو ما أخبرنا به القرآن الكريم عن بداية الخلق.. ﴿خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً﴾.**
 
-ما حدث هذا التكاثر..وهذا هو ما أخبرنا به القرآن الكريم عن بداية الخلق..خلقكم من نفس واحدة..وجعل منها
-زوجها..وبث منهما رجالا كثيرا ونساء..بث من الذكر والانثى..ومن ذريتهم كان هناك رجال ونساء قاموا بعملية البث ايضا..وهكذا كل رجل وأنثى تم بواسطتهما اضافة خلق ج ديد للبشرية حتى حدث هذا التكاثر..ومن ذريتهم كان هناك رجال ونساء قاموا بعملية هذا التكاثر..وعلى ألوف السنين.
-أو عشرات الالوف من السنين وصلت البشرية الى هذا العدد الهائل من الخلق الذي يعيش في الارض الان..نأتي بعد ذلك الى نقطة هامة جدا..ان هذا الانسان الذي خلقه الله..الذي عمر الارض..وأقام كل ما نشاهده الان من مدنية وحضارة..كان يجب أن تكون هناك وسيلة ما للتفاهم بين هؤلاء البشر..فبدون وجود وسيلة للتفاهم لا يمكن أن تقوم حضارة..ولا أن يتم تعايش حقيقي..وكانت هذه الوسيلة هي اللغة أو الكلمة كما يقول العلماء هي ابنة المحاكاة..ما تسمعه الاذن يتكلم به اللسان وإذا ولد الانسان أصم لا يسمع..فانه لا ينطق..اذن ليست اللغة هي فصيلة دم..ولا هي بيئة..ولا هي جنس..ولا هي وراثة..وإنما ما تسمعه الاذن يتكلم به الانسان..فلو انني أتيت بانسان فرنسي أو أمريكي أو هولندي أو افريقي..أو من أي جنسية في العالم..أتيت به كطفل ووضعته في بيئة تتكلم العربية..وتركته دون أن يسمع غير اللغة العربية..فانه سيتكلم هذه اللغة..ورغم أن أصله وجنسه ودمه
-ووراثته ليست عربية..ولو كان الطفل في بلد عربي..
+Inilah yang diberitahukan Al-Qur’an al-Karim kepada kita tentang awal penciptaan: “Dia menciptakan kalian dari diri yang satu, kemudian darinya Dia menjadikan pasangannya, dan dari keduanya Dia mengembangbiakkan banyak laki-laki dan perempuan.”
 
-**Terjemahan Indonesia**
-
-Inilah yang diberitahukan Al-Qur’an al-Karim kepada kita tentang awal penciptaan:
-
-“Dia menciptakan kalian dari diri yang satu, kemudian darinya Dia menjadikan pasangannya, dan dari keduanya Dia mengembangbiakkan banyak laki-laki dan perempuan.”
+**بث من الذكر والأنثى.. ومن ذريتهم كان هناك رجال ونساء قاموا بعملية البث أيضا.**
 
 Dari laki-laki dan perempuan itu lahirlah keturunan mereka. Di antara keturunan tersebut kemudian terdapat laki-laki dan perempuan yang juga melanjutkan proses perkembangbiakan.
 
+**وهكذا كل رجل وأنثى تم بواسطتهما إضافة خلق جديد للبشرية حتى حدث هذا التكاثر.. ومن ذريتهم كان هناك رجال ونساء قاموا بعملية هذا التكاثر.**
+
 Demikian seterusnya. Setiap pasangan laki-laki dan perempuan menjadi sebab bertambahnya generasi manusia yang baru, hingga jumlah manusia terus berkembang.
+
+**وعلى ألوف السنين أو عشرات الألوف من السنين وصلت البشرية إلى هذا العدد الهائل من الخلق الذي يعيش في الأرض الآن.**
 
 Melalui proses tersebut selama ribuan tahun, bahkan puluhan ribu tahun, umat manusia mencapai jumlah yang sangat besar seperti yang hidup di bumi sekarang.
 
-Selanjutnya, kita sampai kepada satu persoalan yang sangat penting.
+**نأتي بعد ذلك إلى نقطة هامة جدا.. إن هذا الإنسان الذي خلقه الله.. الذي عمر الأرض وأقام كل ما نشاهده الآن من مدنية وحضارة.. كان يجب أن تكون هناك وسيلة ما للتفاهم بين هؤلاء البشر.**
 
-Manusia yang diciptakan Allah, yang memakmurkan bumi dan membangun seluruh peradaban serta kemajuan yang kita saksikan sekarang, tentu membutuhkan suatu sarana untuk saling memahami.
+Selanjutnya, kita sampai kepada satu persoalan yang sangat penting. Manusia yang diciptakan Allah, yang memakmurkan bumi dan membangun seluruh peradaban serta kemajuan yang kita saksikan sekarang, tentu membutuhkan suatu sarana untuk saling memahami.
+
+**فبدون وجود وسيلة للتفاهم لا يمكن أن تقوم حضارة.. ولا أن يتم تعايش حقيقي.**
 
 Tanpa adanya sarana komunikasi, peradaban tidak mungkin terbentuk dan kehidupan bersama yang sesungguhnya tidak mungkin terwujud.
 
+**وكانت هذه الوسيلة هي اللغة أو الكلمة.. كما يقول العلماء هي ابنة المحاكاة.**
+
 Sarana itu adalah bahasa atau kata-kata. Sebagaimana dikatakan para ilmuwan, bahasa merupakan hasil peniruan.
 
-Apa yang didengar oleh telinga, itulah yang diucapkan oleh lidah.
+**ما تسمعه الأذن يتكلم به اللسان.. وإذا ولد الإنسان أصم لا يسمع.. فإنه لا ينطق.**
 
-Jika seseorang dilahirkan dalam keadaan tuli dan tidak dapat mendengar, ia tidak akan berbicara.
+Apa yang didengar oleh telinga, itulah yang diucapkan oleh lidah. Jika seseorang dilahirkan dalam keadaan tuli dan tidak dapat mendengar, ia tidak akan berbicara.
+
+**إذن ليست اللغة هي فصيلة دم.. ولا هي بيئة.. ولا هي جنس.. ولا هي وراثة.. وإنما ما تسمعه الأذن يتكلم به الإنسان.**
 
 Dengan demikian, bahasa bukanlah golongan darah, bukan lingkungan, bukan bangsa, dan bukan pula keturunan. Bahasa adalah sesuatu yang didengar oleh telinga, kemudian diucapkan oleh manusia.
 
+**فلو أنني أتيت بإنسان فرنسي أو أمريكي أو هولندي أو إفريقي.. أو من أي جنسية في العالم.. أتيت به كطفل ووضعته في بيئة تتكلم العربية.. وتركته دون أن يسمع غير اللغة العربية.. فإنه سيتكلم هذه اللغة.**
+
 Seandainya saya membawa seorang anak berkebangsaan Prancis, Amerika, Belanda, Afrika, atau dari bangsa mana pun di dunia, lalu menempatkannya di lingkungan yang menggunakan bahasa Arab dan membiarkannya tanpa mendengar bahasa lain selain bahasa Arab, niscaya ia akan berbicara dengan bahasa Arab.
 
-Hal itu tetap berlaku meskipun asal-usul, bangsa, darah, dan keturunannya bukan Arab.
+**ورغم أن أصله وجنسه ودمه ووراثته ليست عربية..**
 
-Sebaliknya, jika seorang anak berasal dari negeri Arab dan keturunan Arab, tetapi tidak pernah mendengar bahasa Arab, ia akan berbicara dengan bahasa sehari-hari yang didengar oleh telinganya.
+Hal itu tetap berlaku meskipun asal-usul, bangsa, darah, dan keturunannya bukan Arab.
 
 ---
 
 ## Page_id 54
 
-**النص العربي**
+**ومن أصل عربي.. ولا يسمع اللغة العربية.. فسيتكلم اللغة العامية التي سمعتها أذنه.**
 
-ومن أصل عربي..ولا يسمع اللغة العربية..فسيتكلم اللغة العامية التي سمعتها اذنه.
-ما تسمعه الاذن يحكيه اللسان..اذن فلا جدوى أبدا من النطق بالفاظ لها مدلول ومعنى الا إذا كانت قد سمعت أولا..فلو انك أتيت بشخص أجنبي لم يسمع اللغة العربية..ونطقت أمامه ألفاظا عربية..فانه لا يفهم شيئا..وذلك بالنسبة للعربي الذي تنطق أمامه ألفاظا غير عربية..فانه لا يفهم أيضا.
-وعلم آدم الاسماء كلها ونعود بعد ذلك الى بداية العالم..إذا كان العالم قد ابتدأ من ذكر وأنثى..كما دللنا على ذلك فكيف تكلما..كيف تفاهما..لابد أنهما سمعا شيئا اعتادت عليه آذانهما..فنطق به لساناهما..وتكلما به..ولكن كيف سمعا وهما الاول والبداية..وممن سمعا..اذن لابد أن يكون هناك سمع ليس من جنسيهما..لانهما هما الاصل..في الجنس البشري أن من لا يسمع لا ينطق..كما نعرف جميعا..اذن لابد أن يكون قد علمهما معلم آخر..اذن فالايمان بوجود الله ضرورة لغوية..لانه لابد أن الله ﷾ قد كلم آدم فسمع..وكلم آدم حواء فسمعت..وبدأت اللغة..لغة التخاطب والتفاهم نقلا عما علمهما الله.
-هذا واقع ما دامت هذه الانسانية كلها قد بدأت من ذكر وأنثى..وكان بين هذا الذكر وهذه الانثى تفاهم..فلابد أنهما سمعا الكلام.
+Sebaliknya, jika seorang anak berasal dari negeri Arab dan keturunan Arab, tetapi tidak pernah mendengar bahasa Arab, ia akan berbicara dengan bahasa sehari-hari yang didengar oleh telinganya.
 
-**Terjemahan Indonesia**
+**ما تسمعه الأذن تحكيه اللسان.. إذن فلا جدوى أبدا من النطق بألفاظ لها مدلول ومعنى إلا إذا كانت قد سمعت أولا.**
 
-Apa yang didengar telinga akan diucapkan oleh lidah.
+Apa yang didengar telinga akan diucapkan oleh lidah. Dengan demikian, mengucapkan kata-kata yang memiliki makna tidak akan berguna jika kata-kata itu belum pernah didengar sebelumnya.
 
-Dengan demikian, mengucapkan kata-kata yang memiliki makna tidak akan berguna jika kata-kata itu belum pernah didengar sebelumnya.
+**فلو أنك أتيت بشخص أجنبي لم يسمع اللغة العربية.. ونطقت أمامه ألفاظا عربية.. فإنه لا يفهم شيئا.**
 
-Jika engkau membawa seseorang dari luar negeri yang belum pernah mendengar bahasa Arab, kemudian mengucapkan kata-kata Arab di hadapannya, ia tidak akan memahami apa pun. Demikian pula, jika seseorang berbicara dengan kata-kata non-Arab di hadapan orang Arab, orang Arab itu juga tidak akan memahaminya.
+Jika engkau membawa seseorang dari luar negeri yang belum pernah mendengar bahasa Arab, kemudian mengucapkan kata-kata Arab di hadapannya, ia tidak akan memahami apa pun.
 
-### Allah Mengajarkan kepada Adam Nama-Nama
+**وذلك بالنسبة للعربي الذي تنطق أمامه ألفاظا غير عربية.. فإنه لا يفهم أيضا.**
 
-Selanjutnya, kita kembali kepada awal dunia.
+Demikian pula, jika seseorang berbicara dengan kata-kata non-Arab di hadapan orang Arab, orang Arab itu juga tidak akan memahaminya.
 
-Jika dunia bermula dari seorang laki-laki dan seorang perempuan, sebagaimana telah kita jelaskan, bagaimana keduanya berbicara? Bagaimana keduanya saling memahami?
+### وعلم آدم الأسماء كلها
+
+**ونعود بعد ذلك إلى بداية العالم.. إذا كان العالم قد ابتدأ من ذكر وأنثى.. كما دللنا على ذلك.. فكيف تكلما؟ كيف تفاهما؟**
+
+Selanjutnya, kita kembali kepada awal dunia. Jika dunia bermula dari seorang laki-laki dan seorang perempuan, sebagaimana telah kita jelaskan, bagaimana keduanya berbicara? Bagaimana keduanya saling memahami?
+
+**لا بد أنهما سمعا شيئا اعتادت عليه آذانهما.. فنطق به لساناهما.. وتكلما به.**
 
 Tentu keduanya harus terlebih dahulu mendengar sesuatu yang kemudian terbiasa didengar oleh telinga mereka. Setelah itu, lidah mereka mengucapkannya dan mereka berbicara dengannya.
 
+**ولكن كيف سمعا وهما الأول والبداية؟ وممن سمعا؟**
+
 Namun, bagaimana keduanya dapat mendengar, padahal merekalah manusia pertama dan titik awal umat manusia? Dari siapa mereka mendengar?
+
+**إذن لا بد أن يكون هناك سمع ليس من جنسيهما.. لأنهما هما الأصل.**
 
 Berarti harus ada sumber pendengaran yang bukan berasal dari jenis mereka sendiri, karena merekalah asal mula umat manusia.
 
+**في الجنس البشري أن من لا يسمع لا ينطق.. كما نعرف جميعا.**
+
 Sebagaimana kita ketahui, dalam kehidupan manusia, orang yang tidak dapat mendengar tidak dapat berbicara.
+
+**إذن لا بد أن يكون قد علمهما معلم آخر.**
 
 Dengan demikian, pasti ada pengajar lain yang mengajarkan bahasa kepada mereka.
 
-Karena itu, keimanan kepada keberadaan Allah merupakan suatu keniscayaan dari sudut bahasa. Allah Yang Mahatinggi pasti telah berbicara kepada Adam sehingga Adam mendengar. Allah juga berbicara kepada Adam dan Hawa sehingga Hawa mendengar. Dari situlah bahasa, yaitu bahasa komunikasi dan saling memahami, bermula melalui apa yang diajarkan Allah kepada keduanya.
+**إذن فالإيمان بوجود الله ضرورة لغوية.. لأنه لا بد أن الله ﷾ قد كلم آدم فسمع.. وكلم آدم حواء فسمعت.. وبدأت اللغة.. لغة التخاطب والتفاهم نقلا عما علمهما الله.**
 
-Inilah kenyataan yang harus diterima selama seluruh umat manusia bermula dari seorang laki-laki dan seorang perempuan, dan antara laki-laki dan perempuan tersebut telah terjadi komunikasi serta saling memahami.
+Karena itu, keimanan kepada keberadaan Allah merupakan suatu keniscayaan dari sudut bahasa. Allah pasti telah berbicara kepada Adam sehingga Adam mendengar. Allah juga berbicara kepada Adam dan Hawa sehingga Hawa mendengar. Dari situlah bahasa, yaitu bahasa komunikasi dan saling memahami, bermula melalui apa yang diajarkan Allah kepada keduanya.
 
-Berarti, keduanya pasti telah mendengar perkataan.
+**هذا واقع ما دامت هذه الإنسانية كلها قد بدأت من ذكر وأنثى.. وكان بين هذا الذكر وهذه الأنثى تفاهم.. فلا بد أنهما سمعا الكلام.**
+
+Inilah kenyataan yang harus diterima selama seluruh umat manusia bermula dari seorang laki-laki dan seorang perempuan, dan antara laki-laki dan perempuan tersebut telah terjadi komunikasi serta saling memahami. Berarti, keduanya pasti telah mendengar perkataan.
 
 ---
 
 ## Page_id 55
 
-**النص العربي**
+**وهنا يأتي قول الله ﷾: ﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾.**
 
-وهنا يأتي قول الله ﷾.. (وعلم آدم الاسماء كلها) .
-ليشرح لنا ما حادث..فالله ﷾ علم آدم الاسماء..أي اللغة التي يتحدث بها ويتفاهم بها..ويتكلم بها..ومن معجزات القرآن أن ذلك لا يزال هو المتبع حتى الان رغم مرور هذا الوقت الطويل..وهذا التقدم العلمي الضخم في العلام..فنحن الان حين نريد أن نعلم طفلا أن يتكلم فاننا نبدأ بأن نعلمه الاسماء..ولا نبدأ بأن نعلمه الاحداث..أو أي شئ آخر..انما نعلمه الاسماء أولا..أول شئ نقول له هذا قلم..وهذا كراسة..وهذا أسد..وهذا كوب..وهذا طعام..وهذا طريق..وهذا نور..وهذا ظلام..نعلمه الاسماء أولا..وبعد أن يتعلم الاسماء تصبح الاشتقاقات من الاسماء..أو أخذ الاحداث منها عملية سهلة..اذن عندما يقول ﷾: (وعلم آدم الاسماء كلها) ..فيجب أن نعرف أن الله قد علم آدم لغة الكلام أولا..وان لغة الكلام حتى عصرنا هذا تبدأ بتعليم الاسماء كما أخبرنا الله ﷾ في القرآن الكريم..الدين بدا مع خلق الانسان
-ثم نمضى بعد ذلك..بعد أن أخبرنا الله ﷾ بقصة تعليم آدم الاسماء..ليعرف كيف يتكلم ويتفاهم في الارض..قال.. (اهبطوا منها جميعا) وهي المهمة للانسان..التي حددها الله ﷾ بقوله (اني جاعل في الارض خليفة) ..وأكمل الله ﷾ حديثه لادم فقال: (فأما يأتينكم مني هدى..فمن تبع هداى فلا خوف عليهم ولا هم يحزنون) ..وفي آية أخرى
+Di sinilah kita sampai kepada firman Allah, “Dan Dia mengajarkan kepada Adam nama-nama seluruhnya.”
 
-**Terjemahan Indonesia**
-
-Di sinilah kita sampai kepada firman Allah Yang Mahatinggi:
-
-“Dan Dia mengajarkan kepada Adam nama-nama seluruhnya.”
+**ليشرح لنا ما حدث.. فالله ﷾ علم آدم الأسماء.. أي اللغة التي يتحدث بها ويتفاهم بها ويتكلم بها.**
 
 Ayat ini menjelaskan kepada kita apa yang telah terjadi. Allah mengajarkan nama-nama kepada Adam, yaitu bahasa yang dengannya ia berbicara, saling memahami, dan berkomunikasi.
 
-Salah satu kemukjizatan Al-Qur’an adalah bahwa cara tersebut masih terus digunakan hingga sekarang, meskipun waktu telah berlalu sangat lama dan kemajuan ilmu pengetahuan di dunia telah berkembang pesat.
+**ومن معجزات القرآن أن ذلك لا يزال هو المتبع حتى الآن.. رغم مرور هذا الوقت الطويل.. وهذا التقدم العلمي الضخم في العالم.**
 
-Ketika sekarang kita hendak mengajari seorang anak berbicara, kita memulainya dengan mengajarkan nama-nama kepadanya. Kita tidak memulai dengan mengajarkan peristiwa atau hal-hal lainnya. Kita terlebih dahulu mengajarkan nama-nama.
+Salah satu kemukjizatan Al-Qur’an, menurut pengarang, adalah bahwa cara tersebut masih terus digunakan hingga sekarang, meskipun waktu telah berlalu sangat lama dan kemajuan ilmu pengetahuan di dunia telah berkembang pesat.
 
-Hal pertama yang kita katakan kepadanya adalah, “Ini pena, ini buku tulis, ini singa, ini gelas, ini makanan, ini jalan, ini cahaya, dan ini kegelapan.”
+**فنحن الآن حين نريد أن نعلم طفلا أن يتكلم.. فإننا نبدأ بأن نعلمه الأسماء.. ولا نبدأ بأن نعلمه الأحداث أو أي شيء آخر.**
+
+Ketika sekarang kita hendak mengajari seorang anak berbicara, kita memulainya dengan mengajarkan nama-nama kepadanya. Kita tidak memulai dengan mengajarkan peristiwa atau hal-hal lainnya.
+
+**إنما نعلمه الأسماء أولا.. أول شيء نقول له: هذا قلم.. وهذا كراسة.. وهذا أسد.. وهذا كوب.. وهذا طعام.. وهذا طريق.. وهذا نور.. وهذا ظلام.**
+
+Kita terlebih dahulu mengajarkan nama-nama. Hal pertama yang kita katakan kepadanya adalah, “Ini pena, ini buku tulis, ini singa, ini gelas, ini makanan, ini jalan, ini cahaya, dan ini kegelapan.”
+
+**نعلمه الأسماء أولا.. وبعد أن يتعلم الأسماء تصبح الاشتقاقات من الأسماء.. أو أخذ الأحداث منها عملية سهلة.**
 
 Kita mengajarkan nama-nama terlebih dahulu. Setelah ia mempelajari nama-nama tersebut, proses membentuk kata turunan dari nama-nama itu atau mengambil kata-kata yang menunjukkan peristiwa darinya akan menjadi mudah.
 
-Karena itu, ketika Allah Yang Mahatinggi berfirman, “Dan Dia mengajarkan kepada Adam nama-nama seluruhnya,” kita harus memahami bahwa Allah terlebih dahulu mengajarkan kepada Adam bahasa untuk berbicara.
+**إذن عندما يقول ﷾: ﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾.. فيجب أن نعرف أن الله قد علم آدم لغة الكلام أولا.**
+
+Karena itu, ketika Allah berfirman, “Dan Dia mengajarkan kepada Adam nama-nama seluruhnya,” kita harus memahami bahwa Allah terlebih dahulu mengajarkan kepada Adam bahasa untuk berbicara.
+
+**وإن لغة الكلام حتى عصرنا هذا تبدأ بتعليم الأسماء كما أخبرنا الله ﷾ في القرآن الكريم.**
 
 Cara mempelajari bahasa hingga zaman kita sekarang pun dimulai dengan mengajarkan nama-nama, sebagaimana telah diberitahukan Allah kepada kita di dalam Al-Qur’an.
 
-### Agama Dimulai Bersamaan dengan Penciptaan Manusia
+### الدين بدأ مع خلق الإنسان
 
-Selanjutnya, setelah Allah Yang Mahatinggi memberitahukan kepada kita kisah pengajaran nama-nama kepada Adam agar ia dapat berbicara dan saling memahami di bumi, Allah berfirman:
+**ثم نمضي بعد ذلك.. بعد أن أخبرنا الله ﷾ بقصة تعليم آدم الأسماء.. ليعرف كيف يتكلم ويتفاهم في الأرض.. قال: ﴿اهْبِطُوا مِنْهَا جَمِيعًا﴾.**
 
-“Turunlah kalian semua dari tempat ini.”
+Selanjutnya, setelah Allah memberitahukan kepada kita kisah pengajaran nama-nama kepada Adam agar ia dapat berbicara dan saling memahami di bumi, Allah berfirman, “Turunlah kalian semua dari tempat ini.”
 
-Inilah tugas manusia yang telah ditetapkan Allah melalui firman-Nya:
+**وهي المهمة للإنسان.. التي حددها الله ﷾ بقوله: ﴿إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً﴾.**
 
-“Sesungguhnya Aku hendak menjadikan seorang khalifah di bumi.”
+Inilah tugas manusia yang telah ditetapkan Allah melalui firman-Nya, “Sesungguhnya Aku hendak menjadikan seorang khalifah di bumi.”
 
-Allah Yang Mahatinggi kemudian melanjutkan firman-Nya kepada Adam:
+**وأكمل الله ﷾ حديثه لآدم فقال: ﴿فَإِمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى فَمَنِ اتَّبَعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ﴾.**
 
-“Jika benar-benar datang petunjuk-Ku kepadamu, maka barang siapa mengikuti petunjuk-Ku, tidak ada rasa takut pada mereka dan mereka tidak bersedih hati.”
+Allah kemudian melanjutkan firman-Nya kepada Adam, “Jika benar-benar datang petunjuk-Ku kepadamu, maka barang siapa mengikuti petunjuk-Ku, tidak ada rasa takut pada mereka dan mereka tidak bersedih hati.”
 
-Dalam ayat yang lain Allah berfirman:
+**وفي آية أخرى: ﴿فَمَنِ اتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشْقَى﴾.**
 
-“Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka.”
-
----
-
-## Page_id 56
-
-**النص العربي**
-
-(فمن اتبع هداى فلا يضل ولا يشقى) ..اذن بعد أن خلق الله الانسان..وعلمه وسيلة التعبير عما في نفسه لغيره..جاء الدين أو المنهج..هذا الدين هو لتنظيم حركة خلافة الانسان في الارض..والمفروض أن ينقل آدم الدين لاولاده بما علمه الله من لغة الكلام..وأن يقوم الابناء بدورهم بنقل الدين الى أبنائهم وهكذا..الا أن علم الدين يختلف عن كل العلوم الاخرى..ذلك أن التعليم في النواحي الاخرى..أو في العلوم الدنيوية..كالكيمياء والطبيعة والهندسة وغيرها..لا يقتضى من الانسان أن يغير سلوكه في الحياة..على مقتضى ما علم..بمعنى أنه يكفى أن يستوعب النظرية ويفهمها ويطبقها أما حياته فهو حر فيها..يفعل ما يريده..ولا يفعل ما يريد..أي أننى لا أطلب منه شيئا يقيد حركته في الحياة..ولكن عندما أعلمه الدين..فأنا أعلمه شيئا يؤثر في سلوكه
-وحياته..وأقول له: افعل هذا ولا تفعل هذا..وتأتي كلمة لا تفعل لتتصادم مع هوى النفس وشهواتها..اذن مهمة العلوم الاخرى هي نقل المعلوم الى المتعلم..وأطالب الانسان بأن يصوغ حركته في الحياة وفق ما قرره الله من افعل ولا تفعل..ولذلك عندما يقال أن علم الدين قد فشل..فليس معنى ذلك أن الناس لا تعرف أحكام الدين..ولكن معناه أنها لا تطبق هذه الاحكام.
-ونظرا لان الدين يتدخل في حركة الحياة لينظمها بأفعل ولا تفعل..والنفس دائما لا تتقبل ما يقيد هواها وشهواتها..فيبدأ الابناء الذين سمعوا من آدم ومن بعدهم من ذريتهم
-
-**Terjemahan Indonesia**
-
-Dengan demikian, setelah Allah menciptakan manusia dan mengajarkan kepadanya sarana untuk mengungkapkan apa yang ada dalam dirinya kepada orang lain, datanglah agama atau pedoman hidup.
-
-Agama ini bertujuan mengatur pelaksanaan tugas manusia sebagai khalifah di bumi.
-
-Sepatutnya Adam menyampaikan agama kepada anak-anaknya melalui bahasa yang telah Allah ajarkan kepadanya. Anak-anaknya kemudian menyampaikan agama itu kepada anak-anak mereka, dan demikian seterusnya.
-
-Akan tetapi, ilmu agama berbeda dari seluruh ilmu lainnya.
-
-Pengajaran dalam bidang-bidang lain atau ilmu pengetahuan duniawi, seperti kimia, fisika, teknik, dan sebagainya, tidak mengharuskan seseorang mengubah perilakunya dalam kehidupan berdasarkan apa yang telah dipelajarinya.
-
-Artinya, cukup bagi seseorang untuk memahami suatu teori, mengerti isinya, dan menerapkannya. Adapun kehidupannya sendiri, ia bebas menjalaninya. Ia boleh melakukan apa yang diinginkannya dan meninggalkan apa yang tidak diinginkannya.
-
-Dalam hal itu, saya tidak menuntut darinya sesuatu yang membatasi gerak dan perilakunya dalam kehidupan.
-
-Namun, ketika saya mengajarkan agama kepadanya, saya mengajarkan sesuatu yang memengaruhi perilaku dan kehidupannya. Saya mengatakan kepadanya, “Lakukan ini dan jangan lakukan itu.”
-
-Kata “jangan lakukan” akan berbenturan dengan keinginan dan hawa nafsunya.
-
-Dengan demikian, tugas ilmu-ilmu lainnya adalah memindahkan pengetahuan kepada orang yang mempelajarinya. Adapun dalam agama, saya menuntut manusia untuk membentuk perilaku kehidupannya sesuai dengan ketetapan Allah berupa perintah dan larangan.
-
-Karena itu, ketika dikatakan bahwa pengajaran agama telah gagal, hal tersebut bukan berarti manusia tidak mengetahui hukum-hukum agama. Maksudnya adalah bahwa mereka tidak menerapkan hukum-hukum tersebut.
-
-Karena agama turut mengatur gerak kehidupan melalui perintah dan larangan, sedangkan jiwa manusia pada dasarnya tidak selalu menerima sesuatu yang membatasi keinginan dan hawa nafsunya, anak-anak yang mendengar ajaran dari Adam, begitu pula keturunan mereka setelahnya, mulai ...
-
----
+Dalam ayat yang lain Allah berfirman, “Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka.”
 
 ## Page_id 57
 
