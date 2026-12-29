@@ -3,8 +3,8 @@ title: Panduan Memulai Situs Artikel
 date: 2026-12-25
 author: Tim Pengembang
 category: Dasar
-tags: [panduan, setup, offline]
-description: Selamat datang di Situs Artikel, sistem dokumentasi statis berbasis Markdown.
+tags: ["panduan", "setup", "offline"]
+description: Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.
 ---
 
 # Panduan Memulai Situs Artikel
