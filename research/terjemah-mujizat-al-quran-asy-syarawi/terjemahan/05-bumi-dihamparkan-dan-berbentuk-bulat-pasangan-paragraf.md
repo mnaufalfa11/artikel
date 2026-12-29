@@ -1264,6 +1264,166 @@ Pemilihan Allah terhadap suatu waktu, tempat, manusia, atau malaikat berarti bah
 
 Pemilihan itu bukanlah pilih kasih terhadap waktu, tempat, manusia, ataupun malaikat, karena ...
 
+## Page_id 70
+
+**المحاباة هنا بسبب الحدث الذي نزل.. ونحن لا نريد لهذا الحدث إلا أن ينتشر ويعم البشرية جمعاء.**
+
+Perlakuan istimewa itu bukan karena waktu atau tempatnya sendiri, melainkan karena peristiwa yang terjadi di dalamnya. Yang kita kehendaki dari peristiwa tersebut adalah agar pengaruhnya menyebar dan mencakup seluruh umat manusia.
+
+**رسول الله ﷺ حين اختاره الله ﷾ فهو يريد أن يعم هذا الاختيار البشرية كلها.**
+
+Ketika Allah memilih Rasulullah ﷺ, Allah menghendaki agar pilihan tersebut membawa kebaikan bagi seluruh umat manusia.
+
+**حين يختار ملائكة.. يريد أن يعم اختيارها والإشراق فيها إلى كل مكان.. حين يختار ليلة يريد أن يعم اختيارها كل زمان.**
+
+Ketika Allah memilih para malaikat, Allah menghendaki agar pilihan dan cahaya yang ada pada mereka meluas ke setiap tempat. Ketika Allah memilih suatu malam, Allah menghendaki agar keistimewaan pilihan itu meluas ke seluruh zaman.
+
+**فالاختيارات كلها سواء كان الاختيار فيها زمانا أو مكانا.. المراد منها أن يعم الاختيار إلى كل زمان.. وإلى كل مكان.. وإلى كل إنسان.**
+
+Dengan demikian, seluruh pilihan Allah, baik berupa pemilihan waktu maupun tempat, bertujuan agar pengaruh pilihan tersebut meluas ke setiap zaman, setiap tempat, dan setiap manusia.
+
+**الرسول ﷺ حين اختاره الله وفضله على الرسل.. وطلب منا نحن أن ندعو له بالمقام المحمود.. زيادة في تكريمه.**
+
+Ketika Allah memilih Rasulullah ﷺ dan mengutamakan beliau di atas para rasul lainnya, Allah juga meminta kita untuk mendoakan beliau agar dianugerahi kedudukan yang terpuji, sebagai tambahan kemuliaan bagi beliau.
+
+**ولكننا في الحقيقة حين ندعو لرسول الله ﷺ فإننا ندعو لأنفسنا.. لأنه حين يأخذ رسول الله ﷺ المقام المحمود فإن أول عمل له سيكون أن يشفع لنا في يوم القيامة.**
+
+Namun, sebenarnya ketika kita mendoakan Rasulullah ﷺ, kita juga sedang mendoakan diri kita sendiri. Sebab, ketika Rasulullah ﷺ memperoleh kedudukan yang terpuji, tindakan pertama beliau adalah memberikan syafaat kepada kita pada hari kiamat.
+
+**فأنا حين أدعو لرسول الله ﷺ أدعو لنفسي.**
+
+Karena itu, ketika saya mendoakan Rasulullah ﷺ, sesungguhnya saya juga mendoakan diri saya sendiri.
+
+**نعود إلى ليلة القدر.. ما دام القرآن قد نزل فيها.. والقرآن يحمل هدى الله للبشر جميعا.. فيجب أن تكون محل حفاوة بما أنزل فيها.**
+
+Sekarang kita kembali kepada Lailatulqadar. Selama Al-Qur’an diturunkan pada malam tersebut dan Al-Qur’an membawa petunjuk Allah bagi seluruh manusia, malam itu tentu layak dimuliakan karena peristiwa yang terjadi di dalamnya.
+
+**والإنسان حين يحتفي بزمان.. يحتفي بما حدث في هذا الزمان.. فالزمان ليس ملحوظا.. ولكن ما حدث في الزمان هو الملحوظ.**
+
+Ketika seseorang memuliakan suatu waktu, sebenarnya ia memuliakan peristiwa yang terjadi pada waktu tersebut. Waktu itu sendiri bukanlah tujuan utama; yang menjadi perhatian adalah peristiwa yang terjadi di dalamnya.
+
+**حين يحيي الإنسان ليلة القدر.. فهو لا يحييها إلا لأن الله كرمها.. لأنها كانت ميلادا للقرآن.**
+
+Ketika seseorang menghidupkan Lailatulqadar, ia melakukannya karena Allah telah memuliakan malam tersebut, sebab malam itu menjadi waktu kelahiran Al-Qur’an.
+
+**فتكريمها تكريم للحدث الذي وقع فيها وهو القرآن.. ولا يكرم الإنسان حدثا وقع في زمن إلا لأنه فرح بآثار هذا الحدث نفسه.**
+
+Dengan demikian, memuliakan malam tersebut berarti memuliakan peristiwa yang terjadi di dalamnya, yaitu turunnya Al-Qur’an. Seseorang tidak memuliakan suatu peristiwa yang terjadi pada waktu tertentu kecuali karena ia bergembira atas pengaruh dan akibat dari peristiwa itu sendiri.
+
+**فقول الله: ﴿إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ﴾.. معناه إبراز القرآن من اللوح المحفوظ الذي كان مستورا فيه إلى الوجود ليباشر مهمته.**
+
+Karena itu, firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” bermakna bahwa Al-Qur’an dikeluarkan dari Lauh Mahfuz, tempat ia sebelumnya tersembunyi, menuju alam kehidupan agar mulai menjalankan tugasnya.
+
+---
+
+## Page_id 71
+
+**لكن أكانت ليلة القدر لها وجود.. بمعنى آخر حتى أن الله ﷾ اختارها لينزل فيها القرآن؟**
+
+Namun, apakah Lailatulqadar telah ada sebelum Allah memilihnya sebagai malam diturunkannya Al-Qur’an?
+
+**من الجائز.. فهي زمان التقدير الأصيل للأحداث.. زمان نزول قدر الله إلى السماء الدنيا كان يتم في هذه الليلة.**
+
+Hal itu mungkin saja. Malam tersebut merupakan waktu penetapan awal berbagai peristiwa. Penurunan ketetapan Allah ke langit dunia berlangsung pada malam itu.
+
+**فلأنها الزمان لتقدير الأشياء اختارها الله لميلاد أو لإنزال أكبر حدث بالنسبة للبشرية.**
+
+Karena malam tersebut merupakan waktu penetapan berbagai perkara, Allah memilihnya untuk menjadi waktu kelahiran atau penurunan peristiwa terbesar bagi umat manusia, yaitu Al-Qur’an.
+
+**إذن أخذت كلمة ليلة القدر من ماذا؟ إنها كانت ذات قدر قبل أن ينزل الله فيها القرآن.. فاختارها الله لينزل فيها أعظم قدر.. أو أنها أخذت القدر بنزول القرآن فيها؟**
+
+Lalu, dari mana malam itu memperoleh nama *Lailatulqadar*? Apakah malam itu telah memiliki kedudukan yang agung sebelum Al-Qur’an diturunkan, kemudian Allah memilihnya sebagai waktu turunnya ketetapan terbesar? Ataukah malam itu memperoleh kemuliaannya karena Al-Qur’an diturunkan di dalamnya?
+
+**﴿تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِمْ مِنْ كُلِّ أَمْرٍ﴾.**
+
+Allah berfirman, “Pada malam itu turun para malaikat dan Ruh (Jibril) dengan izin Tuhannya untuk mengatur segala urusan.”
+
+**وعلى هذا يمكن أن تكون هذه الليلة زمانا لتجليات الحق ﷾ وعطاءاته لعباده.. وبعد ذلك أخذها لتكون محلا لتجليات الحق على آخر ما يشرق به على عباده.. وهو القرآن.**
+
+Berdasarkan hal tersebut, malam itu mungkin merupakan waktu ketika berbagai manifestasi kebenaran dan karunia Allah diberikan kepada para hamba-Nya. Kemudian Allah memilihnya sebagai tempat bagi manifestasi kebenaran dan karunia-Nya yang paling agung, yaitu Al-Qur’an.
+
+**فليلة القدر هنا يمكن أن يكون معناها الشرف.. ويمكن أن يكون معناها تقدير الأشياء.**
+
+Dengan demikian, makna *Lailatulqadar* dapat berupa malam kemuliaan dan dapat pula berarti malam penetapan berbagai perkara.
+
+**فإن أخذت بمعنى الشرف.. فقد أخذته من القرآن.. وإن كانت بمعنى تقدير الأشياء.. فلا مانع أن تكون محلا لتقدير الأشياء.. وخير ما قدر فيها القرآن.**
+
+Jika dimaknai sebagai malam kemuliaan, kemuliaan itu diperolehnya karena Al-Qur’an. Jika dimaknai sebagai malam penetapan berbagai perkara, tidak ada halangan untuk memahaminya sebagai waktu penetapan berbagai perkara. Dan sebaik-baik perkara yang ditetapkan pada malam itu adalah Al-Qur’an.
+
+**ليلة القدر أخذت القدر من جهتين.. التقدير والقدر.**
+
+Dengan demikian, Lailatulqadar memperoleh makna *qadr* dari dua sisi: penetapan dan kemuliaan.
+
+**ثم يضخم الله الليلة: ﴿وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ﴾.. ما أدراك.. أدرى هنا فعل ماض.. ومعناها ما أحد أدراك بليلة القدر.**
+
+Kemudian Allah mengagungkan malam tersebut dengan firman-Nya, “Dan tahukah engkau apakah malam kemuliaan itu?” Ungkapan “tahukah engkau” menggunakan bentuk kata kerja lampau. Maknanya, belum ada seorang pun yang memberitahukan kepadamu tentang Lailatulqadar.
+
+**وما دام الله قد نفى أن يكون أحد قد أدرى نبيه بليلة القدر.. فكأنه لا يعرف قدرها إلا الله ﷾.. فإذا أردت أن تعرف قدرها فاسمع من الله.**
+
+Selama Allah menyatakan bahwa belum ada seorang pun yang memberitahukan kepada Nabi-Nya tentang Lailatulqadar, seakan-akan tidak ada yang mengetahui hakikat kemuliaannya kecuali Allah. Karena itu, jika engkau ingin mengetahui kemuliaan malam tersebut, dengarkanlah penjelasan dari Allah.
+
+---
+
+## Page_id 72
+
+### ألف شهر
+
+**لماذا؟ القرآن حين يتكلم في أدراك أو يدريك.. لا بد أن نلاحظ شيئا.**
+
+Mengapa Allah menyebut seribu bulan? Ketika Al-Qur’an menggunakan ungkapan “tahukah engkau” atau “siapakah yang memberitahukan kepadamu”, kita harus memperhatikan satu hal.
+
+**ما أدراك معناها أنه لم يوجد أحد قد أدراك قبل الآن.. ولكن الله سيدريك الآن.**
+
+Ungkapan *mā adrāka* bermakna bahwa sebelumnya belum ada seorang pun yang memberitahukan kepadamu tentang perkara tersebut. Namun, sekarang Allah akan memberitahukannya kepadamu.
+
+**ويدريك معناه أن أحدا لم يدرك في الماضي.. وأن أحدا لن يدريك في المستقبل.**
+
+Adapun ungkapan *mā yudrīka*, menurut penjelasan pengarang, menunjukkan bahwa tidak ada seorang pun yang mengetahuinya pada masa lalu dan tidak pula ada yang akan memberitahukannya kepadamu pada masa mendatang.
+
+**إذن ما يدريك لا يمكن أن يدرك أو يعرف.. إنما ما أدراك في الزمن الماضي معناها أن أحدا لم يخبرك بشيء عنها حتى الآن.. ولكن الله سيدريك الآن.**
+
+Dengan demikian, ungkapan *mā yudrīka* menunjukkan perkara yang tidak dapat diketahui atau dipahami manusia. Adapun ungkapan *mā adrāka* bermakna bahwa sebelumnya belum ada seorang pun yang memberitahukan kepadamu, tetapi sekarang Allah akan memberitahukannya.
+
+**وهنا أدراك الله وقال: ﴿لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ﴾.**
+
+Di sini Allah memberitahukan kepada kita, “Malam kemuliaan itu lebih baik daripada seribu bulan.”
+
+**فإذا قرأت في القرآن ما أدراك فاعلم أن الله سيدريك.. وإذا قرأت ما يدريك فاعلم أن ذلك من مكنونات الغيب.. وأن الله لا يدريك بها.**
+
+Jika engkau membaca ungkapan *mā adrāka* dalam Al-Qur’an, ketahuilah bahwa Allah akan memberitahukannya kepadamu. Jika engkau membaca *mā yudrīka*, ketahuilah bahwa perkara tersebut termasuk rahasia gaib yang tidak diberitahukan Allah kepadamu.
+
+**ولا تقال هذه الكلمة: ﴿وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ﴾.. إلا إذا كان القدر عظيما لا يمكن أن يستوعبه أحد باجتهاده أو بعلمه.. إلا الله.**
+
+Ungkapan “Dan tahukah engkau apakah malam kemuliaan itu?” digunakan karena kemuliaan malam tersebut sangat agung, sehingga tidak dapat dijangkau oleh kemampuan dan pengetahuan manusia kecuali melalui pemberitahuan Allah.
+
+**وهذا تفخيم لليلة القدر.. فكان الخير فيها أكثر من أن يدركه البشر.. وإنما يدركه من اختارها لإنزال خير ما أنزل.**
+
+Hal ini merupakan bentuk pengagungan terhadap Lailatulqadar. Kebaikan yang terdapat di dalamnya terlalu besar untuk dijangkau manusia dengan kemampuan dan pengetahuannya sendiri. Hanya Allah yang mengetahui hakikatnya, karena Dialah yang memilih malam tersebut sebagai waktu turunnya sebaik-baik pemberian.
+
+**ثم يقول الله ﷾: ﴿لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ﴾.. هنا تفضيل الليلة على ألف شهر لا بد أن نقف أمامه.**
+
+Kemudian Allah berfirman, “Malam kemuliaan itu lebih baik daripada seribu bulan.” Keutamaan malam tersebut dibandingkan seribu bulan perlu kita renungkan.
+
+**فما دامت ألف شهر والسنة اثني عشر شهرا.. كان الألف شهر فيها ثمانون عاما.. أي ثمانون ليلة قدر.**
+
+Jika satu tahun terdiri dari dua belas bulan, seribu bulan setara dengan sekitar delapan puluh tiga tahun dan empat bulan. Pengarang menyebutnya secara pendekatan sebagai sekitar delapan puluh tahun.
+
+**إذن هي خير من ألف شهر.. ولكن هل هي مفضلة على مكررها.. أي أنه خلال الثمانين عاما القادمة ستتكرر ليلة القدر ثمانين مرة.. فهل ليلة القدر التي نحن فيها الآن خير من ثمانين ليلة قدر قادمة؟**
+
+Dengan demikian, Lailatulqadar lebih baik daripada seribu bulan. Namun, apakah malam tersebut lebih utama daripada malam-malam Lailatulqadar yang akan datang? Artinya, selama kurang lebih delapan puluh tahun mendatang, Lailatulqadar akan berulang sekitar delapan puluh kali. Apakah Lailatulqadar yang sedang kita jalani sekarang lebih baik daripada malam-malam Lailatulqadar yang akan datang?
+
+**ولماذا اختيرت الألف بالذات؟ لأن الله ﷾ كان يخاطب العرب بعقولهم.. وقد كان العرب يعتقدون أن الألف هي نهاية الأرقام.**
+
+Mengapa angka seribu yang dipilih secara khusus? Allah berbicara kepada bangsa Arab sesuai dengan pemahaman mereka. Menurut pengarang, bangsa Arab pada masa itu menganggap seribu sebagai batas tertinggi bilangan.
+
+**ولذلك إذا زادوا عليها كرروا كذا ألفا.. فلم يكونوا مثلا يعرفون المليون أو البليون.**
+
+Jika jumlahnya melebihi seribu, mereka akan menyebutnya dengan mengulang kata seribu beberapa kali. Mereka, misalnya, belum mengenal istilah satu juta atau satu miliar sebagaimana penggunaan angka pada masa sekarang.
+
+**إذن الألف قمة العدد.. فكأن الله أراد أن يقول: ﴿إِنَّ لَيْلَةَ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ﴾.. أي أنها خير من أضخم شيء يعرفون به...**
+
+Dengan demikian, seribu merupakan puncak bilangan yang dikenal oleh mereka. Seakan-akan Allah hendak mengatakan bahwa Lailatulqadar lebih baik daripada jumlah terbesar yang mereka kenal ...
+
 ## Page_id 71
 
 **النص العربي**
