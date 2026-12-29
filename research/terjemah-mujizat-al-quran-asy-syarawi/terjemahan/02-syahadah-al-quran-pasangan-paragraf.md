@@ -577,9 +577,9 @@ Dengan demikian, menurut pengarang, pihak yang menyampaikan Al-Qur’an pastilah
 
 ---
 
-## Catatan teks
+## Catatan teks dan verifikasi
 
-- Page_id 26 memuat OCR rusak pada frasa `والحا...`; jangan melengkapi tanpa pemeriksaan cetakan.
-- Page_id 28 memuat kerusakan OCR seperti `فلا تصدوقهم` dan `لم يكونوا موجو ٦ ين`.
-- Page_id 25 memuat bacaan `الانابيب العشرية` yang perlu diperiksa karena konteks membahas pembuluh kapiler.
-- Terjemahan Indonesia dipindahkan dari draf yang sudah ada, bukan diterjemahkan ulang dalam tahap ini.
+- Page_id 26 memuat OCR rusak pada bagian yang berkaitan dengan perbandingan ideologi. Bacaan dalam pasangan paragraf telah dinormalkan secara kontekstual sebagai rekonstruksi editorial, tetapi tetap perlu diperiksa terhadap eksemplar cetak.
+- Page_id 28 memuat kerusakan OCR pada frasa tentang orang-orang yang menyesatkan dan keberadaan mereka saat penciptaan. Bacaan telah dirapikan agar terbaca, tetapi belum dapat dianggap sebagai koreksi pasti tanpa pemeriksaan cetakan.
+- Page_id 25 memuat bacaan OCR janggal terkait istilah pembuluh kapiler. Istilah Indonesia diselaraskan dengan konteks pembahasan, sedangkan bacaan Arab Syamilah perlu diperiksa terhadap cetakan.
+- Terjemahan Indonesia bersumber dari draf yang telah ada dan diselaraskan dengan pemenggalan paragraf pendek. Klaim pengarang tentang teori Darwin, penciptaan, dan embriologi tetap merupakan isi argumen pengarang, bukan kesimpulan ilmiah yang disahkan penerjemah.
