@@ -41,3 +41,9 @@ Proyek ini khusus menerjemahkan **معجزة القرآن**, bukan **معجزا�
 7. Catat keputusan istilah secara konsisten di glosarium.
 
 **Status awal:** kerangka proyek dan metadata telah diperiksa; penerjemahan belum dimulai.
+
+
+## Kemajuan penerjemahan
+- Pendahuluan page_id 1–3 telah diterjemahkan ke `terjemahan/00-muqaddimah.md`; teks pengantar ditandatangani Ahmad Zain.
+- Bagian utama `معجزة القرآن` page_id 4–6 telah diterjemahkan ke `terjemahan/01-mujizat-al-quran.md`; bagian ini masih berlanjut hingga page_id 21.
+- Catatan verifikasi dan glosarium mulai diisi. Proyek masih dalam tahap penerjemahan, belum masuk penyuntingan akhir.
