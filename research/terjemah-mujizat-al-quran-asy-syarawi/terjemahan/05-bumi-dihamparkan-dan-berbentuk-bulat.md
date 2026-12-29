@@ -390,3 +390,109 @@ Berarti, keduanya pasti telah mendengar perkataan.
 5. Pernyataan bahwa bahasa merupakan hasil peniruan dan bahwa orang yang lahir tuli tidak berbicara merupakan generalisasi pengarang. Perlu pemeriksaan linguistik dan ilmu bahasa, serta kehati-hatian agar tidak menyederhanakan kemampuan bahasa komunitas tuli.
 6. Gagasan bahwa bahasa Adam dan Hawa diajarkan langsung oleh Allah merupakan argumentasi teologis pengarang. Ayat yang menjadi kaitan pembahasan adalah QS. Al-Baqarah [2]: 31, `وعلم آدم الأسماء كلها`.
 7. Teks page_id 53 memiliki kerusakan karakter pada frasa `اضافة خلق ج ديد`; terjemahan mengikuti maksud “bertambahnya generasi manusia yang baru”.
+
+
+### Page_id 55
+
+Di sinilah kita sampai kepada firman Allah Yang Mahatinggi:
+
+“Dan Dia mengajarkan kepada Adam nama-nama seluruhnya.”
+
+Ayat ini menjelaskan kepada kita apa yang telah terjadi. Allah mengajarkan nama-nama kepada Adam, yaitu bahasa yang dengannya ia berbicara, saling memahami, dan berkomunikasi.
+
+Salah satu kemukjizatan Al-Qur’an adalah bahwa cara tersebut masih terus digunakan hingga sekarang, meskipun waktu telah berlalu sangat lama dan kemajuan ilmu pengetahuan di dunia telah berkembang pesat.
+
+Ketika sekarang kita hendak mengajari seorang anak berbicara, kita memulainya dengan mengajarkan nama-nama kepadanya. Kita tidak memulai dengan mengajarkan peristiwa atau hal-hal lainnya. Kita terlebih dahulu mengajarkan nama-nama.
+
+Hal pertama yang kita katakan kepadanya adalah, “Ini pena, ini buku tulis, ini singa, ini gelas, ini makanan, ini jalan, ini cahaya, dan ini kegelapan.”
+
+Kita mengajarkan nama-nama terlebih dahulu. Setelah ia mempelajari nama-nama tersebut, proses membentuk kata turunan dari nama-nama itu atau mengambil kata-kata yang menunjukkan peristiwa darinya akan menjadi mudah.
+
+Karena itu, ketika Allah Yang Mahatinggi berfirman, “Dan Dia mengajarkan kepada Adam nama-nama seluruhnya,” kita harus memahami bahwa Allah terlebih dahulu mengajarkan kepada Adam bahasa untuk berbicara.
+
+Cara mempelajari bahasa hingga zaman kita sekarang pun dimulai dengan mengajarkan nama-nama, sebagaimana telah diberitahukan Allah kepada kita di dalam Al-Qur’an.
+
+### Agama Dimulai Bersamaan dengan Penciptaan Manusia
+
+Selanjutnya, setelah Allah Yang Mahatinggi memberitahukan kepada kita kisah pengajaran nama-nama kepada Adam agar ia dapat berbicara dan saling memahami di bumi, Allah berfirman:
+
+“Turunlah kalian semua dari tempat ini.”
+
+Inilah tugas manusia yang telah ditetapkan Allah melalui firman-Nya:
+
+“Sesungguhnya Aku hendak menjadikan seorang khalifah di bumi.”
+
+Allah Yang Mahatinggi kemudian melanjutkan firman-Nya kepada Adam:
+
+“Jika benar-benar datang petunjuk-Ku kepadamu, maka barang siapa mengikuti petunjuk-Ku, tidak ada rasa takut pada mereka dan mereka tidak bersedih hati.”
+
+Dalam ayat yang lain Allah berfirman:
+
+“Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka.”
+
+### Page_id 56
+
+Dengan demikian, setelah Allah menciptakan manusia dan mengajarkan kepadanya sarana untuk mengungkapkan apa yang ada dalam dirinya kepada orang lain, datanglah agama atau pedoman hidup.
+
+Agama ini bertujuan mengatur pelaksanaan tugas manusia sebagai khalifah di bumi.
+
+Sepatutnya Adam menyampaikan agama kepada anak-anaknya melalui bahasa yang telah Allah ajarkan kepadanya. Anak-anaknya kemudian menyampaikan agama itu kepada anak-anak mereka, dan demikian seterusnya.
+
+Akan tetapi, ilmu agama berbeda dari seluruh ilmu lainnya.
+
+Pengajaran dalam bidang-bidang lain atau ilmu pengetahuan duniawi, seperti kimia, fisika, teknik, dan sebagainya, tidak mengharuskan seseorang mengubah perilakunya dalam kehidupan berdasarkan apa yang telah dipelajarinya.
+
+Artinya, cukup bagi seseorang untuk memahami suatu teori, mengerti isinya, dan menerapkannya. Adapun kehidupannya sendiri, ia bebas menjalaninya. Ia boleh melakukan apa yang diinginkannya dan meninggalkan apa yang tidak diinginkannya.
+
+Dalam hal itu, saya tidak menuntut darinya sesuatu yang membatasi gerak dan perilakunya dalam kehidupan.
+
+Namun, ketika saya mengajarkan agama kepadanya, saya mengajarkan sesuatu yang memengaruhi perilaku dan kehidupannya. Saya mengatakan kepadanya, “Lakukan ini dan jangan lakukan itu.”
+
+Kata “jangan lakukan” akan berbenturan dengan keinginan dan hawa nafsunya.
+
+Dengan demikian, tugas ilmu-ilmu lainnya adalah memindahkan pengetahuan kepada orang yang mempelajarinya. Adapun dalam agama, saya menuntut manusia untuk membentuk perilaku kehidupannya sesuai dengan ketetapan Allah berupa perintah dan larangan.
+
+Karena itu, ketika dikatakan bahwa pengajaran agama telah gagal, hal tersebut bukan berarti manusia tidak mengetahui hukum-hukum agama. Maksudnya adalah bahwa mereka tidak menerapkan hukum-hukum tersebut.
+
+Karena agama turut mengatur gerak kehidupan melalui perintah dan larangan, sedangkan jiwa manusia pada dasarnya tidak selalu menerima sesuatu yang membatasi keinginan dan hawa nafsunya, anak-anak yang mendengar ajaran dari Adam, begitu pula keturunan mereka setelahnya, mulai ...
+
+### Page_id 57
+
+... melupakan sebagian dari apa yang diperintahkan Allah.
+
+Seiring berjalannya waktu, kelalaian dan kelonggaran mereka terhadap apa yang diminta Allah dari makhluk-Nya semakin bertambah.
+
+Kemudian Allah Yang Mahatinggi mengutus seorang rasul kepada mereka untuk mengingatkan.
+
+Pada dasarnya, para rasul tidak datang untuk memulai risalah atau memulai penyampaian ajaran Allah kepada makhluk-Nya, karena Allah telah memberikan pedoman hidup kepada manusia sejak awal penciptaannya.
+
+Seandainya manusia terus menjaga agama sebagaimana diturunkan Allah, mereka tidak akan membutuhkan para rasul.
+
+Akan tetapi, seorang rasul datang untuk mengingatkan. Kemudian manusia kembali lupa. Berlalu suatu masa ketika mereka meninggalkan agama Allah, lalu datang rasul yang lain untuk mengingatkan mereka. Demikianlah seterusnya.
+
+Bahkan, pada sebagian masa Allah mengutus lebih dari seorang rasul pada waktu yang sama, sebagaimana yang terjadi pada Ibrahim dan Luth. Keduanya diutus pada masa yang sama.
+
+Terkadang seorang rasul diutus kepada suatu lingkungan yang membutuhkan peringatan tentang pedoman Allah, sementara tidak diutus rasul kepada kaum lain yang hidup pada masa yang sama, tetapi berada di wilayah yang berbeda dan tetap menjalankan pedoman Allah dengan baik.
+
+Dengan demikian, seluruh agama bertujuan menjaga pedoman ilahi yang telah menyertai manusia pertama, agar pedoman tersebut mengatur kehidupan manusia di bumi.
+
+Para rasul datang untuk mengingatkan orang-orang dari keturunan Adam yang lupa, menyimpang, atau melanggar pedoman tersebut. Hal ini terjadi karena pedoman itu menuntut perilaku yang terkadang bertentangan dengan hawa nafsu manusia, sehingga timbullah kelalaian, lupa, dan penyimpangan.
+
+Rasulullah ﷺ menggambarkan keadaan tersebut dengan istilah “tidur”, yaitu kelalaian terhadap pedoman atau ajaran agama.
+
+Beliau bersabda:
+
+“Seseorang tidur sejenak, lalu amanah dicabut dari hatinya. Bekasnya tetap ada seperti bekas luka bakar ringan ...”
+
+**[Kutipan hadis berlanjut pada page_id 58.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Ayat `وعلم آدم الأسماء كلها` merujuk pada QS. Al-Baqarah [2]: 31.
+2. Ayat `إني جاعل في الأرض خليفة` merujuk pada QS. Al-Baqarah [2]: 30.
+3. Kutipan `اهبطوا منها جميعا` dan `فأما يأتينكم مني هدى فمن تبع هداي فلا خوف عليهم ولا هم يحزنون` merujuk pada QS. Al-Baqarah [2]: 38.
+4. Kutipan `فمن اتبع هداي فلا يضل ولا يشقى` merujuk pada QS. Thaha [20]: 123.
+5. Uraian bahwa bahasa selalu dimulai dengan pengajaran nama-nama merupakan argumentasi pengarang berdasarkan ayat tentang Adam. Ini bukan kesimpulan linguistik universal tanpa kajian tambahan.
+6. Pernyataan bahwa manusia tidak membutuhkan rasul seandainya terus menjaga agama sejak awal merupakan pandangan teologis pengarang. Catat sebagai argumen dalam teks, bukan rumusan akidah yang telah diverifikasi dari seluruh literatur.
+7. Kisah Ibrahim dan Luth diutus pada masa yang sama merujuk pada tradisi kisah para nabi; sumber dan rincian historisnya perlu ditelusuri jika hendak diberi catatan rujukan.
+8. Kutipan hadis tentang amanah yang dicabut dari hati manusia belum selesai pada page_id 57. Jangan menganggap kutipan ini lengkap sebelum membaca page_id 58 dan menelusuri sumber hadisnya.
