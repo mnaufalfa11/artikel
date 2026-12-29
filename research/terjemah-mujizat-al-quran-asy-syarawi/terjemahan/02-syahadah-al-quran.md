@@ -281,3 +281,70 @@ Jadi, terdapat kesesuaian dalam materi penciptaan dan ...
 4. Klaim bahwa tubuh manusia tersusun dari 16 unsur, dengan oksigen sebagai unsur pertama dan mangan sebagai unsur terakhir, adalah klaim pengarang yang perlu diverifikasi secara ilmiah. Jangan menyajikannya sebagai konsensus sains modern tanpa pemeriksaan.
 5. Uraian mengenai urutan keluarnya ruh, kekakuan tubuh, pembusukan, dan penguapan air merupakan model penjelasan pengarang. Terjemahan mempertahankan uraian tersebut, bukan mengesahkannya sebagai urutan biologis yang berlaku secara universal.
 6. Istilah `حمأ مسنون` dan `صلصال` dipertahankan konsisten dengan padanan pada bagian sebelumnya.
+
+
+### Page_id 31
+
+... dalam cara penciptaan, sebagaimana tampak jelas di hadapan saya melalui persoalan kebalikan dari kehidupan, yaitu kematian.
+
+Ada hal lain. Allah Yang Mahatinggi berfirman:
+
+“Dan Aku telah meniupkan ke dalamnya ruh ciptaan-Ku.”
+
+Makna kata “meniupkan” adalah mengembuskan napas. Artinya, ada napas yang keluar dari pihak yang meniupkan menuju sesuatu yang ditiupkan ke dalamnya. Dengan demikian, kehidupan pun dimulai.
+
+Lalu, dengan apa kehidupan berakhir? Dengan keluarnya napas tersebut.
+
+Jika engkau meragukan apakah seseorang telah meninggal dunia, cukuplah dikatakan kepadamu bahwa ia sudah tidak bernapas, agar engkau yakin bahwa ia telah meninggal.
+
+Dengan demikian, masuknya kehidupan ke dalam jasad adalah masuknya napas tersebut, sebagaimana sesuai dengan firman Allah, “Dan Aku telah meniupkan ke dalamnya ruh ciptaan-Ku.” Keluarnya kehidupan berarti keluarnya napas tersebut.
+
+Jadi, persoalan ini benar adanya sebagaimana yang difirmankan Allah.
+
+Jika kita menginginkan bukti kemukjizatan yang lebih jauh lagi, marilah kita melihat apa yang dikatakan Al-Qur’an mengenai ilmu embriologi, yaitu ilmu tentang pembentukan janin di dalam rahim ibunya.
+
+Adakah orang yang pernah membahas persoalan ini sebelum Al-Qur’an, pada masa turunnya Al-Qur’an, atau beberapa waktu sesudahnya? Sama sekali tidak. Yang pertama kali membicarakannya adalah Al-Qur’an. Al-Qur’an memberitahukan kepada saya sesuatu yang sebelumnya tidak saya ketahui, karena proses penciptaan diri saya sendiri merupakan perkara gaib bagi saya.
+
+Ketika Allah Yang Mahatinggi menyampaikan dalam Al-Qur’an tahapan-tahapan pembentukan janin, hal itu merupakan salah satu tanda kebesaran, kekuasaan, dan ilmu-Nya.
+
+Allah berfirman mengenai tahapan-tahapan janin:
+
+“Kemudian Kami menjadikannya air mani yang disimpan dalam tempat yang kukuh. Kemudian air mani itu Kami jadikan sesuatu yang melekat, lalu sesuatu yang melekat itu Kami jadikan segumpal daging, kemudian segumpal daging itu Kami jadikan tulang-belulang, lalu tulang-belulang itu Kami bungkus dengan daging.”
+
+Manusia, menurut uraian pengarang, baru mengenal ilmu embriologi pada masa belakangan.
+
+Sebagaimana telah saya katakan, Al-Qur’an adalah firman yang membacanya bernilai ibadah. Tidak ada penggantian dan perubahan di dalamnya. Artinya, persoalan yang disebutkan Al-Qur’an akan tetap sebagaimana adanya hingga akhir dunia.
+
+Ketika Al-Qur’an memberitakan hal ini, seakan-akan Al-Qur’an menantang ilmu pengetahuan dan para ilmuwan hingga hari kiamat. Al-Qur’an berkata kepada mereka, “Inilah proses pembentukan janin di dalam rahim ibunya. Aku menyampaikannya kepada kalian dan menjelaskan tahap-tahapnya secara terperinci.”
+
+### Page_id 32
+
+Tidak seorang pun manusia menyaksikan proses tersebut ketika Al-Qur’an diturunkan, bahkan selama ratusan tahun setelahnya.
+
+Namun, Al-Qur’an mencatatnya agar kalian mengetahui, ketika kelak Aku memberikan ilmu yang memungkinkan kalian memahami tahapan-tahapan janin, bahwa Zat yang menyampaikan berita tersebut adalah Sang Pencipta.
+
+Tidak mungkin ada seseorang yang dapat menyampaikan perkataan seperti ini, menantang kebenarannya sepanjang zaman, dan menyingkap tabir untuk memberitakan sesuatu yang sebelumnya tidak diketahui atau dipahami umat manusia, kecuali jika yang menyampaikannya adalah Allah.
+
+Jika bukan Allah, bagaimana mungkin seorang manusia, siapa pun dia dan setinggi apa pun ilmunya, dapat memastikan bahwa setelah puluhan atau ratusan tahun tidak akan muncul sesuatu yang bertentangan dengan perkataannya dan membuktikan bahwa perkataannya tidak benar?
+
+Seandainya pembicaraan ini bukan berasal dari Allah dan tidak didasarkan pada keyakinan yang sempurna, tentu Al-Qur’an telah memberikan sarana untuk meruntuhkan dirinya sendiri.
+
+Cukup bagi seseorang untuk mengatakan, “Al-Qur’an menyebutkan tahapan-tahapan janin seperti ini, tetapi kemajuan ilmu pengetahuan telah membuktikan bahwa keterangan tersebut tidak benar.” Pernyataan seperti itu saja sudah cukup untuk meruntuhkan dasar agama dan menjadikan Al-Qur’an seolah-olah memberikan kepada orang-orang kafir senjata paling kuat untuk menghancurkannya.
+
+Pihak yang mengungkap ilmu embriologi, menurut pengarang, benar-benar yakin bahwa apa yang disampaikannya adalah kebenaran dan bahwa perkembangan ilmu pengetahuan pada masa mendatang tidak akan menghasilkan sesuatu yang bertentangan dengannya.
+
+Pengarang menyatakan bahwa penelitian-penelitian terbaru mengenai janin telah membuktikan kebenaran apa yang disebutkan Al-Qur’an sejak empat belas abad yang lalu. Menurutnya, penelitian tersebut tidak berbeda dari Al-Qur’an dalam satu pun perinciannya.
+
+Padahal, perkara ini sebelumnya merupakan sesuatu yang gaib dan tidak pernah dibicarakan manusia sebelum Al-Qur’an datang. Meskipun demikian, Al-Qur’an telah menyebutkannya secara terperinci dan menentukan tahapan-tahapannya. Setelah itu, ilmu pengetahuan datang untuk membuktikan kenyataan tersebut.
+
+Dengan demikian, menurut pengarang, pihak yang menyampaikan Al-Qur’an pastilah Allah, karena hanya Allah yang mengetahui segala sesuatu dengan pengetahuan yang pasti.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `ونفخت فيه من روحي` terdapat dalam QS. Al-Hijr [15]: 29 dan QS. Shad [38]: 72.
+2. Uraian pengarang yang menghubungkan kata “meniupkan” dengan napas diterjemahkan sesuai argumen teks. Hubungan bahasa antara `نفخ`, `روح`, dan proses biologis bernapas tidak boleh dianggap sebagai penjelasan medis.
+3. Pernyataan bahwa kematian dapat dipastikan hanya dari tidak adanya napas merupakan penyederhanaan dalam uraian pengarang. Jangan menggunakannya sebagai pedoman medis atau definisi klinis kematian.
+4. Kutipan tahapan janin merujuk pada QS. Al-Mu’minun [23]: 13–14. Redaksi ayat perlu diperiksa dan diselaraskan dengan terjemahan Al-Qur’an Indonesia yang dipilih.
+5. Klaim bahwa ilmu embriologi baru dikenal setelah masa Al-Qur’an dan bahwa penelitian modern tidak berbeda dari Al-Qur’an dalam satu detail pun merupakan klaim pengarang yang memerlukan kajian sejarah ilmu dan embriologi modern secara terpisah.
+6. Terjemahan tidak menyisipkan kesimpulan ilmiah penerjemah. Pernyataan tentang kesesuaian Al-Qur’an dan penelitian modern tetap diatribusikan kepada pengarang.
+7. Bagian `وشهدوا للقرآن وهم كافرون` berakhir pada page_id 32; bagian berikutnya dalam daftar isi dimulai pada page_id 33.
