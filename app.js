@@ -545,6 +545,8 @@
       handleRoute();
     } catch (err) {
       console.error(err);
+      if (dom.landingView) dom.landingView.classList.add('hidden');
+      if (dom.appLayout) dom.appLayout.classList.remove('hidden');
       renderError(`Gagal Menginisialisasi Dokumen`, `Tidak dapat memuat berkas index artikel: ${err.message}. Pastikan berkas articles/index.json tersedia.`);
     }
   }
