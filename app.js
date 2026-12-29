@@ -44,7 +44,6 @@
     navPrev: document.getElementById('nav-prev-container'),
     navNext: document.getElementById('nav-next-container'),
     toast: document.getElementById('toast'),
-    brandLink: document.getElementById('brand-link'),
     landingView: document.getElementById('landing-view'),
     appLayout: document.querySelector('.app-layout'),
     categoryToggle: document.getElementById('category-toggle'),
