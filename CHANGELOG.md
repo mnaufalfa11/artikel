@@ -380,3 +380,9 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Tombol menu sekarang ditambahkan ke header, dilengkapi label aksesibilitas, status `aria-expanded`, dan relasi `aria-controls`.
 - Tombol hanya ditampilkan saat tampilan artikel aktif; saat beranda/kategori/tentang ditampilkan, tombol disembunyikan dan sidebar ditutup.
 - Perubahan ini memperbaiki markup dan wiring yang sebelumnya hilang. Ukuran, posisi, dan interaksi aktual tetap perlu diuji pada browser ponsel karena akses browser belum tersedia.
+
+
+**Pemeriksaan DOM dan tombol salin kode:**
+- Seluruh 30 ID pada `index.html` unik. Semua ID yang dipakai aktif melalui `getElementById()` ditemukan, kecuali `brand-link` yang merupakan referensi lama dan tidak dipakai dalam logika aplikasi.
+- Field kategori, tanggal, penulis, deskripsi, dan section pada katalog juga bertipe string; tidak ditemukan masalah tipe pada 12 entri.
+- Fallback tombol salin kode sebelumnya menganggap `document.execCommand('copy')` berhasil tanpa memeriksa nilai boolean yang dikembalikan. Kini kegagalan Clipboard API akan mencoba fallback manual, dan UI hanya menampilkan status berhasil jika penyalinan benar-benar dilaporkan berhasil. Elemen textarea sementara tetap dibersihkan melalui `finally`.
