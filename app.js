@@ -510,7 +510,8 @@
     headerCells.forEach((cell, idx) => {
       const align = alignments[idx] || 'left';
       const directionAttrs = getTextDirectionAttributes(cell);
-      thead += `<th${directionAttrs} style="text-align: ${align}">${parseInline(cell)}</th>`;
+      const textAlign = directionAttrs ? 'right' : align;
+      thead += `<th${directionAttrs} style="text-align: ${textAlign}">${parseInline(cell)}</th>`;
     });
     thead += '</tr></thead>';
 
@@ -524,7 +525,8 @@
         const cell = cells[idx] !== undefined ? cells[idx] : '';
         const align = alignments[idx] || 'left';
         const directionAttrs = getTextDirectionAttributes(cell);
-        tbody += `<td${directionAttrs} style="text-align: ${align}">${parseInline(cell)}</td>`;
+        const textAlign = directionAttrs ? 'right' : align;
+        tbody += `<td${directionAttrs} style="text-align: ${textAlign}">${parseInline(cell)}</td>`;
       });
       tbody += '</tr>';
     }
