@@ -57,3 +57,13 @@
 - Menambahkan catatan verifikasi atas tafsir ayat, klaim ilmiah, dan terminologi logika.
 - Terjemahan bagian keempat selesai, tetapi belum melalui penyuntingan dan verifikasi akhir.
 - Langkah berikutnya: mulai bagian `والأرض مددنا وهي كرة` pada page_id 43.
+
+
+## 2026-12-29 — Penyelesaian draf terjemahan seluruh teks Syamilah
+
+- Menyelesaikan terjemahan kerja bagian terakhir `والأرض مددنا وهي كرة` dari page_id 43 sampai 80 dan menyimpannya di `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat.md`.
+- Seluruh teks yang tersedia di Syamilah, page_id 1–80, kini telah memiliki draf terjemahan dalam enam berkas (termasuk pendahuluan).
+- Page_id 78–79 menampilkan pengulangan redaksi; hal ini dicatat dan tidak digandakan dalam terjemahan. Page_id 80 memuat kolofon `مطابع المختار الإسلامي دار السلام`.
+- Temuan kolofon memperbarui catatan bibliografi: ada keterangan percetakan, tetapi fungsi “Dar al-Salam” dan identitas penerbit belum dipastikan.
+- Status proyek berpindah dari penerjemahan awal ke verifikasi dan penyuntingan. Belum ada klaim bahwa naskah final telah selesai.
+- Pekerjaan verifikasi berikutnya: audit ayat dan terjemahannya, takhrij hadis/nukilan, pemeriksaan redaksi OCR, serta audit ilmiah atas klaim biologi/fisika/astronomi dan sejarah.
