@@ -387,3 +387,10 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Pemeriksaan hash pada `handleRoute()` dan listener `hashchange` kini hanya memperlakukan hash sebagai heading apabila tampilan pembaca artikel sedang terlihat.
 - Dua artikel memiliki heading utama dengan slug yang sama dengan ID artikelnya sendiri. Itu valid untuk tautan heading di halaman artikel, tetapi menjadi pemicu kasus di atas ketika halaman pembaca tersembunyi. Perbaikan dilakukan pada visibilitas tampilan, bukan dengan mengubah ID artikel atau slug heading.
 - Belum ada pengujian browser runtime; hasil ini diverifikasi melalui inspeksi kode dan data heading/ID dari seluruh katalog.
+
+
+**Temuan tambahan pada navigasi seluler:**
+- Audit DOM menemukan bahwa `app.js` dan CSS sudah memiliki mekanisme sidebar seluler, tetapi `index.html` tidak memiliki elemen tombol dengan ID `sidebar-toggle`. Akibatnya, fungsi inisialisasi langsung berhenti dan sidebar yang digeser keluar layar pada lebar <=900px tidak memiliki kontrol untuk dibuka.
+- Tombol menu sekarang ditambahkan ke header, dilengkapi label aksesibilitas, status `aria-expanded`, dan relasi `aria-controls`.
+- Tombol hanya ditampilkan saat tampilan artikel aktif; saat beranda/kategori/tentang ditampilkan, tombol disembunyikan dan sidebar ditutup.
+- Perubahan ini memperbaiki markup dan wiring yang sebelumnya hilang. Ukuran, posisi, dan interaksi aktual tetap perlu diuji pada browser ponsel karena akses browser belum tersedia.
