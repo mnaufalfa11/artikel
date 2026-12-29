@@ -475,3 +475,13 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Menandai data edisi/penerbit/editor sebagai belum diketahui; tidak mengarang bibliografi.
 - Menegaskan objek penelitian adalah معجزة القرآن, bukan معجزات الرسول.
 - Belum ada teks yang diterjemahkan. Tugas berikutnya membaca muqaddimah dan memulai terjemahan secara berurutan.
+
+
+## 2026-12-29 — Penyelesaian draf terjemahan معجزة القرآن
+
+- Menyelesaikan draf terjemahan seluruh teks Syamilah page_id 1–80 dalam enam berkas di research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/.
+- Bagian terakhir والأرض مددنا وهي كرة diterjemahkan sampai page_id 79; page_id 80 berisi kolofon.
+- Menandai pengulangan teks page_id 78–79 agar tidak diduplikasi tanpa catatan.
+- Menemukan kolofon `مطابع المختار الإسلامي دار السلام`; identitas percetakan/penerbit/lokasi belum dipastikan.
+- Memperbarui status, bibliografi, glosarium, catatan verifikasi, README proyek, konteks sesi, research/README.md, dan SESSION_NOTES.md.
+- Status bergeser ke tahap verifikasi dan penyuntingan. Draf belum final.
