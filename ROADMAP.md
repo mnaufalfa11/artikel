@@ -22,7 +22,9 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbaru
 - [x] Menambahkan transisi fade + slide ringan antarhalaman dan antarartikel.
 - [x] Menghormati preferensi `prefers-reduced-motion`.
 - [x] Mempertahankan tautan artikel langsung melalui hash ID artikel.
-- [ ] Validasi langsung pada desktop dan perangkat seluler.
+- [x] Uji navigasi Beranda → kategori → artikel dan kembali; pengguna melaporkan berjalan normal (2026-12-29).
+- [x] Uji tautan internal dan daftar isi; pengguna melaporkan berjalan normal (2026-12-29).
+- [ ] Validasi visual langsung pada desktop dan perangkat seluler.
 
 ## Tahap 2: Komposisi halaman beranda
 
@@ -75,7 +77,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Audit UI statis awal selesai dan dicatat di `docs/audit-ui-2026-12-29.md`. Belum ada perubahan CSS/HTML. Prioritas berikutnya adalah membuat baseline visual desktop/ponsel, memperbaiki target sentuh navigasi dan lebar kolom baca, menguji RTL pada paragraf/tabel, lalu mengonsolidasikan CSS. Validasi browser interaktif Tahap 1–3 tetap terbuka. Sidebar pembaca telah dihapus; eksplorasi artikel berpusat pada Beranda dan halaman kategori.
+Audit UI statis awal selesai dan dicatat di `docs/audit-ui-2026-12-29.md`. Belum ada perubahan CSS/HTML. Prioritas berikutnya adalah membuat baseline visual desktop/ponsel, memperbaiki target sentuh navigasi dan lebar kolom baca, menguji RTL pada paragraf/tabel, lalu mengonsolidasikan CSS. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Validasi visual/responsif dan uji kontrol lain masih terbuka. Sidebar pembaca telah dihapus; eksplorasi artikel berpusat pada Beranda dan halaman kategori.
 
 
 ## Catatan publikasi konten (2026-12-27)
