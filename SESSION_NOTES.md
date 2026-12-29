@@ -400,3 +400,9 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Seluruh 30 ID pada `index.html` unik. Semua ID yang dipakai aktif melalui `getElementById()` ditemukan, kecuali `brand-link` yang merupakan referensi lama dan tidak dipakai dalam logika aplikasi.
 - Field kategori, tanggal, penulis, deskripsi, dan section pada katalog juga bertipe string; tidak ditemukan masalah tipe pada 12 entri.
 - Fallback tombol salin kode sebelumnya menganggap `document.execCommand('copy')` berhasil tanpa memeriksa nilai boolean yang dikembalikan. Kini kegagalan Clipboard API akan mencoba fallback manual, dan UI hanya menampilkan status berhasil jika penyalinan benar-benar dilaporkan berhasil. Elemen textarea sementara tetap dibersihkan melalui `finally`.
+
+
+**Aksesibilitas kontrol:**
+- Tombol hapus pencarian diberi `type="button"` agar tidak berperilaku sebagai tombol submit jika kelak berada di dalam form.
+- Input pencarian diberi `aria-label`; placeholder saja tidak cukup sebagai nama aksesibel yang andal.
+- Referensi DOM lama `brand-link` yang tidak memiliki elemen pasangan dan tidak dipakai di logika aplikasi dihapus.
