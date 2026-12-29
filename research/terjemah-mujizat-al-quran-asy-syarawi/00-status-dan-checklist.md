@@ -67,3 +67,11 @@
 - [ ] Memeriksa ulang terjemahan Indonesia ayat setelah redaksi Arab ditetapkan.
 - [ ] Membandingkan perbedaan kutipan pengarang dengan eksemplar cetak.
 - Rincian temuan awal: `verifikasi/01-audit-kutipan-al-quran.md`.
+
+
+### Catatan progres audit hadis dan nukilan
+- [x] Menjalankan pencarian awal frasa periwayatan dan atribusi dalam teks kitab book_id 1120.
+- [x] Memeriksa layanan penanda ayat/hadis/isnad pada sejumlah halaman hasil pencarian.
+- [ ] Membaca ulang seluruh page_id 1–80 untuk mendeteksi kutipan yang tidak memakai formula baku.
+- [ ] Melakukan takhrij dan verifikasi atribusi jika ditemukan kutipan yang dapat diidentifikasi.
+- Rincian hasil dan batas pemeriksaan: `verifikasi/02-audit-awal-hadis-dan-nukilan.md`.
