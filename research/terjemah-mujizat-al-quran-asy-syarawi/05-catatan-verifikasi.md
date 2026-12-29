@@ -24,3 +24,9 @@ Catat masalah yang ditemukan selama pembacaan dan penerjemahan. Jangan menghapus
 | V-015 | وشهدوا للقرآن وهم كافرون, page_id 30 | Klaim tubuh manusia tersusun dari 16 unsur, oksigen hingga mangan | Terbuka | Verifikasi terhadap sumber ilmiah; jangan menyajikan sebagai konsensus tanpa bukti. |
 | V-016 | وشهدوا للقرآن وهم كافرون, page_id 31–32 | Klaim tentang embriologi dan kesesuaian penelitian modern pada seluruh detail | Terbuka | Perlu telaah sejarah ilmu dan embriologi modern secara terpisah. |
 | V-017 | وشهدوا للقرآن وهم كافرون, page_id 31 | Hubungan `نفخ` dan napas serta penjelasan kematian | Terbuka | Pertahankan sebagai argumentasi pengarang; bukan definisi medis. |
+
+| V-018 | آيات الله في الارض, page_id 33 | Teks `أصفر من الذرة` kemungkinan salah ketik untuk `أصغر من الذرة` | Terbuka | Terjemahan mengikuti konteks “lebih kecil daripada atom”; cek cetakan. |
+| V-019 | آيات الله في الارض, page_id 33 | Klaim pusat/reseptor sensasi nyeri pada kulit | Terbuka | Periksa perbedaan reseptor sensorik kulit, jalur saraf, dan pusat pemrosesan nyeri. |
+| V-020 | آيات الله في الارض, page_id 35 | Klaim bahwa penentuan jenis kelamin sepenuhnya berasal dari laki-laki dan perempuan tidak berperan | Terbuka | Koreksi ilmiah: kontribusi genetik kedua orang tua; mekanisme kromosomal umumnya terkait sperma dan ovum. Pertahankan klaim pengarang hanya sebagai kutipan terjemahan. |
+| V-021 | آيات الله في الارض, page_id 34–35 | Tafsir frasa `ويخلق ما لا تعلمون` sebagai kendaraan modern | Terbuka | Catat sebagai penafsiran pengarang, bukan satu-satunya makna eksplisit ayat. |
+| V-022 | آيات الله في الارض, page_id 33 | Penafsiran `ولا أصغر من ذلك` sebagai sesuatu yang lebih kecil daripada atom | Terbuka | Periksa tafsir dan konteks ayat; jangan otomatis menyamakan dengan partikel subatomik. |
