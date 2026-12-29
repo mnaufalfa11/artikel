@@ -122,3 +122,11 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - CSS cache version dinaikkan ke `style.css?v=8`.
 - Commit: style.css `92b06b0422c643b2dc5d83555e4ae2ca37bba4de`; index.html `273e6aff49e741e0b2ef08414ccef01e27afc9eb`.
 - Perlu validasi ulang screenshot ponsel setelah GitHub Pages memperbarui deployment. Desktop belum diuji sesuai keputusan pengguna.
+
+## Konsolidasi CSS (2026-12-29)
+- Selector override besar untuk penyegaran artikel dan penyempurnaan responsivitas dipindahkan ke aturan dasar serta breakpoint utama; dua blok override akhir yang bertumpuk dihapus.
+- Aturan efektif dipertahankan: kanvas artikel tanpa kartu, lebar prosa 780px, wadah artikel 820px, TOC ringkas, tipografi mobile, RTL Arab, navigasi aktif, dan kartu navigasi artikel mobile bertumpuk.
+- Breakpoint utama 900px, 600px, dan 340px dipertahankan; aturan khusus landing dan komponen lain tetap berada pada bagian masing-masing.
+- `style.css` cache version dinaikkan menjadi `v=9`.
+- Commit konsolidasi CSS `cda9f6d5754a8e46132eb37c6a134ef45a4eee5a`; penyesuaian kolom footer `04fcd31e206bf08c2ccca7d583b538e7fdeffe23`; cache HTML `23eb0103478788ee3c912c50add0207aa725988b`.
+- Pemeriksaan struktur: kurung kurawal seimbang. Belum ada parser CSS eksternal atau uji browser otomatis; validasi visual tetap diperlukan, terutama footer navigasi artikel.
