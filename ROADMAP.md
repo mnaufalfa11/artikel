@@ -75,7 +75,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Selesaikan validasi browser Tahap 1 dan Tahap 2 terlebih dahulu. Fondasi Tahap 3 sudah tersedia sebagian. Sidebar pembaca telah dihapus; navigasi eksplorasi artikel berpusat pada Beranda dan halaman kategori. Perbaikan routing dan validasi URL Markdown tercatat pada audit teknis 2026-12-29.
+Audit UI statis awal selesai dan dicatat di `docs/audit-ui-2026-12-29.md`. Belum ada perubahan CSS/HTML. Prioritas berikutnya adalah membuat baseline visual desktop/ponsel, memperbaiki target sentuh navigasi dan lebar kolom baca, menguji RTL pada paragraf/tabel, lalu mengonsolidasikan CSS. Validasi browser interaktif Tahap 1–3 tetap terbuka. Sidebar pembaca telah dihapus; eksplorasi artikel berpusat pada Beranda dan halaman kategori.
 
 
 ## Catatan publikasi konten (2026-12-27)
