@@ -23,3 +23,12 @@ Kerangka proyek, metadata katalog, dan daftar isi telah dibuat/diperiksa. Belum 
 
 ## Tugas berikutnya
 Baca muqaddimah melalui Syamilah, periksa data bibliografi yang mungkin ada di halaman awal, lalu mulai terjemahan secara berurutan.
+
+
+## Pembaruan posisi — 2026-12-29
+
+- Pendahuluan page_id 1–3 telah diterjemahkan dan disimpan di `terjemahan/00-muqaddimah.md`. Penulis pengantar: Ahmad Zain, sesuai tanda tangan di akhir teks.
+- Bagian utama معجزة القرآن dimulai pada page_id 4. Page_id 4–6 telah diterjemahkan dalam `terjemahan/01-mujizat-al-quran.md`.
+- Lanjutkan dari page_id 7, bukan dari awal lagi. Bagian utama berakhir menurut daftar isi pada awal page_id 21; pastikan batas bagian diperiksa.
+- Baca sumber langsung melalui MCP Shamela book_id 1120. Pertahankan page_id sebagai ID internal Syamilah, bukan nomor cetak.
+- Periksa catatan verifikasi dan glosarium sebelum melanjutkan. Jangan menganggap seluruh kitab selesai.
