@@ -305,3 +305,9 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Menyeragamkan metadata penulis pada artikel Adab Menuntut Ilmu dan dokumentasi MCP Shamela.
 - Audit ini belum mencakup pengujian visual langsung di browser; validasi fungsional dan audit menyeluruh metadata masih menjadi pekerjaan berikutnya.
 
+### Konsistensi metadata artikel
+
+- Menambahkan frontmatter pada artikel Nama Adalah Doa yang sebelumnya hanya mengandalkan metadata indeks.
+- Menyelaraskan metadata deskripsi antara indeks dan frontmatter pada dokumen yang diperiksa.
+- Melengkapi metadata penulis pada dua dokumentasi teknis yang sebelumnya belum mencantumkannya di frontmatter.
+- Memperbarui `PROJECT_CONTEXT.md` agar identitas situs konsisten dengan koleksi Keislaman dan Tutorial.
