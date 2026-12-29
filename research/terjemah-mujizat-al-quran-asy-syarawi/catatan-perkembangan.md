@@ -148,3 +148,13 @@
 - Menemukan perbedaan pada At-Taubah 9:42: teks kitab terbaca أَنَّهُمْ, sedangkan mushaf berbunyi إِنَّهُمْ. Juga mencatat bahwa rangkaian Al-Qasas 28:45–46 merupakan gabungan dua ayat berurutan.
 - Memperbarui `verifikasi/01-audit-kutipan-al-quran.md` dengan tabel petikan, rujukan, dan status.
 - Pekerjaan yang tersisa: menelusuri ayat yang disebut tanpa tanda kutip, membandingkan varian dengan cetakan, dan memeriksa terjemahan Indonesianya.
+
+
+## 2026-12-29 — Penelusuran ungkapan Qur'ani tanpa tanda kutip
+
+- Memeriksa kalimat yang mengantar atau menyebut firman Allah tanpa memakai penanda kutipan ayat.
+- Mengidentifikasi ungkapan tentang penciptaan manusia: من تراب، من طين، من حمأ مسنون، من صلصال كالفخار; menautkannya dengan ayat pembanding yang relevan di Fatir 35:11, Ghafir 40:67, Ar-Rum 30:20, Al-An'am 6:2, Al-Hijr 15:26/28/33, dan Ar-Rahman 55:14.
+- Memeriksa ungkapan خاتم النبيين (Al-Ahzab 33:40) dan معيشة ضنكا (Taha 20:124).
+- Mencatat bahwa خلقتك من تراب merupakan penyebutan makna dengan perubahan bentuk kata ganti, bukan kutipan verbatim dari ayat pembanding.
+- Menambahkan hasil ke `verifikasi/01-audit-kutipan-al-quran.md`.
+- Pemeriksaan penyebutan ayat tanpa tanda kutip untuk seluruh halaman belum selesai.
