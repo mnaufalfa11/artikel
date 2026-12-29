@@ -1042,144 +1042,171 @@ Pemilihan Makkah sebagai tempat berdirinya Baitullah al-Haram, misalnya, sekalig
 
 ## Page_id 66
 
-**النص العربي**
-
-الذنب..اذن فالخير هنا لم يقتصر على مكة وحدها..بل امتد ليشمل رحمة الله للعالم أجمع.
-ورسول الله ﷺ ارسل رحمة للعالمين وكلنا ندعو له بالرفعة والمقام المحمود..فنحن ندعو
-لانفسنا..لانه بالمقام المحمود الذي سيكون فيه يوم القيامة..سيشفع لنا جميعا..فيصيبنا الخير والرحمة على يديه.
-كذلك اختيار ليلة القدر..هي لتعم الدنيا كلها بفضل من الله ورحمة..فالنفس البشرية لكي تعيش آمنة في الحياة الدنيا يجب أن تتخلص من عدة أشياء..أولها الخوف، والخوف يكون من شئ معلوم..ثم الهم والحزن الذي يدخل القلب..وهذا قد يأتي من شئ مجهول غير معلوم لك..ثم المكر أن يمكر بك غيرك..وليلة القدر سلام وأمن..لانها تذكرنا بالقرآن الذي لو اتبعناه لاذهب عنا الخوف والهم والحزن..وكان الامام جعفر الصادق يقول..عجبت لمن خاف كيف لا يفزع الى قول الله ﷾: (حسبنا الله ونعم الوكيل) ..فان الله يعقبها بقوله (فانقلبوا بنعمة من الله وفضل لم يمسسهم سوء) وعجبت لمن اغتم كيف لا يفزع الى قول الله تعالى (لا إله إلا أنت سبحانك اني كنت من الظالمين) فالله يعقبها بقوله: (فاستجبنا له ونجيناه من الغم وكذلك ننج المؤمنين..) وعجبت لمن يمكر به كيف لا يفزع الى قول الله تعالى (وافوض أمري الى الله..ان الله بصير بالعباد) فان الله يعقبها بقوله (فوقاه الله سيئات ما مكروا) وعجبت لمن طلب الدنيا وزينتها لا يفزغ الى قول الله سبحانه وتعالى
-
-**Terjemahan Indonesia**
+**الذنب.. إذن فالخير هنا لم يقتصر على مكة وحدها.. بل امتد ليشمل رحمة الله للعالم أجمع.**
 
 Dengan demikian, kebaikan tersebut tidak hanya terbatas bagi Makkah, tetapi meluas sehingga mencakup rahmat Allah bagi seluruh alam.
 
+**ورسول الله ﷺ أرسل رحمة للعالمين.. وكلنا ندعو له بالرفعة والمقام المحمود.**
+
 Rasulullah ﷺ diutus sebagai rahmat bagi seluruh alam. Kita semua berdoa agar beliau dianugerahi kemuliaan dan kedudukan yang terpuji.
+
+**فنحن ندعو لأنفسنا.. لأنه بالمقام المحمود الذي سيكون فيه يوم القيامة.. سيشفع لنا جميعا.. فيصيبنا الخير والرحمة على يديه.**
 
 Sesungguhnya, ketika kita berdoa untuk beliau, kita juga berdoa untuk diri kita sendiri. Sebab, melalui kedudukan terpuji yang akan beliau tempati pada hari kiamat, beliau akan memberikan syafaat kepada kita semua. Dengan demikian, kebaikan dan rahmat akan sampai kepada kita melalui beliau.
 
+**كذلك اختيار ليلة القدر.. هي لتعم الدنيا كلها بفضل من الله ورحمة.**
+
 Demikian pula pemilihan Lailatulqadar. Malam itu dipilih agar karunia dan rahmat Allah meliputi seluruh dunia.
 
-Agar dapat menjalani kehidupan dunia dengan aman, jiwa manusia harus terbebas dari beberapa hal.
+**فالنفس البشرية لكي تعيش آمنة في الحياة الدنيا يجب أن تتخلص من عدة أشياء.. أولها الخوف.. والخوف يكون من شيء معلوم.**
 
-Pertama, rasa takut. Rasa takut biasanya muncul karena sesuatu yang diketahui.
+Agar dapat menjalani kehidupan dunia dengan aman, jiwa manusia harus terbebas dari beberapa hal. Pertama, rasa takut. Rasa takut biasanya muncul karena sesuatu yang diketahui.
+
+**ثم الهم والحزن الذي يدخل القلب.. وهذا قد يأتي من شيء مجهول غير معلوم لك.**
 
 Kedua, kegelisahan dan kesedihan yang masuk ke dalam hati. Hal ini dapat muncul karena sesuatu yang tidak diketahui atau tidak dapat dipastikan.
 
+**ثم المكر.. أن يمكر بك غيرك.**
+
 Ketiga, tipu daya, yaitu ketika orang lain merencanakan sesuatu untuk mencelakakanmu.
+
+**وليلة القدر سلام وأمن.. لأنها تذكرنا بالقرآن الذي لو اتبعناه لأذهب عنا الخوف والهم والحزن.**
 
 Lailatulqadar merupakan malam keselamatan dan keamanan, karena malam itu mengingatkan kita kepada Al-Qur’an. Jika kita mengikutinya, Al-Qur’an akan menghilangkan rasa takut, kegelisahan, dan kesedihan dari diri kita.
 
-Imam Ja‘far ash-Shadiq pernah berkata:
+**وكان الإمام جعفر الصادق يقول: عجبت لمن خاف كيف لا يفزع إلى قول الله ﷾: ﴿حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ﴾.**
 
-“Aku heran kepada orang yang merasa takut: mengapa ia tidak segera berlindung kepada firman Allah, ‘Cukuplah Allah menjadi penolong kami dan Allah adalah sebaik-baik pelindung’?”
+Imam Ja‘far ash-Shadiq pernah berkata, “Aku heran kepada orang yang merasa takut: mengapa ia tidak segera berlindung kepada firman Allah, ‘Cukuplah Allah menjadi penolong kami dan Allah adalah sebaik-baik pelindung’?”
 
-Sebab, setelah itu Allah berfirman:
+**فإن الله يعقبها بقوله: ﴿فَانْقَلَبُوا بِنِعْمَةٍ مِنَ اللَّهِ وَفَضْلٍ لَمْ يَمْسَسْهُمْ سُوءٌ﴾.**
 
-“Maka mereka kembali dengan nikmat dan karunia dari Allah, tanpa ditimpa suatu bencana.”
+Sebab, setelah itu Allah berfirman, “Maka mereka kembali dengan nikmat dan karunia dari Allah, tanpa ditimpa suatu bencana.”
 
-Ia juga berkata:
+**وعجبت لمن اغتم كيف لا يفزع إلى قول الله تعالى: ﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾.**
 
-“Aku heran kepada orang yang dilanda kesedihan: mengapa ia tidak segera berlindung kepada firman Allah, ‘Tidak ada tuhan selain Engkau. Mahasuci Engkau. Sesungguhnya aku termasuk orang-orang yang zalim’?”
+Ia juga berkata, “Aku heran kepada orang yang dilanda kesedihan: mengapa ia tidak segera berlindung kepada firman Allah, ‘Tidak ada tuhan selain Engkau. Mahasuci Engkau. Sesungguhnya aku termasuk orang-orang yang zalim’?”
 
-Sebab, setelah itu Allah berfirman:
+**فالله يعقبها بقوله: ﴿فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ وَكَذَلِكَ نُنْجِي الْمُؤْمِنِينَ﴾.**
 
-“Maka Kami memperkenankan doanya dan menyelamatkannya dari kedukaan. Demikianlah Kami menyelamatkan orang-orang yang beriman.”
+Sebab, setelah itu Allah berfirman, “Maka Kami memperkenankan doanya dan menyelamatkannya dari kedukaan. Demikianlah Kami menyelamatkan orang-orang yang beriman.”
 
-Ia juga berkata:
+**وعجبت لمن يمكر به كيف لا يفزع إلى قول الله تعالى: ﴿وَأُفَوِّضُ أَمْرِي إِلَى اللَّهِ إِنَّ اللَّهَ بَصِيرٌ بِالْعِبَادِ﴾.**
 
-“Aku heran kepada orang yang ditipu daya: mengapa ia tidak segera berlindung kepada firman Allah, ‘Aku menyerahkan urusanku kepada Allah. Sesungguhnya Allah Maha Melihat hamba-hamba-Nya’?”
+Ia juga berkata, “Aku heran kepada orang yang ditipu daya: mengapa ia tidak segera berlindung kepada firman Allah, ‘Aku menyerahkan urusanku kepada Allah. Sesungguhnya Allah Maha Melihat hamba-hamba-Nya’?”
 
-Sebab, setelah itu Allah berfirman:
+**فإن الله يعقبها بقوله: ﴿فَوَقَاهُ اللَّهُ سَيِّئَاتِ مَا مَكَرُوا﴾.**
 
-“Maka Allah memeliharanya dari kejahatan tipu daya yang mereka rencanakan.”
+Sebab, setelah itu Allah berfirman, “Maka Allah memeliharanya dari kejahatan tipu daya yang mereka rencanakan.”
 
-Ia juga berkata:
+**وعجبت لمن طلب الدنيا وزينتها لا يفزع إلى قول الله سبحانه وتعالى...**
 
-“Aku heran kepada orang yang menginginkan dunia dan perhiasannya, mengapa ia tidak segera berlindung kepada firman Allah Yang Mahasuci dan Mahatinggi ...”
-
-**[Kutipan berlanjut pada page_id 67.]**
+Ia juga berkata, “Aku heran kepada orang yang menginginkan dunia dan perhiasannya, mengapa ia tidak segera berlindung kepada firman Allah Yang Mahasuci dan Mahatinggi ...”
 
 ---
 
 ## Page_id 67
 
-**النص العربي**
+**﴿مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ﴾.. فإني سمعت الله يعقبها بقوله: ﴿إِنْ تَرَنِ أَنَا أَقَلَّ مِنْكَ مَالًا وَوَلَدًا ۝ فَعَسَى رَبِّي أَنْ يُؤْتِيَنِ خَيْرًا مِنْ جَنَّتِكَ﴾.**
 
-(ما شاء الله لا قوة الا بالله) فاني سمعت الله يعقبها بقوله (ان ترن انا أقل منك مالا وولدا..فعسى ربي أن يؤتيني خيرا من جنتك) .
-كل شئ في هذا الكون لكي يحدث..لابد أن يكون هناك فاعل ليقوم به..ولابد أن يكون هناك مفعول به..وقد يوجد الفاعل والمفعول..ولكن السبب الذي من أجله ينشأ الفعل ينعدم..اذن الفعل لابد له من وجود هذه العناصر الثلاثة..الفاعل والمفعول به والسبب..لذلك ادبنا الله ﷾ في الاحداث..وأمرنا الا نقول لشئ نريد أن نفعله غدا..الا أن يشاء الله.. (ولا تقولن لشئ اني فاعل ذلك غدا إلا أن يشاء الله) ..لابد أن تقول الا أن يشاء الله..لماذا؟..لانك لا تملك عنصرا واحدا من عناصر الفعل..لا تملك وجود الفاعل الذي هو نفسك غدا..أو بعد ساعات..ولا تملك وجود المفعول غدا..ولا تملك بقاء السبب غدا..ولا تملك بقاء الزمان غدا..ولا تملك بقاء المكان غدا..ولكن قولك أن تفعل ذلك غدا..مجاز..ولذلك يجب أن تردها الى من يملك وجود هذه الاشياء..وتقول الا أن يشاء الله..وفي هذه الحالة تكون قد خرجت من الكذب الى الصدق..والى الحقيقة..وما دامت الاحداث لها هذه العناصر..فحين نريد حدث نزول القرآن يقتضي منزلا..ويقتضي منزلا عليه..ويقتضي سببا للانزال..ويقتضي مكانا للانزال وزمانا للانزال..فليلة القدر تعرضت لزمان الانزال..لكن القرآن إذا نظرنا إليه وجدناه نزل في ليلة القدر وفي غير ليلة القدر..لانه نزل منجما حسب الحوادث..ونزل ليلا..ونزل نهارا..ونزل في كل وقت من الاوقات..ولكن
+“... apa yang dikehendaki Allah. Tidak ada kekuatan kecuali dengan pertolongan Allah.” Sebab, saya mendengar bahwa Allah melanjutkan firman-Nya dengan mengatakan, “Jika engkau melihat aku lebih sedikit darimu dalam hal harta dan anak, maka mudah-mudahan Tuhanku akan memberikan kepadaku sesuatu yang lebih baik daripada kebunmu.”
 
-**Terjemahan Indonesia**
-
-“... apa yang dikehendaki Allah. Tidak ada kekuatan kecuali dengan pertolongan Allah.”
-
-Sebab, saya mendengar bahwa Allah melanjutkan firman-Nya dengan mengatakan:
-
-“Jika engkau melihat aku lebih sedikit darimu dalam hal harta dan anak, maka mudah-mudahan Tuhanku akan memberikan kepadaku sesuatu yang lebih baik daripada kebunmu.”
+**كل شيء في هذا الكون لكي يحدث.. لا بد أن يكون هناك فاعل ليقوم به.. ولا بد أن يكون هناك مفعول به.**
 
 Segala sesuatu yang terjadi di alam semesta ini harus memiliki pelaku yang melakukannya dan objek yang dikenai perbuatan tersebut.
 
+**وقد يوجد الفاعل والمفعول.. ولكن السبب الذي من أجله ينشأ الفعل ينعدم.**
+
 Terkadang pelaku dan objeknya ada, tetapi sebab yang menjadi dasar terjadinya suatu perbuatan tidak tersedia.
+
+**إذن الفعل لا بد له من وجود هذه العناصر الثلاثة.. الفاعل والمفعول به والسبب.**
 
 Dengan demikian, suatu perbuatan harus memiliki tiga unsur: pelaku, objek yang dikenai perbuatan, dan sebab.
 
-Karena itu, Allah Yang Mahatinggi mendidik kita dalam menghadapi berbagai peristiwa. Allah memerintahkan agar kita tidak mengatakan tentang sesuatu yang hendak kita lakukan esok hari, kecuali dengan menyatakan bahwa hal itu terjadi jika Allah menghendaki.
+**لذلك أدبنا الله ﷾ في الأحداث.. وأمرنا ألا نقول لشيء نريد أن نفعله غدا إلا أن يشاء الله.**
 
-Allah berfirman:
+Karena itu, Allah mendidik kita dalam menghadapi berbagai peristiwa. Allah memerintahkan agar kita tidak mengatakan tentang sesuatu yang hendak kita lakukan esok hari, kecuali dengan menyatakan bahwa hal itu terjadi jika Allah menghendaki.
 
-“Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, ‘Aku pasti melakukan itu besok,’ kecuali dengan mengatakan, ‘Jika Allah menghendaki.’”
+**﴿وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَلِكَ غَدًا ۝ إِلَّا أَنْ يَشَاءَ اللَّهُ﴾.**
 
-Engkau harus mengatakan, “Jika Allah menghendaki.”
+Allah berfirman, “Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, ‘Aku pasti melakukan itu besok,’ kecuali dengan mengatakan, ‘Jika Allah menghendaki.’”
 
-Mengapa? Karena engkau tidak menguasai satu pun dari unsur-unsur yang memungkinkan suatu perbuatan terjadi.
+**لا بد أن تقول: إلا أن يشاء الله.. لماذا؟ لأنك لا تملك عنصرا واحدا من عناصر الفعل.**
 
-Engkau tidak menjamin keberadaan pelaku, yaitu dirimu sendiri, pada esok hari atau bahkan beberapa jam kemudian. Engkau juga tidak menjamin keberadaan objek yang akan dikenai perbuatan itu pada esok hari. Engkau tidak menjamin bahwa sebabnya akan tetap ada, bahwa waktu akan tetap tersedia, ataupun bahwa tempatnya akan tetap ada.
+Engkau harus mengatakan, “Jika Allah menghendaki.” Mengapa? Karena engkau tidak menguasai satu pun dari unsur-unsur yang memungkinkan suatu perbuatan terjadi.
+
+**لا تملك وجود الفاعل الذي هو نفسك غدا أو بعد ساعات.. ولا تملك وجود المفعول غدا.. ولا تملك بقاء السبب غدا.**
+
+Engkau tidak menjamin keberadaan pelaku, yaitu dirimu sendiri, pada esok hari atau bahkan beberapa jam kemudian. Engkau juga tidak menjamin keberadaan objek yang akan dikenai perbuatan itu pada esok hari. Engkau tidak menjamin bahwa sebabnya akan tetap ada.
+
+**ولا تملك بقاء الزمان غدا.. ولا تملك بقاء المكان غدا.**
+
+Engkau juga tidak menjamin bahwa waktu akan tetap tersedia ataupun bahwa tempatnya akan tetap ada.
+
+**ولكن قولك أن تفعل ذلك غدا.. مجاز.. ولذلك يجب أن تردها إلى من يملك وجود هذه الأشياء.. وتقول: إلا أن يشاء الله.**
 
 Karena itu, ketika engkau mengatakan bahwa engkau akan melakukan sesuatu esok hari, pernyataan tersebut merupakan ungkapan majazi. Engkau harus mengembalikan kepastian itu kepada Zat yang memiliki kekuasaan untuk mewujudkan semua unsur tersebut, lalu mengatakan, “Jika Allah menghendaki.”
 
+**وفي هذه الحالة تكون قد خرجت من الكذب إلى الصدق.. وإلى الحقيقة.**
+
 Dalam keadaan seperti ini, engkau telah berpindah dari perkataan yang berpotensi dusta menuju perkataan yang benar dan sesuai kenyataan.
+
+**وما دامت الأحداث لها هذه العناصر.. فحين نريد حدث نزول القرآن يقتضي منزلا.. ويقتضي منزلا عليه.. ويقتضي سببا للإنزال.. ويقتضي مكانا للإنزال وزمانا للإنزال.**
 
 Selama suatu peristiwa memiliki unsur-unsur tersebut, ketika kita membicarakan peristiwa turunnya Al-Qur’an, tentu diperlukan pihak yang menurunkannya, pihak yang menerima turunnya, sebab turunnya, tempat turunnya, dan waktu turunnya.
 
-Lailatulqadar berkaitan dengan unsur waktu turunnya Al-Qur’an.
+**فليلة القدر تعرضت لزمان الإنزال.. لكن القرآن إذا نظرنا إليه وجدناه نزل في ليلة القدر وفي غير ليلة القدر.. لأنه نزل منجما حسب الحوادث.**
 
-Namun, jika kita memperhatikan Al-Qur’an, kita mendapati bahwa Al-Qur’an diturunkan pada malam Lailatulqadar dan juga di luar malam tersebut. Sebab, Al-Qur’an diturunkan secara berangsur-angsur sesuai dengan berbagai peristiwa. Al-Qur’an diturunkan pada malam hari dan pada siang hari, serta pada berbagai waktu lainnya.
+Lailatulqadar berkaitan dengan unsur waktu turunnya Al-Qur’an. Namun, jika kita memperhatikan Al-Qur’an, kita mendapati bahwa Al-Qur’an diturunkan pada malam Lailatulqadar dan juga di luar malam tersebut, sebab Al-Qur’an diturunkan secara berangsur-angsur sesuai dengan berbagai peristiwa.
+
+**ونزل ليلا.. ونزل نهارا.. ونزل في كل وقت من الأوقات.. ولكن...**
+
+Al-Qur’an diturunkan pada malam hari dan pada siang hari, serta pada berbagai waktu lainnya. Akan tetapi ...
 
 ---
 
 ## Page_id 68
 
-**النص العربي**
-
-الانزال في ليلة القدر..معناه ارادة الحق أن يبرز القرآن من كنزه الذي كان مكنونا فيه الى الارض ليباشر مهمته في الوجود..من عالم الغيب..الى عالم الشهادة..وتنزيل القرآن منسوب الى الله ﷾ مصداقا لقوله (وبالحق أنزلناه وبالحق نزل) ..ولكنه يأتي أيضا منسوبا الى جبريل..نزل به الروح الامين..يبقى الذي نزل به..الروح الامين..ولكن الذي أنزله هو الله ﷾..ان مادة انزل لم تسند الا لله ﷾..فقول الله (انا أنزلناه في ليلة القدر) ..أي أخرجناه من اللوح المحفوظ من عالم الغيب الذي كان مستورا فيه يباشر مهمته في الوجود..وما دام قد أنزله في ليلة القدر..والانزال للقرآن..يكون الانزال ليس للبلاغ وحده ولكن لكى يبتدئ القرآن مباشرة مهمته..وبذلك يكون ما قالوه من أنه نزل من اللوح المحفوظ الى الدنيا ليباشر مهمته..وبعد ذلك من الجائز أن يكون أول نجم فيه قد نزل في هذه الليلة..والذي يجب أن نفهمه ان الله ﷾ حين
-نسب القرآن إلى ذاته..والنزول به إلى جبرئيل..معناه ان جبريل حمله كما هو..كما أنزله الله..الى النبي ﷺ..وانه لم يجر فيه أي تعديل أو تبديل..بل هو كما أنزله الله ﷾..يبقى ليلة القدر..الليلة التي أنزله فيها الله ﷾ ليباشر مهمته في الوجود أنزله الى السماء الدنيا ليأخذ منه جبريل..لينزله على محمد ﷺ..لقد كان القرآن الى أن أخذ منه جبريل في طى غيب الله..وبعد ذلك حين أوصله جبريل الى رسول الله كان في طى الغيب عن رسول الله..ثم حين أخذه رسول الله..وأبلغه الناس كان في طب الغيب عنا..فقول الله
-
-**Terjemahan Indonesia**
+**الإنزال في ليلة القدر.. معناه إرادة الحق أن يبرز القرآن من كنزه الذي كان مكنونا فيه إلى الأرض.. ليباشر مهمته في الوجود.. من عالم الغيب إلى عالم الشهادة.**
 
 Adapun penurunan Al-Qur’an pada malam Lailatulqadar bermakna bahwa Allah Yang Mahabenar menghendaki agar Al-Qur’an dikeluarkan dari khazanah-Nya yang tersembunyi menuju bumi, untuk mulai menjalankan tugasnya di alam kehidupan, yakni berpindah dari alam gaib menuju alam nyata.
 
-Penurunan Al-Qur’an dinisbatkan kepada Allah Yang Mahatinggi, sesuai dengan firman-Nya:
+**وتنزيل القرآن منسوب إلى الله ﷾.. مصداقا لقوله: ﴿وَبِالْحَقِّ أَنْزَلْنَاهُ وَبِالْحَقِّ نَزَلَ﴾.**
 
-“Dan Kami menurunkannya dengan benar dan Al-Qur’an itu turun dengan membawa kebenaran.”
+Penurunan Al-Qur’an dinisbatkan kepada Allah, sesuai dengan firman-Nya, “Dan Kami menurunkannya dengan benar dan Al-Qur’an itu turun dengan membawa kebenaran.”
 
-Namun, proses penyampaian Al-Qur’an juga dinisbatkan kepada Jibril:
+**ولكنه يأتي أيضا منسوبا إلى جبريل.. ﴿نَزَلَ بِهِ الرُّوحُ الْأَمِينُ﴾.**
 
-“Ruh yang terpercaya turun membawanya.”
+Namun, proses penyampaian Al-Qur’an juga dinisbatkan kepada Jibril, “Ruh yang terpercaya turun membawanya.”
 
-Dengan demikian, yang membawanya adalah Ruh yang Terpercaya, sedangkan yang menurunkannya adalah Allah Yang Mahatinggi.
+**يبقى الذي نزل به.. الروح الأمين.. ولكن الذي أنزله هو الله ﷾.**
 
-Kata kerja *anzala* (menurunkan) dalam pembahasan ini dinisbatkan kepada Allah Yang Mahatinggi.
+Dengan demikian, yang membawanya adalah Ruh yang Terpercaya, sedangkan yang menurunkannya adalah Allah.
 
-Karena itu, firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” bermakna bahwa Allah mengeluarkan Al-Qur’an dari Lauh Mahfuz, dari alam gaib tempat ia tersimpan, agar Al-Qur’an mulai menjalankan tugasnya di alam kehidupan.
+**إن مادة أنزل لم تسند إلا لله ﷾.. فقول الله: ﴿إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ﴾.. أي أخرجناه من اللوح المحفوظ من عالم الغيب الذي كان مستورا فيه ليباشر مهمته في الوجود.**
+
+Kata kerja *anzala* (menurunkan) dalam pembahasan ini dinisbatkan kepada Allah. Karena itu, firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” bermakna bahwa Allah mengeluarkan Al-Qur’an dari Lauh Mahfuz, dari alam gaib tempat ia tersimpan, agar Al-Qur’an mulai menjalankan tugasnya di alam kehidupan.
+
+**وما دام قد أنزله في ليلة القدر.. والإنزال للقرآن.. يكون الإنزال ليس للبلاغ وحده.. ولكن لكي يبتدئ القرآن مباشرة مهمته.**
 
 Selama Allah menurunkan Al-Qur’an pada malam Lailatulqadar, penurunan itu bukan sekadar untuk menyampaikan risalah. Penurunan tersebut juga menandai dimulainya pelaksanaan tugas Al-Qur’an.
 
+**وبذلك يكون ما قالوه من أنه نزل من اللوح المحفوظ إلى الدنيا ليباشر مهمته.. وبعد ذلك من الجائز أن يكون أول نجم فيه قد نزل في هذه الليلة.**
+
 Dengan demikian, dapat dipahami pendapat yang menyatakan bahwa Al-Qur’an diturunkan dari Lauh Mahfuz ke dunia untuk memulai tugasnya. Setelah itu, mungkin saja bagian pertama dari Al-Qur’an yang diturunkan secara berangsur-angsur juga turun pada malam tersebut.
+
+**والذي يجب أن نفهمه أن الله ﷾ حين نسب القرآن إلى ذاته.. والنزول به إلى جبريل.. معناه أن جبريل حمله كما هو.. كما أنزله الله.. إلى النبي ﷺ.**
 
 Hal yang harus kita pahami adalah bahwa ketika Al-Qur’an dinisbatkan kepada Allah sebagai pihak yang menurunkannya dan kepada Jibril sebagai pihak yang membawanya, hal itu berarti Jibril membawanya sebagaimana adanya, persis seperti yang diturunkan Allah kepada Nabi ﷺ.
 
-Tidak ada perubahan atau penggantian apa pun di dalamnya. Al-Qur’an tetap sebagaimana diturunkan oleh Allah Yang Mahatinggi.
+**وأنه لم يجر فيه أي تعديل أو تبديل.. بل هو كما أنزله الله ﷾.**
 
-Dengan demikian, Lailatulqadar adalah malam ketika Allah Yang Mahatinggi menurunkan Al-Qur’an agar ia mulai menjalankan tugasnya di alam kehidupan. Allah menurunkannya ke langit dunia, kemudian Jibril mengambilnya dari sana untuk menyampaikannya kepada Muhammad ﷺ.
+Tidak ada perubahan atau penggantian apa pun di dalamnya. Al-Qur’an tetap sebagaimana diturunkan oleh Allah.
+
+**يبقى ليلة القدر.. الليلة التي أنزله فيها الله ﷾ ليباشر مهمته في الوجود.. أنزله إلى السماء الدنيا ليأخذ منه جبريل.. لينزله على محمد ﷺ.**
+
+Dengan demikian, Lailatulqadar adalah malam ketika Allah menurunkan Al-Qur’an agar ia mulai menjalankan tugasnya di alam kehidupan. Allah menurunkannya ke langit dunia, kemudian Jibril mengambilnya dari sana untuk menyampaikannya kepada Muhammad ﷺ.
+
+**لقد كان القرآن إلى أن أخذ منه جبريل في طي غيب الله.. وبعد ذلك حين أوصله جبريل إلى رسول الله كان في طي الغيب عن رسول الله.. ثم حين أخذه رسول الله وأبلغه الناس كان في طي الغيب عنا.**
 
 Sebelum Jibril mengambilnya, Al-Qur’an berada dalam lingkup perkara gaib Allah. Setelah Jibril membawanya kepada Rasulullah, Al-Qur’an masih merupakan perkara gaib bagi Rasulullah sebelum wahyu itu disampaikan kepadanya. Kemudian, ketika Rasulullah menerimanya dan menyampaikannya kepada manusia, Al-Qur’an menjadi sesuatu yang sebelumnya tidak diketahui oleh kita.
 
@@ -1187,94 +1214,55 @@ Sebelum Jibril mengambilnya, Al-Qur’an berada dalam lingkup perkara gaib Allah
 
 ## Page_id 69
 
-**النص العربي**
+**فقول الله سبحانه وتعالى: ﴿إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ﴾.. يدل على أن معنى الإنزال ابتداء مباشرة القرآن مهمته في الوجود.. بأفعل ولا تفعل.**
 
-سبحانه وتعالى (انا أنزلناه في ليلة القدر) ..يدل على أن معنى الانزال ابتداء مباشرة القرآن مهمته في الوجود..بافعل ولا تفعل..وذلك بأن ينزل دفعة واحدة الى السماء الدنيا..ثم ينزل به جبريل بعد ذلك منجما حسب الحوادث..معنى الزمان ليس قائما بذاته يلاحظ هنا أن الضمير في قول الله (انا انزلناه) ضمير جمع..وفي المنزل هاء الغيبة.
-وإذا قرأت القرآن وجدت ان الحق ﷾ في كل فعل يفعله يأتي بضمير الغيبة الجمع..لان الفعل يتطلب تكاتف صفات متعددة لله
-﷾..الحكمة والرحمة والقوة والعلم الى آخره..لكن الحق إذا تكلم عن الذات..يتكلم بالافراد..فلم يقل ﷾ نحن الله..بل قال انني أنا الله..وفي هذه الحالة فهو يتكلم عن وحدانيته ولا شريك له..ولكن عندما يتكلم عن حدث يتطلب عدة صفات مجتمعة..فانه يستخدم صيغة الجمع..انا انزلناه.
-اذن المنزل هو الله والمنزل هو القرآن والوقت الذي تنزل فيه هو ليلة القدر..حين يخص الله زمنا من الازمان باختيار..وهو الخالق ويختار ما يشاء..يصطفى من الملائكة رسلا..ويصطفى من البشر رسلا..ويصطفى من الارض مكانا..ويصطفى من الزمان زمانا..هو أعلم بما خلق..هذا الاختيار ليس لخصوصية الزمان ذاته..وانما جاءت الخصوصية بما حدث فيه..اختيار الله لزمان أو مكان أو بشر أو ملائكة، لا يعني إلا أن يستطرق أو ينتشر أو يعم الاصطفاء فيها إلى كل شئ..فهي ليست محاباة للزمان..وليست محاباة للمكان..وليست محاباة للانسان..وليست محاباة للملائكة..لان
+Firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” menunjukkan bahwa makna penurunan tersebut adalah dimulainya pelaksanaan tugas Al-Qur’an di alam kehidupan, melalui perintah dan larangan.
 
-**Terjemahan Indonesia**
-
-Firman Allah Yang Mahasuci dan Mahatinggi:
-
-“Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,”
-
-menunjukkan bahwa makna penurunan tersebut adalah dimulainya pelaksanaan tugas Al-Qur’an di alam kehidupan, melalui perintah dan larangan.
+**وذلك بأن ينزل دفعة واحدة إلى السماء الدنيا.. ثم ينزل به جبريل بعد ذلك منجما حسب الحوادث.**
 
 Hal itu terjadi dengan diturunkannya Al-Qur’an sekaligus ke langit dunia, kemudian Jibril menurunkannya secara berangsur-angsur sesuai dengan berbagai peristiwa.
 
-### Makna Waktu Tidak Berdiri dengan Sendirinya
+### معنى الزمان ليس قائما بذاته
+
+**يلاحظ هنا أن الضمير في قول الله: ﴿إِنَّا أَنْزَلْنَاهُ﴾ ضمير جمع.. وفي المنزل هاء الغيبة.**
 
 Perlu diperhatikan bahwa kata ganti dalam firman Allah, “Sesungguhnya Kami menurunkannya,” menggunakan kata ganti orang pertama jamak, sedangkan objek yang diturunkan menggunakan kata ganti orang ketiga tunggal.
 
-Jika engkau membaca Al-Qur’an, engkau akan mendapati bahwa Allah Yang Mahabenar menggunakan kata ganti orang pertama jamak ketika menyebutkan berbagai perbuatan yang Dia lakukan.
+**وإذا قرأت القرآن وجدت أن الحق ﷾ في كل فعل يفعله يأتي بضمير الغيبة الجمع.. لأن الفعل يتطلب تكاتف صفات متعددة لله ﷾.. الحكمة والرحمة والقوة والعلم إلى آخره.**
 
-Hal itu karena suatu perbuatan melibatkan keterkaitan berbagai sifat Allah Yang Mahatinggi, seperti kebijaksanaan, rahmat, kekuasaan, ilmu, dan sifat-sifat lainnya.
+Jika engkau membaca Al-Qur’an, engkau akan mendapati bahwa Allah menggunakan kata ganti orang pertama jamak ketika menyebutkan berbagai perbuatan yang Dia lakukan. Hal itu karena suatu perbuatan melibatkan keterkaitan berbagai sifat Allah, seperti kebijaksanaan, rahmat, kekuasaan, ilmu, dan sifat-sifat lainnya.
+
+**لكن الحق إذا تكلم عن الذات.. يتكلم بالإفراد.. فلم يقل ﷾: نحن الله.. بل قال: إنني أنا الله.**
 
 Namun, ketika Allah berbicara tentang Zat-Nya, Dia menggunakan bentuk tunggal. Allah tidak berfirman, “Kami adalah Allah,” tetapi berfirman, “Sesungguhnya Aku adalah Allah.”
 
+**وفي هذه الحالة فهو يتكلم عن وحدانيته ولا شريك له.**
+
 Dalam keadaan ini, Allah berbicara tentang keesaan-Nya dan bahwa tidak ada sekutu bagi-Nya.
+
+**ولكن عندما يتكلم عن حدث يتطلب عدة صفات مجتمعة.. فإنه يستخدم صيغة الجمع: ﴿إِنَّا أَنْزَلْنَاهُ﴾.**
 
 Akan tetapi, ketika Allah berbicara tentang suatu peristiwa yang melibatkan berbagai sifat-Nya secara bersamaan, Allah menggunakan bentuk jamak, seperti dalam firman-Nya, “Sesungguhnya Kami menurunkannya.”
 
+**إذن المنزل هو الله.. والمنزل هو القرآن.. والوقت الذي تنزل فيه هو ليلة القدر.**
+
 Dengan demikian, pihak yang menurunkan adalah Allah, yang diturunkan adalah Al-Qur’an, dan waktu penurunannya adalah malam Lailatulqadar.
 
-Allah memilih suatu waktu tertentu dari berbagai waktu. Dialah Sang Pencipta dan Dia memilih apa yang Dia kehendaki.
+**حين يخص الله زمنا من الأزمان باختيار.. وهو الخالق ويختار ما يشاء.. يصطفي من الملائكة رسلا.. ويصطفي من البشر رسلا.. ويصطفي من الأرض مكانا.. ويصطفي من الزمان زمانا.**
 
-Allah memilih sebagian malaikat untuk menjadi rasul, memilih sebagian manusia untuk menjadi rasul, memilih tempat tertentu di bumi, dan memilih waktu tertentu. Dia lebih mengetahui segala sesuatu yang telah Dia ciptakan.
+Allah memilih suatu waktu tertentu dari berbagai waktu. Dialah Sang Pencipta dan Dia memilih apa yang Dia kehendaki. Allah memilih sebagian malaikat untuk menjadi rasul, memilih sebagian manusia untuk menjadi rasul, memilih tempat tertentu di bumi, dan memilih waktu tertentu.
 
-Pemilihan tersebut bukan karena waktu itu memiliki keistimewaan pada dirinya sendiri, melainkan karena peristiwa yang terjadi di dalamnya.
+**هو أعلم بما خلق.. هذا الاختيار ليس لخصوصية الزمان ذاته.. وإنما جاءت الخصوصية بما حدث فيه.**
 
-Pemilihan Allah terhadap suatu waktu, tempat, manusia, atau malaikat bukan berarti adanya perlakuan istimewa yang bersifat pilih kasih. Maksudnya adalah bahwa keistimewaan dan keberkahan yang dipilih Allah itu meluas dan mencakup berbagai hal yang berkaitan dengannya.
+Dia lebih mengetahui segala sesuatu yang telah Dia ciptakan. Pemilihan tersebut bukan karena waktu itu memiliki keistimewaan pada dirinya sendiri, melainkan karena peristiwa yang terjadi di dalamnya.
 
-Pemilihan itu bukanlah pilih kasih terhadap waktu, bukan pula pilih kasih terhadap tempat, manusia, ataupun malaikat, karena ...
+**اختيار الله لزمان أو مكان أو بشر أو ملائكة.. لا يعني إلا أن يستطرق أو ينتشر أو يعم الاصطفاء فيها إلى كل شيء.**
 
-**[Kalimat berlanjut pada page_id 70.]**
+Pemilihan Allah terhadap suatu waktu, tempat, manusia, atau malaikat berarti bahwa keistimewaan dan keberkahan yang dipilih Allah itu meluas dan mencakup berbagai hal yang berkaitan dengannya.
 
----
+**فهي ليست محاباة للزمان.. وليست محاباة للمكان.. وليست محاباة للإنسان.. وليست محاباة للملائكة.. لأن...**
 
-## Page_id 70
-
-**النص العربي**
-
-المحاباة هنا بسبب الحدث الذي نزل..ونحن لا نريد لهذا الحدث الا أن ينتشر ويعم البشرية جمعاء..رسول الله ﵊ حين اختاره الله ﷾ فهو يريد أن يعم هذا الاختيار البشرية كلها..حين يختار
-ملائكة..يريد أن يعم اختيارها والاشراق فيها إلى كل مكان..حين يختار ليلة يريد أن يعم اختيارها كل زمان..فالاختيارات كلها سواء كان الاختيار فيها زمانا أو مكانا..المراد منها أن يعم الاختيار الى كل زمان..والى كل مكان..والى كل انسان..الرسول ﷺ حين اختاره الله وفضله على الرسل..وطلب منا نحن أن ندعو له بالمقام المحمود..زيادة في تكريمه..ولكننا في الحقيقة حين ندعو لرسول الله ﷺ فاننا ندعو لانفسنا..لانه حين يأخذ رسول الله ﷺ المقام المحمود فان أول عمل له سيكون أن يشفع لنا في يوم القيامة..فأنا حين أدعو..لرسول الله ﷺ ادعو لنفسي.
-نعود الى ليلة القدر..مادام القرآن قد نزل فيها..والقرآن يحمل هدى الله للبشر جميعا..فيجب أن تون محل حفاوة بما أنزل فيها..والانسان حين يحتفى بزمان..يحتفى بما حدث في هذا الزمان..فالزمان ليس ملحوظا..ولكن ما حدث في الزمان هو الملحوظ..حين يحيى الانسان ليلة القدر..فهو لا يحييها الا لان الله كرمها..لانها كانت ميلادا للقرآن..فتكريمها تكريم للحدث الذي وقع فيها وهو القرآن..ولا يكرم الانسان حدثا وقع في زمن إلا لانه فرح بآثار هذا الحدث نفسه..فقول الله (انا أنزلناه في ليلة القدر) ..معناه ابراز القرآن من اللوح المحفوظ..الذي كان مستورا فيه الى الوجود ليباشر مهمته.
-
-**Terjemahan Indonesia**
-
-Perlakuan istimewa itu bukan karena waktu atau tempatnya sendiri, melainkan karena peristiwa yang terjadi di dalamnya. Yang kita kehendaki dari peristiwa tersebut adalah agar pengaruhnya menyebar dan mencakup seluruh umat manusia.
-
-Ketika Allah Yang Mahatinggi memilih Rasulullah ﷺ, Allah menghendaki agar pilihan tersebut membawa kebaikan bagi seluruh umat manusia.
-
-Ketika Allah memilih para malaikat, Allah menghendaki agar pilihan dan cahaya yang ada pada mereka meluas ke setiap tempat.
-
-Ketika Allah memilih suatu malam, Allah menghendaki agar keistimewaan pilihan itu meluas ke seluruh zaman.
-
-Dengan demikian, seluruh pilihan Allah, baik berupa pemilihan waktu maupun tempat, bertujuan agar pengaruh pilihan tersebut meluas ke setiap zaman, setiap tempat, dan setiap manusia.
-
-Ketika Allah memilih Rasulullah ﷺ dan mengutamakan beliau di atas para rasul lainnya, Allah juga meminta kita untuk mendoakan beliau agar dianugerahi kedudukan yang terpuji, sebagai tambahan kemuliaan bagi beliau.
-
-Namun, sebenarnya ketika kita mendoakan Rasulullah ﷺ, kita juga sedang mendoakan diri kita sendiri. Sebab, ketika Rasulullah ﷺ memperoleh kedudukan yang terpuji, tindakan pertama beliau adalah memberikan syafaat kepada kita pada hari kiamat.
-
-Karena itu, ketika saya mendoakan Rasulullah ﷺ, sesungguhnya saya juga mendoakan diri saya sendiri.
-
-Sekarang kita kembali kepada Lailatulqadar.
-
-Selama Al-Qur’an diturunkan pada malam tersebut dan Al-Qur’an membawa petunjuk Allah bagi seluruh manusia, malam itu tentu layak dimuliakan karena peristiwa yang terjadi di dalamnya.
-
-Ketika seseorang memuliakan suatu waktu, sebenarnya ia memuliakan peristiwa yang terjadi pada waktu tersebut. Waktu itu sendiri bukanlah tujuan utama; yang menjadi perhatian adalah peristiwa yang terjadi di dalamnya.
-
-Ketika seseorang menghidupkan Lailatulqadar, ia melakukannya karena Allah telah memuliakan malam tersebut, sebab malam itu menjadi waktu kelahiran Al-Qur’an.
-
-Dengan demikian, memuliakan malam tersebut berarti memuliakan peristiwa yang terjadi di dalamnya, yaitu turunnya Al-Qur’an.
-
-Seseorang tidak memuliakan suatu peristiwa yang terjadi pada waktu tertentu kecuali karena ia bergembira atas pengaruh dan akibat dari peristiwa itu sendiri.
-
-Karena itu, firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” bermakna bahwa Al-Qur’an dikeluarkan dari Lauh Mahfuz, tempat ia sebelumnya tersembunyi, menuju alam kehidupan agar mulai menjalankan tugasnya.
-
----
+Pemilihan itu bukanlah pilih kasih terhadap waktu, tempat, manusia, ataupun malaikat, karena ...
 
 ## Page_id 71
 
