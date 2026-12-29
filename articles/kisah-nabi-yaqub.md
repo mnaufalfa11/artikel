@@ -3,7 +3,7 @@ title: Kisah Nabi Yaqub
 category: Kisah Nabi
 date: 2026-12-27
 author: Arsip Artikel
-tags: [Nabi Yaqub, kisah nabi, sejarah, Bani Israil]
+tags: ["Nabi Yaqub", "kisah nabi", "sejarah", "Bani Israil"]
 description: Kisah perjalanan Nabi Yaqub ke Fadan-Aram, pernikahannya dengan Liya dan Rahel, serta keturunannya, berdasarkan saduran dari kitab An-Nubuwwah wal Anbiya.
 ---
 
