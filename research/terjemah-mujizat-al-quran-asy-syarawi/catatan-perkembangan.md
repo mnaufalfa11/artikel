@@ -10,3 +10,13 @@
 - Mengambil enam entri daftar isi dan page_id awalnya.
 - Membuat kerangka status, metode, bibliografi, peta teks, glosarium, dan verifikasi.
 - Belum ada teks yang diterjemahkan. Langkah berikutnya: baca muqaddimah dan periksa data bibliografi yang mungkin tercantum, kemudian mulai penerjemahan dari awal.
+
+
+## 2026-12-29 — Pembacaan dan penerjemahan awal
+
+- Membaca pendahuluan (page_id 1–3) melalui MCP Maktabah Syamilah. Teks berakhir dengan nama أحمد زين; pengantar karena itu diatribusikan kepada Ahmad Zain, bukan asy-Sya‘rawi.
+- Menyimpan terjemahan pendahuluan pada `terjemahan/00-muqaddimah.md` beserta catatan teks bermasalah dan atribusi.
+- Membaca bagian utama `معجزة القرآن` (title_id 2; page_id 4–21).
+- Menerjemahkan page_id 4–6 dan menyimpannya pada `terjemahan/01-mujizat-al-quran.md`. Bagian utama belum selesai; halaman berikutnya yang perlu diterjemahkan adalah page_id 7.
+- Menambahkan istilah awal ke glosarium dan persoalan redaksi/rujukan ke catatan verifikasi.
+- Rujukan ungkapan “يا نار كوني بردا وسلاما” diidentifikasi sebagai QS. Al-Anbiya’ [21]: 69; verifikasi redaksi tetap masuk tahap pemeriksaan akhir.
