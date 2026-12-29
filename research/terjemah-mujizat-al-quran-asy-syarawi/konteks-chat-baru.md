@@ -15,19 +15,25 @@ Proyek ini menerjemahkan kitab معجزة القرآن karya Syaikh Muhammad Mut
 ## Pembedaan wajib
 Objeknya **معجزة القرآن**, bukan **معجزات الرسول**.
 
+## Format wajib terjemahan
+Setiap paragraf harus ditampilkan berpasangan:
+1. Paragraf asli dalam bahasa Arab, disalin dari teks sumber Syamilah.
+2. Terjemahan bahasa Indonesia tepat di bawah paragraf Arab tersebut.
+
+Jangan pisahkan semua teks Arab ke satu bagian dan semua terjemahan ke bagian lain. Jangan membuat teks Arab melalui terjemahan balik. Pertahankan urutan dan batas paragraf sumber. Jika ada bacaan yang janggal atau diduga rusak OCR, jangan diam-diam memperbaikinya; catat masalahnya dan tandai untuk pemeriksaan.
+
 ## Posisi terakhir
-Draf terjemahan seluruh teks Syamilah page_id 1–80 telah dibuat:
-- `terjemahan/00-muqaddimah.md` — page_id 1–3; pengantar ditandatangani Ahmad Zain.
-- `terjemahan/01-mujizat-al-quran.md` — معجزة القرآن, page_id 4–21.
-- `terjemahan/02-syahadah-al-quran.md` — وشهدوا للقرآن وهم كافرون, page_id 22–32.
-- `terjemahan/03-ayat-allah-di-bumi.md` — آيات الله في الارض, page_id 33–35.
-- `terjemahan/04-al-quran-dan-ilmu.md` — القرآن والعلم, page_id 36–42.
-- `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat.md` — والأرض مددنا وهي كرة, page_id 43–80.
+- `terjemahan/00-muqaddimah.md` — page_id 1–3; sudah diubah ke format Arab–terjemahan berpasangan.
+- `terjemahan/01-mujizat-al-quran.md` — page_id 4–21; draf Indonesia tersedia, format dwibahasa belum diterapkan.
+- `terjemahan/02-syahadah-al-quran.md` — page_id 22–32; draf Indonesia tersedia, format dwibahasa belum diterapkan.
+- `terjemahan/03-ayat-allah-di-bumi.md` — page_id 33–35; draf Indonesia tersedia, format dwibahasa belum diterapkan.
+- `terjemahan/04-al-quran-dan-ilmu.md` — page_id 36–42; draf Indonesia tersedia, format dwibahasa belum diterapkan.
+- `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat.md` — page_id 43–80; draf Indonesia tersedia, format dwibahasa belum diterapkan.
 
 Page_id 78–79 dalam teks Syamilah mengulang redaksi yang sudah muncul; pengulangan ditandai dan tidak diterjemahkan dua kali. Page_id 80 memuat kolofon.
 
 ## Tahap proyek sekarang
-Penerjemahan draf seluruh teks selesai. **Verifikasi dan penyuntingan belum selesai.** Banyak catatan terbuka menyangkut:
+Penerjemahan draf bahasa Indonesia telah mencakup page_id 1–80. Pekerjaan berikutnya adalah mengonversi lima berkas utama ke format Arab asli dan terjemahan berpasangan, kemudian melakukan verifikasi:
 - redaksi Syamilah yang janggal atau rusak OCR;
 - identifikasi dan penyelarasan ayat Al-Qur’an;
 - takhrij hadis dan nukilan yang dinisbatkan kepada ulama;
@@ -38,7 +44,7 @@ Penerjemahan draf seluruh teks selesai. **Verifikasi dan penyuntingan belum sele
 
 ## Aturan melanjutkan
 1. Baca README, status, metode, bibliografi, glosarium, catatan verifikasi, dan catatan perkembangan.
-2. Gunakan MCP Maktabah Syamilah book_id 1120 untuk pemeriksaan teks sumber.
+2. Gunakan MCP Maktabah Syamilah book_id 1120 untuk mengambil teks Arab asli.
 3. Jangan menganggap pernyataan pengarang sebagai fakta ilmiah/historis yang telah terverifikasi.
 4. Pisahkan teks pengarang, ayat, hadis, kutipan, dan komentar penerjemah.
 5. Jangan membetulkan teks Arab yang rusak secara diam-diam.
@@ -46,4 +52,4 @@ Penerjemahan draf seluruh teks selesai. **Verifikasi dan penyuntingan belum sele
 7. Jangan menyebut naskah final sebelum audit paragraf, rujukan, atribusi, dan penyuntingan selesai.
 
 ## Langkah berikutnya
-Mulai audit rujukan Al-Qur’an secara sistematis, lalu takhrij hadis dan nukilan yang muncul dalam naskah. Setelah itu lakukan audit klaim ilmiah dan sejarah, baru penyuntingan bahasa akhir.
+Konversi `terjemahan/01-mujizat-al-quran.md` (page_id 4–21) ke format Arab–terjemahan berpasangan. Lanjutkan berurutan ke berkas 02–05. Setelah format semua berkas seragam, lakukan audit rujukan Al-Qur’an, takhrij hadis dan nukilan, audit klaim ilmiah/sejarah, lalu penyuntingan bahasa akhir.
