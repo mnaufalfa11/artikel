@@ -9,6 +9,9 @@
 
 ---
 
+> **Status naskah:** Terjemahan kerja yang diterbitkan untuk dibaca dan ditinjau. Pemenggalan paragraf merupakan rekonstruksi editorial. Naskah belum selesai diverifikasi terhadap edisi cetak; kutipan ayat, hadis, bacaan OCR, dan klaim ilmiah masih dalam proses pemeriksaan.
+
+
 ## Page_id 4
 
 **معجزة القرآن**
@@ -503,7 +506,6 @@ Jika Muhammad adalah penyihir dan telah menyihir orang-orang, mengapa beliau tid
 Orang yang terkena sihir tidak tunduk kepada penyihir atas kehendaknya sendiri, dan tidak datang untuk berkata...
 
 
-
 ---
 
 ## Page_id 10
@@ -741,7 +743,6 @@ Al-Qur’an menantang mereka untuk mendustakan apa yang disampaikannya, tetapi m
 **ومن ذلك قوله تعالى في سورة مريم: (ذلك عيسى ابن مريم قول الحق الذي فيه يمترون).**
 
 Di antara ayat yang disebutkan dalam pembahasan ini adalah firman Allah dalam Surah Maryam: “Itulah Isa putra Maryam, perkataan yang benar, yang mereka perselisihkan.”
-
 
 
 ---
