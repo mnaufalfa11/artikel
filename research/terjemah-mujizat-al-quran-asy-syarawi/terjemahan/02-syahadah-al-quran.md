@@ -191,3 +191,93 @@ Inilah salah satu mukjizat Al-Qur’an. Allah telah memberitahukan kepada kita b
 4. Pengarang membedakan ilmu empiris yang dapat diuji dari perkara gaib yang tidak dapat diamati manusia. Pembedaan ini disampaikan sebagai argumentasi pengarang; penyuntingan akhir perlu memastikan redaksinya tidak disalahpahami sebagai penolakan terhadap penelitian ilmiah.
 5. Perbandingan listrik dan kimia antarnegara merupakan ilustrasi pengarang mengenai sifat universal hasil eksperimen. Klaim tersebut tidak perlu diperluas atau ditafsirkan sebagai pernyataan bahwa seluruh praktik ilmiah bebas dari faktor sosial.
 6. Teks Syamilah pada page_id 25 menggunakan `الانابيب العشرية` pada satu bagian, sedangkan konteksnya menunjukkan pembicaraan tentang pembuluh kapiler. Catatan ini harus tetap dirujuk saat pemeriksaan teks cetak.
+
+
+### Page_id 28
+
+Janganlah kalian mempercayai orang-orang yang menyesatkan itu, karena Aku tidak meminta bantuan mereka ketika penciptaan berlangsung dan mereka pun tidak hadir pada saat itu.
+
+Seandainya tidak pernah muncul orang-orang yang menyesatkan manusia dari jalan Allah, tentu kita akan mengatakan bahwa Al-Qur’an tidak benar, sebab di manakah orang-orang yang menyesatkan itu?
+
+Seandainya orang-orang yang menyesatkan itu muncul, tetapi membicarakan persoalan lain dan tidak membahas penciptaan langit dan bumi serta penciptaan manusia, tentu kita juga akan mengatakan bahwa Al-Qur’an tidak benar. Sebab, memang ada orang-orang yang menyesatkan manusia dari jalan Allah, tetapi mereka tidak membicarakan penciptaan langit dan bumi ataupun penciptaan manusia.
+
+Akan tetapi, orang-orang yang menyesatkan itu benar-benar muncul dan membicarakan penciptaan langit dan bumi serta penciptaan diri mereka sendiri. Mereka membahas apakah materi ada sebelum ruh ataukah ruh ada sebelum materi, hukum kebetulan, teori Darwin, dan berbagai pembahasan sejenis.
+
+Kemunculan mereka dan pembahasan mereka mengenai penciptaan langit dan bumi serta penciptaan manusia menjadi bukti atas berita yang telah disampaikan Al-Qur’an tentang mereka.
+
+Orang-orang yang menyesatkan itu, yang datang untuk menghalangi manusia dari jalan Allah, justru telah memberikan jasa besar kepada dakwah Islam dan kepada Al-Qur’an. Dengan kekufuran mereka, mereka membuktikan kebenaran Al-Qur’an dan ayat-ayatnya.
+
+Adakah kemukjizatan yang lebih besar daripada ini?
+
+Allah menggunakan orang-orang kafir yang menyesatkan manusia dari jalan-Nya dan berusaha mendustakan Al-Qur’an. Allah Yang Mahatinggi menggunakan mereka untuk membuktikan kebenaran agama yang justru hendak mereka hancurkan, tanpa mereka sadari. Mereka juga menjadi bukti atas keberadaan Allah, padahal mereka ingin mengingkari-Nya.
+
+Dalam Al-Qur’an yang diturunkan empat belas abad lalu, Allah telah menyatakan bahwa akan muncul orang-orang yang menyesatkan manusia dari jalan-Nya dan menjadikan persoalan penciptaan langit, bumi, dan manusia sebagai bahan untuk menyesatkan manusia.
+
+Apa pun yang akan mereka katakan, menurut pengarang, bukanlah kenyataan yang benar. Sejak sekarang Al-Qur’an telah membantah apa yang akan mereka katakan ratusan bahkan ribuan tahun kemudian.
+
+Dengan demikian, kemunculan orang-orang yang menyesatkan itu justru menjadi bukti bagi kebenaran Al-Qur’an. Mereka menyampaikan sesuatu yang tidak benar dan tidak mampu membuktikannya secara nyata.
+
+### Page_id 29
+
+Mereka kemudian mengemukakan berbagai teori. Setiap teori justru meruntuhkan teori yang lain. Mereka terus berusaha menghancurkan pedoman Allah.
+
+Namun, kami mengatakan kepada mereka bahwa kalian justru membuktikan kebenaran pedoman tersebut. Sebab, Allah telah memberitahukan tentang kalian di dalam Al-Qur’an sejak empat belas abad yang lalu. Allah telah menyatakan bahwa kalian akan datang dan melakukan berbagai hal dalam upaya menyesatkan manusia serta menghancurkan Al-Qur’an.
+
+Tidakkah kalian melihat kemukjizatannya, yaitu ketika orang-orang kafir justru digunakan untuk meneguhkan perkara keimanan di alam semesta?
+
+### Kematian sebagai Kebalikan dari Proses Kehidupan
+
+Dengan demikian, Allah adalah Pencipta manusia dan Allah pula Pencipta langit dan bumi. Ini merupakan perkara gaib yang kita terima beritanya dari Zat yang telah menciptakannya.
+
+Namun, ketika Allah Yang Mahabenar menjelaskan suatu perkara gaib, Dia senantiasa menerangi jalan akal dengan suatu perkara yang dapat kita rasakan dan saksikan. Dengan demikian, perkara gaib yang sedang dibicarakan menjadi lebih dekat untuk dipahami.
+
+Allah menciptakan manusia dari tanah, dari tanah liat, dari lumpur hitam yang diberi bentuk, dan dari tanah liat kering seperti tembikar. Kemudian Allah meniupkan ke dalamnya ruh ciptaan-Nya.
+
+Jika kita mengambil tanah, kemudian menambahkan air kepadanya, tanah itu akan menjadi tanah liat.
+
+Setelah dibiarkan sehingga unsur-unsurnya saling bereaksi, tanah liat itu menjadi lumpur hitam yang diberi bentuk, seperti bahan yang digunakan manusia dalam berbagai proses industri. Kemudian, ketika mengering, bahan itu menjadi tanah liat kering.
+
+Inilah tahapan-tahapan penciptaan jasad manusia.
+
+Allah menciptakan manusia dari tanah, dari bumi. Jika kita kembali kepada kenyataan yang dapat kita amati, marilah kita bertanya kepada diri sendiri: dari manakah manusia memperoleh unsur-unsur yang menopang kehidupannya? Dari bumi, dari tanah liat.
+
+Lapisan tanah bumi yang subur itulah yang menyediakan seluruh unsur yang menopang kehidupan saya. Dengan demikian, sesuatu yang menumbuhkan dan mengembangkan materi asal penciptaan manusia berasal dari jenis materi yang sama, yaitu tanah liat.
+
+### Page_id 30
+
+Para ilmuwan telah menganalisis tubuh manusia dan menemukan bahwa tubuh manusia tersusun dari enam belas unsur. Unsur pertama adalah oksigen dan unsur terakhir adalah mangan. Lapisan tanah bumi yang subur tersusun dari unsur-unsur yang sama.
+
+Dengan demikian, unsur-unsur tanah yang subur merupakan unsur-unsur yang sama dengan unsur-unsur tubuh manusia yang diciptakan darinya.
+
+Inilah bentuk kemukjizatan yang pertama. Ini merupakan suatu eksperimen laboratorium yang tujuan awalnya bukan untuk membuktikan benar atau tidaknya Al-Qur’an, melainkan penelitian yang dilakukan demi ilmu pengetahuan duniawi.
+
+Allah Yang Mahatinggi juga menjadikan kematian sebagai bukti dalam persoalan penciptaan.
+
+Kematian merupakan kebalikan dari kehidupan. Kehidupan telah ada, lalu saya mengakhirinya dengan kematian. Sesuatu yang dihancurkan akan mengalami proses yang berlawanan dengan proses pembentukannya.
+
+Jika kita hendak membangun sebuah gedung, kita memulainya dari lantai pertama. Jika kita hendak merobohkannya, kita memulainya dari lantai paling atas.
+
+Jika saya sampai di suatu tempat lalu ingin kembali, saya memulai perjalanan pulang dari titik terakhir yang telah saya capai. Titik tersebut menjadi langkah pertama dalam perjalanan kembali.
+
+Kita tidak mengetahui secara langsung proses penciptaan kehidupan, karena kita tidak hadir ketika penciptaan berlangsung. Akan tetapi, kita menyaksikan kematian setiap hari. Kematian merupakan kebalikan dari kehidupan; karena itu, prosesnya berlangsung dalam arah yang berlawanan.
+
+Apakah hal pertama yang terjadi pada manusia ketika ia meninggal?
+
+Ruh keluar dari tubuh, padahal ruh adalah unsur terakhir yang masuk ke dalam tubuh. Hal pertama yang terjadi ketika kematian adalah keluarnya ruh. Dengan demikian, ruh merupakan unsur terakhir yang masuk ke dalam tubuh.
+
+Setelah itu, proses-proses yang terjadi berlangsung dalam urutan yang berlawanan dengan proses penciptaan. Tubuh menjadi kaku. Inilah tahap tanah liat kering. Kemudian tubuh membusuk dan menjadi jasad yang lapuk. Inilah yang disebut lumpur hitam yang diberi bentuk. Setelah itu, air menguap dari tubuh sehingga tanah liat menjadi tanah dan kembali ke bumi.
+
+Dengan demikian, tahapan-tahapan kehancuran yang saya lihat dan saksikan setiap hari merupakan kebalikan dari tahapan-tahapan penciptaan.
+
+Jadi, terdapat kesesuaian dalam materi penciptaan dan ...
+
+**[Kalimat berlanjut pada page_id 31.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Teks Syamilah pada page_id 28 memiliki sejumlah kerusakan karakter/OCR, misalnya `فلا تصدوقهم` dan bagian `لم يكونوا موجو ٦ ين`. Terjemahan mengikuti konteks kalimat; redaksi perlu dibandingkan dengan cetakan.
+2. Pernyataan bahwa teori-teori yang dikemukakan para peneliti saling meruntuhkan satu sama lain adalah penilaian pengarang. Jangan mengubahnya menjadi kesimpulan umum tentang metode ilmiah.
+3. Bagian page_id 29–30 membahas penciptaan manusia dari tanah, tahapan tanah liat, lumpur, dan tanah liat kering. Rujukan ayat-ayat yang mendasari istilah tersebut perlu dicatat secara terpisah.
+4. Klaim bahwa tubuh manusia tersusun dari 16 unsur, dengan oksigen sebagai unsur pertama dan mangan sebagai unsur terakhir, adalah klaim pengarang yang perlu diverifikasi secara ilmiah. Jangan menyajikannya sebagai konsensus sains modern tanpa pemeriksaan.
+5. Uraian mengenai urutan keluarnya ruh, kekakuan tubuh, pembusukan, dan penguapan air merupakan model penjelasan pengarang. Terjemahan mempertahankan uraian tersebut, bukan mengesahkannya sebagai urutan biologis yang berlaku secara universal.
+6. Istilah `حمأ مسنون` dan `صلصال` dipertahankan konsisten dengan padanan pada bagian sebelumnya.
