@@ -39,3 +39,12 @@
 - Menambahkan glosarium istilah dan catatan verifikasi, terutama untuk klaim ilmiah yang perlu diperiksa secara independen.
 - Terjemahan bagian kedua selesai, tetapi belum melewati penyuntingan dan verifikasi akhir.
 - Langkah berikutnya: mulai bagian `آيات الله في الارض` pada page_id 33.
+
+
+## 2026-12-29 — Penyelesaian terjemahan bagian ketiga
+
+- Menerjemahkan bagian `آيات الله في الارض` page_id 33–35 dan menyimpannya di `terjemahan/03-ayat-allah-di-bumi.md`.
+- Bagian ini membahas kulit dan rasa sakit, ukuran zarah, tempat terbit-terbenam, salat di berbagai wilayah, sarana transportasi, dan penentuan jenis kelamin.
+- Menambahkan catatan verifikasi khusus untuk klaim biologis dan tafsir ayat yang memerlukan pemeriksaan ilmiah/tafsir terpisah.
+- Terjemahan bagian ketiga selesai, tetapi belum melewati penyuntingan dan verifikasi akhir.
+- Langkah berikutnya: mulai bagian `القرآن والعلم` pada page_id 36.
