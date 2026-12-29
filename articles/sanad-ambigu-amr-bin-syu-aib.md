@@ -3,7 +3,7 @@ title: Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya
 category: Hadis
 date: 2026-12-27
 author: Arsip Artikel
-tags: [sanad, hadis, Amr bin Syu'aib, Syu'aib, Abdullah bin Amr, periwayatan]
+tags: ["sanad", "hadis", "Amr bin Syu'aib", "Syu'aib", "Abdullah bin Amr", "periwayatan"]
 description: Menelaah ambiguitas dhamir pada sanad Amr bin Syu'aib dari ayahnya, dari kakeknya, berdasarkan penjelasan Adz-Dzahabi dalam Tarikh al-Islam.
 ---
 
