@@ -77,7 +77,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Audit UI statis awal selesai dan dicatat di `docs/audit-ui-2026-12-29.md`. Belum ada perubahan CSS/HTML. Prioritas berikutnya adalah membuat baseline visual desktop/ponsel, memperbaiki target sentuh navigasi dan lebar kolom baca, menguji RTL pada paragraf/tabel, lalu mengonsolidasikan CSS. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Validasi visual/responsif dan uji kontrol lain masih terbuka. Sidebar pembaca telah dihapus; eksplorasi artikel berpusat pada Beranda dan halaman kategori.
+Audit tampilan lanjutan telah dicatat di docs/audit-ui-2026-12-29.md. Temuan CSS terbaru mengonfirmasi kolom prosa desktop belum dibatasi terpisah, target sentuh header ponsel diperkirakan 37–38px, CSS masih memiliki aturan lama/override, dan RTL otomatis belum mencakup paragraf/tabel. Ukuran huruf isi ponsel masih wajar. Tangkapan desktop/ponsel berhasil diminta, tetapi belum dapat diperiksa sebagai gambar; validasi visual langsung tetap terbuka. Tidak ada kode UI yang diubah. Prioritas: memperoleh baseline visual yang dapat diperiksa, lalu memperbaiki lebar baca dan target sentuh, validasi RTL, serta konsolidasi CSS. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Sidebar pembaca telah dihapus; eksplorasi artikel berpusat pada Beranda dan halaman kategori.
 
 
 ## Catatan publikasi konten (2026-12-27)
@@ -85,3 +85,8 @@ Audit UI statis awal selesai dan dicatat di `docs/audit-ui-2026-12-29.md`. Belum
 - Artikel baru harus disimpan sebagai Markdown di folder `articles/` untuk koleksi Keislaman dan didaftarkan pada `articles/index.json`.
 - Setiap artikel wajib memiliki kategori dan sedikitnya satu tag.
 - Setiap kutipan sumber primer, terutama kutipan Arab, harus segera diikuti tautan yang mengarah langsung ke halaman kitab/rujukan yang dapat dibuka pembaca. Hindari hanya menaruh tautan umum di daftar pustaka jika tautan halaman spesifik tersedia.
+
+
+## Pembaruan audit tampilan (2026-12-29)
+- Pemeriksaan lanjutan mengonfirmasi temuan kolom baca, target sentuh, CSS bertumpuk, dan cakupan RTL.
+- Tidak mengubah status validasi visual menjadi selesai karena tangkapan layar belum dapat diperiksa secara langsung.
