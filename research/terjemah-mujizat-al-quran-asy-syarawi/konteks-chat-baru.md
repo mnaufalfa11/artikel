@@ -41,3 +41,12 @@ Baca muqaddimah melalui Syamilah, periksa data bibliografi yang mungkin ada di h
 - Terjemahan bagian pertama belum melalui verifikasi akhir; catatan teks, ayat, dan klaim historis tercantum di akhir berkas dan dokumen 05-catatan-verifikasi.md.
 - Langkah berikutnya: mulai bagian `وشهدوا للقرآن وهم كافرون` pada page_id 22. Gunakan MCP Shamela book_id 1120, title_id 3, atau baca dari page_id 22 secara bertahap.
 - Page_id adalah ID internal Syamilah, bukan nomor halaman cetak.
+
+
+## Pembaruan posisi — 2026-12-29
+
+- Pendahuluan page_id 1–3 selesai diterjemahkan di `terjemahan/00-muqaddimah.md` (pengantar Ahmad Zain).
+- Bagian `معجزة القرآن` page_id 4–21 selesai diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
+- Bagian `وشهدوا للقرآن وهم كافرون` page_id 22–32 selesai diterjemahkan di `terjemahan/02-syahadah-al-quran.md`.
+- Kedua bagian utama belum melalui verifikasi akhir dan penyuntingan. Catatan masalah teks, ayat, dan klaim ilmiah ada pada berkas terjemahan serta 05-catatan-verifikasi.md.
+- Langkah berikutnya: mulai `آيات الله في الارض` pada page_id 33, melalui MCP Shamela book_id 1120, title_id 4.
