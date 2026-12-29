@@ -1828,3 +1828,15 @@ Dalam keadaan seperti ini, berpegang teguh pada kebaikan merupakan bentuk pembel
 
 Percetakan al-Mukhtar al-Islami — Dar al-Salam.
 
+
+
+## Catatan teks dan verifikasi
+
+- Pemenggalan paragraf pada page_id 43–80 merupakan rekonstruksi editorial untuk pembelajaran bahasa Arab. Susunan ini tidak diklaim sama dengan tata letak paragraf pada cetakan asli.
+- Page_id 44 memuat angka peluang yang rusak/tidak terbaca dengan jelas dalam OCR. Terjemahan angka pada bagian tersebut perlu diperiksa kembali terhadap cetakan.
+- Page_id 48 memuat bacaan OCR janggal pada kutipan tentang gunung; bentuk ayat yang dikenal adalah `وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً`. Periksa redaksi kutipan terhadap mushaf.
+- Page_id 52 memuat lafaz `التسوية` dalam rangkaian kata yang belum jelas. Lafaz tersebut sengaja ditandai dan tidak dipaksakan maknanya.
+- Page_id 76 memuat ungkapan janggal `نضح الشر على الخبر` menurut hasil OCR. Maknanya dan bacaan cetaknya perlu diperiksa.
+- Page_id 78–79 mengulang redaksi sebelumnya dalam teks Syamilah. Pengulangan dipertahankan, bukan dihapus.
+- Page_id 80 berisi kolofon `مطابع المختار الإسلامي دار السلام`. Identitas penerbit, lokasi, dan hubungan frasa Dar al-Salam dengan percetakan belum dipastikan.
+- Klaim pengarang mengenai astronomi, embriologi, bahasa, sejarah, dan persoalan sosial tetap merupakan isi teks yang diterjemahkan. Klaim-klaim tersebut belum disahkan sebagai kesimpulan ilmiah atau sejarah oleh penerjemah.
