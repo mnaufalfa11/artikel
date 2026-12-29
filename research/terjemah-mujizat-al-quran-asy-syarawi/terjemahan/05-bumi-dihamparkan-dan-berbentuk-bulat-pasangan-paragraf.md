@@ -160,79 +160,105 @@ Artinya, kenyataan-kenyataan yang pada akhirnya dicapai oleh ilmu pengetahuan me
 
 ## Page_id 48
 
-**النص العربي**
-
-يسبق الليل..أو ان الليل يسبق النهار..حيث انهما لا يسبق أحدهما الاخر منذ متى..منذ بداية خلق الارض..أو منذ خل قالله الارض..ولا يتأتى هذا في عالم الاحجام أبدا الا إذا كانت الارض مكورة..فحين خلق الله الشمس
-والارض وجد الليل والنهار معا..فنصف الارض المواجهة للشمس صار نهارا..والنصف الاخر صار ليلا..ثم دارت الارض..فأصبح الليل نهارا..والنهار ليلا وهكذا..اذن فالاية الكريمة (ولا الليل سابق النهار) ..تعطيني ان الارض مخلوقة على هذه الصورة الكروية.
-دوران الارض في القرآن نأتي بعد ذلك الى قضية أخرى..وهي دوران الارض..هل يستطيع أحد أن يحكم على مكان هو جالس فيه..والمكان كله يتحرك كما فيه هو..انك لا تستطيع أن تدرك أنه متحرك..لماذا؟..لانك لا تعرف حركة المتحرك الا إذا قسته مع شئ ثابت ولا شئ ثابت لان الارض كلها تدور..والمواقع فوق سطحها ثابتة..لاننا مثلا عندما نجلس في حجرة مغلقة تماما وهي تدور بنا جمعا..وموقعنا عليها ثابت لا يتغير..لا نحس بدوران هذه الحجرة الا إذا فتحنا نافذة مثلا..ونقيس حركة الحجرة على شئ ثابت كعمود مثلا أو شجرة..ومن هنا لا نستطيع أن نعرف حركة المتحرك إلا إذا قسناه الى شئ ثابت..ومن يستطيع أن يقيس الارض كما الى شئ ثابت ليعرف حركتها..لا أحد يستطيع..ما دمت أنا لا أدرك الحركة..يأتي الله ﷾ ليقول لي (وترى الجابل تحسبها جامدة وهي تمر مر
-
-**Terjemahan Indonesia**
+**يسبق الليل.. أو أن الليل يسبق النهار.. حيث إنهما لا يسبق أحدهما الآخر منذ متى؟ منذ بداية خلق الأرض.. أو منذ خلق الله الأرض.**
 
 Keadaan tersebut berlangsung sejak kapan? Sejak awal penciptaan bumi.
 
+**ولا يتأتى هذا في عالم الأجرام أبدا إلا إذا كانت الأرض مكورة.**
+
 Hal seperti itu, menurut pengarang, tidak mungkin terjadi dalam alam benda kecuali jika bumi berbentuk bulat.
 
-Ketika Allah menciptakan matahari dan bumi, malam dan siang telah ada secara bersamaan. Separuh bumi yang menghadap matahari menjadi siang, sedangkan separuh lainnya menjadi malam. Kemudian bumi berputar, sehingga malam berubah menjadi siang dan siang berubah menjadi malam. Demikian seterusnya.
+**فحين خلق الله الشمس والأرض وجد الليل والنهار معا.. فنصف الأرض المواجهة للشمس صار نهارا.. والنصف الآخر صار ليلا.**
+
+Ketika Allah menciptakan matahari dan bumi, malam dan siang telah ada secara bersamaan. Separuh bumi yang menghadap matahari menjadi siang, sedangkan separuh lainnya menjadi malam.
+
+**ثم دارت الأرض.. فأصبح الليل نهارا.. والنهار ليلا.. وهكذا.**
+
+Kemudian bumi berputar, sehingga malam berubah menjadi siang dan siang berubah menjadi malam. Demikian seterusnya.
+
+**إذن فالآية الكريمة: ﴿وَلَا اللَّيْلُ سَابِقُ النَّهَارِ﴾.. تعطيني أن الأرض مخلوقة على هذه الصورة الكروية.**
 
 Dengan demikian, ayat yang mulia, “Dan malam tidak mendahului siang,” menunjukkan kepada saya bahwa bumi diciptakan dalam bentuk bulat seperti ini.
 
-### Perputaran Bumi dalam Al-Qur’an
+### دوران الأرض في القرآن
+
+**نأتي بعد ذلك إلى قضية أخرى.. وهي دوران الأرض.**
 
 Selanjutnya, kita beralih kepada persoalan lain, yaitu perputaran bumi.
 
+**هل يستطيع أحد أن يحكم على مكان هو جالس فيه.. والمكان كله يتحرك كما فيه هو؟**
+
 Mungkinkah seseorang menentukan apakah tempat yang sedang didudukinya bergerak, sementara seluruh tempat itu bergerak bersama dirinya?
 
-Engkau tidak dapat merasakan bahwa tempat tersebut sedang bergerak. Mengapa? Karena engkau hanya dapat mengetahui gerak suatu benda jika membandingkannya dengan sesuatu yang diam. Padahal, tidak ada sesuatu yang benar-benar diam sebagai acuan di sini, karena seluruh bumi berputar dan tempat-tempat di atas permukaannya tetap pada posisinya relatif terhadap bumi.
+**إنك لا تستطيع أن تدرك أنه متحرك.. لأنك لا تعرف حركة المتحرك إلا إذا قسته مع شيء ثابت.**
 
-Misalnya, ketika kita duduk di dalam sebuah ruangan yang tertutup rapat dan ruangan itu berputar bersama kita, posisi kita terhadap ruangan tersebut tetap dan tidak berubah. Kita tidak akan merasakan putaran ruangan itu kecuali jika kita membuka jendela, misalnya, lalu membandingkan gerakan ruangan dengan sesuatu yang tampak diam, seperti tiang atau pohon.
+Engkau tidak dapat merasakan bahwa tempat tersebut sedang bergerak. Sebab, engkau hanya dapat mengetahui gerak suatu benda jika membandingkannya dengan sesuatu yang diam.
+
+**ولا شيء ثابت لأن الأرض كلها تدور.. والمواقع فوق سطحها ثابتة.**
+
+Padahal, tidak ada sesuatu yang benar-benar diam sebagai acuan di sini, karena seluruh bumi berputar dan tempat-tempat di atas permukaannya tetap pada posisinya relatif terhadap bumi.
+
+**لأننا مثلا عندما نجلس في حجرة مغلقة تماما وهي تدور بنا جميعا.. وموقعنا عليها ثابت لا يتغير.. لا نحس بدوران هذه الحجرة.**
+
+Misalnya, ketika kita duduk di dalam sebuah ruangan yang tertutup rapat dan ruangan itu berputar bersama kita, posisi kita terhadap ruangan tersebut tetap dan tidak berubah. Kita tidak akan merasakan putaran ruangan itu.
+
+**إلا إذا فتحنا نافذة مثلا.. ونقيس حركة الحجرة على شيء ثابت كعمود مثلا أو شجرة.**
+
+Kita baru dapat membandingkan gerakan ruangan itu dengan sesuatu yang tampak diam, seperti tiang atau pohon, jika kita membuka jendela, misalnya.
+
+**ومن هنا لا نستطيع أن نعرف حركة المتحرك إلا إذا قسناه إلى شيء ثابت.**
 
 Dari sini kita memahami bahwa gerak suatu benda hanya dapat diketahui jika dibandingkan dengan sesuatu yang diam.
 
+**ومن يستطيع أن يقيس الأرض كما إلى شيء ثابت ليعرف حركتها؟ لا أحد يستطيع.**
+
 Lalu, siapa yang mampu mengukur gerakan bumi dengan membandingkannya terhadap sesuatu yang benar-benar diam untuk mengetahui pergerakannya? Tidak seorang pun mampu melakukannya.
 
-Ketika saya sendiri tidak dapat merasakan gerakan tersebut, Allah Yang Mahatinggi datang dan berfirman kepada saya:
+**ما دمت أنا لا أدرك الحركة.. يأتي الله ﷾ ليقول لي: ﴿وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً وَهِيَ تَمُرُّ مَرَّ السَّحَابِ﴾.**
 
-“Engkau melihat gunung-gunung dan mengira bahwa semuanya tetap di tempatnya, padahal semuanya berjalan seperti jalannya awan ...”
-
-**[Kalimat berlanjut pada page_id 49.]**
+Ketika saya sendiri tidak dapat merasakan gerakan tersebut, Allah berfirman kepada saya, “Engkau melihat gunung-gunung dan mengira bahwa semuanya tetap di tempatnya, padahal semuanya berjalan seperti jalannya awan.”
 
 ---
 
 ## Page_id 49
 
-**النص العربي**
-
-السحاب) تحسبها معناه كان ذلك حسبان وليس حقيقة..لان هذه الجبال التي تراها امامك جامدة ثابتة لا تتحرك هي ليست كذلك..فإن الله يريد أن يقول لنا أن هذه الجبال الراسخة أوتاد الارض التي تبدو امامك جامدة ثابتة صلبة لا تستطيع أن تفتتها انت ولا تزيلها..هذه الجبال الرهيبة تمر امامك مر السحاب وأنت لا تدرى..ثم عندما تتعجب وتقول وانت تسمع هذه الاية كيف تمر هذه الجبال مر السحاب..وهي ثابتة أمامى هكذا لا تتحرك من مكانها..يقول لك الله ﷾..لا تتعجب..صنع الله الذي اتقن كل شئ..فان قال قائل ان هذا يحدث في الاخرة..فاننا نقول له أن الارض لن تكون نفس الارض..وان الجبال ستمور..مصداقا لقوله تعالى يوم تبدل الارض غير الارض إلى آخر الاية الكريمة..ثم هل يكون في الاخرة حسبان..أبدا..الاخرة نرى فيها الحقائق..نرى فيها كل شئ عين اليقين..ونعرف كل شئ على حقيقته..الجنة والنار.
-والثواب والحساب وكل شئ..اذن فقول الله ﷾ (تحسبها جامدة) ..معناه..انك وأنت امام هذه الجبال وأهم..لانك تظن أنها جامدة وهي تمر مر السحاب.
-ثم يأتي بعد ذلك استخدام الله ﷾ كلمة مر السحاب..وكما قلت ان اختيار الالفاظ في القرآن دقيق جدا.
-مر السحاب.
-لماذا لم يقل الله ﷾ مثلا مر الرياح..أو مر العواصف..أو مر الامواج..أو أي لفظ آخر..لان السحاب لا يتحرك بنفسه..بل تدفعه
-
-**Terjemahan Indonesia**
-
-“... seperti jalannya awan.”
+**تحسبها.. معناه كان ذلك حسبانا وليس حقيقة.. لأن هذه الجبال التي تراها أمامك جامدة ثابتة لا تتحرك هي ليست كذلك.**
 
 Jika engkau menganggapnya demikian, itu hanyalah dugaan, bukan kenyataan. Sebab, gunung-gunung yang engkau lihat di hadapanmu, yang tampak diam, kokoh, dan tidak bergerak, sebenarnya tidak demikian.
 
+**فإن الله يريد أن يقول لنا إن هذه الجبال الراسخة أوتاد الأرض التي تبدو أمامك جامدة ثابتة صلبة لا تستطيع أن تفتتها أنت ولا تزيلها.. هذه الجبال الرهيبة تمر أمامك مر السحاب وأنت لا تدري.**
+
 Allah hendak memberitahukan kepada kita bahwa gunung-gunung yang kokoh, yang menjadi pasak-pasak bumi dan tampak diam, tetap, serta kuat sehingga engkau tidak mampu menghancurkan atau menyingkirkannya, sesungguhnya berjalan di hadapanmu seperti jalannya awan, sementara engkau tidak menyadarinya.
 
-Ketika engkau merasa heran dan bertanya setelah mendengar ayat ini, “Bagaimana mungkin gunung-gunung berjalan seperti awan, padahal semuanya tampak kokoh di hadapanku dan tidak berpindah dari tempatnya?” Allah berfirman kepadamu:
+**ثم عندما تتعجب وتقول وأنت تسمع هذه الآية: كيف تمر هذه الجبال مر السحاب.. وهي ثابتة أمامي هكذا لا تتحرك من مكانها؟**
 
-“Itulah ciptaan Allah yang menyempurnakan segala sesuatu.”
+Ketika engkau merasa heran dan bertanya setelah mendengar ayat ini, “Bagaimana mungkin gunung-gunung berjalan seperti awan, padahal semuanya tampak kokoh di hadapanku dan tidak berpindah dari tempatnya?”
+
+**يقول لك الله ﷾: ﴿صُنْعَ اللَّهِ الَّذِي أَتْقَنَ كُلَّ شَيْءٍ﴾.**
+
+Allah berfirman kepadamu, “Itulah ciptaan Allah yang menyempurnakan segala sesuatu.”
+
+**فإن قال قائل إن هذا يحدث في الآخرة.. فإننا نقول له إن الأرض لن تكون نفس الأرض.. وإن الجبال ستمور.. مصداقا لقوله تعالى: ﴿يَوْمَ تُبَدَّلُ الْأَرْضُ غَيْرَ الْأَرْضِ﴾.**
 
 Jika seseorang mengatakan bahwa peristiwa itu terjadi di akhirat, kita menjawab bahwa bumi pada saat itu bukan lagi bumi yang sama. Gunung-gunung akan berguncang dan bergerak, sesuai dengan firman Allah tentang hari ketika bumi diganti dengan bumi yang lain.
 
+**ثم هل يكون في الآخرة حسبان؟ أبدا.. الآخرة نرى فيها الحقائق.. نرى فيها كل شيء عين اليقين.. ونعرف كل شيء على حقيقته.. الجنة والنار والثواب والحساب وكل شيء.**
+
 Lagi pula, apakah di akhirat masih ada dugaan seperti itu? Sama sekali tidak. Di akhirat kita akan melihat berbagai kenyataan secara langsung dan dengan keyakinan yang nyata. Kita akan mengetahui segala sesuatu sebagaimana hakikatnya: surga, neraka, pahala, perhitungan amal, dan segala sesuatu lainnya.
+
+**إذن فقول الله ﷾: ﴿تَحْسَبُهَا جَامِدَةً﴾.. معناه أنك وأنت أمام هذه الجبال تظن أنها جامدة وهي تمر مر السحاب.**
 
 Dengan demikian, makna firman Allah, “Engkau mengira gunung-gunung itu diam,” adalah bahwa ketika engkau berdiri di hadapan gunung-gunung tersebut, engkau mengira semuanya diam, padahal gunung-gunung itu berjalan seperti jalannya awan.
 
-Selanjutnya, Allah menggunakan ungkapan “seperti jalannya awan”.
+**ثم يأتي بعد ذلك استخدام الله ﷾ كلمة: مر السحاب.. وكما قلت إن اختيار الألفاظ في القرآن دقيق جدا.**
 
-Sebagaimana telah saya katakan, pemilihan kata dalam Al-Qur’an sangatlah cermat.
+Selanjutnya, Allah menggunakan ungkapan “seperti jalannya awan”. Sebagaimana telah saya katakan, pemilihan kata dalam Al-Qur’an sangatlah cermat.
 
-“Seperti jalannya awan.”
+**لماذا لم يقل الله ﷾ مثلا: مر الرياح.. أو مر العواصف.. أو مر الأمواج.. أو أي لفظ آخر؟**
 
-Mengapa Allah Yang Mahatinggi tidak mengatakan, misalnya, “seperti jalannya angin”, “seperti jalannya badai”, “seperti jalannya gelombang”, atau menggunakan ungkapan lainnya?
+Mengapa Allah tidak mengatakan, misalnya, “seperti jalannya angin”, “seperti jalannya badai”, “seperti jalannya gelombang”, atau menggunakan ungkapan lainnya?
+
+**لأن السحاب لا يتحرك بنفسه.. بل تدفعه قوة من خارج ذاته.. وهي قوة الريح.**
 
 Karena awan tidak bergerak dengan kekuatannya sendiri. Awan digerakkan oleh kekuatan dari luar dirinya, yaitu angin.
 
@@ -240,32 +266,51 @@ Karena awan tidak bergerak dengan kekuatannya sendiri. Awan digerakkan oleh keku
 
 ## Page_id 50
 
-**النص العربي**
-
-قوة ذاتية هي قوة الريح فحين يتحرك السحاب من مكان الى مكان آخر..لا ينطلق بذاته ويمضى..بل تأتي الرياح وتحمله من المكان الذي هو فيه الى مكان آخر وهكذا..فكأن الله ﷾ يريد أن يقول لنا انتبهوا..ان حركة الجبال ليست حركة ذاتية كحركة الارض..وليست حركة ذاتية كحركة الرياح..فهي لا تتحرك بذاتها..أي لا تنتقل من مكانها على سطح الارض الى مكان آخر على سطح الارض..لا..ان مكانها ثابت..ولكنها تمر امامكم مر السحاب..أي تتحرك بحركة الارض..تماما كما تحرك الرياح السحاب..والا فلماذا لم يقل الله..وترى الجبال تحسبها جامدة وهي تسير..أو وهى تجرى..أو وهي تتحرك..أو وهى تمر من مكان الى آخر..أبدا..استبعد كل الالفاظ التي تعطى الجبال ذاتية الحركة..أي أن الذي يتحرك ذاتيا هي الارض..والجبال تتبع هذه الحركة وهي تمر امامك مر السحاب الذي لا يملك ذاتية الحركة..أترى دقة التعبير..ودقة التصوير لدوران الارض في القرآن..هل كان من الممكن أن يقول محمد هذا الكلام..أو يصل الى هذا العلم..الا يعتبر هذا اعجازا
-حين يقول العلماء ان الارض تدور حول نفسها فنقول له هذه الحقيقة مسها القرآن..بل واعطى تفصيلا فيها..ان كل شئ على الارض يتبع الارض في حركتها الذاتية بما في ذلك الجبال الشاهفة الضخمة..ذلك في الدنيا طبعا..لان في الاخرة ينسف الله الجبال نسفا..ولا يكون هناك حسبان..ولكن يكون هناك يقين..فكون القرآن يخترق حجاب المستقبل..وبعد ذلك يمس قضايا كونية بما يثبت نشاط الذهن بعد أربعة عشر
-
-**Terjemahan Indonesia**
+**فحين يتحرك السحاب من مكان إلى مكان آخر.. لا ينطلق بذاته ويمضي.. بل تأتي الرياح وتحمله من المكان الذي هو فيه إلى مكان آخر.. وهكذا.**
 
 Ketika awan bergerak dari satu tempat ke tempat lain, awan tidak melaju dengan kekuatannya sendiri. Angin datang dan membawanya dari tempat semula menuju tempat yang lain.
 
-Seakan-akan Allah Yang Mahatinggi hendak mengatakan kepada kita, “Perhatikanlah! Gerakan gunung bukanlah gerakan yang berasal dari dirinya sendiri, sebagaimana gerakan bumi dan gerakan angin.”
+**فكأن الله ﷾ يريد أن يقول لنا: انتبهوا.. إن حركة الجبال ليست حركة ذاتية كحركة الأرض.. وليست حركة ذاتية كحركة الرياح.**
 
-Gunung tidak bergerak dengan sendirinya, yakni tidak berpindah dari satu tempat ke tempat lain di permukaan bumi. Tempatnya tetap. Namun, gunung-gunung itu berjalan di hadapan kalian seperti jalannya awan, yaitu bergerak mengikuti gerakan bumi, sebagaimana angin menggerakkan awan.
+Seakan-akan Allah hendak mengatakan kepada kita, “Perhatikanlah! Gerakan gunung bukanlah gerakan yang berasal dari dirinya sendiri, sebagaimana gerakan bumi dan gerakan angin.”
+
+**فهي لا تتحرك بذاتها.. أي لا تنتقل من مكانها على سطح الأرض إلى مكان آخر على سطح الأرض.. لا.. إن مكانها ثابت.**
+
+Gunung tidak bergerak dengan sendirinya, yakni tidak berpindah dari satu tempat ke tempat lain di permukaan bumi. Tempatnya tetap.
+
+**ولكنها تمر أمامكم مر السحاب.. أي تتحرك بحركة الأرض.. تماما كما تحرك الرياح السحاب.**
+
+Namun, gunung-gunung itu berjalan di hadapan kalian seperti jalannya awan, yaitu bergerak mengikuti gerakan bumi, sebagaimana angin menggerakkan awan.
+
+**وإلا فلماذا لم يقل الله: وترى الجبال تحسبها جامدة وهي تسير.. أو وهي تجري.. أو وهي تتحرك.. أو وهي تمر من مكان إلى آخر؟**
 
 Mengapa Allah tidak berfirman, “Engkau melihat gunung-gunung dan mengira semuanya diam, padahal semuanya berjalan,” atau “berlari”, atau “bergerak”, atau “berpindah dari satu tempat ke tempat lain”?
 
-Sama sekali bukan demikian. Al-Qur’an menghindari seluruh ungkapan yang dapat memberikan kesan bahwa gunung bergerak dengan kekuatannya sendiri.
+**أبدا.. استبعد كل الألفاظ التي تعطي الجبال ذاتية الحركة.. أي أن الذي يتحرك ذاتيا هي الأرض.. والجبال تتبع هذه الحركة.**
 
-Artinya, yang bergerak dengan sendirinya adalah bumi, sedangkan gunung-gunung mengikuti gerakan tersebut. Gunung-gunung itu berjalan di hadapanmu seperti awan yang tidak memiliki kemampuan untuk bergerak dengan kekuatannya sendiri.
+Sama sekali bukan demikian. Al-Qur’an menghindari seluruh ungkapan yang dapat memberikan kesan bahwa gunung bergerak dengan kekuatannya sendiri. Artinya, yang bergerak dengan sendirinya adalah bumi, sedangkan gunung-gunung mengikuti gerakan tersebut.
 
-Tidakkah engkau melihat betapa cermatnya ungkapan dan penggambaran Al-Qur’an mengenai perputaran bumi?
+**وهي تمر أمامك مر السحاب الذي لا يملك ذاتية الحركة.. أترى دقة التعبير.. ودقة التصوير لدوران الأرض في القرآن؟**
+
+Gunung-gunung itu berjalan di hadapanmu seperti awan yang tidak memiliki kemampuan untuk bergerak dengan kekuatannya sendiri. Tidakkah engkau melihat betapa cermatnya ungkapan dan penggambaran Al-Qur’an mengenai perputaran bumi?
+
+**هل كان من الممكن أن يقول محمد هذا الكلام.. أو يصل إلى هذا العلم.. ألا يعتبر هذا إعجازا؟**
 
 Mungkinkah Muhammad menyampaikan perkataan seperti ini atau mencapai pengetahuan semacam ini? Bukankah hal tersebut merupakan suatu kemukjizatan?
 
-Ketika para ilmuwan mengatakan bahwa bumi berputar pada porosnya, kita mengatakan bahwa kenyataan ini telah disinggung oleh Al-Qur’an. Bahkan, Al-Qur’an memberikan penjelasan yang terperinci tentangnya: segala sesuatu yang berada di bumi mengikuti gerakan bumi, termasuk gunung-gunung yang sangat besar dan menjulang tinggi.
+**حين يقول العلماء إن الأرض تدور حول نفسها.. فنقول لهم: هذه الحقيقة مسها القرآن.. بل وأعطى تفصيلا فيها.**
+
+Ketika para ilmuwan mengatakan bahwa bumi berputar pada porosnya, kita mengatakan bahwa kenyataan ini telah disinggung oleh Al-Qur’an. Bahkan, Al-Qur’an memberikan penjelasan yang terperinci tentangnya.
+
+**إن كل شيء على الأرض يتبع الأرض في حركتها الذاتية.. بما في ذلك الجبال الشاهقة الضخمة.**
+
+Segala sesuatu yang berada di bumi mengikuti gerakan bumi, termasuk gunung-gunung yang sangat besar dan menjulang tinggi.
+
+**ذلك في الدنيا طبعا.. لأن في الآخرة ينسف الله الجبال نسفا.. ولا يكون هناك حسبان.. ولكن يكون هناك يقين.**
 
 Tentu saja hal itu berlaku di dunia ini. Adapun di akhirat, Allah akan menghancurkan gunung-gunung sehancur-hancurnya. Pada saat itu tidak ada lagi dugaan, melainkan keyakinan yang nyata.
+
+**فكون القرآن يخترق حجاب المستقبل.. وبعد ذلك يمس قضايا كونية بما يثبت نشاط الذهن بعد أربعة عشر قرنا..**
 
 Dengan demikian, Al-Qur’an telah menyingkap tabir masa depan dan kemudian menyentuh persoalan-persoalan alam semesta melalui kemampuan berpikir manusia, bahkan sejak empat belas abad yang lalu.
 
@@ -273,64 +318,25 @@ Dengan demikian, Al-Qur’an telah menyingkap tabir masa depan dan kemudian meny
 
 ## Page_id 51
 
-**النص العربي**
-
-قرنا.
-فهذا يدل على أن القرآن اخترق حجاب المستقبل للبشرية كلها..ولكن بعض الناس يجادل في خلق الانسان..وهي محاولة للاضلال..وانكار آيات الله في الكون..وهذا أيضا من اعجاز القرآن..وجود هؤلاء المضلين في الدنيا ومحاولتهم الاضلال..ومحاربة دين الله..هو اعجاز قرآني لان الله ﷾ أخبرنا عنهم قبل أن يوجدوا..ولقد شرحت ذلك بالتفصيل في الفصل الثاني.
-
-**Terjemahan Indonesia**
+**فهذا يدل على أن القرآن اخترق حجاب المستقبل للبشرية كلها.**
 
 Hal ini menunjukkan bahwa Al-Qur’an telah menyingkap tabir masa depan bagi seluruh umat manusia.
 
+**ولكن بعض الناس يجادل في خلق الإنسان.. وهي محاولة للإضلال.. وإنكار آيات الله في الكون.**
+
 Namun, sebagian orang masih memperdebatkan penciptaan manusia. Perdebatan itu merupakan upaya untuk menyesatkan manusia dan mengingkari tanda-tanda kekuasaan Allah di alam semesta.
+
+**وهذا أيضا من إعجاز القرآن.. وجود هؤلاء المضلين في الدنيا ومحاولتهم الإضلال.. ومحاربة دين الله.**
 
 Hal ini juga termasuk kemukjizatan Al-Qur’an. Keberadaan orang-orang yang menyesatkan di dunia dan upaya mereka untuk menyesatkan manusia serta memerangi agama Allah merupakan bagian dari berita yang telah disampaikan Al-Qur’an.
 
-Sebab, Allah Yang Mahatinggi telah memberitahukan kepada kita tentang mereka sebelum mereka muncul.
+**هو إعجاز قرآني لأن الله ﷾ أخبرنا عنهم قبل أن يوجدوا.**
+
+Sebab, Allah telah memberitahukan kepada kita tentang mereka sebelum mereka muncul.
+
+**ولقد شرحت ذلك بالتفصيل في الفصل الثاني.**
 
 Saya telah menjelaskan persoalan ini secara terperinci dalam bab kedua.
-
----
-
-## Page_id 52
-
-**النص العربي**
-
-وما أرسلناك الا رحمة للعالمين (شهر رمضان..هو شهر القرآن..وهو شهر الرحمة والمغفرة والتسوية..وهو الشهر الذي نزلت فيه الرسالة على محمد ﵊ وهي رحمة..رحمة للعالمين
-..مصداقا لقوله ﷾ (وما أرسلناك إلا رحمة للعالمين..) وهذا الموضوع عن تفسير معنى هذه الاية الكريمة) .
-يلاحظ أن موكب الرسل حين يبعثها الله ﷾ لعباده..كل رسول يأتي برحمة..كيف ذلك..إذا نظرنا الى الانسان الاول..ونظرنا الى العالم الان..نخرج بحقيقة هامة..ان الذي يزيد في المستقبل..إذا رجعت إليه في الماضي يقل..فإذا نظرنا الى السكان مثلا..وتكاثرهم..نجد أنهم في السبعينات قد زادوا عن الستينات..وفي الستينات زادوا عن الخمسينات والاربعينات..وبذلك يزداد التكاثر مع مرور السنوات..فإذا مشينا بخط عكسي..عكس الزمن..فان هذا الخط يجب أن يقل..ويستمر في النقصان..حتى نصل الى نقطة البداية..نقطة لابد أنه قد بدأ منها هذا التكاثر البشري الذي نشهده..وهذه النقطة هي بداية الخلق..أو آدم وحواء..ذلك ان الرسم البياني التنازلي الذي سنعده عن زيادة السكان لابد أن يصل بنا الى نقطة البداية..ولكي يتكاثر هؤلاء الناس..ويزدادوا في العدد..لابد أن يكون هناك ذكر وأنثى..فلو كانت البداية ذكرا بمفرده أو أنثى بمفردها.
-
-**Terjemahan Indonesia**
-
-### “Kami Tidak Mengutus Engkau Melainkan sebagai Rahmat bagi Seluruh Alam”
-
-Bulan Ramadan adalah bulan Al-Qur’an. Ia merupakan bulan rahmat, ampunan, dan [lafaz terakhir dalam teks Syamilah: `التسوية`, perlu diperiksa]. Pada bulan inilah risalah diturunkan kepada Muhammad ﷺ, dan risalah itu merupakan rahmat, rahmat bagi seluruh alam.
-
-Hal ini sesuai dengan firman Allah Yang Mahatinggi:
-
-“Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
-
-Pembahasan ini berkaitan dengan penafsiran makna ayat yang mulia tersebut.
-
-Kita memperhatikan bahwa rombongan para rasul, ketika Allah mengutus mereka kepada para hamba-Nya, setiap rasul datang membawa rahmat.
-
-Bagaimana hal itu dapat dipahami?
-
-Jika kita memperhatikan manusia pertama dan membandingkannya dengan keadaan dunia sekarang, kita akan memperoleh suatu kenyataan penting: sesuatu yang jumlahnya bertambah pada masa mendatang, jika kita menelusurinya ke masa lalu, jumlahnya akan semakin sedikit.
-
-Sebagai contoh, jika kita memperhatikan jumlah penduduk dan pertambahannya, kita mendapati bahwa pada tahun 1970-an jumlah penduduk lebih besar daripada tahun 1960-an. Pada tahun 1960-an jumlahnya lebih besar daripada tahun 1950-an dan 1940-an.
-
-Dengan demikian, jumlah penduduk terus bertambah seiring berjalannya waktu.
-
-Jika kita bergerak dengan arah sebaliknya, melawan arah waktu, jumlah tersebut tentu akan semakin berkurang hingga kita mencapai titik awal, yaitu titik ketika pertambahan penduduk manusia pertama kali dimulai.
-
-Titik itu adalah awal penciptaan, yaitu Adam dan Hawa.
-
-Grafik penurunan jumlah penduduk yang kita susun berdasarkan pertumbuhan populasi tentu akan membawa kita kembali kepada titik awal tersebut.
-
-Agar manusia dapat berkembang biak dan jumlahnya bertambah, harus ada laki-laki dan perempuan. Jika awal penciptaan hanya berupa seorang laki-laki atau seorang perempuan saja, pertambahan manusia seperti yang kita saksikan tidak akan terjadi.
-
----
 
 ## Page_id 53
 
