@@ -548,7 +548,7 @@ Apakah orang gila memiliki akhlak yang agung seperti Nabi ﷺ, yang kalian kenal
 
 Yang sebenarnya terjadi adalah mereka terpesona dan terperanjat.
 
-**هم ملوك البلاغة والفصاحة وأساتينها، فجاءهم كلام أعجزهم.**
+**هم ملوك البلاغة والفصاحة واساطينها، فجاءهم كلام أعجزهم.**
 
 Mereka adalah para penguasa dan tokoh besar dalam bidang balaghah dan kefasihan, tetapi mereka dihadapkan pada perkataan yang membuat mereka tidak berdaya.
 
