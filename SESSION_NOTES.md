@@ -312,3 +312,25 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Deskripsi frontmatter pada Tawassul dan Istighatsah, Panduan Memulai Situs Artikel, serta Uji Coba Elemen Markdown diselaraskan dengan metadata indeks.
 - Frontmatter GPT vs MS-DOS/MBR dan Memilih EXT4, Btrfs, atau XFS dilengkapi metadata penulis `Dokumentasi`.
 - `PROJECT_CONTEXT.md` diselaraskan dengan identitas situs yang menghimpun tulisan keislaman dan dokumentasi teknis.
+
+## 2026-12-29 — Audit teknis aplikasi dan aset
+
+**Perbaikan yang sudah diterapkan:**
+- Rute artikel yang tidak dikenal kini menampilkan halaman kesalahan yang terlihat, tidak lagi dialihkan ke artikel pertama.
+- Kegagalan `fetch()` pada berkas Markdown kini menampilkan kesalahan berkas yang gagal dimuat, tidak lagi disamarkan dengan pengalihan ke artikel pertama.
+- Tautan dan gambar Markdown kini memeriksa skema URL; skema berbahaya seperti `javascript:`, `vbscript:`, dan `file:` ditolak.
+- Contoh gambar `assets/diagram.png` yang tidak ada di repositori diganti dengan contoh yang menggunakan `assets/logo.svg` yang memang tersedia.
+
+**Hasil pemeriksaan statis:**
+- Katalog berisi 12 artikel/dokumen.
+- Seluruh 12 ID unik, seluruh jalur berkas unik, dan semua jalur menunjuk berkas yang tersedia.
+- Metadata frontmatter `title`, `category`, `date`, `author`, `description`, dan `tags` pada seluruh 12 dokumen telah diperiksa terhadap `articles/index.json`; tidak ditemukan ketidaksesuaian.
+- Folder `docs/assets/` saat ini hanya berisi `logo.svg`.
+
+**Belum tervalidasi:**
+- Pengujian langsung pada browser tidak dapat dilakukan dari sesi ini karena konteks browser terhubung tidak tersedia.
+- Belum menguji secara nyata semua rute hash, pencarian, dropdown kategori, navigasi artikel sebelumnya/berikutnya, tombol salin kode, dan sidebar ponsel.
+- Belum memeriksa tampilan visual pada ukuran layar desktop dan ponsel.
+- Parser Markdown masih merupakan parser ringan buatan sendiri; dukungan sintaks kompleks dan penanganan HTML mentah perlu diuji/ditentukan secara terpisah sebelum membuka kontribusi konten dari pihak yang tidak dipercaya.
+
+**Langkah berikutnya:** lakukan pengujian browser untuk alur beranda → kategori → artikel → kembali, rute tidak valid, pencarian, navigasi keyboard, dan sidebar ponsel. Jangan mulai Tahap 3 sebelum validasi Tahap 1–2 selesai.
