@@ -128,3 +128,14 @@
 - Menemukan saksi redaksi lain dalam tafsir as-Sakhawi, tetapi pada lokasi tersebut atribusinya hanya berbunyi وعن بعضهم.
 - Kesimpulan dibatasi: atribusi kepada Ja‘far memang tercatat dalam tradisi kutipan dan memiliki saksi dalam dua karya; keaslian ucapan sebagai perkataan Ja‘far belum dipastikan karena sumber primer atau sanadnya belum ditelusuri. Kutipan ini bukan hadis Nabi ﷺ.
 - Memperluas laporan pada `verifikasi/02-audit-awal-hadis-dan-nukilan.md` dengan perbandingan redaksi, status atribusi, dan rujukan halaman.
+
+
+## 2026-12-29 — Pencocokan 80 kutipan Al-Qur'an
+
+- Mencocokkan 80 potongan unik yang ditandai dengan kurung ayat pada enam berkas pasangan paragraf menggunakan indeks Al-Qur'an riwayat Hafs di Maktabah Syamilah.
+- Memeriksa ayat lengkap untuk kutipan parsial dan hasil pencarian yang ambigu.
+- Menambahkan temuan pada page_id 47 (parafrasa Az-Zumar 39:5), page_id 53 (gabungan unsur An-Nisa' 4:1 dan Al-A'raf 7:189), page_id 59 (urutan frasa Saba' 34:28 dibalik), page_id 62 (perbedaan huruf pada Yasin 36:70), dan page_id 72 (tambahan kata إِنَّ pada parafrasa Al-Qadr 97:3). Varian page_id 55 tentang فإما/فأما tetap dicatat dari audit sebelumnya.
+- Menandai perbedaan vokalisasi أَصْغَرَ / أَصْغَرُ pada kutipan Saba' 34:3 untuk pemeriksaan cetak.
+- Tidak mengubah redaksi naskah terjemahan secara diam-diam. Bentuk pengarang dipertahankan dan perbedaannya dicatat dalam laporan audit.
+- Laporan diperbarui di `verifikasi/01-audit-kutipan-al-quran.md`.
+- Pekerjaan tersisa: menelusuri kutipan yang tidak ditandai dengan kurung ayat, memeriksa terjemahan Indonesia ayat, dan membandingkan bacaan yang berbeda dengan eksemplar cetak.
