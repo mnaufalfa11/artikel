@@ -501,3 +501,19 @@ Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Sel
 - Pastikan GitHub Pages menyajikan CSS v8.
 - Minta pengguna memuat ulang halaman artikel yang sama dan mengirim screenshot bagian bawah yang memuat navigasi sebelumnya/selanjutnya.
 - Audit desktop tetap ditunda sampai pengguna berada di komputer.
+
+## 2026-12-29 — Konsolidasi CSS
+
+**Perubahan:**
+- Aturan efektif dari blok `Penyegaran Tampilan Artikel` dipindahkan ke selector dasar dan breakpoint responsif.
+- Blok override akhir `Penyempurnaan keterbacaan dan responsivitas` dihapus setelah aturan relevannya dipindahkan.
+- Breakpoint 900px dan 600px kini menampung penyesuaian layout artikel, tipografi, TOC, header, beranda, dan navigasi artikel. Aturan khusus <=340px tetap dipertahankan.
+- Kartu navigasi artikel tetap full-width; mobile bertumpuk, desktop memakai dua kolom seimbang.
+- `style.css?v=9` digunakan untuk menghindari cache lama.
+
+**Commit:**
+- Konsolidasi CSS: `cda9f6d5754a8e46132eb37c6a134ef45a4eee5a`.
+- Penyesuaian kolom footer: `04fcd31e206bf08c2ccca7d583b538e7fdeffe23`.
+- Cache stylesheet: `23eb0103478788ee3c912c50add0207aa725988b`.
+
+**Pemeriksaan:** kurung kurawal seimbang; lima media query tersisa (dua breakpoint 600px untuk kelompok komponen berbeda, satu 900px, satu 340px, dan reduced-motion). Belum ada uji browser visual pascakonsolidasi. Lanjutkan dengan verifikasi publik dan screenshot ponsel; desktop ditunda sampai pengguna memakai komputer.
