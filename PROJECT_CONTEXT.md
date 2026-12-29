@@ -101,3 +101,10 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Struktur visual dan keputusan desain saat ini dipertahankan; belum ada perubahan CSS/HTML pada audit ini.
 - Prioritas perbaikan: lebar kolom baca desktop, target sentuh navigasi ponsel, cakupan RTL untuk paragraf/tabel Arab, dan konsolidasi CSS lama setelah baseline visual tersedia.
 - Validasi browser interaktif pada beberapa ukuran layar masih terbuka.
+
+## Audit tampilan lanjutan (2026-12-29)
+- Audit lanjutan memeriksa CSS/HTML terbaru dan meminta tangkapan desktop 1440px serta ponsel 390px.
+- Tangkapan berhasil dibuat tetapi URL gambar tidak dapat diperiksa secara visual pada sesi audit; jangan mengklaim inspeksi visual manual telah lulus.
+- Temuan yang dikonfirmasi: kolom prosa desktop tidak dibatasi terpisah dari kontainer 1040px; target sentuh menu ponsel diperkirakan 37–38px; CSS masih memiliki selector lama/override; RTL otomatis baru diterapkan pada blockquote Arab.
+- Ukuran isi artikel ponsel sekitar 15.7px / line-height 1.72 masih wajar. Beranda ringkas tetap sesuai keputusan.
+- Tidak ada kode UI yang diubah. Rincian tercatat pada docs/audit-ui-2026-12-29.md.
