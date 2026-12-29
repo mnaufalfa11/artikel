@@ -117,3 +117,123 @@ Sungguh mengherankan, manusia telah berhasil mencapai bulan dan mungkin akan men
 8. Tantangan menciptakan lalat merujuk pada QS. Al-Hajj [22]: 73. Frasa `ضعف الطالب والمطلوب` juga terdapat pada ayat tersebut.
 9. Kutipan `وما قدروا الله حق قدره` merujuk pada QS. Al-Hajj [22]: 74.
 10. Klaim bahwa manusia tidak mampu menciptakan sayap lalat merupakan ilustrasi pengarang tentang perbedaan antara kemampuan teknologi dan penciptaan makhluk hidup. Jangan mengubahnya menjadi klaim teknis yang lebih luas tanpa verifikasi.
+
+
+### Page_id 39
+
+Karena kemampuan Allah Yang Mahatinggi dalam menciptakan jutaan makhluk sangat besar, Allah berfirman:
+
+“Lemahlah yang menyeru dan yang diseru.”
+
+Kemudian Allah menambahkan:
+
+“Mereka tidak mengagungkan Allah sebagaimana mestinya.”
+
+Artinya, kekuasaan Allah Yang Mahatinggi melampaui segala batas dan gambaran yang mungkin terlintas dalam pikiran kalian. Kalian tidak mengetahui hakikat kekuasaan Allah.
+
+Setelah itu, Allah kembali mengajukan tantangan melalui Al-Qur’an. Kali ini tantangannya berkaitan dengan keberlangsungan kehidupan.
+
+Air adalah unsur yang darinya Allah menciptakan segala sesuatu yang hidup. Allah Ta‘ala berfirman:
+
+“Pernahkah kalian memperhatikan air yang kalian minum? Apakah kalian yang menurunkannya dari awan ataukah Kami yang menurunkannya?”
+
+Allah juga berfirman:
+
+“Dia menurunkan hujan.”
+
+Artinya, Allah Yang Mahatinggi-lah yang mengirimkan hujan kepada kalian. Air turun dengan melimpah untuk menyirami seluruh dunia: manusia, burung, binatang buas, tumbuh-tumbuhan, dan segala sesuatu yang hidup.
+
+Air yang sangat dibutuhkan oleh seluruh umat manusia ini, meskipun unsur-unsur pembentuknya tersedia di alam dan dapat diteliti oleh para ilmuwan, tetap tidak dapat begitu saja dibuat oleh manusia hingga menjadi sungai.
+
+Sementara itu, wilayah gurun yang sangat luas di bumi membutuhkan setetes air saja.
+
+Setelah itu, Allah Yang Mahatinggi kembali mengajukan tantangan kepada manusia: Dia menantang kita untuk melarikan diri dari kematian.
+
+Allah berfirman:
+
+“Di mana pun kalian berada, kematian akan mendapatkan kalian, sekalipun kalian berada di dalam benteng-benteng yang tinggi dan kokoh.”
+
+Artinya, Allah menantang manusia: setinggi apa pun ilmu pengetahuan yang kalian capai, kalian tidak akan mampu menyelamatkan diri dari kematian.
+
+Kalian mengatakan dalam ilmu pengetahuan duniawi bahwa kematian terjadi karena kuman-kuman tertentu, penyakit-penyakit tertentu, dan sebab-sebab lainnya.
+
+Baiklah. Bangunlah sebuah menara, lalu tempatkan seseorang di dalamnya. Jauhkan orang itu dari seluruh bahaya yang menurut pandangan dan pengetahuan kalian dapat menyebabkan kematian.
+
+Jangan biarkan ia berperang atau berjalan ke tempat yang dapat membuatnya mengalami kecelakaan. Jangan biarkan ia menghirup udara yang tercemar; biarkan ia menghirup udara yang bersih. Berikan kepadanya makanan yang disterilkan dengan teknologi kesehatan paling mutakhir dan air yang tidak mengandung satu kuman pun.
+
+### Page_id 40
+
+Lingkungan tempat ia tinggal juga harus dimurnikan hingga mencapai tingkat tertinggi yang dimungkinkan oleh ilmu pengetahuan.
+
+Dengan demikian, kita telah menjauhkan orang tersebut dari seluruh penyebab kematian yang kita ketahui. Namun, apakah mungkin seseorang seperti itu dijamin hidup kekal, padahal kita telah menjauhkannya dari seluruh sebab lahiriah kematian?
+
+Jawabannya tentu tidak mungkin. Sebab, Allah-lah yang menghidupkan dan mematikan. Sebab-sebab itu tidak bekerja dengan sendirinya, melainkan bekerja atas kehendak Allah.
+
+Kemudian Allah menantang seluruh dunia melalui Al-Qur’an dengan lima perkara gaib:
+
+“Sesungguhnya hanya di sisi Allah ilmu tentang hari Kiamat; Dia yang menurunkan hujan; Dia mengetahui apa yang ada di dalam rahim; tidak ada seorang pun yang dapat mengetahui apa yang akan diperolehnya esok hari; dan tidak ada seorang pun yang dapat mengetahui di bumi mana ia akan meninggal.”
+
+Dengan lima perkara gaib ini Allah menantang seluruh manusia.
+
+Sebagaimana Al-Qur’an menantang bangsa Arab dalam bidang bahasa ketika diturunkan, Al-Qur’an juga membawa berbagai tantangan bagi seluruh dunia. Al-Qur’an menyatakan kepada manusia bahwa mereka tidak akan mampu mencapai hal-hal tertentu, tidak akan dapat melakukan hal-hal tertentu, dan tidak akan mampu menciptakan hal-hal tertentu.
+
+Puluhan tantangan semacam itu disampaikan Al-Qur’an kepada seluruh umat manusia, untuk seluruh zaman.
+
+Al-Qur’an memberitahukan kepada kita berbagai kenyataan tentang alam semesta.
+
+Setelah Allah menantang seluruh manusia, Dia berfirman:
+
+“Kami akan memperlihatkan kepada mereka tanda-tanda kekuasaan Kami di segenap penjuru dan pada diri mereka sendiri, sehingga jelaslah bagi mereka bahwa Al-Qur’an itu benar.”
+
+Allah berfirman, “di segenap penjuru,” yakni Allah Yang Mahatinggi akan menyingkapkan sebagian tanda-tanda kekuasaan-Nya kepada para hamba agar menjadi jelas bagi mereka bahwa Al-Qur’an ini benar.
+
+Bagaimana hal itu menjadi jelas bagi mereka?
+
+Kenyataan-kenyataan alam semesta yang akan mereka capai melalui aktivitas akal dan penelitian setelah ratusan atau ribuan tahun ...
+
+### Page_id 41
+
+... akan mereka dapati telah disinggung oleh Al-Qur’an. Pada saat itulah menjadi jelas bagi mereka bahwa Al-Qur’an ini benar, karena yang menyampaikan firman tersebut adalah Allah dan yang menciptakan adalah Allah.
+
+Karena itu, Al-Qur’an menyebutkan bahwa bumi berbentuk bulat dan berputar, menjelaskan bagaimana manusia diciptakan dan bagaimana ia belajar berbicara, menyebutkan adanya sesuatu yang lebih kecil daripada atom, serta memberikan gambaran terperinci mengenai apa yang terjadi pada janin di dalam rahim ibunya.
+
+Al-Qur’an juga menyebutkan bahwa malam dan siang hadir di bumi secara bersamaan, serta berbagai kenyataan lainnya yang tidak memungkinkan untuk dibahas seluruhnya di sini.
+
+Namun, sebelum melanjutkan pembahasan ini, kita harus terlebih dahulu menentukan makna ilmu pengetahuan.
+
+Ilmu pengetahuan harus melalui dua tahap: tahap pembentukan konsep (*taṣawwur*) dan tahap pembenaran atau penetapan (*taṣdīq*).
+
+Makna pembentukan konsep adalah bahwa sebelum kita berbicara tentang suatu persoalan, baik untuk menetapkan maupun menyangkalnya, kita harus terlebih dahulu memahami istilah-istilah yang digunakan dalam pembicaraan tersebut.
+
+Misalnya, apa yang dimaksud dengan kata “langit”? Apa makna kata “bumi”? Apa makna kata “biru”? Dan seterusnya.
+
+Itulah tahap pembentukan konsep. Pada tahap ini belum ada penetapan hubungan atau penilaian terhadap sesuatu.
+
+Jika kita mulai menetapkan suatu hubungan, yaitu memberikan penilaian bahwa sesuatu memiliki sifat tertentu, penilaian tersebut harus didahului oleh pengetahuan tentang konsepnya.
+
+Selanjutnya, kita beralih secara singkat kepada tahap pembenaran atau penetapan.
+
+Ketika engkau menyampaikan kepadaku suatu kenyataan ilmiah, aku akan bertanya, “Apakah hal itu benar-benar terjadi?”
+
+Jika engkau menjawab, “Ya,” aku akan bertanya, “Apakah engkau yakin terhadapnya?”
+
+Jika engkau menjawab, “Ya,” aku akan bertanya lagi, “Apakah engkau mampu menunjukkan bukti yang mendukungnya?”
+
+Jika engkau menjawab, “Ya,” maka itulah ilmu pengetahuan.
+
+Dengan demikian, ilmu pengetahuan adalah suatu pernyataan tentang kenyataan yang diyakini secara pasti dan memiliki bukti.
+
+Namun, bagaimana jika saya yakin terhadap suatu pernyataan, padahal pernyataan itu bukan kenyataan? ...
+
+**[Kalimat berlanjut pada page_id 42.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `أفرأيتم الماء الذي تشربون أأنتم أنزلتموه من المزن أم نحن المنزلون` merujuk pada QS. Al-Waqi‘ah [56]: 68–70.
+2. Kutipan `ينزل الغيث` merupakan penggalan QS. Luqman [31]: 34.
+3. Ayat tentang kematian yang menjangkau manusia di mana pun berada merujuk pada QS. An-Nisa’ [4]: 78.
+4. Lima perkara gaib merujuk pada QS. Luqman [31]: 34. Teks Syamilah pada page_id 40 terbaca `وما تدري نفس بأرض أرض تموت`, yang tampaknya rusak; redaksi ayat adalah `وما تدري نفس بأي أرض تموت`.
+5. Kutipan `سنريهم آياتنا في الآفاق وفي أنفسهم حتى يتبين لهم أنه الحق` merujuk pada QS. Fussilat [41]: 53.
+6. Penjelasan bahwa ilmu terdiri atas tahap *taṣawwur* dan *taṣdīq* merupakan kerangka epistemologis yang dipakai pengarang. Istilah Arab dipertahankan agar dapat dibandingkan dengan literatur ilmu kalam dan logika.
+7. Klaim bahwa Al-Qur’an menyebut bumi berputar, bumi bulat, dan sejumlah temuan ilmiah lainnya merupakan pernyataan pengarang. Masing-masing perlu diverifikasi secara terpisah dari segi redaksi ayat, tafsir, dan sains; jangan menganggap seluruhnya sebagai makna eksplisit ayat.
+8. Contoh menempatkan seseorang dalam lingkungan steril untuk menantang kematian merupakan ilustrasi retoris pengarang, bukan eksperimen medis.
