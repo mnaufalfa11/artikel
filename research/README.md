@@ -41,4 +41,4 @@ Penelitian independen mengenai biografi Muhammad bin Sa'id al-Bushiri صاحب �
 ## Proyek penerjemahan معجزة القرآن
 Direktori: [terjemah-mujizat-al-quran-asy-syarawi](terjemah-mujizat-al-quran-asy-syarawi/)
 
-Proyek mandiri untuk menerjemahkan kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi. Sumber teks kerja adalah Maktabah Syamilah book ID 1120. Jangan tertukar dengan معجزات الرسول. Kerangka, metadata, metode, daftar isi, dan checklist telah dibuat; penerjemahan belum dimulai.
+Proyek mandiri penerjemahan kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi, dengan sumber teks Maktabah Syamilah book ID 1120. Jangan tertukar dengan معجزات الرسول. Draf terjemahan seluruh teks Syamilah page_id 1–80 telah dibuat. Proyek kini memasuki tahap verifikasi ayat, hadis, nukilan, klaim ilmiah/historis, bibliografi, dan penyuntingan.
