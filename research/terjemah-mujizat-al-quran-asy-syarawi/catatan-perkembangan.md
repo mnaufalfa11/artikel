@@ -98,3 +98,14 @@
 - Page_id 78–79 dipertahankan sebagai pengulangan sebagaimana tampil pada teks Syamilah; page_id 80 berisi kolofon percetakan.
 - Seluruh berkas pasangan paragraf utama sekarang menggunakan pola teks Arab pendek yang langsung diikuti terjemahan Indonesia. Pembagian paragraf dinyatakan sebagai rekonstruksi editorial.
 - Tahap yang masih terbuka adalah verifikasi kesesuaian terjemahan, pemeriksaan ayat dan hadis, perbaikan OCR berdasarkan cetakan, pemeriksaan klaim ilmiah/sejarah, dan penyuntingan bahasa akhir. Rekonstruksi paragraf selesai tidak berarti seluruh naskah telah lolos verifikasi.
+
+
+## 2026-12-29 — Audit awal kutipan Al-Qur'an
+
+- Menginventarisasi 80 potongan teks Arab yang ditandai sebagai ayat dalam enam berkas pasangan paragraf.
+- Mencocokkan kutipan dengan indeks mushaf Maktabah Syamilah dan memeriksa langsung teks kitab pada page_id 55, 59, dan 62.
+- Ditemukan tiga perbedaan redaksi antara teks kitab dan mushaf: Al-Baqarah 2:38 pada page_id 55; Saba' 34:28 pada page_id 59; dan Yasin 36:70 pada page_id 62.
+- Pada page_id 55, teks pasangan dikembalikan ke bacaan Syamilah yang terbaca dalam kitab, bukan dinormalisasi diam-diam menjadi teks mushaf.
+- Catatan perbedaan dan rujukan mushaf disimpan dalam `verifikasi/01-audit-kutipan-al-quran.md` dan pada bagian akhir berkas page_id 43–80.
+- Audit belum dianggap selesai: inventarisasi 80 potongan tidak sama dengan kolasi tuntas seluruhnya terhadap cetakan dan mushaf.
+- Langkah berikutnya: melanjutkan pemeriksaan seluruh potongan ayat, kemudian memeriksa hadis dan nukilan ulama.
