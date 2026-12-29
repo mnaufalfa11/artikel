@@ -517,3 +517,7 @@ Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Sel
 - Cache stylesheet: `23eb0103478788ee3c912c50add0207aa725988b`.
 
 **Pemeriksaan:** kurung kurawal seimbang; enam media query tersisa: tiga kelompok aturan pada 600px, satu pada 900px, satu pada 340px, dan satu reduced-motion. Belum ada uji browser visual pascakonsolidasi. Lanjutkan dengan verifikasi publik dan screenshot ponsel; desktop ditunda sampai pengguna memakai komputer.
+**Koreksi dan status deployment terakhir:**
+- Aturan khusus <=340px dipertahankan kembali pada sumber final; commit `442c77ec0848f702a853fd1e0f510b843365f3a7`.
+- Raw GitHub `main/style.css` mengonfirmasi blok override akhir lama sudah tidak ada, breakpoint <=340px tersedia, dan aturan footer artikel sudah berada pada sumber final.
+- GitHub Pages masih menyajikan aset lama saat diperiksa; HTML publik belum memanggil `style.css?v=9`. Jangan minta pengguna menguji hasil konsolidasi sampai deployment/cache publik berubah.
