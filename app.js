@@ -422,9 +422,13 @@
   function parseInline(text) {
     if (!text) return '';
 
+    // Escape HTML mentah sebelum membangun elemen Markdown.
+    // Parser ini hanya mendukung HTML yang dihasilkannya sendiri, bukan HTML dari konten.
+    const safeText = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
     // Amankan inline code terlebih dahulu agar isinya tidak terformat
     const inlineCodes = [];
-    let str = text.replace(/`([^`]+)`/g, (m, code) => {
+    let str = safeText.replace(/`([^`]+)`/g, (m, code) => {
       const id = inlineCodes.length;
       inlineCodes.push(`<code>${escapeHtml(code)}</code>`);
       return `%%INLINECODE_${id}%%`;
@@ -1021,7 +1025,13 @@
       return;
     }
     if (rawHash.startsWith('kategori/')) {
-      const category = decodeURIComponent(rawHash.slice('kategori/'.length));
+      const encodedCategory = rawHash.slice('kategori/'.length);
+      let category = encodedCategory;
+      try {
+        category = decodeURIComponent(encodedCategory);
+      } catch (err) {
+        // Hash kategori yang malformed tetap ditampilkan sebagai teks, bukan menghentikan router.
+      }
       const match = getCategories().find(([name]) => name.toLowerCase() === category.toLowerCase());
       renderCategoryPage(match ? match[0] : category);
       return;
