@@ -729,6 +729,8 @@
     }
 
     if (!article) {
+      if (dom.landingView) dom.landingView.classList.add('hidden');
+      if (dom.appLayout) dom.appLayout.classList.remove('hidden');
       renderError('Artikel Tidak Ditemukan', `Tidak ada artikel dengan ID atau jalur "${id}" dalam articles/index.json.`);
       return;
     }
