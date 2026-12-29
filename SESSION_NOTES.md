@@ -471,3 +471,18 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Validasi tampilan paragraf Arab, teks campuran, dan sel tabel Arab di browser yang memuat app.js terbaru.
 
 **Langkah berikutnya:** periksa ulang deployment GitHub Pages/cache aset. Setelah CSS/JS terbaru tampil, lakukan uji visual ukuran layar dan perbaiki hanya jika ada temuan nyata. Jangan mengulang pengujian navigasi, tautan internal, dan TOC yang telah dilaporkan normal.
+
+## 2026-12-29 — Deployment UI terverifikasi
+
+**Yang sudah dipastikan pada situs publik:**
+- HTML GitHub Pages memanggil `style.css?v=6` dan `app.js?v=7`.
+- Isi CSS publik memuat `max-width: 780px` untuk kolom prosa dan `min-height: 44px` untuk kontrol navigasi.
+- Isi JS publik memuat helper deteksi teks Arab dominan dan fungsi status navigasi aktif.
+- Katalog berisi 12 artikel; ID dan path unik, field metadata wajib pada index/frontmatter cocok dalam pemeriksaan.
+
+**Batas verifikasi:**
+- Screenshot viewport 390px dan 1440px berhasil dibuat, tetapi tidak tersedia sebagai gambar yang bisa diperiksa langsung. Tidak ada klaim lulus visual.
+- Tidak ada browser interaktif untuk mengukur overflow, fokus keyboard, atau target sentuh aktual.
+- CSS memiliki beberapa selector berulang/override; brace balance seimbang. Jangan konsolidasikan sebelum baseline visual dapat diperiksa.
+
+**Langkah berikutnya:** validasi tampilan aktual pada 320/390/768/1440px dan uji RTL pada artikel yang memuat paragraf Arab, teks campuran, kutipan, serta tabel. Setelah itu baru putuskan konsolidasi CSS.
