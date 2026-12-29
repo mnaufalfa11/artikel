@@ -827,3 +827,119 @@ Ia juga berkata:
 7. Doa `وأفوض أمري إلى الله إن الله بصير بالعباد` dan perlindungan Allah dari tipu daya merujuk pada QS. Ghafir [40]: 44–45.
 8. Atribusi rangkaian ungkapan “Aku heran kepada orang yang ...” kepada Imam Ja‘far ash-Shadiq belum diverifikasi. Perlu ditelusuri sumber awalnya; jangan menyebutnya sebagai hadis Nabi.
 9. Kutipan terakhir pada page_id 66 belum lengkap dan berlanjut pada page_id 67.
+
+
+### Page_id 67
+
+“... apa yang dikehendaki Allah. Tidak ada kekuatan kecuali dengan pertolongan Allah.”
+
+Sebab, saya mendengar bahwa Allah melanjutkan firman-Nya dengan mengatakan:
+
+“Jika engkau melihat aku lebih sedikit darimu dalam hal harta dan anak, maka mudah-mudahan Tuhanku akan memberikan kepadaku sesuatu yang lebih baik daripada kebunmu.”
+
+Segala sesuatu yang terjadi di alam semesta ini harus memiliki pelaku yang melakukannya dan objek yang dikenai perbuatan tersebut.
+
+Terkadang pelaku dan objeknya ada, tetapi sebab yang menjadi dasar terjadinya suatu perbuatan tidak tersedia.
+
+Dengan demikian, suatu perbuatan harus memiliki tiga unsur: pelaku, objek yang dikenai perbuatan, dan sebab.
+
+Karena itu, Allah Yang Mahatinggi mendidik kita dalam menghadapi berbagai peristiwa. Allah memerintahkan agar kita tidak mengatakan tentang sesuatu yang hendak kita lakukan esok hari, kecuali dengan menyatakan bahwa hal itu terjadi jika Allah menghendaki.
+
+Allah berfirman:
+
+“Dan jangan sekali-kali engkau mengatakan terhadap sesuatu, ‘Aku pasti melakukan itu besok,’ kecuali dengan mengatakan, ‘Jika Allah menghendaki.’”
+
+Engkau harus mengatakan, “Jika Allah menghendaki.”
+
+Mengapa? Karena engkau tidak menguasai satu pun dari unsur-unsur yang memungkinkan suatu perbuatan terjadi.
+
+Engkau tidak menjamin keberadaan pelaku, yaitu dirimu sendiri, pada esok hari atau bahkan beberapa jam kemudian. Engkau juga tidak menjamin keberadaan objek yang akan dikenai perbuatan itu pada esok hari. Engkau tidak menjamin bahwa sebabnya akan tetap ada, bahwa waktu akan tetap tersedia, ataupun bahwa tempatnya akan tetap ada.
+
+Karena itu, ketika engkau mengatakan bahwa engkau akan melakukan sesuatu esok hari, pernyataan tersebut merupakan ungkapan majazi. Engkau harus mengembalikan kepastian itu kepada Zat yang memiliki kekuasaan untuk mewujudkan semua unsur tersebut, lalu mengatakan, “Jika Allah menghendaki.”
+
+Dalam keadaan seperti ini, engkau telah berpindah dari perkataan yang berpotensi dusta menuju perkataan yang benar dan sesuai kenyataan.
+
+Selama suatu peristiwa memiliki unsur-unsur tersebut, ketika kita membicarakan peristiwa turunnya Al-Qur’an, tentu diperlukan pihak yang menurunkannya, pihak yang menerima turunnya, sebab turunnya, tempat turunnya, dan waktu turunnya.
+
+Lailatulqadar berkaitan dengan unsur waktu turunnya Al-Qur’an.
+
+Namun, jika kita memperhatikan Al-Qur’an, kita mendapati bahwa Al-Qur’an diturunkan pada malam Lailatulqadar dan juga di luar malam tersebut. Sebab, Al-Qur’an diturunkan secara berangsur-angsur sesuai dengan berbagai peristiwa. Al-Qur’an diturunkan pada malam hari dan pada siang hari, serta pada berbagai waktu lainnya.
+
+### Page_id 68
+
+Adapun penurunan Al-Qur’an pada malam Lailatulqadar bermakna bahwa Allah Yang Mahabenar menghendaki agar Al-Qur’an dikeluarkan dari khazanah-Nya yang tersembunyi menuju bumi, untuk mulai menjalankan tugasnya di alam kehidupan, yakni berpindah dari alam gaib menuju alam nyata.
+
+Penurunan Al-Qur’an dinisbatkan kepada Allah Yang Mahatinggi, sesuai dengan firman-Nya:
+
+“Dan Kami menurunkannya dengan benar dan Al-Qur’an itu turun dengan membawa kebenaran.”
+
+Namun, proses penyampaian Al-Qur’an juga dinisbatkan kepada Jibril:
+
+“Ruh yang terpercaya turun membawanya.”
+
+Dengan demikian, yang membawanya adalah Ruh yang Terpercaya, sedangkan yang menurunkannya adalah Allah Yang Mahatinggi.
+
+Kata kerja *anzala* (menurunkan) dalam pembahasan ini dinisbatkan kepada Allah Yang Mahatinggi.
+
+Karena itu, firman Allah, “Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,” bermakna bahwa Allah mengeluarkan Al-Qur’an dari Lauh Mahfuz, dari alam gaib tempat ia tersimpan, agar Al-Qur’an mulai menjalankan tugasnya di alam kehidupan.
+
+Selama Allah menurunkan Al-Qur’an pada malam Lailatulqadar, penurunan itu bukan sekadar untuk menyampaikan risalah. Penurunan tersebut juga menandai dimulainya pelaksanaan tugas Al-Qur’an.
+
+Dengan demikian, dapat dipahami pendapat yang menyatakan bahwa Al-Qur’an diturunkan dari Lauh Mahfuz ke dunia untuk memulai tugasnya. Setelah itu, mungkin saja bagian pertama dari Al-Qur’an yang diturunkan secara berangsur-angsur juga turun pada malam tersebut.
+
+Hal yang harus kita pahami adalah bahwa ketika Al-Qur’an dinisbatkan kepada Allah sebagai pihak yang menurunkannya dan kepada Jibril sebagai pihak yang membawanya, hal itu berarti Jibril membawanya sebagaimana adanya, persis seperti yang diturunkan Allah kepada Nabi ﷺ.
+
+Tidak ada perubahan atau penggantian apa pun di dalamnya. Al-Qur’an tetap sebagaimana diturunkan oleh Allah Yang Mahatinggi.
+
+Dengan demikian, Lailatulqadar adalah malam ketika Allah Yang Mahatinggi menurunkan Al-Qur’an agar ia mulai menjalankan tugasnya di alam kehidupan. Allah menurunkannya ke langit dunia, kemudian Jibril mengambilnya dari sana untuk menyampaikannya kepada Muhammad ﷺ.
+
+Sebelum Jibril mengambilnya, Al-Qur’an berada dalam lingkup perkara gaib Allah. Setelah Jibril membawanya kepada Rasulullah, Al-Qur’an masih merupakan perkara gaib bagi Rasulullah sebelum wahyu itu disampaikan kepadanya. Kemudian, ketika Rasulullah menerimanya dan menyampaikannya kepada manusia, Al-Qur’an menjadi sesuatu yang sebelumnya tidak diketahui oleh kita.
+
+### Page_id 69
+
+Firman Allah Yang Mahasuci dan Mahatinggi:
+
+“Sesungguhnya Kami menurunkannya pada malam Lailatulqadar,”
+
+menunjukkan bahwa makna penurunan tersebut adalah dimulainya pelaksanaan tugas Al-Qur’an di alam kehidupan, melalui perintah dan larangan.
+
+Hal itu terjadi dengan diturunkannya Al-Qur’an sekaligus ke langit dunia, kemudian Jibril menurunkannya secara berangsur-angsur sesuai dengan berbagai peristiwa.
+
+### Makna Waktu Tidak Berdiri dengan Sendirinya
+
+Perlu diperhatikan bahwa kata ganti dalam firman Allah, “Sesungguhnya Kami menurunkannya,” menggunakan kata ganti orang pertama jamak, sedangkan objek yang diturunkan menggunakan kata ganti orang ketiga tunggal.
+
+Jika engkau membaca Al-Qur’an, engkau akan mendapati bahwa Allah Yang Mahabenar menggunakan kata ganti orang pertama jamak ketika menyebutkan berbagai perbuatan yang Dia lakukan.
+
+Hal itu karena suatu perbuatan melibatkan keterkaitan berbagai sifat Allah Yang Mahatinggi, seperti kebijaksanaan, rahmat, kekuasaan, ilmu, dan sifat-sifat lainnya.
+
+Namun, ketika Allah berbicara tentang Zat-Nya, Dia menggunakan bentuk tunggal. Allah tidak berfirman, “Kami adalah Allah,” tetapi berfirman, “Sesungguhnya Aku adalah Allah.”
+
+Dalam keadaan ini, Allah berbicara tentang keesaan-Nya dan bahwa tidak ada sekutu bagi-Nya.
+
+Akan tetapi, ketika Allah berbicara tentang suatu peristiwa yang melibatkan berbagai sifat-Nya secara bersamaan, Allah menggunakan bentuk jamak, seperti dalam firman-Nya, “Sesungguhnya Kami menurunkannya.”
+
+Dengan demikian, pihak yang menurunkan adalah Allah, yang diturunkan adalah Al-Qur’an, dan waktu penurunannya adalah malam Lailatulqadar.
+
+Allah memilih suatu waktu tertentu dari berbagai waktu. Dialah Sang Pencipta dan Dia memilih apa yang Dia kehendaki.
+
+Allah memilih sebagian malaikat untuk menjadi rasul, memilih sebagian manusia untuk menjadi rasul, memilih tempat tertentu di bumi, dan memilih waktu tertentu. Dia lebih mengetahui segala sesuatu yang telah Dia ciptakan.
+
+Pemilihan tersebut bukan karena waktu itu memiliki keistimewaan pada dirinya sendiri, melainkan karena peristiwa yang terjadi di dalamnya.
+
+Pemilihan Allah terhadap suatu waktu, tempat, manusia, atau malaikat bukan berarti adanya perlakuan istimewa yang bersifat pilih kasih. Maksudnya adalah bahwa keistimewaan dan keberkahan yang dipilih Allah itu meluas dan mencakup berbagai hal yang berkaitan dengannya.
+
+Pemilihan itu bukanlah pilih kasih terhadap waktu, bukan pula pilih kasih terhadap tempat, manusia, ataupun malaikat, karena ...
+
+**[Kalimat berlanjut pada page_id 70.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `ما شاء الله لا قوة إلا بالله` dan `إن ترن أنا أقل منك مالا وولدا فعسى ربي أن يؤتين خيرا من جنتك` merujuk pada QS. Al-Kahfi [18]: 39.
+2. Kutipan `ولا تقولن لشيء إني فاعل ذلك غدا إلا أن يشاء الله` merujuk pada QS. Al-Kahfi [18]: 23–24.
+3. Kutipan `وبالحق أنزلناه وبالحق نزل` merujuk pada QS. Al-Isra’ [17]: 105.
+4. Ungkapan `نزل به الروح الأمين` merujuk pada QS. Asy-Syu‘ara’ [26]: 193.
+5. Kutipan `إنا أنزلناه في ليلة القدر` merujuk pada QS. Al-Qadr [97]: 1.
+6. Penjelasan mengenai penurunan Al-Qur’an sekaligus ke langit dunia dan penurunannya secara berangsur-angsur oleh Jibril merupakan pembahasan teologis yang memiliki beberapa riwayat dan penjelasan ulama. Uraian pengarang perlu dibandingkan dengan sumber-sumber tersebut.
+7. Penjelasan tentang kata ganti jamak `إنا` sebagai penunjuk keterkaitan berbagai sifat Allah adalah tafsiran pengarang. Jangan menjadikannya sebagai satu-satunya penjelasan gramatikal atau teologis mengenai bentuk jamak dalam Al-Qur’an.
+8. Frasa pada akhir page_id 69 tentang meluasnya keistimewaan suatu pilihan Allah masih memerlukan pemeriksaan redaksi Arab karena susunannya tidak sepenuhnya jelas.
