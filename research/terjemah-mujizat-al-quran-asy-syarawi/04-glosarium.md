@@ -27,3 +27,8 @@ Glosarium hanya diisi berdasarkan istilah yang benar-benar ditemukan dalam teks 
 | مضغة | Segumpal daging | Tahapan janin | Padanan yang umum dalam terjemahan ayat. |
 | قرار مكين | Tempat yang kukuh | Tahapan janin | Padanan kerja untuk konteks rahim. |
 | حجاب المستقبل | Tabir masa depan | Pembahasan berita masa depan | Istilah kerangka penjelasan pengarang. |
+
+| مثقال ذرة | Seberat zarah | Ukuran amal dalam Al-Qur’an | Terjemahan mengikuti ungkapan ayat; tidak dimaknai sebagai ukuran atom secara ilmiah. |
+| المشارق والمغارب | Tempat-tempat terbit dan terbenam | Pembahasan matahari | Bentuk jamak dipertahankan sesuai ayat. |
+| الأجنة | Janin / embriologi | Pembahasan ilmu penciptaan | Pilih “janin” untuk individu dan “embriologi” untuk bidang ilmu. |
+| مستقبلات الألم | Reseptor rasa sakit | Pembahasan kulit | Istilah ilmiah modern dalam catatan penerjemah, bukan lafaz teks Arab. |
