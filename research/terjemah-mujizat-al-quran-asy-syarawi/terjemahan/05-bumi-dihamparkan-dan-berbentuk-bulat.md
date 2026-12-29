@@ -105,3 +105,111 @@ Artinya, kenyataan-kenyataan yang pada akhirnya dicapai oleh ilmu pengetahuan me
 6. Klaim tentang kegagalan besar percobaan bayi tabung tampak merujuk pada pembicaraan atau perkembangan teknologi pada masa pengarang menulis. Klaim ini perlu ditempatkan dalam konteks sejarah teknologi reproduksi dan tidak boleh disajikan sebagai keadaan ilmu pengetahuan masa kini.
 7. Pernyataan bahwa manusia mampu mencapai bulan tetapi tidak mampu menciptakan sayap lalat merupakan ilustrasi pengarang tentang batas penciptaan makhluk hidup. Pertahankan sebagai argumentasi pengarang.
 8. Pernyataan bahwa Al-Qur’an tidak diturunkan sebagai buku geografi, kimia, fisika, atau kedokteran merupakan penjelasan eksplisit pengarang mengenai fungsi utama Al-Qur’an. Ini penting sebagai konteks dalam membaca klaim-klaim ilmiah pada bagian-bagian sebelumnya.
+
+
+### Page_id 46
+
+... yaitu kenyataan-kenyataan mendasar yang menjadi landasan penciptaan alam semesta. Al-Qur’an menyentuh kenyataan-kenyataan tersebut sebagai fakta, baik manusia telah mencapainya melalui ilmu pengetahuan maupun belum.
+
+Marilah kita mulai meninjau sebagian dari kenyataan tersebut.
+
+**Fakta pertama: bumi berbentuk bulat.**
+
+Saya berpendapat bahwa pada masa Nabi ﷺ tidak seorang pun manusia mengetahui sesuatu tentang kebulatan bumi, atau setidaknya pengetahuan tersebut belum sampai kepada mereka.
+
+Di sinilah Al-Qur’an datang dan berfirman:
+
+“Dan bumi telah Kami hamparkan.”
+
+Kita perlu memperhatikan ketepatan ungkapan Al-Qur’an dalam memilih kata-katanya. Al-Qur’an memilih satu kata yang paling sesuai dengan zaman ketika ia diturunkan sekaligus dengan zaman-zaman yang akan datang. Kata *madadnāhā* (Kami hamparkan) memberikan makna yang sesuai bagi kedua keadaan tersebut.
+
+Ketika Allah berfirman, “Dan bumi telah Kami hamparkan,” yakni Kami bentangkan, tidak timbul persoalan. Sebab, pada masa itu bumi tampak terbentang di hadapan manusia.
+
+Namun, ketika waktu berlalu dan kebulatan bumi terbukti, kita mendapati bahwa kata tersebut tetap sangat tepat untuk menggambarkan kebulatan bumi.
+
+Selanjutnya, marilah kita merenungkan firman Allah Ta‘ala:
+
+“Dia menggulung malam di atas siang.”
+
+Mengapa Allah Yang Mahatinggi menggunakan kata *yukawwir* (menggulung)? Mengapa Allah menggunakan kata tersebut dan tidak mengatakan bahwa Dia membentangkan malam dan siang, jika bumi memang datar? Mengapa tidak menggunakan kata lain?
+
+Jika engkau mengambil sesuatu lalu membungkuskannya mengelilingi sebuah bola, engkau dapat mengatakan bahwa engkau telah menggulung kain tersebut, yakni membuat kain itu mengikuti bentuk bola yang dibungkusnya.
+
+Jika engkau meminta seseorang membuat sesuatu berbentuk bola, engkau dapat mengatakan kepadanya, “Ambillah benda ini dan bentuklah menjadi bola.”
+
+Makna firman Allah Ta‘ala, “Dia menggulung malam di atas siang,” adalah bahwa Allah menjadikan keduanya melingkupi bola bumi.
+
+Salah satu kemukjizatan Al-Qur’an adalah bahwa malam dan siang digulung mengelilingi bumi yang berbentuk bola pada setiap waktu.
+
+### Page_id 47
+
+Allah tidak mengatakan, “Dia menggulung malam, kemudian menggulung siang.” Akan tetapi, Allah berfirman, “Dia menggulung malam di atas siang.”
+
+Penggunaan kata “di atas” di sini patut direnungkan agar kita dapat membayangkan betapa tepatnya ungkapan tersebut dengan kebulatan bumi.
+
+“Dia menggulung malam dan siang” bermakna bahwa keduanya hadir pada waktu yang sama di sekeliling bumi. Inilah yang telah diberitakan Al-Qur’an sejak empat belas abad lalu, sedangkan manusia baru mengetahui hal tersebut pada masa belakangan.
+
+Persoalan kebulatan bumi telah disinggung Al-Qur’an di lebih dari satu tempat. Mengapa? Karena hal itu merupakan salah satu kenyataan besar tentang alam semesta.
+
+Selanjutnya, marilah kita merenungkan firman Allah Yang Mahatinggi:
+
+“Dan malam tidak mendahului siang.”
+
+Apa makna ayat yang mulia ini?
+
+Menurut pengarang, ayat tersebut menanggapi dan meluruskan suatu pemahaman yang berkembang pada masa itu. Mereka mengatakan bahwa siang mendahului malam. Hari dimulai dengan terbitnya matahari dan berakhir dengan terbenamnya matahari, kemudian malam datang. Dengan demikian, menurut pemahaman mereka, siang mendahului malam.
+
+Kemudian Allah Yang Mahatinggi berfirman, “Dan malam tidak mendahului siang.”
+
+Dengan demikian, Allah membantah anggapan bahwa siang mendahului malam. Allah menyatakan bahwa siang tidak mendahului malam dan malam pun tidak mendahului siang. Menurut pengarang, hal ini merupakan pemberitahuan bahwa bumi berbentuk bulat dan bahwa malam serta siang hadir secara bersamaan di permukaannya.
+
+Seandainya bumi berbentuk datar, persoalannya hanya memiliki dua kemungkinan.
+
+Kemungkinan pertama, Allah menciptakan matahari menghadap permukaan bumi yang datar. Dalam keadaan ini, siang akan ada terlebih dahulu. Kemudian Allah menyembunyikan matahari, lalu malam datang setelahnya.
+
+Kemungkinan kedua, Allah menciptakan matahari tidak menghadap permukaan bumi. Dalam keadaan ini, malam akan ada terlebih dahulu. Kemudian matahari terbit di atas permukaan bumi dan siang pun datang.
+
+Menurut pengarang, persoalannya tidak keluar dari dua kemungkinan tersebut.
+
+Ketika Allah berfirman, “Dan malam tidak mendahului siang,” Allah meniadakan secara mutlak kemungkinan bahwa siang mendahului malam ataupun malam mendahului siang.
+
+### Page_id 48
+
+Keadaan tersebut berlangsung sejak kapan? Sejak awal penciptaan bumi.
+
+Hal seperti itu, menurut pengarang, tidak mungkin terjadi dalam alam benda kecuali jika bumi berbentuk bulat.
+
+Ketika Allah menciptakan matahari dan bumi, malam dan siang telah ada secara bersamaan. Separuh bumi yang menghadap matahari menjadi siang, sedangkan separuh lainnya menjadi malam. Kemudian bumi berputar, sehingga malam berubah menjadi siang dan siang berubah menjadi malam. Demikian seterusnya.
+
+Dengan demikian, ayat yang mulia, “Dan malam tidak mendahului siang,” menunjukkan kepada saya bahwa bumi diciptakan dalam bentuk bulat seperti ini.
+
+### Perputaran Bumi dalam Al-Qur’an
+
+Selanjutnya, kita beralih kepada persoalan lain, yaitu perputaran bumi.
+
+Mungkinkah seseorang menentukan apakah tempat yang sedang didudukinya bergerak, sementara seluruh tempat itu bergerak bersama dirinya?
+
+Engkau tidak dapat merasakan bahwa tempat tersebut sedang bergerak. Mengapa? Karena engkau hanya dapat mengetahui gerak suatu benda jika membandingkannya dengan sesuatu yang diam. Padahal, tidak ada sesuatu yang benar-benar diam sebagai acuan di sini, karena seluruh bumi berputar dan tempat-tempat di atas permukaannya tetap pada posisinya relatif terhadap bumi.
+
+Misalnya, ketika kita duduk di dalam sebuah ruangan yang tertutup rapat dan ruangan itu berputar bersama kita, posisi kita terhadap ruangan tersebut tetap dan tidak berubah. Kita tidak akan merasakan putaran ruangan itu kecuali jika kita membuka jendela, misalnya, lalu membandingkan gerakan ruangan dengan sesuatu yang tampak diam, seperti tiang atau pohon.
+
+Dari sini kita memahami bahwa gerak suatu benda hanya dapat diketahui jika dibandingkan dengan sesuatu yang diam.
+
+Lalu, siapa yang mampu mengukur gerakan bumi dengan membandingkannya terhadap sesuatu yang benar-benar diam untuk mengetahui pergerakannya? Tidak seorang pun mampu melakukannya.
+
+Ketika saya sendiri tidak dapat merasakan gerakan tersebut, Allah Yang Mahatinggi datang dan berfirman kepada saya:
+
+“Engkau melihat gunung-gunung dan mengira bahwa semuanya tetap di tempatnya, padahal semuanya berjalan seperti jalannya awan ...”
+
+**[Kalimat berlanjut pada page_id 49.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Ayat `يكور الليل على النهار` merupakan bagian dari QS. Az-Zumar [39]: 5, yang juga menyebut penggulungan siang atas malam.
+2. Ayat `ولا الليل سابق النهار` merupakan bagian dari QS. Yasin [36]: 40.
+3. Ayat tentang gunung yang tampak diam tetapi berjalan seperti awan merujuk pada QS. An-Naml [27]: 88.
+4. Pengarang menafsirkan `مددناها` sebagai ungkapan yang dapat dipahami sesuai tampilan bumi dari permukaan sekaligus kebulatannya. Penafsiran ini harus dibedakan dari pembahasan kebahasaan dan tafsir ayat yang lebih luas.
+5. Penjelasan bahwa malam dan siang “digulung” mengelilingi bumi merupakan argumentasi pengarang. Jangan menyajikannya sebagai satu-satunya penafsiran ayat tanpa kajian tafsir komparatif.
+6. Uraian mengenai dua kemungkinan matahari menghadap atau tidak menghadap bumi datar adalah ilustrasi pengarang, bukan model astronomi lengkap.
+7. Perumpamaan ruangan tertutup yang bergerak bersama penghuninya digunakan untuk menjelaskan gerak relatif. Penyuntingan akhir perlu menjaga agar analogi tersebut tidak dianggap sebagai uraian lengkap tentang kerangka acuan rotasi bumi.
+8. Teks Syamilah pada page_id 48 terbaca `الجابل` pada kutipan ayat; bentuk yang benar dalam ayat adalah `الجبال`. Terjemahan mengikuti teks ayat yang dikenal dan mencatat kemungkinan salah ketik/OCR.
