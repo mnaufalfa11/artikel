@@ -1,3 +1,10 @@
+## 2026-12-29 — Hasil uji navigasi oleh pengguna
+
+- Pengguna menguji navigasi Beranda → kategori → artikel dan melaporkan berjalan normal.
+- Tautan internal dan daftar isi juga diuji dan dilaporkan normal.
+- Hasil ini dicatat sebagai pengujian langsung oleh pengguna; bukan hasil pengujian otomatis.
+- Validasi tampilan responsif, lebar kolom baca, target sentuh, RTL paragraf/tabel, dan konsolidasi CSS masih terbuka.
+
 ## 2026-12-29 — Audit UI awal
 
 - Memeriksa struktur HTML, stylesheet, rendering Beranda/kategori/artikel, metadata 12 dokumen, dan respons halaman publik GitHub Pages (HTTP 200).
