@@ -1210,3 +1210,80 @@ Di sini muncul sebuah pertanyaan: ketika kita berada pada tanggal dua puluh Rama
 6. Kutipan `شهر رمضان الذي أنزل فيه القرآن` merujuk pada QS. Al-Baqarah [2]: 185.
 7. Pernyataan bahwa Lailatulqadar telah bertepatan dengan setiap hari kalender sejak awal penciptaan merupakan konstruksi argumentasi pengarang berdasarkan pergeseran kalender kamariah. Perlu diperiksa secara matematis dan tidak boleh diperlakukan sebagai penentuan tanggal Lailatulqadar.
 8. Pembahasan sepuluh malam terakhir dan malam ganjil pada page_id 75 masih berupa pengantar argumen. Jangan menyimpulkan posisi fikih pengarang sebelum membaca kelanjutannya.
+
+
+### Page_id 76
+
+Jika Ramadan berlangsung selama dua puluh sembilan atau tiga puluh hari, siapa yang dapat memberitahukan kepada kita sebelumnya berapa jumlah hari pada bulan tersebut?
+
+Tentu kita tidak mengetahuinya sejak awal.
+
+Karena itu, jika kita hendak mencari Lailatulqadar pada sepuluh malam terakhir Ramadan, kita harus mencarinya pada setiap malam dari sepuluh malam terakhir tersebut, atau pada malam-malam ganjilnya.
+
+Kita perlu memahami bahwa malam genap dapat mendahului malam ganjil, dan malam ganjil dapat mendahului malam genap, bergantung pada apakah Ramadan berakhir setelah dua puluh sembilan atau tiga puluh hari.
+
+Karena itu, kita harus mencari Lailatulqadar pada seluruh sepuluh malam terakhir Ramadan. Dalam hal ini tidak ada perselisihan.
+
+Selanjutnya, kita sampai kepada persoalan lain, yaitu kebiasaan menunggu malam kedua puluh satu, dua puluh tiga, dua puluh lima, dan dua puluh tujuh.
+
+Hal ini merupakan salah satu akibat dari [frasa dalam teks Syamilah: `نضح الشر على الخبر`, redaksi perlu diperiksa].
+
+Rasulullah ﷺ pernah keluar dan bersabda:
+
+“Aku sebenarnya keluar untuk memberitahukan kepada kalian malam Lailatulqadar. Akan tetapi, si Fulan dan si Fulan bertengkar di masjid, sehingga pengetahuan tentang malam itu diangkat dariku. Karena itu, carilah Lailatulqadar pada sepuluh malam terakhir.”
+
+Seakan-akan seseorang datang kepada Rasulullah ﷺ untuk memberitahukan secara pasti malam Lailatulqadar. Namun, kemudian terjadi pertengkaran antara dua orang di masjid, sehingga malam Lailatulqadar disembunyikan dari beliau.
+
+Seakan-akan Allah hendak memberitahukan kepada kita bahwa pertengkaran merupakan medan setan untuk melancarkan berbagai keburukan dan bahwa pertengkaran itu menghalangi datangnya kebaikan.
+
+Kejernihan hati akan mengundang kejernihan yang lain.
+
+Ketika Allah Yang Mahatinggi mendapati suatu kelompok manusia berada dalam keadaan jernih dan bersih, para malaikat rahmat akan turun kepada mereka.
+
+Mengapa? Karena Allah Yang Mahatinggi mencintai persaudaraan dan kejernihan di antara makhluk-Nya.
+
+Allah berfirman tentang mereka:
+
+“Orang-orang yang mendapat petunjuk, Allah menambah petunjuk kepada mereka.”
+
+Namun, ketika Allah hendak menurunkan kebaikan yang luas kepada manusia, lalu mendapati bahwa mereka tidak layak menerima rahmat atau kebaikan tersebut, seakan-akan perangkat penerimaan mereka telah rusak, Allah menahan kebaikan itu dari mereka.
+
+Jika kita ingin menjadi orang yang layak menerima pemberian Allah, kita harus senantiasa menjaga kejernihan hati.
+
+### Page_id 77
+
+Agar kita mampu menerima pemberian Allah.
+
+Kemudian, sebagai bentuk rahmat-Nya, Allah tidak ingin menghalangi kita dari seluruh kebaikan. Karena itu, Allah membuat kita sedikit bersusah payah dengan memberitahukan bahwa Lailatulqadar berada pada sepuluh malam terakhir Ramadan, bukan dengan menentukan satu malam secara pasti.
+
+Di dalam hal ini terdapat hikmah Allah Yang Mahatinggi: Dia menghendaki agar manusia berdiri menghadapi keburukan, apa pun bentuk keburukan tersebut, sehingga mereka dapat menerima pemberian dan rahmat Allah.
+
+Dalam keadaan seperti ini, berpegang teguh kepada kebaikan merupakan bentuk pembelaan manusia terhadap dirinya sendiri.
+
+Hal ini sesuai dengan firman Allah Ta‘ala:
+
+“Dan peliharalah dirimu dari siksaan yang tidak hanya menimpa orang-orang zalim saja di antara kamu.”
+
+### Page_id 78–79
+
+**Catatan pengulangan teks Syamilah:** page_id 78 dan page_id 79 memuat pengulangan redaksi yang telah muncul pada page_id 76–77, khususnya uraian tentang kejernihan hati, turunnya malaikat rahmat, dan kewajiban menjaga diri dari fitnah. Karena redaksinya berulang, terjemahan tidak menggandakan paragraf yang sama untuk kedua kalinya. Pengulangan ini dicatat sebagai karakter data teks Syamilah dan perlu dibandingkan dengan eksemplar cetak.
+
+### Page_id 80 — Kolofon
+
+Pada akhir teks tercantum:
+
+**مطابع المختار الإسلامي — دار السلام**
+
+Terjemahan sementara: “Percetakan al-Mukhtar al-Islami — Dar al-Salam.”
+
+Keterangan ini dicatat sebagai teks kolofon sebagaimana terbaca pada Syamilah. Belum dapat dipastikan apakah “Dar al-Salam” menunjukkan lokasi percetakan, nama penerbit, atau bagian dari identitas percetakan. Karena itu, jangan mengubahnya menjadi data penerbit yang pasti sebelum diperiksa pada halaman cetak.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Hadis tentang Nabi ﷺ keluar untuk memberitahukan Lailatulqadar lalu terjadi pertengkaran antara dua orang perlu ditakhrij dan dicocokkan redaksinya. Riwayat tersebut dikenal dalam pembahasan disembunyikannya penentuan Lailatulqadar.
+2. Kutipan `والذين اهتدوا زادهم هدى` merujuk pada QS. Muhammad [47]: 17.
+3. Kutipan `واتقوا فتنة لا تصيبن الذين ظلموا منكم خاصة` merujuk pada QS. Al-Anfal [8]: 25.
+4. Frasa `نضح الشر على الخبر` pada page_id 76 tampak janggal dan mungkin mengandung salah ketik/OCR. Terjemahan tidak menebak makna final; frasa tersebut ditandai untuk pemeriksaan cetakan.
+5. Pengarang menghubungkan pertengkaran dengan terhalangnya rahmat dan turunnya malaikat. Ini adalah penjelasan pengarang; jangan mengubahnya menjadi kaidah pasti tanpa rujukan.
+6. Page_id 78–79 memuat pengulangan teks yang tampak sama dengan bagian sebelumnya. Periksa struktur halaman cetak untuk memastikan apakah ini pengulangan dalam buku atau duplikasi dalam data digital.
+7. Page_id 80 memuat kolofon `مطابع المختار الإسلامي دار السلام`. Informasi ini memperbarui catatan bibliografi: sebelumnya metadata Syamilah tidak memuat penerbit atau percetakan, tetapi teks akhir kitab memuat keterangan percetakan yang perlu ditafsirkan lebih lanjut.
