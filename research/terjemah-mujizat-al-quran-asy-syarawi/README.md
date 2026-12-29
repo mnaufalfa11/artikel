@@ -54,3 +54,11 @@ Proyek ini khusus menerjemahkan **معجزة القرآن**, bukan **معجزا�
 - Bagian `معجزة القرآن` page_id 4–21 selesai diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
 - Verifikasi akhir dan penyuntingan bagian pertama masih terbuka; beberapa isu teks/OCR, ayat, dan klaim sejarah telah dicatat.
 - Bagian berikutnya: `وشهدوا للقرآن وهم كافرون` (page_id 22–32).
+
+
+## Kemajuan penerjemahan
+- Pendahuluan page_id 1–3 selesai diterjemahkan.
+- Bagian `معجزة القرآن` page_id 4–21 selesai diterjemahkan.
+- Bagian `وشهدوا للقرآن وهم كافرون` page_id 22–32 selesai diterjemahkan.
+- Verifikasi akhir dan penyuntingan kedua bagian masih terbuka; sejumlah isu teks, ayat, dan klaim ilmiah telah dicatat.
+- Bagian berikutnya: `آيات الله في الارض` (page_id 33–35, menurut peta awal bagian selanjutnya mulai page_id 36).
