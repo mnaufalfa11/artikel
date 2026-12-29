@@ -1044,3 +1044,38 @@ a:hover {
     font-size: 0.76rem;
   }
 }
+
+
+/* Perbaikan navigasi artikel: cegah kartu menyusut dan judul terpecah sempit */
+.article-footer > div {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.article-nav-card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+}
+
+.article-nav-title {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  .article-footer {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .article-footer > div {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .article-nav-card {
+    width: 100%;
+    padding: 0.9rem 1rem;
+  }
+}
