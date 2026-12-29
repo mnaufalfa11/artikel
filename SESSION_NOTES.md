@@ -417,3 +417,12 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Uji browser desktop/ponsel setelah penghapusan masih perlu dilakukan.
 
 **Koreksi catatan historis:** rencana uji sidebar ponsel dan keterangan pencarian sidebar pada catatan audit sebelumnya sudah tidak berlaku setelah keputusan penghapusan sidebar. Fokus uji berikutnya adalah alur Beranda → kategori/daftar artikel → artikel → kembali ke Beranda.
+
+
+## 2026-12-29 — Serah-terima audit UI
+
+- Audit UI awal disimpan pada `docs/audit-ui-2026-12-29.md`.
+- Halaman publik berhasil diambil dengan HTTP 200; struktur Beranda memuat pengenalan, Kategori, dan Semua Artikel. Pengambilan halaman bukan pengganti pengujian visual interaktif.
+- Temuan utama: batas kolom baca desktop 1040px; target sentuh header ponsel berpotensi di bawah 44px; CSS mengandung aturan lama/override; RTL otomatis baru terjamin untuk blockquote Arab; offset scroll heading tidak sepenuhnya cocok dengan tinggi header; belum ada penanda halaman aktif.
+- Tidak ada kode UI yang diubah. Jangan menganggap masalah telah diperbaiki.
+- Berikutnya: baseline visual pada 320/390/768/1440px, lalu perbaiki target sentuh dan lebar kolom baca, validasi RTL, konsolidasikan CSS, dan uji navigasi runtime.
