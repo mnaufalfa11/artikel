@@ -649,6 +649,8 @@
 
   function showLanding(content, title = 'Artikel') {
     document.title = title + ' - Artikel';
+    if (dom.sidebarToggle) dom.sidebarToggle.classList.add('hidden');
+    closeMobileSidebar();
     if (dom.appLayout) dom.appLayout.classList.add('hidden');
     if (dom.landingView) {
       dom.landingView.classList.remove('hidden');
@@ -725,6 +727,7 @@
   }
 
   async function loadArticleById(id, routeVersion) {
+    if (dom.sidebarToggle) dom.sidebarToggle.classList.remove('hidden');
     let article = state.articles.find(a => a.id === id);
     
     // Fallback: pencarian berdasarkan file name atau id
@@ -1004,6 +1007,7 @@
       const isOpen = dom.sidebar.classList.toggle('open');
       dom.sidebarBackdrop.classList.toggle('open', isOpen);
       dom.sidebarToggle.setAttribute('aria-expanded', String(isOpen));
+      dom.sidebarToggle.setAttribute('aria-label', isOpen ? 'Tutup daftar artikel' : 'Buka daftar artikel');
     });
 
     if (dom.sidebarBackdrop) {
@@ -1014,7 +1018,10 @@
   function closeMobileSidebar() {
     if (dom.sidebar) dom.sidebar.classList.remove('open');
     if (dom.sidebarBackdrop) dom.sidebarBackdrop.classList.remove('open');
-    if (dom.sidebarToggle) dom.sidebarToggle.setAttribute('aria-expanded', 'false');
+    if (dom.sidebarToggle) {
+      dom.sidebarToggle.setAttribute('aria-expanded', 'false');
+      dom.sidebarToggle.setAttribute('aria-label', 'Buka daftar artikel');
+    }
   }
 
   function handleRoute() {
