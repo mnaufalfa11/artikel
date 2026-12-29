@@ -87,3 +87,14 @@
 - Membuat dan melengkapi `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md` untuk page_id 43–80. Page_id 78–79 dicatat sebagai pengulangan pada data Syamilah; page_id 80 memuat kolofon.
 - Seluruh berkas di atas telah diperiksa ulang untuk memastikan tidak ada placeholder halaman yang tertinggal.
 - **Batas pekerjaan saat ini:** bagian kedua, keempat, dan kelima telah dipasangkan Arab–Indonesia per halaman, tetapi belum semuanya dipecah menjadi paragraf pendek yang diselaraskan satu per satu seperti format contoh page_id 4–14 dan 33–35. Karena itu, tahap rekonstruksi paragraf pendek dan verifikasi akhir masih terbuka.
+
+
+## 2026-12-29 — Penyelesaian rekonstruksi paragraf pendek seluruh bagian
+
+- Merevisi `terjemahan/01-mujizat-al-quran-pasangan-paragraf.md`: cakupan rekonstruksi kini lengkap page_id 4–21.
+- Merekonstruksi paragraf pendek untuk `terjemahan/02-syahadah-al-quran-pasangan-paragraf.md`, page_id 22–32.
+- Memperbarui `terjemahan/04-al-quran-dan-ilmu-pasangan-paragraf.md`, page_id 36–42, menjadi pasangan paragraf pendek.
+- Merekonstruksi `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md`, page_id 43–80. Memulihkan urutan halaman 46–47, menghapus heading halaman duplikat, dan memeriksa bahwa page_id 43–80 muncul satu kali secara berurutan.
+- Page_id 78–79 dipertahankan sebagai pengulangan sebagaimana tampil pada teks Syamilah; page_id 80 berisi kolofon percetakan.
+- Seluruh berkas pasangan paragraf utama sekarang menggunakan pola teks Arab pendek yang langsung diikuti terjemahan Indonesia. Pembagian paragraf dinyatakan sebagai rekonstruksi editorial.
+- Tahap yang masih terbuka adalah verifikasi kesesuaian terjemahan, pemeriksaan ayat dan hadis, perbaikan OCR berdasarkan cetakan, pemeriksaan klaim ilmiah/sejarah, dan penyuntingan bahasa akhir. Rekonstruksi paragraf selesai tidak berarti seluruh naskah telah lolos verifikasi.
