@@ -4,7 +4,7 @@
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120, page_id 43–80.
 
-**Catatan penyunting:** Teks Arab mengikuti bacaan Syamilah dan terjemahan dipindahkan dari draf terjemahan yang sudah tersedia. Untuk menjaga urutan dan kesinambungan, pasangan pada tahap ini disusun per halaman sumber, bukan dipotong kalimat demi kalimat. Pemenggalan menjadi paragraf pendek dan penyelarasan yang lebih rinci tetap perlu dilakukan dalam penyuntingan akhir. Bacaan OCR yang meragukan ditandai, bukan dikoreksi tanpa dasar.
+**Catatan penyunting:** Teks Arab mengikuti bacaan Syamilah dan terjemahan dipindahkan dari draf yang sudah tersedia. Untuk menjaga kesinambungan, pasangan tahap ini disusun per halaman sumber. Tahap pemenggalan menjadi paragraf pendek dan penyelarasan kalimat per kalimat masih diperlukan. Bacaan OCR yang meragukan ditandai, bukan diperbaiki tanpa dasar.
 
 ---
 
@@ -359,10 +359,6 @@ Saya telah menjelaskan persoalan ini secara terperinci dalam bab kedua.
 ..مصداقا لقوله ﷾ (وما أرسلناك إلا رحمة للعالمين..) وهذا الموضوع عن تفسير معنى هذه الاية الكريمة) .
 يلاحظ أن موكب الرسل حين يبعثها الله ﷾ لعباده..كل رسول يأتي برحمة..كيف ذلك..إذا نظرنا الى الانسان الاول..ونظرنا الى العالم الان..نخرج بحقيقة هامة..ان الذي يزيد في المستقبل..إذا رجعت إليه في الماضي يقل..فإذا نظرنا الى السكان مثلا..وتكاثرهم..نجد أنهم في السبعينات قد زادوا عن الستينات..وفي الستينات زادوا عن الخمسينات والاربعينات..وبذلك يزداد التكاثر مع مرور السنوات..فإذا مشينا بخط عكسي..عكس الزمن..فان هذا الخط يجب أن يقل..ويستمر في النقصان..حتى نصل الى نقطة البداية..نقطة لابد أنه قد بدأ منها هذا التكاثر البشري الذي نشهده..وهذه النقطة هي بداية الخلق..أو آدم وحواء..ذلك ان الرسم البياني التنازلي الذي سنعده عن زيادة السكان لابد أن يصل بنا الى نقطة البداية..ولكي يتكاثر هؤلاء الناس..ويزدادوا في العدد..لابد أن يكون هناك ذكر وأنثى..فلو كانت البداية ذكرا بمفرده أو أنثى بمفردها.
 
-> *النطاق طويل، فاقتُصِر على ١٠ صفحة (من ٢٠ مطلوبة) لضبط الحجم. أكمِل بـ page_id=53 مع count.*
-# معجزة القرآن — ابتداءً من page_id=63 (book_id=1120)
-*الشعراوي*
-
 **Terjemahan Indonesia**
 
 ### “Kami Tidak Mengutus Engkau Melainkan sebagai Rahmat bagi Seluruh Alam”
@@ -399,7 +395,7 @@ Agar manusia dapat berkembang biak dan jumlahnya bertambah, harus ada laki-laki 
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -439,7 +435,7 @@ Sebaliknya, jika seorang anak berasal dari negeri Arab dan keturunan Arab, tetap
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -477,7 +473,7 @@ Berarti, keduanya pasti telah mendengar perkataan.
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -523,7 +519,7 @@ Dalam ayat yang lain Allah berfirman:
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -557,7 +553,7 @@ Karena agama turut mengatur gerak kehidupan melalui perintah dan larangan, sedan
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -595,7 +591,7 @@ Beliau bersabda:
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -631,7 +627,7 @@ Junjungan kita Muhammad ﷺ diutus pada masa terputusnya pengutusan para rasul. 
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -673,7 +669,7 @@ Bahkan, sebagaimana telah saya katakan, terkadang Allah Yang Mahatinggi mengutus
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -707,7 +703,7 @@ Makna penyembuhan, makna rahmat, dan makna ayat yang mulia ini adalah bahwa tida
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -747,7 +743,7 @@ Adapun akhirat adalah tempat pemberian balasan, yaitu balasan atas kepatuhanmu t
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+[Teks Arab halaman ini belum berhasil diambil dari Syamilah.]
 
 **Terjemahan Indonesia**
 
@@ -1197,8 +1193,6 @@ Karena itu, jika engkau ingin mengetahui kemuliaan malam tersebut, dengarkanlah 
 انه لم يوجد احد قد ادراك قبل الان..ويدريك معناه أن أحدا لم يدرك في الماضي..وأن أحدا لن يدريك في المستقبل..اذن ما يدريك لا يمكن أن يدرك أو يعرف..انما ما ادراك في الزمن الماضي..معناها أن أحدا لم يخبرك بشئ عنها حتى الان..ولكن الله سيدريك الان..وهنا ادراكه الله وقال ليلة القدر خير من ألف شهر..فإذا قرأت في القرآن ما أدراك فاعلم أن الله سيدريك..وإذا قرأت ما يدريك فاعلم أن ذلك من مكنونات الغيب..وأن الله لا يدريك بها..ولا تقال هذه الكلمة..وما أدراك ما ليلة القدر..إلا إذا كان القدر عظيما لا يمكن أن يستوعبه أحد باجتهاده أو بعلمه..إلا الله..وهذا تفخيم لليلة القدر..فكان الخير فيها أكثر من أن يدركه البشر..وإنما يدركه من اختارها لانزال خير ما أنزل..ثم يقول الله ﷾ (ليلة القدر خير من الف شهر) ..هنا تفضيل الليلة على ألف شهر لابد أن
 نقف امامه..فما دامت ألف شهر والسنة ١٢ شهرا..كان الالف شهر فيها ثمانون عاما..أي ثمانون ليلة قدر..اذن هي خير من ألف شهر..ولكن هل هي مفضلة على مكررها..أي أنه خلال الثمانين عامة القادمة ستتكرر ليلة القدر ثمانين مرة..فهل ليلة القدر التي نحن فيها الان خير من ثمانين ليلة قدر قادمة..ولماذا اختيرت الالف بالذات..لان ﷾ كان يخاطب العرب بعقولهم..وقد كان العرب يعتقدون أن الالف هي نهاية الارقام..ولذلك إذا زادوا عليها كرروا كذا ألفا..فلم يكونوا مثلا يعرفون المليون أو البليون..اذن الالف قمة العدد..فكان الله أراد أن يقول (إن ليلة القدر خير من ألف شهر) ..أي أنها خير من أضخم شئ يعرفون به
 
-> *النطاق طويل، فاقتُصِر على ١٠ صفحة (من ١٨ مطلوبة) لضبط الحجم. أكمِل بـ page_id=73 مع count.*
-
 **Terjemahan Indonesia**
 
 ### Seribu Bulan
@@ -1251,7 +1245,8 @@ Seakan-akan Allah hendak mengatakan, “Sesungguhnya malam Lailatulqadar lebih b
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+مقاييس الاعداد..واذن معناها ان ليلة القدر خير من الزمن كله مهما طال..ولكن خير من ألف شهر في ماذا..ذلك لرسول الله ﷺ ولامته..فرسول الله ﷺ سمع أن رجلا حمل السيف في سبيل الله ألف سنة..فاستقصر عمر أمته..فكأن الله أراد أن يبشره..فقال له..عندكم ليلة..لو أحسنتم القيام فيها والعبادة لله لاغنتكم عن ألف شهر..وألف شهر في ماذا..في حمل سيف في سبيل الله..ويكون المعنى في ذلك أن الله ﷾ عوض أمة محمد في الزمن
+اليسير..ما يتسع له ما أخذه غيرهم في الزمن الطويل..ولكن الله أراد أن يعطينا شيئا آخر عن ليلة القدر..هي أنها محل لتنزلات الملائكة برحمة الله في الارض..تنزلات رحمة الله في الارض هي بنواميس..وبقوانين..ولا يتعارض العقل أن يكون لكل ناموس أو لكل قانون نوع من الملائكة..الملائكة خلق من خلق الله الغيبي..كل قانون كالارزاق وكالرحمة..وكالموت..له ملائكة..بدليل ان الله يقول عن الملائكة (فالمدبرات أمرا) ..أي أنه خلق الملائكة الغيبيين..لكي يباشروا مهمة غيبية محددة في الحياة..ويمكن أن تكون ليلة القدر قد خصت بنزول القرآن فيها..لان الله قد خصها من قديم الزمان..بأنها محل لتنزلاته الى الارض..تنزل الاحكام الى الملائكة..ثم يباشرونها على امتداد العام كله..ثم يقول الله تعالى (سلام هي حتى مطلع الفجر) الذي يدلنا على أن التنزلات في ليلة القدر شملت غير القرآن..قوله ﷾ (تنزل الملائكة والروح فيها) ..فالروح الامين وهو جبريل تنزل بالقرآن..والملائكة..تنزلت لخير الله في الارض..أي أن الملائكة لتنزلات أخرى غير القرآن ليباشر كل ملك
 
 **Terjemahan Indonesia**
 
@@ -1307,7 +1302,10 @@ Artinya, para malaikat turun untuk berbagai tugas lain selain membawa Al-Qur’a
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+مهمته في الناس الذي خصه الله به..وبعد ذلك قال (سلام هي حتى مطلع الفجر) ..معنى ذلك لا ينزل فيها الا كل ما هو خير..وكل ما هو سلام..لان تنزلات الله
+بالخير في نواميسه جاءت خيرا للناس في كل ما يتصل بحياتهم..هذا فيما يتعلق بماديات الحياة..وفيما يتعلق بمعنوياتها..فان خير ما ينزل في هذه الليلة هو القرآن الذي وضع آخر منهج لحركة حياة الانسان على الارض..وما دام الامر كذلك..فإذا استقبلنا ما نزل في هذه الليلة..وجعلناه منهجا..في هذه الحياة ملا الكون السلام والرحمة والبركة..فسلام ليلة القدر هو سلام لكل الازمنة..لا يختل السلام أبدا..السلام نزل في ليلة القدر..لكن نحن الذين ننفذه أو لا ننفذه..فإن نفذناه يكون سلام ليلة القدر قد امتد لكل الازمان..وإذا أخذناه وعطلنا مهمته..يكون السلام قد نزل في ليلة القدر..ونحن الذين امتنعنا عن أن ننتفع بذلك السلام.
+والمفروض اننا نمضي ليلة القدر في عبودية صادقة لله..فإذا أمضينا هذه الليلة ونحن نعبد الله حق عبادته..كان معنى ذلك اننا كررنا الزمن الذي أنزل فيه ما تحب..وهو القرآن..المنهج الذي أوضح لنا صفاء العبودية للحق ﷾..فاحتفالنا بليلة القدر..هو فرحتنا بتلك الليلة..بما نزل فيها..ولا نفرح بما نزل فيها إلا إذا كانت آثار ما نزل فيها قد نضحت على نفوسنا صفاء..وعلى سلوكنا تضرعا..وهنا يتجلى الله ﷾: (ما دام عبدي قد فرح بمنهجي فرحا جعله يكرم ليلة البداية
+في نزول هذا المنهج فليس له جزاء عندي الا أن أغفر له)
 
 **Terjemahan Indonesia**
 
@@ -1349,7 +1347,10 @@ Pada saat itulah, seakan-akan Allah Yang Mahatinggi berfirman:
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+تحديد الليلة في رمضان بعد ذلك نأتى الى تحديد الليلة..اليتيمة في شهر رمضان..لان الله ﷾ قال (انا أنزلنا في ليلة القدر) والقرآن نزل في ليلة القدر..وفي آية أخرى (شهر رمضان الذي أنزل فيه القرآن) القرآن نزل في رمضان..وفي غير رمضان..أذن لابد أن بداية الانزال أو الاذى لمباشرة القرآن لمهمته في الكون..في شهر رمضان..ولكن ليلة القدر دائرة في الزمن..بمعنى أنها مرت في كل يوم من أيام الزمن..فالفرق بين العام القمري والعام الشمسي أحد عشر يوما..وهذا الفرق مثلا يجعل رمضان يأتي في الشتاء..وفي الصيف..في الخريف..وفي الربيع..أي أنه مقسم على أيام السنة كلها.
+وعلى فصولها جميعا..فإذا حسبنا الاختلاف مع طول الزمن..نجد أن ليلة القدر جاءت منذ بدء الخليفة حتى الان مرة واحدة على الاقل في كل يوم من أيام السنة..ليلة القدر تدور في الدنيا لتشمل كل يوم فيها..لتشمل الزمن كله.
+هي بالنسبة لنا في رمضان..ولكن بالنسبة لحساب الزمن تدور في كل يوم منه..والذي يقول التمسوها في العشر الاواخر..أو في وتر العشر الاواخر من رمضان..لو أنه قال التمسوها في شئ معطوف على العشرين..يكون
+الخلاف موجودا..ولكن في العشر الاواخر من رمضان قد يكون رمضان فيها ثلاثين يوما..وقد يكون ٢٩ يوما..وعندما يكون رمضان ٢٩ يوما ويلتمسها في العشر الاواخر تكون بدأت من ٢٠..وبذلك تكون عشرين، ٢٢، ٢٤، الى آخره..فإذا كان رمضان ثلاثين يوما..تكون البداية ٢١، وبذلك نلتمسها أيام ٢١، ٢٣، ٢٥، وهكذا..هنا يبرز سؤال..من يدرينا ونحن في العشرين من رمضان إذا
 
 **Terjemahan Indonesia**
 
@@ -1401,7 +1402,9 @@ Di sini muncul sebuah pertanyaan: ketika kita berada pada tanggal dua puluh Rama
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+كان رمضان سيكون تسعة وعشرين يوما أو ثلاثين يوما..من يدرينا بذلك..طبعا نحن لا نعرف ذلك مقدما..ومن هنا فاننا إذا كنا نلتمس العشر الاواخر من رمضان..فيجب أن نلتمسها في كل ليلة من العشر الاواخر..أو في وتر العشر الاواخر..نقول له أن الشفع يسبق وترا..والوتر يسبق شفعا باختلاف نهاية شهر رمضان..وهل ٢٩ يوما..أو ٣٠ يوما..ومن هنا فاننا يجب أن نلتمسها في العشر الاواخر من رمضان..ولا خلاف على ذلك.
+نأتي بعد ذلك الى نقطة أخرى..وهي ترقب يوم ٢١، ٢٣، ٢٥، ٢٧ أن هذا أثر من آثار نضح الشر على الخبر..الرسول ﷺ خرج وقال كنت قد خرجت لاخبركم بليلة القدر..الا أنه تلاحى فلان وفلان..أي تشاجرا في المسجد..فرفعت عني..فالتمسوها في العشر الاواخر..فكأن الذي جاء لرسول الله ﷺ ليخبره عن تحديد ليلة القدر بالذات..ثم بعد
+ذلك حدثت المشاجرة التي قامت بين اثنين في المسجد فأخفيت ليلة القدر..فكأن الله يريد أن يخبرنا أن التشاجر هو ميدان الشيطان لمعارك الشر..وأن ذلك يمنع الخير..والصفاء نفسه يستدعى الصفاء..فعندما يجد الله ﷾ ج معا كله صفاء..تتنزل فيه ملائكة الرحمة..لماذا..لان الله ﷾ يحب من خلقه الاخاء والصفاء..فيقول الله ﷾ فيهم (والذين اهتدوا زادهم هدى) ..ولكن عندما يريد الله أن ينزل خيرا عميما على الناس..ثم يأتي فيجد أنهم ليسوا أهلا لهذه الرحمة..أو لهذا الخير..أجهزة الاستقبال عندهم تالفة..حينئذ يقبض عنهم الخير..فإذا أردنا أن نكون أهلا لعطاء الله..فيجب أن نكون دائما على الصفاء..
 
 **Terjemahan Indonesia**
 
@@ -1447,7 +1450,7 @@ Jika kita ingin menjadi orang yang layak menerima pemberian Allah, kita harus se
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+لنستطيع أن نستقبل عطاء الله..وبعد ذلك شاء الله رحمة منه الا يحرمنا من الخير كله..فأتعبنا قليلا..قال انها في العشر الاواخر من رمضان..بدلا من تحديد الليلة..وفي ذلك حكمة من الله ﷾ في أنه يريد أن يقف الناس في وجه الشر مهما كان هذا الشر حتى يمكنهم أن يستقبلوا عطاء الله ورحمته..وفي هذه الحالة يكون التمسك بالخير هو دفاع الانسان عن ذاتية نفسه مصداقا لقوله تعالى: (واتقوا فتنة لا تصيبن الذين ظلموا منكم خاصة) ..
 
 **Terjemahan Indonesia**
 
@@ -1469,11 +1472,11 @@ Hal ini sesuai dengan firman Allah Ta‘ala:
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+هو ميدان الشيطان لمعارك الشر..وأن ذلك يمنع الخير..والصفاء نفسه يستدعى الصفاء..فعندما يجد الله ﷾ ج معا كله صفاء..تتنزل فيه ملائكة الرحمة..لماذا..لان الله ﷾ يحب من خلقه الاخاء والصفاء..فيقول الله ﷾ فيهم (والذين اهتدوا زادهم هدى) ..ولكن عندما يريد الله أن ينزل خيرا عميما على الناس..ثم يأتي فيجد أنهم ليسوا أهلا لهذه الرحمة..أو لهذا الخير..أجهزة الاستقبال عندهم تالفة..حينئذ يقبض عنهم الخير..فإذا أردنا أن نكون أهلا لعطاء الله..فيجب أن نكون دائما على الصفاء..
 
 **Terjemahan Indonesia**
 
-[Terjemahan halaman ini belum ditemukan dalam berkas dasar.]
+**Catatan pengulangan:** Pada draf terjemahan, isi halaman ini dicatat sebagai pengulangan redaksi yang telah muncul pada page_id 76–77. Karena itu, terjemahan tidak digandakan; pengulangan pada teks Syamilah tetap ditampilkan di sisi Arab untuk pemeriksaan.
 
 ---
 
@@ -1481,11 +1484,11 @@ Hal ini sesuai dengan firman Allah Ta‘ala:
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+لنستطيع أن نستقبل عطاء الله..وبعد ذلك شاء الله رحمة منه الا يحرمنا من الخير كله..فأتعبنا قليلا..قال انها في العشر الاواخر من رمضان..بدلا من تحديد الليلة..وفي ذلك حكمة من الله ﷾ في أنه يريد أن يقف الناس في وجه الشر مهما كان هذا الشر حتى يمكنهم أن يستقبلوا عطاء الله ورحمته..وفي هذه الحالة يكون التمسك بالخير هو دفاع الانسان عن ذاتية نفسه مصداقا لقوله تعالى: (واتقوا فتنة لا تصيبن الذين ظلموا منكم خاصة) ..
 
 **Terjemahan Indonesia**
 
-[Terjemahan halaman ini belum ditemukan dalam berkas dasar.]
+**Catatan pengulangan:** Pada draf terjemahan, isi halaman ini dicatat sebagai pengulangan redaksi yang telah muncul pada page_id 76–77. Karena itu, terjemahan tidak digandakan; pengulangan pada teks Syamilah tetap ditampilkan di sisi Arab untuk pemeriksaan.
 
 ---
 
@@ -1493,8 +1496,20 @@ Hal ini sesuai dengan firman Allah Ta‘ala:
 
 **النص العربي**
 
-[Teks Arab halaman ini belum berhasil diambil dari keluaran Syamilah.]
+مطابع المختار الاسلامي دار السلام
 
 **Terjemahan Indonesia**
 
-[Terjemahan halaman ini belum ditemukan dalam berkas dasar.]
+**Kolofon:** مطابع المختار الإسلامي — دار السلام
+
+Terjemahan sementara: “Percetakan al-Mukhtar al-Islami — Dar al-Salam.”
+
+## Catatan teks dan verifikasi
+
+- Page_id 44 memuat angka peluang yang tidak jelas; jangan diperlakukan sebagai statistik ilmiah terverifikasi.
+- Page_id 48 memiliki bacaan OCR `الجابل` pada kutipan ayat; bentuk ayat yang dikenal adalah `الجبال`.
+- Page_id 52 memuat lafaz `التسوية` yang perlu diperiksa pada cetakan.
+- Page_id 76 memuat frasa janggal `نضح الشر على الخبر` yang perlu diperiksa.
+- Page_id 78–79 tampak mengulang redaksi sebelumnya; bandingkan dengan eksemplar cetak.
+- Page_id 80 memuat kolofon `مطابع المختار الإسلامي دار السلام`.
+- Klaim ilmiah pengarang dipertahankan sebagai isi teks, bukan disahkan sebagai kesimpulan sains modern.
