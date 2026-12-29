@@ -2,6 +2,7 @@
 title: GPT vs MS-DOS/MBR
 category: Penyimpanan
 date: 2026-12-25
+author: Dokumentasi
 tags: [gpt, mbr, partisi, uefi]
 description: Perbandingan skema partisi GPT dan MS-DOS/MBR serta panduan memilihnya.
 ---
