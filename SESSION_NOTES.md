@@ -380,3 +380,10 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Akses browser terhubung tidak tersedia pada sesi ini. Karena itu, pemeriksaan visual, interaksi, dan uji runtime belum dapat dinyatakan lulus.
 
 **Langkah berikutnya:** lanjutkan audit perilaku route dan kontrol interaktif secara statis, lalu lakukan pengujian browser nyata ketika konteks browser terhubung tersedia.
+
+
+**Temuan tambahan pada route hash:**
+- Ditemukan kondisi ketika pengguna kembali ke beranda, lalu memilih artikel yang sebelumnya dibuka. Elemen heading artikel lama masih berada di DOM meskipun area pembaca disembunyikan; pemeriksaan hash dapat keliru menganggap tautan artikel sebagai tautan heading.
+- Pemeriksaan hash pada `handleRoute()` dan listener `hashchange` kini hanya memperlakukan hash sebagai heading apabila tampilan pembaca artikel sedang terlihat.
+- Dua artikel memiliki heading utama dengan slug yang sama dengan ID artikelnya sendiri. Itu valid untuk tautan heading di halaman artikel, tetapi menjadi pemicu kasus di atas ketika halaman pembaca tersembunyi. Perbaikan dilakukan pada visibilitas tampilan, bukan dengan mengubah ID artikel atau slug heading.
+- Belum ada pengujian browser runtime; hasil ini diverifikasi melalui inspeksi kode dan data heading/ID dari seluruh katalog.
