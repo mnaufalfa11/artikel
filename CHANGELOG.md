@@ -392,3 +392,12 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Tombol hapus pencarian diberi `type="button"` agar tidak berperilaku sebagai tombol submit jika kelak berada di dalam form.
 - Input pencarian diberi `aria-label`; placeholder saja tidak cukup sebagai nama aksesibel yang andal.
 - Referensi DOM lama `brand-link` yang tidak memiliki elemen pasangan dan tidak dipakai di logika aplikasi dihapus.
+
+
+## 2026-12-29 — Penghapusan sidebar pembaca artikel
+
+- Sidebar daftar artikel, pencarian sidebar, backdrop, serta tombol toggle mobile dihapus dari HTML, CSS, dan JavaScript.
+- Halaman pembaca kini menggunakan area konten utama tanpa kolom navigasi samping.
+- Eksplorasi artikel dilakukan melalui Beranda dan halaman kategori; navigasi artikel sebelumnya/berikutnya tetap dipertahankan.
+- Dokumentasi konteks dan roadmap diselaraskan dengan keputusan desain terbaru.
+- Belum dilakukan uji browser langsung setelah perubahan ini.
