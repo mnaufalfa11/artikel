@@ -10,210 +10,151 @@
 
 ## Page_id 43
 
-**النص العربي**
+**والأرض مددنا وهي كرة**
 
-والأرض مددنا وهي كرة
-اذن ما دامت الارض مسطحة..فلابد أن يكون لها حيز..فإذا جئت في آخر السطح..لابد أن تصل الى حافة..ولكن الله ﷾ يقول (والارض مددناها) ..ومعنى مددناها انك أينما ذهبت فوق سطح الكرة الارضية..تراها ممدودة امامك..أي منبسطة
-أمامك..فإذا ذهبت الى القطب الشمالي رأيت الارض منبسطة..وإذا أسرعت الى القطب الجنوبي رأيت الارض منبسطة..وإذا ذهبت الى خط الاستواء وجدت الارض أمامك منبسطة..في أي مكان نذهب إليه نرى الارض منبسطة..وهذا لا يمكن أن يحدث إلا إذا كانت الارض كروية..اذن فقول الله ﷾ (والارض مددناها) دليل على كروية الارض..ولكن انسانا اخطأ وفسر ذلك اللفظ على أنه دليل على أن الارض مبسوطة..وخرج من ذلك بأن هذه حقيقة قرآنية..وهي ليست حقيقة قرآنية فإذا ثبت أن الارض كروية بدأ تعارض وهمى بين حقيقة كونية..وحقيقة قرآنية..وهنا يبرز دور الجهل في محاولة النيل من كتاب الله..ولو تعمق بعض الناس قليلا لعرفوا أن كروية الارض ودوران الارض موجودان في القرآن..وهذا ما سنعود إليه في موضع آخر..كذلك مثلا قول الله ﷾ (ويعلم ما في الارحام) يأتي انسان ليقول أن معنى ويعلم ما في الارحام..ان الله يعلم هل الطفل الذي في بطن أمه ذكر أو أنثى..فإذا جاء في نشاط العلم انهم يستطيعون بطريقة ما أن يعرفوا قبل ولادة الموولد بفترة إذا كان ذكرا أو أنثى..يقول بعض
+Bumi telah Kami hamparkan, padahal bumi berbentuk bulat.
 
-**Terjemahan Indonesia**
+**إذن ما دامت الأرض مسطحة.. فلا بد أن يكون لها حيز.. فإذا جئت في آخر السطح.. فلا بد أن تصل إلى حافة.**
 
-Jadi, jika bumi itu datar, tentu ia memiliki batas ruang. Jika engkau sampai ke ujung permukaannya, tentu engkau akan tiba pada suatu tepi.
+Jika bumi itu datar, tentu ia memiliki batas ruang. Jika engkau sampai ke ujung permukaannya, tentu engkau akan tiba pada suatu tepi.
 
-Akan tetapi, Allah Yang Mahatinggi berfirman:
+**ولكن الله ﷾ يقول: ﴿وَالْأَرْضَ مَدَدْنَاهَا﴾.. ومعنى مددناها أنك أينما ذهبت فوق سطح الكرة الأرضية.. تراها ممدودة أمامك.. أي منبسطة أمامك.**
 
-“Dan bumi telah Kami hamparkan.”
+Akan tetapi, Allah berfirman, “Dan bumi telah Kami hamparkan.” Makna “Kami hamparkan” adalah bahwa ke mana pun engkau pergi di atas permukaan bumi yang berbentuk bola, engkau akan melihat bumi terbentang di hadapanmu, yakni tampak terhampar di hadapanmu.
 
-Makna “Kami hamparkan” adalah bahwa ke mana pun engkau pergi di atas permukaan bumi yang berbentuk bola, engkau akan melihat bumi terbentang di hadapanmu, yakni tampak terhampar di hadapanmu.
+**فإذا ذهبت إلى القطب الشمالي رأيت الأرض منبسطة.. وإذا أسرعت إلى القطب الجنوبي رأيت الأرض منبسطة.. وإذا ذهبت إلى خط الاستواء وجدت الأرض أمامك منبسطة.**
 
 Jika engkau pergi ke Kutub Utara, engkau akan melihat bumi terbentang. Jika engkau bergerak menuju Kutub Selatan, engkau juga akan melihat bumi terbentang. Jika engkau pergi ke garis khatulistiwa, engkau akan mendapati bumi terbentang di hadapanmu.
 
+**في أي مكان نذهب إليه نرى الأرض منبسطة.. وهذا لا يمكن أن يحدث إلا إذا كانت الأرض كروية.**
+
 Di mana pun kita pergi, kita melihat bumi terhampar. Hal seperti ini hanya mungkin terjadi jika bumi berbentuk bulat.
 
-Dengan demikian, firman Allah Yang Mahatinggi, “Dan bumi telah Kami hamparkan,” merupakan bukti tentang kebulatan bumi.
+**إذن فقول الله ﷾: ﴿وَالْأَرْضَ مَدَدْنَاهَا﴾ دليل على كروية الأرض.**
+
+Dengan demikian, firman Allah, “Dan bumi telah Kami hamparkan,” merupakan bukti tentang kebulatan bumi.
+
+**ولكن إنسانا أخطأ وفسر ذلك اللفظ على أنه دليل على أن الأرض مبسوطة.. وخرج من ذلك بأن هذه حقيقة قرآنية.. وهي ليست حقيقة قرآنية.**
 
 Akan tetapi, ada seseorang yang keliru menafsirkan ungkapan tersebut sebagai bukti bahwa bumi berbentuk datar. Dari penafsiran itu ia kemudian menyimpulkan bahwa hal tersebut merupakan kenyataan Al-Qur’an, padahal bukan demikian.
 
+**فإذا ثبت أن الأرض كروية بدأ تعارض وهمي بين حقيقة كونية وحقيقة قرآنية.. وهنا يبرز دور الجهل في محاولة النيل من كتاب الله.**
+
 Jika kemudian terbukti bahwa bumi berbentuk bulat, muncullah pertentangan semu antara kenyataan alam dan kenyataan Al-Qur’an. Di sinilah tampak peran kebodohan dalam upaya menyerang Kitab Allah.
+
+**ولو تعمق بعض الناس قليلا لعرفوا أن كروية الأرض ودوران الأرض موجودان في القرآن.. وهذا ما سنعود إليه في موضع آخر.**
 
 Seandainya sebagian orang mau mendalami persoalan ini sedikit saja, mereka akan mengetahui bahwa kebulatan bumi dan perputaran bumi juga terdapat dalam Al-Qur’an. Kita akan kembali membahas hal ini pada tempat yang lain.
 
-Demikian pula, misalnya, firman Allah Yang Mahatinggi:
+**كذلك مثلا قول الله ﷾: ﴿وَيَعْلَمُ مَا فِي الْأَرْحَامِ﴾.. يأتي إنسان ليقول إن معنى ويعلم ما في الأرحام.. أن الله يعلم هل الطفل الذي في بطن أمه ذكر أو أنثى.**
 
-“Dan Dia mengetahui apa yang ada di dalam rahim.”
+Demikian pula, misalnya, firman Allah, “Dan Dia mengetahui apa yang ada di dalam rahim.” Seseorang datang lalu mengatakan bahwa maknanya adalah Allah mengetahui apakah janin yang berada di dalam kandungan ibunya berjenis kelamin laki-laki atau perempuan.
 
-Seseorang datang lalu mengatakan bahwa makna “Dia mengetahui apa yang ada di dalam rahim” adalah bahwa Allah mengetahui apakah janin yang berada di dalam kandungan ibunya berjenis kelamin laki-laki atau perempuan.
+**فإذا جاء في نشاط العلم أنهم يستطيعون بطريقة ما أن يعرفوا قبل ولادة المولود بفترة إذا كان ذكرا أو أنثى.. يقول بعض الناس إن الآية قد خرجت عن المغيبات الخمس.**
 
-Kemudian, ketika perkembangan ilmu pengetahuan memungkinkan manusia mengetahui sebelum kelahiran apakah janin itu laki-laki atau perempuan, sebagian orang mengatakan bahwa ayat “Dia mengetahui apa yang ada di dalam rahim” tidak lagi termasuk dalam lima perkara gaib yang ilmu tentangnya dikhususkan bagi Allah Yang Mahatinggi, yang dengannya Allah menantang seluruh manusia.
-
-Dari sinilah perdebatan dimulai.
+Kemudian, ketika perkembangan ilmu pengetahuan memungkinkan manusia mengetahui sebelum kelahiran apakah janin itu laki-laki atau perempuan, sebagian orang mengatakan bahwa ayat tersebut tidak lagi termasuk dalam lima perkara gaib.
 
 ---
 
 ## Page_id 44
 
-**النص العربي**
+**الخمس التي اختص الله ﷾ بها علمه يتحدى بها البشر أجمعين.. ويبدأ هنا الجدل.**
 
-الناس أن (ويعلم ما في الارحام) قد خرجت عن المغيبات
-الخمس التي اختص الله ﷾ بها علمه يتحدى بها البشر أجمعين..ويبدأ هنا الجدل..ولكن السؤال الذي كان يجب أن يوجه الى قائل مثل هذا الكلام هو: من الذي أخبرك ان معرفة نوع الجنين إذا كان ذكرا أو أنثى..هو معنى الاية الكريمة (ويعلم ما في الارحام) من الذي حصر كلمة (ما) في ذكر أو أنثى..وهي مطلقة على العموم..انك ادعيت أن (ما) في ذكر وأنثى..وقلت انها الحقيقة القرآنية..ولكن مدلول (ما) أكثر من ذلك كثيرا..ذكر وأنثى حقيقة..وطويل أم قصير حقيقة أخرى..واسمر أو أبيض أو أشقر حقيقة ثالثة..وسعيد أؤ شقي حقيقة رابعة..وذكى أو غنى حقيقة سادسة..ومريض أم معافى حقيقة سابعة..واستطيع أن أمضى إلى مئات..بل والوف الحقائق التي عبر الله ﷾ عنها بكلمة (ما) في الاية الكريمة (ويعلم ما في الارحام) .
-ثم ان الذي يحاول العلم أن يصل إليه بالتحليل..ما زال في دور التخمين لم يصل الى قين بعد..فبالنسبة للبنت والود..هناك ٥٠ ... نسبة مسبقة معطاة..أي انك إذا رأيت امرأة حاملا..وقلت هذه ستلد بنتا..فان قولك صادق بنسبة ٥٠ ... فجاء العلم ليضيف على هذه ل ٥٠ ... أؤ ٢٠ ... أو ٣٠ ... فقط..ولكن ليقل لنا العلم ما هي أوصاف الجنين..أو أي شئ منه ليس فيه نسبة معطاة مسبقا..على اننى هنا أحب أن نقف قليلا حول الضجة
-التي تثيرها بعض النظريات العلمية..فمثلا حين أجريت تجارب ما أسموه انتاج أطفال في أنابيب الاختيار..وبدأ الحديث عن الاطفال الذين سيولدون من أنابيب الاختيار..
+Lima perkara gaib yang ilmunya dikhususkan oleh Allah dan dengannya Allah menantang seluruh manusia. Dari sinilah perdebatan dimulai.
 
-**Terjemahan Indonesia**
+**ولكن السؤال الذي كان يجب أن يوجه إلى قائل مثل هذا الكلام هو: من الذي أخبرك أن معرفة نوع الجنين إذا كان ذكرا أو أنثى هو معنى الآية الكريمة: ﴿وَيَعْلَمُ مَا فِي الْأَرْحَامِ﴾؟**
 
 Namun, pertanyaan yang seharusnya diajukan kepada orang yang mengatakan demikian adalah: siapa yang memberitahumu bahwa mengetahui jenis kelamin janin, apakah laki-laki atau perempuan, merupakan satu-satunya makna dari ayat yang mulia, “Dan Dia mengetahui apa yang ada di dalam rahim”?
 
+**من الذي حصر كلمة ما في ذكر أو أنثى.. وهي مطلقة على العموم؟**
+
 Siapa yang membatasi kata *mā* (apa) hanya pada laki-laki atau perempuan, padahal kata itu memiliki cakupan makna yang umum?
+
+**إنك ادعيت أن ما في ذكر وأنثى.. وقلت إنها الحقيقة القرآنية.. ولكن مدلول ما أكثر من ذلك كثيرا.**
 
 Engkau telah mengklaim bahwa kata *mā* hanya berarti laki-laki dan perempuan, lalu menyatakan bahwa itulah kenyataan Al-Qur’an. Padahal, cakupan makna kata *mā* jauh lebih luas daripada itu.
 
-Apakah janin laki-laki atau perempuan merupakan suatu kenyataan. Apakah ia bertubuh tinggi atau pendek merupakan kenyataan yang lain. Apakah kulitnya gelap, putih, atau pirang merupakan kenyataan yang lain lagi. Apakah ia akan bahagia atau sengsara merupakan kenyataan berikutnya. Apakah ia cerdas atau kaya merupakan kenyataan lainnya. Apakah ia akan sakit atau sehat merupakan kenyataan yang lain pula.
+**ذكر وأنثى حقيقة.. وطويل أم قصير حقيقة أخرى.. وأسمر أو أبيض أو أشقر حقيقة ثالثة.**
 
-Saya dapat melanjutkan hingga ratusan, bahkan ribuan kenyataan yang tercakup dalam kata *mā* pada firman Allah Yang Mahatinggi, “Dan Dia mengetahui apa yang ada di dalam rahim.”
+Apakah janin laki-laki atau perempuan merupakan suatu kenyataan. Apakah ia bertubuh tinggi atau pendek merupakan kenyataan yang lain. Apakah kulitnya gelap, putih, atau pirang merupakan kenyataan yang lain lagi.
+
+**وسعيد أو شقي حقيقة رابعة.. وذكي أو غني حقيقة.. ومريض أم معافى حقيقة أخرى.**
+
+Apakah ia akan bahagia atau sengsara merupakan kenyataan berikutnya. Apakah ia cerdas atau kaya merupakan kenyataan lainnya. Apakah ia akan sakit atau sehat merupakan kenyataan yang lain pula.
+
+**وأستطيع أن أمضي إلى مئات.. بل وألوف الحقائق التي عبر الله ﷾ عنها بكلمة ما في الآية الكريمة: ﴿وَيَعْلَمُ مَا فِي الْأَرْحَامِ﴾.**
+
+Saya dapat melanjutkan hingga ratusan, bahkan ribuan kenyataan yang tercakup dalam kata *mā* pada firman Allah, “Dan Dia mengetahui apa yang ada di dalam rahim.”
+
+**ثم إن الذي يحاول العلم أن يصل إليه بالتحليل.. ما زال في دور التخمين.. لم يصل إلى يقين بعد.**
 
 Selain itu, apa yang berusaha dicapai ilmu pengetahuan melalui analisis masih berada pada tahap perkiraan dan belum mencapai kepastian.
 
+**فبالنسبة للبنت والولد.. هناك نسبة مسبقة معطاة.. أي إنك إذا رأيت امرأة حاملا وقلت: هذه ستلد بنتا.. فإن قولك صادق بنسبة خمسين في المئة.**
+
 Mengenai kemungkinan janin perempuan atau laki-laki, menurut uraian pengarang, terdapat peluang awal sebesar lima puluh persen. Artinya, jika engkau melihat seorang perempuan hamil lalu mengatakan bahwa ia akan melahirkan anak perempuan, pernyataanmu memiliki peluang benar sebesar lima puluh persen.
 
-Kemudian ilmu pengetahuan datang dan menambahkan sesuatu di atas peluang awal lima puluh persen itu, mungkin dua puluh atau tiga puluh persen saja.
+**فجاء العلم ليضيف على هذه النسبة.. ولكن ليقل لنا العلم ما هي أوصاف الجنين.. أو أي شيء منه ليس فيه نسبة معطاة مسبقا.**
 
-Akan tetapi, hendaknya ilmu pengetahuan memberitahukan kepada kita seluruh sifat janin, atau sesuatu apa pun tentangnya yang tidak sekadar memiliki peluang awal yang telah tersedia.
+Kemudian ilmu pengetahuan datang dan menambahkan sesuatu di atas peluang awal tersebut. Akan tetapi, hendaknya ilmu pengetahuan memberitahukan kepada kita seluruh sifat janin, atau sesuatu apa pun tentangnya yang tidak sekadar memiliki peluang awal yang telah tersedia.
 
-Di sini saya ingin berhenti sejenak untuk membahas kegaduhan yang ditimbulkan oleh sejumlah teori ilmiah.
+**على أنني هنا أحب أن نقف قليلا حول الضجة التي تثيرها بعض النظريات العلمية.. فمثلا حين أجريت تجارب ما أسموه إنتاج أطفال الأنابيب.. وبدأ الحديث عن الأطفال الذين سيولدون من أنابيب الاختيار..**
 
-Sebagai contoh, ketika dilakukan percobaan yang mereka sebut sebagai pembuatan bayi tabung, mulailah pembicaraan mengenai anak-anak yang akan dilahirkan melalui proses tersebut ...
+Di sini saya ingin berhenti sejenak untuk membahas kegaduhan yang ditimbulkan oleh sejumlah teori ilmiah. Sebagai contoh, ketika dilakukan percobaan yang mereka sebut sebagai pembuatan bayi tabung, mulailah pembicaraan mengenai anak-anak yang akan dilahirkan melalui proses tersebut.
 
 ---
 
 ## Page_id 45
 
-**النص العربي**
+**إلى آخر هذا الكلام.. ثم انتهت إلى لا شيء.. وإلى فشل ذريع.**
 
-الى آخر هذا الكلام..ثم انتهت إلى لا شئ..والى فشل ذريع..وكذلك الحديث عن خلق المادة الحية وما الى ذلك..وقد تحدى القرآن الانسان أنى خلق ذبابة..وأعطى الله العلم للانسان ليصل به الى القمر..ولكنه لم يعطه العلم ليخلق جناح ذبابة.
-التصادم بين القرآن والعلم اذن فالتصادم يحدث بين حقائق الكون والقرآن..إذا كان هناك تصادم..يوجد عندما ندعى حقيقة علمية في الكون..وهي ليست حقيقة علمية..أو ندعى حقيقة قرآنية وهي ليست حقيقة قرآنية لا يمكن أن يصدم أبدا بحقيقة علمية ثبتت بالتجربة..لان قائل القرآن هو الله.
-والفاعل هو الله.
-إذا انتهينا الى ذلك..يكون علينا أن نوضح نقطة صغيرة قبل أن نمضى في حديثنا..ان الذين يقولون ان القرآن لم يأت ككتاب علم..صادقون..ذلك أنه كتاب أتى ليعلمني الاحكام..ولم يأت ليعلمني الجغرافيا أو الكيمياء أو الطبيعة..وفي نفس الوقت عندما نقول ان القرآن ذكر لي معجزات لم يصل الى بعضها العلم حتى
-الان..فهذا صحيح أيضا..إن هذه المعجزات هي ما تنتهي إليه حقائق الكون..فالقرآن وان لم يأت ليعلمني الطب مثلا..الا أنه يأتي فيمن قضية طبية يخبرني بذقائقها..ولا يصل إليها علم الطب الا بعد مئات السنين أو ألوف السنين..يأتي في الجغرافيا مثلا ويمس قضية هامة لا نعرفها الا بعد مئات السنين..وكذلك في كل علوم الدنيا..أي أن ما ينتهى إليه من الحقائق..قضايا الكون
+Dan seterusnya. Kemudian pembicaraan itu berakhir tanpa hasil dan mengalami kegagalan besar.
 
-**Terjemahan Indonesia**
-
-... dan seterusnya. Kemudian pembicaraan itu berakhir tanpa hasil dan mengalami kegagalan besar.
+**وكذلك الحديث عن خلق المادة الحية وما إلى ذلك.**
 
 Demikian pula pembicaraan mengenai penciptaan materi hidup dan perkara-perkara sejenisnya.
 
+**وقد تحدى القرآن الإنسان أن يخلق ذبابة.. وأعطى الله العلم للإنسان ليصل به إلى القمر.. ولكنه لم يعطه العلم ليخلق جناح ذبابة.**
+
 Al-Qur’an telah menantang manusia untuk menciptakan seekor lalat. Allah memberikan ilmu pengetahuan kepada manusia sehingga mereka mampu mencapai bulan, tetapi Allah tidak memberikan kepada mereka kemampuan untuk menciptakan sayap seekor lalat.
 
-### Pertentangan antara Al-Qur’an dan Ilmu Pengetahuan
+### التصادم بين القرآن والعلم
 
-Jadi, pertentangan antara Al-Qur’an dan ilmu pengetahuan hanya terjadi apabila memang ada pertentangan antara kenyataan alam dan Al-Qur’an.
+**إذن فالتصادم يحدث بين حقائق الكون والقرآن.. إذا كان هناك تصادم.. يوجد عندما ندعي حقيقة علمية في الكون وهي ليست حقيقة علمية.. أو ندعي حقيقة قرآنية وهي ليست حقيقة قرآنية.**
 
-Pertentangan semacam itu muncul ketika kita mengklaim sesuatu sebagai kenyataan ilmiah, padahal hal tersebut bukan kenyataan ilmiah, atau ketika kita mengklaim sesuatu sebagai kenyataan Al-Qur’an, padahal hal tersebut bukan kenyataan Al-Qur’an.
+Jadi, pertentangan antara Al-Qur’an dan ilmu pengetahuan hanya terjadi apabila memang ada pertentangan antara kenyataan alam dan Al-Qur’an. Pertentangan semacam itu muncul ketika kita mengklaim sesuatu sebagai kenyataan ilmiah, padahal hal tersebut bukan kenyataan ilmiah, atau ketika kita mengklaim sesuatu sebagai kenyataan Al-Qur’an, padahal hal tersebut bukan kenyataan Al-Qur’an.
+
+**لا يمكن أن يصطدم أبدا بحقيقة علمية ثبتت بالتجربة.. لأن قائل القرآن هو الله.. والفاعل هو الله.**
 
 Al-Qur’an tidak mungkin bertentangan dengan suatu kenyataan ilmiah yang telah terbukti melalui eksperimen, karena yang menyampaikan Al-Qur’an adalah Allah dan yang melakukan segala sesuatu adalah Allah.
 
+**إذا انتهينا إلى ذلك.. يكون علينا أن نوضح نقطة صغيرة قبل أن نمضي في حديثنا.**
+
 Jika kita telah sampai pada kesimpulan tersebut, sebelum melanjutkan pembahasan kita perlu menjelaskan satu hal kecil.
+
+**إن الذين يقولون إن القرآن لم يأت ككتاب علم.. صادقون.. ذلك أنه كتاب أتى ليعلمني الأحكام.. ولم يأت ليعلمني الجغرافيا أو الكيمياء أو الطبيعة.**
 
 Orang-orang yang mengatakan bahwa Al-Qur’an tidak diturunkan sebagai kitab ilmu pengetahuan adalah benar. Sebab, Al-Qur’an diturunkan untuk mengajarkan kepadaku hukum-hukum agama, bukan untuk mengajarkan geografi, kimia, atau fisika.
 
+**وفي نفس الوقت عندما نقول إن القرآن ذكر لي معجزات لم يصل إلى بعضها العلم حتى الآن.. فهذا صحيح أيضا.**
+
 Pada saat yang sama, ketika kita mengatakan bahwa Al-Qur’an menyebutkan berbagai mukjizat yang sebagian di antaranya bahkan belum dicapai oleh ilmu pengetahuan hingga sekarang, pernyataan itu juga benar.
+
+**إن هذه المعجزات هي ما تنتهي إليه حقائق الكون.**
 
 Mukjizat-mukjizat tersebut berkaitan dengan kenyataan-kenyataan alam yang pada akhirnya akan dicapai oleh ilmu pengetahuan.
 
+**فالقرآن وإن لم يأت ليعلمني الطب مثلا.. إلا أنه يأتي فيمس قضية طبية يخبرني بدقائقها.. ولا يصل إليها علم الطب إلا بعد مئات السنين أو ألوف السنين.**
+
 Jadi, meskipun Al-Qur’an tidak diturunkan untuk mengajarkan ilmu kedokteran kepadaku, Al-Qur’an terkadang menyentuh suatu persoalan medis dan memberitahukan rincian-rinciannya, yang baru dapat dicapai oleh ilmu kedokteran setelah ratusan atau ribuan tahun.
+
+**يأتي في الجغرافيا مثلا ويمس قضية هامة لا نعرفها إلا بعد مئات السنين.. وكذلك في كل علوم الدنيا.**
 
 Demikian pula dalam bidang geografi. Al-Qur’an terkadang menyentuh suatu persoalan penting yang baru kita ketahui setelah ratusan tahun. Hal yang sama berlaku pada berbagai cabang ilmu pengetahuan dunia lainnya.
 
-Artinya, kenyataan-kenyataan yang pada akhirnya dicapai oleh ilmu pengetahuan merupakan persoalan-persoalan alam semesta ...
+**أي أن ما ينتهي إليه من الحقائق.. قضايا الكون الأساسية...**
 
-**[Kalimat berlanjut pada page_id 46.]**
-
----
-
-## Page_id 46
-
-**النص العربي**
-
-الاساسية ... الحقائق التي خلق على أساسها الكون يمسها القرآن على أنها حقائق علمية سواء وصلت إليها أنت بالعلم أم لم تصل..ولنبدأ باستعراض بعض من هذه الحقائق.
-الحقيقة الاولى: كروية الارض..واعتقد أنه في عهد النبي ﷺ لم يكن أحد من البشر يعرف شيئا عن كروية الارض..أو لم يكن ذلك قد وصل إلى علم أحد..وهنا يأتي القرآن ويقول (والارض مددناها) ويلاحظ دقة تعبير القرآن في ألفاظه..لقد اختار اللفظ الوحيد المناسب للعصر الذي نزل فيه والعصور القادمة فكلمة مددناها تعطى المعنى للاثنين معا.
-عندما يقول (والارض مددناها) أي بسطناها..لا تنشأ مشكلة لان الارض تظهر امام الناس منبسطة في ذلك الوقت..فإذا مر الزمن وثبت أن الارض كروية..نجد هذا اللفظ هو المناسب تماما الذي يصف لنا بدقة كروية الارض.
-ثم نتأمل قول الله تعالى (يكور الليل على النهار) ..لماذا استخدم الله ﷾ كلمة يكور..لماذا استخدم الله لفظ يكور..ولم يقل يبسط الليل والنهار..ما دامت الارض منبسطة..أو بغير الليل والنهار..أو أي لفظ آخر..انك لو جئت بشئ ولففته حول كرة..فتقول انك كورت هذا القماش مثلا..أي جعلته يأخذ شكل الكرة الملفوف حولها..وإذا أردت من انسان أن يصنع لك شيئا على شكل كرة..فتقول له خذ هذا وكوره..أي اصنعه على شكل كرة..ومعنى قول الله تعالى يكور الليل على النهار..أي يجعلهما يحيطان بالكرة الارضية..ومن اعجاز القرآن أن الليل والنهار مكوران حول الكرة الارضية في كل
-
-**Terjemahan Indonesia**
-
-... yaitu kenyataan-kenyataan mendasar yang menjadi landasan penciptaan alam semesta. Al-Qur’an menyentuh kenyataan-kenyataan tersebut sebagai fakta, baik manusia telah mencapainya melalui ilmu pengetahuan maupun belum.
-
-Marilah kita mulai meninjau sebagian dari kenyataan tersebut.
-
-**Fakta pertama: bumi berbentuk bulat.**
-
-Saya berpendapat bahwa pada masa Nabi ﷺ tidak seorang pun manusia mengetahui sesuatu tentang kebulatan bumi, atau setidaknya pengetahuan tersebut belum sampai kepada mereka.
-
-Di sinilah Al-Qur’an datang dan berfirman:
-
-“Dan bumi telah Kami hamparkan.”
-
-Kita perlu memperhatikan ketepatan ungkapan Al-Qur’an dalam memilih kata-katanya. Al-Qur’an memilih satu kata yang paling sesuai dengan zaman ketika ia diturunkan sekaligus dengan zaman-zaman yang akan datang. Kata *madadnāhā* (Kami hamparkan) memberikan makna yang sesuai bagi kedua keadaan tersebut.
-
-Ketika Allah berfirman, “Dan bumi telah Kami hamparkan,” yakni Kami bentangkan, tidak timbul persoalan. Sebab, pada masa itu bumi tampak terbentang di hadapan manusia.
-
-Namun, ketika waktu berlalu dan kebulatan bumi terbukti, kita mendapati bahwa kata tersebut tetap sangat tepat untuk menggambarkan kebulatan bumi.
-
-Selanjutnya, marilah kita merenungkan firman Allah Ta‘ala:
-
-“Dia menggulung malam di atas siang.”
-
-Mengapa Allah Yang Mahatinggi menggunakan kata *yukawwir* (menggulung)? Mengapa Allah menggunakan kata tersebut dan tidak mengatakan bahwa Dia membentangkan malam dan siang, jika bumi memang datar? Mengapa tidak menggunakan kata lain?
-
-Jika engkau mengambil sesuatu lalu membungkuskannya mengelilingi sebuah bola, engkau dapat mengatakan bahwa engkau telah menggulung kain tersebut, yakni membuat kain itu mengikuti bentuk bola yang dibungkusnya.
-
-Jika engkau meminta seseorang membuat sesuatu berbentuk bola, engkau dapat mengatakan kepadanya, “Ambillah benda ini dan bentuklah menjadi bola.”
-
-Makna firman Allah Ta‘ala, “Dia menggulung malam di atas siang,” adalah bahwa Allah menjadikan keduanya melingkupi bola bumi.
-
-Salah satu kemukjizatan Al-Qur’an adalah bahwa malam dan siang digulung mengelilingi bumi yang berbentuk bola pada setiap waktu.
-
----
-
-## Page_id 47
-
-**النص العربي**
-
-وقت..أي أن الله لم يقل يكور الليل ثم يكور النهار..ولكنه قال يكور الليل على النهار واستخدام كلمة (على) هنا تستحق وقفة..لتتصور مدى انطباقها على كروية الارض.. (يكور الليل والنهار) ومعناه انهما موجودان في نفس الوقت حول الكرة الارضية وهذا ما نبا به القرآن منذ أربعة عشر قرنا ولم يصل الى علم البشر الا في الفترة الاخيرة.
-وقضية كروية الارض مسها القرآن في أكثر من مكان..لماذا؟ لانها حقيقة كونية كبرى..ثم نتأمل بعد ذلك قوله ﷾ (ولا الليل سابق النهار) ما معنى
-الاية الكريمة ولا الليل سابق النهار..معناه أنه يرد عليهم في قضية في عصرهم ليصححها لهم..فهم يقولون ان النهار يسبق الليل..يبدأ اليوم بشروق الشمس وينتهي بغروبها، ثم يأتي بعد ذلك الليل، أي أن النهار يسبق الليل..فيأتي الله ﷾ ويقول (ولا الليل سابق النهار) ..ومن هنا فانه يرد على قولهم بأن النهار يسبق الليل قائلا لا..لا النهار يسبق الليل ولا الليل يسبق النهار..وهذا اعلان لهم بأن الارض كروية.
-وان الليل والنهار موجودان في وقت واحد على سطحها..فلو ان الارض مبسوطة فان الامر لا يخرج عن حالتين..الحالة الاولى..ان الله قد خلق الشمس مواجهة للارض المسطحة..وفي هذه الحالة يكون النهار موجودا أولا..ثم يغيب الله الشمس فيأتي الليل ثانيا..أو أنه خلق الشمس غير مواجهة لسطح الارض..وفي هذه الحالة يكون الليل موجودا أولا..ثم تطلع الشمس على السطح فيأتي النهار..لا يخرج الامر عن هذين الشيئين..فعندما يأتي الله ويقول (ولا الليل سابق النهار) أي أنه ينفى كلية ان النهار
-
-**Terjemahan Indonesia**
-
-Allah tidak mengatakan, “Dia menggulung malam, kemudian menggulung siang.” Akan tetapi, Allah berfirman, “Dia menggulung malam di atas siang.”
-
-Penggunaan kata “di atas” di sini patut direnungkan agar kita dapat membayangkan betapa tepatnya ungkapan tersebut dengan kebulatan bumi.
-
-“Dia menggulung malam dan siang” bermakna bahwa keduanya hadir pada waktu yang sama di sekeliling bumi. Inilah yang telah diberitakan Al-Qur’an sejak empat belas abad lalu, sedangkan manusia baru mengetahui hal tersebut pada masa belakangan.
-
-Persoalan kebulatan bumi telah disinggung Al-Qur’an di lebih dari satu tempat. Mengapa? Karena hal itu merupakan salah satu kenyataan besar tentang alam semesta.
-
-Selanjutnya, marilah kita merenungkan firman Allah Yang Mahatinggi:
-
-“Dan malam tidak mendahului siang.”
-
-Apa makna ayat yang mulia ini?
-
-Menurut pengarang, ayat tersebut menanggapi dan meluruskan suatu pemahaman yang berkembang pada masa itu. Mereka mengatakan bahwa siang mendahului malam. Hari dimulai dengan terbitnya matahari dan berakhir dengan terbenamnya matahari, kemudian malam datang. Dengan demikian, menurut pemahaman mereka, siang mendahului malam.
-
-Kemudian Allah Yang Mahatinggi berfirman, “Dan malam tidak mendahului siang.”
-
-Dengan demikian, Allah membantah anggapan bahwa siang mendahului malam. Allah menyatakan bahwa siang tidak mendahului malam dan malam pun tidak mendahului siang. Menurut pengarang, hal ini merupakan pemberitahuan bahwa bumi berbentuk bulat dan bahwa malam serta siang hadir secara bersamaan di permukaannya.
-
-Seandainya bumi berbentuk datar, persoalannya hanya memiliki dua kemungkinan.
-
-Kemungkinan pertama, Allah menciptakan matahari menghadap permukaan bumi yang datar. Dalam keadaan ini, siang akan ada terlebih dahulu. Kemudian Allah menyembunyikan matahari, lalu malam datang setelahnya.
-
-Kemungkinan kedua, Allah menciptakan matahari tidak menghadap permukaan bumi. Dalam keadaan ini, malam akan ada terlebih dahulu. Kemudian matahari terbit di atas permukaan bumi dan siang pun datang.
-
-Menurut pengarang, persoalannya tidak keluar dari dua kemungkinan tersebut.
-
-Ketika Allah berfirman, “Dan malam tidak mendahului siang,” Allah meniadakan secara mutlak kemungkinan bahwa siang mendahului malam ataupun malam mendahului siang.
+Artinya, kenyataan-kenyataan yang pada akhirnya dicapai oleh ilmu pengetahuan merupakan persoalan-persoalan mendasar tentang alam semesta...
 
 ---
 
