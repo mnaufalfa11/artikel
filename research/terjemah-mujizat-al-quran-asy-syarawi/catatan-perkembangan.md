@@ -77,3 +77,13 @@
 - Catatan penerjemah dan verifikasi dipisahkan dari teks bacaan, termasuk klaim biologi dan penafsiran ayat.
 - Status: format pasangan paragraf bagian ketiga selesai; belum merupakan verifikasi ilmiah atau penyuntingan final.
 - Langkah berikutnya: mengonversi bagian kedua `وشهدوا للقرآن وهم كافرون` (page_id 22–32) ke format yang sama.
+
+
+## 2026-12-29 — Penyusunan berkas pasangan Arab–Indonesia lintas bagian
+
+- Membuat `terjemahan/02-syahadah-al-quran-pasangan-paragraf.md` untuk page_id 22–32 berdasarkan teks Arab Maktabah Syamilah dan draf terjemahan yang sudah ada. Page_id 32 dilengkapi secara terpisah dari bacaan Syamilah satu halaman agar tidak terlewat.
+- Memperbarui `terjemahan/01-mujizat-al-quran-pasangan-paragraf.md` dengan page_id 15–21. Bagian pertama kini mencakup page_id 4–21.
+- Membuat `terjemahan/04-al-quran-dan-ilmu-pasangan-paragraf.md` untuk page_id 36–42.
+- Membuat dan melengkapi `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md` untuk page_id 43–80. Page_id 78–79 dicatat sebagai pengulangan pada data Syamilah; page_id 80 memuat kolofon.
+- Seluruh berkas di atas telah diperiksa ulang untuk memastikan tidak ada placeholder halaman yang tertinggal.
+- **Batas pekerjaan saat ini:** bagian kedua, keempat, dan kelima telah dipasangkan Arab–Indonesia per halaman, tetapi belum semuanya dipecah menjadi paragraf pendek yang diselaraskan satu per satu seperti format contoh page_id 4–14 dan 33–35. Karena itu, tahap rekonstruksi paragraf pendek dan verifikasi akhir masih terbuka.
