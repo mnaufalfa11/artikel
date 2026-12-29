@@ -1,6 +1,6 @@
 # Status dan Checklist
 
-**Status umum:** draf terjemahan bahasa Indonesia page_id 1–80 telah dibuat. Pengantar (page_id 1–3) sudah disajikan Arab–Indonesia. Untuk bagian pertama, berkas pasangan paragraf hasil rekonstruksi editorial tersedia untuk page_id 4–14. Bagian ketiga, page_id 33–35, juga telah dikonversi ke format pasangan paragraf Arab–Indonesia. Bagian pertama page_id 15–21 dan bagian kedua, keempat, serta kelima masih perlu dikonversi. Paragraf sengaja dipenggal pendek dan setiap teks Arab langsung diikuti terjemahan Indonesianya. Verifikasi isi dan penyuntingan final tetap terbuka.
+**Status umum:** draf terjemahan Indonesia page_id 1–80 tersedia. Berkas pasangan Arab–Indonesia kini tersedia untuk bagian pertama (page_id 4–21), kedua (22–32), ketiga (33–35), keempat (36–42), dan kelima (43–80). Berkas bagian kedua, keempat, dan kelima saat ini disusun per halaman sumber; belum seluruhnya direkonstruksi menjadi paragraf-paragraf pendek yang diselaraskan satu per satu. Bagian pertama page_id 4–14 dan bagian ketiga page_id 33–35 telah memiliki pemenggalan paragraf pendek. Verifikasi isi dan penyuntingan final tetap terbuka.
 
 **Objek:** معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi.  
 **Sumber:** Maktabah Syamilah, book ID 1120, author ID 17.
@@ -24,9 +24,10 @@
 - [x] Menambahkan teks Arab sumber dan terjemahan Indonesia pada berkas bagian pertama (page_id 4–21), dengan susunan per unit halaman.
 - [x] Membuat rekonstruksi paragraf pendek Arab–Indonesia untuk page_id 4–14 di `terjemahan/01-mujizat-al-quran-pasangan-paragraf.md`.
 - [x] Membuat rekonstruksi paragraf pendek Arab–Indonesia untuk page_id 33–35 di `terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md`.
-- [ ] Melanjutkan rekonstruksi paragraf pendek untuk page_id 15–21.
+- [ ] Memecah dan menyelaraskan pasangan paragraf pendek untuk page_id 15–21; saat ini sudah tersedia pasangan per halaman.
 - [x] Menerapkan format dwibahasa pada bagian ketiga (page_id 33–35), di `terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md`.
-- [ ] Menerapkan format dwibahasa pada bagian kedua, keempat, dan kelima.
+- [x] Membuat berkas dwibahasa per halaman untuk bagian kedua (page_id 22–32), keempat (36–42), dan kelima (43–80).
+- [ ] Memecah dan menyelaraskan pasangan paragraf pendek untuk bagian kedua, keempat, dan kelima.
 - [ ] Menyelesaikan satu sistem transliterasi dan penyuntingan konsistensi seluruh naskah.
 
 ## Tahap 3 — Penerjemahan draf
@@ -41,6 +42,7 @@
 
 ## Tahap 4 — Verifikasi
 - [ ] Membandingkan setiap paragraf terjemahan dengan teks Arab dan, bila mungkin, eksemplar cetak.
+- [ ] Memeriksa ulang penyelarasan Arab–Indonesia per paragraf pada berkas yang masih disusun per halaman.
 - [ ] Memeriksa seluruh ayat dan menyeragamkan terjemahannya.
 - [ ] Menakhrij hadis dan memverifikasi nukilan yang dinisbatkan kepada ulama.
 - [ ] Memeriksa konsistensi istilah dan transliterasi.
