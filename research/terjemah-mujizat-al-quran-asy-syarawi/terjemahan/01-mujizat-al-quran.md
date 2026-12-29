@@ -2,12 +2,22 @@
 
 **Judul Arab:** معجزة القرآن  
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
-**Sumber:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120, page_id 4–6.  
-**Cakupan berkas ini:** tiga halaman pertama bagian utama. Terjemahan akan dilanjutkan pada berkas ini secara bertahap sampai page_id 21.
+**Sumber:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120, page_id 4–21.
+
+**Catatan format:** teks Arab asli ditampilkan pada awal setiap unit halaman, lalu diikuti terjemahan Indonesia dari halaman tersebut. Syamilah menyajikan isi halaman sebagai aliran teks yang tidak selalu menandai batas paragraf cetak; karena itu, pemenggalan paragraf editorial perlu dibandingkan dengan eksemplar cetak bila tersedia.  
+**Cakupan berkas ini:** page_id 4–21.
 
 ## Terjemahan
 
 ### Page_id 4
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+معجزة القرآن
+هل يستطيع محمد ﵇ أن يتنبأ بنتيجة معركة حربية ستحدث بعد سبع أو ثماني سنين ... ويحدد من الذي سينتصر ... ومن الذي سيهزم..وما الذي يجعله يدخل في قضية غيب كهذه ... كيف يخبر الكفار..بما تخفيه صدورهم..ولم تهمس به شفاهم..ويقول لاعداء الاسلام ما سيقع لهم ... ويتحدث في قضايا الغيب..وماذا كان يمكن أن يحدث لقضية الايمان كله..لو لم يصدق القرآن في كل حرف قاله ولكن القائل هو الله والفاعل هو الله..القرآن هو كلام الله المنزل على رسوله سيدنا محمد ﷺ..والمتعبد بتلاوته..والمتحدي به..والقرآن يحمل أكثر من معجزة ... تحدى الله به العرب أولا ... ثم تحدى به الانس والجن..لم يتحد به الله الملائكة..لان الملائكة ليس لهم اختيارات ليعملوا بها..أي أنهم يفعلون ما يؤمرون به من الله فقط..ومن هنا فان القرآن يتحدى كل القوى المختارة أو التي لها اختيار..التي ميزها الله..بقدرة العقل والفكر والاختيار..وقبل أن نتحدث عن معجزة القرآن..يجب أن نحدد معنى كلمة معجزة..حين يأتي انسان ويقول أنه رسول من عند الله جاء ليبلغ بمنهجه..افنصدقه..أم أننا
+نطالبه باثبات ما يقول..اذن كان لابد أن تجئ مع كل رسول معجزة تثبت صدقه في رسالته وفي بلاغه من الله..وأن تكون المعجزة مما لا يستطيع أحد أن يأتي به..وأن
+
+**Terjemahan bahasa Indonesia**
 
 Mungkinkah Muhammad ﷺ meramalkan hasil suatu peperangan yang baru akan terjadi tujuh atau delapan tahun kemudian, sekaligus menentukan siapa yang akan menang dan siapa yang akan kalah? Apa yang membuat beliau berbicara tentang perkara gaib semacam itu? Bagaimana beliau dapat memberitahukan kepada orang-orang kafir apa yang tersembunyi di dalam dada mereka, sesuatu yang bahkan tidak dibisikkan oleh bibir mereka? Bagaimana beliau dapat menyampaikan kepada musuh-musuh Islam apa yang akan menimpa mereka, lalu berbicara mengenai berbagai perkara gaib?
 
@@ -23,6 +33,13 @@ Karena itu, setiap rasul harus disertai mukjizat yang membuktikan kebenarannya d
 
 ### Page_id 5
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+تكون أيضا مما نبغ فيه قومه..لماذا؟..حتى لا يقال أن الرسول قد تحدى قومه بأمر لا يعرفونه ولا موهبة لهم فيه..فالتحدي يجب أن يكون في أمر نبغ فيه القوم حتى يكون للتحدي قيمة..ولذلك نلاحظ في معجزة كل رسول أنها جاءت فيما نبغ فيه قومه..وانها جاءت لتهدم من يتخذونه الها من دون الله..فمثلا معجزة ابراهيم ﵇ جاءت في قوم يعبدون الاصنام..ويسجدون لها ويقدسونها..ولذلك عندما أرادوا احراق ابراهيم جاءوا به امام آلهتهم ليلقونه في النار..وكان المفروض ان هذه الالهة تنتقم لنفسها ممن حطمها إذا كانت تستطيع لنفسها نفعا أو ضرا..ولكنهم حين ألقوا بابراهيم الذي سفه معتقداتهم في النار لم تحرقه النار..وخذلتهم آلهتهم..على ان اختيار النار يمكن أن يكون له معنى آخر..فكم من الناس عبدوا النار في الماضي..حتى خلال هذه الفترة..تجد أن بعض الناس لا يزالون يتخذون النار الها مقدسا..ولكن معجزة ابراهيم ليست أن ينجو من النار..فلو
+أراد الله أن ينجيه من النار ما مكنهم من القاء القبض عليه..أو لنزلت الامطار لتطفئ النار..ولكن الله شاء أن تظل النار نارا متأججة..محرقة..مدمرة..وأن يؤخذ ابراهيم عيانا أمام كل الناس..ويرمى في النار..وهنا يعطل ناموس أو قانون احراقها (قلنا يا نار كونى بردا وسلاما على ابراهيم) ..
+
+**Terjemahan bahasa Indonesia**
+
 Mukjizat itu juga harus berkaitan dengan bidang yang menjadi keunggulan kaumnya. Mengapa demikian? Agar tidak dikatakan bahwa seorang rasul menantang kaumnya dengan sesuatu yang tidak mereka ketahui dan bukan bidang keahlian mereka. Tantangan harus diberikan dalam perkara yang memang dikuasai oleh kaum tersebut, sehingga tantangan itu memiliki bobot.
 
 Karena itu, kita melihat bahwa mukjizat setiap rasul hadir dalam bidang yang menjadi keunggulan kaumnya. Mukjizat itu juga datang untuk meruntuhkan apa yang mereka jadikan sesembahan selain Allah.
@@ -36,6 +53,14 @@ Namun, mukjizat Ibrahim bukan sekadar bahwa beliau selamat dari api. Seandainya 
 “Wahai api, jadilah dingin dan keselamatan bagi Ibrahim.”
 
 ### Page_id 6
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+لو أن ابراهيم نجا بأن هرب مثلا..لقالوا لو أمسكناه لاحرقناه..ولو نزلت الامطار لقالوا لو لم تنزل الامطار لاحرقناه..ولكن ابراهيم لم يهرب ... والامطار لم تنزل..والنار متأججة ... ولكنها لم تحرق ابراهيم..فكأن آلهتهم التي كانوا يزعمون أنها ينتقمون لها..ليست آلهة كما يزعمون ... انما هي أصنام لا تضر ولا تنفع..وكل شئ في هذا الكون خاضع لمشيئة الله..وارادة الله..عندما تقول (يا نار كونى بردا وسلاما) تتعطل خاصية الاحراق وتقف قوانين الكون عاجزة أمام قدرة الله..وتقف آلهتهم عاجزة على أن تقول: يا نار احرقي من حطمنا..وعيسى ﵇ جاء والقوم يعلمون الطب..فجاء لهم بمعجزة من جنس ما نبغوا فيه..فأبرأ الاكمه والابرص..وتسامى الى شئ آخر لم يصلوا هم إليه..فأحيا الموتى ... اذن فمعجزات الرسل هي خرق لنواميس أو قوانين الكون ... فالنار مع ابراهيم تتعطل خاصية احراقها..والماء مع موسى يفقد قوانينه..وقانون الماء هو الاستطراق..لا يكون عاليا في مكان ومنخفضا في مكان آخر..لابد أن يتساوى سطحه..فإذا ضرب موسى
+بعصاه البحر..انشق وأصبح كل فرق كالطود العظيم أي كالجبل العظيم يقف عاليا ليخرق قوانين الماء كلها..ولكن لماذا حدث هذا؟ لماذا انفلق البحر الى جزءين..وتعطلت كل قوانين الماء..لان موسى رد الامر الى الله..كيف؟..حينما تبع قوم فرعون قوم موسى..قال قوم موسى انا لمدركون..وهذا كلام واقعي..لان البحر أمامهم..وقوم فرعون وراءهم.
+والمسألة في قانون البشر واضحة لا تحتاج إلى بيان..ولكن موسى قال: كلا..
+
+**Terjemahan bahasa Indonesia**
 
 Seandainya Ibrahim selamat dengan cara melarikan diri, misalnya, mereka tentu akan berkata, “Seandainya kami berhasil menangkapnya, niscaya kami telah membakarnya.” Seandainya hujan turun, mereka akan berkata, “Seandainya hujan tidak turun, niscaya kami telah membakarnya.”
 
@@ -66,6 +91,13 @@ Bagaimana peristiwanya? Ketika kaum Fir‘aun mengejar kaum Musa, kaum Musa berk
 
 ### Page_id 7
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+وقالها بملء فيه..قالها وهو واثق تماما..لماذا؟..لانه لم يزعم أنه سينجو بأسباب البشر..لم يقل انني سأنجو لاننا سنصعد الى جبل كذا..أو سنعبر البحر بطريقة كذا..وانما قال: (كلا..ان معي ربي سيهدين) ... ونقل المسألة من قانون الانسان الى قدرة الله..وهنا قال الله (اضرب بعصاك البحر) ..فانفلق..معجزة القرآن وكيف تختلف على أنه يلاحظ أن معجزة القرآن تختلف عن معجزات الرسل السابقين..معجزات الرسل خرقت النواميس..وتحدت..وأثبتت أن الذي ج اءت على يديه رسول صادق من الله..ولكنها معجزات كونية..من رآها فقد آمن بها..ومن لم يرها صارت عنده خبرا..أن شاء صدقة وأن شاء لم يصدقه..ولو لم ترد في القرآن لكان من
+الممكن أن يقال أنها لم تحدث..اذن فالمعجزة الكونية المحسة ... أي التي يحس بها الانسان ويراها..تقع مرة واحدة..من رآها فقد آمن بها..ومن لم يرها تصبح خبرا بعد ذلك..ولكن معجزة النبي ﷺ معجزة عقلية باقية خالدة..يستطيع كل واحد أن يقول محمد رسول الله..وهذه معجزة وهي القرآن ... شئ آخر إذا نظرنا الى المعجزات السابقة..وجدنا هذه المعجزات فعل من أفعال الله..وفعل الله من الممكن أن ينتهى بعد أن يفعله الله، البحر انشق لموسى ثم عاد الى طبيعته ... النار لم تحرق ابراهيم ولكنها عادت الى
+
+**Terjemahan bahasa Indonesia**
+
 Musa mengucapkannya dengan lantang dan penuh keyakinan. Mengapa? Karena ia tidak mengklaim akan selamat dengan mengandalkan sebab-sebab manusiawi. Ia tidak berkata, “Aku akan selamat karena kita akan naik ke gunung tertentu,” atau, “Kita akan menyeberangi laut dengan cara tertentu.” Sebaliknya, ia berkata:
 
 “Sekali-kali tidak! Sesungguhnya Tuhanku bersamaku; Dia akan memberi petunjuk kepadaku.”
@@ -85,6 +117,15 @@ Akan tetapi, mukjizat Nabi ﷺ adalah mukjizat rasional yang tetap ada dan abadi
 Ada hal lain. Jika kita memperhatikan mukjizat-mukjizat terdahulu, kita akan mendapati bahwa mukjizat tersebut merupakan perbuatan Allah. Suatu perbuatan dapat berakhir setelah Allah melakukannya. Laut pernah terbelah untuk Musa, kemudian kembali seperti sediakala. Api tidak membakar Ibrahim, tetapi setelah itu kembali kepada sifatnya semula.
 
 ### Page_id 8
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+خاصيتها بعد ذلك ولكن معجزة النبي ﷺ صفة من صفات الله..وهي كلامه..والفعل باق بابقاء الفاعل له..والصفة باقية ببقاء الفاعل نفسه.
+ويلاحظ أيضا في معجزة القرآن..انها اختلفت عن معجزات الرسل اختلافا آخر..كان رسول كانت له معجزة..وله كتاب منهج..معجزة موسى العصا..ومنهجه التوراة..ومعجزة عيسى الطب..ومنهجه الانجيل..ولكن رسول الله ﷺ معجزته هي عين منهجه..ليظل المنهج محروسا بالمعجزة..وتظل المعجزة في المنهج..ومن هنا فقد كانت الكتب السابقة للقرآن داخلة في نطاق التكليف..بمعنى أن الله سبحانه
+وتعالى كان يكلف عباده بالمحافظة على الكتاب..أما القرآن فقد قال الله ﷾ عنه: (انا نحن نزلنا الذكر وانا له لحافظون) لماذا؟..أولا: لان القرآن معجزة..وكونه معجزة لابد أن يبقى بهذا النص وإلا ضاع الاعجاز..وثانيا: لان الله جرب عباده في الحفاظ على الكتب السابقة ... فنسوا حظا مما ذكروا به..والذي لم ينسوه كتموا بعضه..والذي لم يكتموه يلوون ألسنتهم به ويحرفونه عن موضعه..وهكذا نرى أنه كان هناك أكثر من نوع المسخ والنسيان والتحريف..ثم جاءوا بأشياء من عندهم وقالوا أنها من عند الله ليشتروا بها ثمنا قليلا.
+ومن هنا فان الله ﷾ قرر أن يحافظ على القرآن..ولو أخذنا خطين..خط تطبيق القرآن..والعمل بتعاليمه..وخط المحافظة على القرآن..نرى أن خط تطبيق القرآن كلما مر الزمن ضعف..وخط المحافظة على القرآن كلما مر الزمن أداد..لو كنا نطبق
+
+**Terjemahan bahasa Indonesia**
 
 Adapun mukjizat Nabi ﷺ merupakan salah satu sifat Allah, yaitu firman-Nya. Suatu perbuatan tetap berlangsung selama pelakunya mempertahankannya, sedangkan suatu sifat tetap ada selama Zat yang memiliki sifat itu tetap ada.
 
@@ -107,6 +148,13 @@ Karena itu, Allah Yang Mahatinggi menetapkan untuk menjaga Al-Qur’an.
 Jika kita membuat dua garis perkembangan, yaitu garis penerapan Al-Qur’an dan pengamalan ajaran-ajarannya, serta garis pemeliharaan Al-Qur’an, kita akan melihat bahwa semakin berlalunya waktu, penerapan Al-Qur’an semakin melemah, sedangkan pemeliharaan Al-Qur’an semakin meningkat. Seandainya kita menerapkan pedoman Al-Qur’an dengan benar, tentu keadaan tersebut akan menjadi sesuatu yang wajar. Akan tetapi, kelalaian kita terhadap ajaran Al-Qur’an sebagai pedoman perilaku dalam kehidupan tidak sejalan dengan semakin meningkatnya perhatian terhadap pemeliharaan Al-Qur’an.
 
 ### Page_id 9
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+المنهج تطبيقا سليما لكان هذا أمرا طبيعيا..ولكن غفلتنا عن تعاليم القرآن كسلوك في الحياة لا تتمشى مع ازدياد الحفاظ على القرآن..نجد القرآن في كل مكان..في كل منزل ومكتب وسياره ... حتى غير المسلم يحافظ على القرآن ويحمله..فنجد شخصا المانيا مثلا يفكر في أن يكتب القرآن في صفحة واحدة..بشكل جميل..فلماذا
+يفعل ذلك مع القرآن..قبل أن يفعله مع الكتب السماوية الاخرى..وما الذي يجعل دولة كاليابان وايطاليا تتفننان في طباعة المصحف بشكل جميل انيق..ان ذلك يحدث لان الله ﷾ يريد أن يدلل لنا على أنه يحفظ القرآن..وكلما ابتعدنا عن المنهج..ازددنا في حفظ القرآن والغناية به..ليدلل على أن الذي يحفظه هو الله..وليس القائمين على المنهج..معجزة القرآن للعالم كله فإذا حددنا هذه لعناصر الثلاثة التي تمتاز بها معجزة القرآن ... ننتقل بعد ذلك الى نقطة أخرى ... القرآن كلام الله المتعبد بتلاوته..جاء من جنس ما نبغ فيه العرب..القوم الذين نزل فيهم..قوم محمد ﷺ..عرفوا بالبلاغة والفصاحة..وحسن الاداء..وجمال المنطق..وسلالة التعبير..فيتحداهم القرآن في هذا..فلما سمعوه انبهروا..ولكن العناد أوقفهم ... قالوا ساحر..والرد هنا بسيط جدا..هل يملك المسحور اختيارا مع الساحر..إذا كان محمد ساحرا..فقد سحر الناس..فلماذا لم يسحركم أنتم حتى تتبعوه..ان المحسور لا يخشع للساحر بارادته..ولا يأتي ليقول
+
+**Terjemahan bahasa Indonesia**
 
 Kita mendapati Al-Qur’an berada di mana-mana: di setiap rumah, kantor, dan kendaraan. Bahkan, orang yang bukan Muslim pun ikut menjaga dan membawanya. Kita menemukan, misalnya, seseorang dari Jerman yang berpikir untuk menuliskan Al-Qur’an dalam satu halaman dengan bentuk yang indah.
 
@@ -138,6 +186,13 @@ Orang yang terkena sihir tidak tunduk kepada penyihir atas kehendaknya sendiri. 
 
 ### Page_id 10
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+له سأصدق هذا السحر..واكذب بها السحر..انما المسحور مسلوب الارادة أمام الساحر..فكونكم تقولون
+انه ساحر وأنتم لا تؤمنون به دليل على انكم كاذبون..ثم قالوا شاعر..محمد لم يقل الشعر في حياته..وأنتم تعرفون..فلماذا فجأة تتهمونه بالشعر ثم قالوا مجنون..هل المجنون يكون على خلق أنك لا تعرف ماذا سيفعل معك في الدقيقة التالية..فهل المجنون يكون على خلق عظيم كالنبي ﷺ ... الذي يعرفون خلقه جيدا..والذي كانوا يلقبونه قبل الرسالة بالامين..الذي حدث انهم انبهروا..ذهلوا..هم ملوك البلاغة والفصاحة واساطينها..فجاءهم كلام أعجزهم..وجدوا أنفسهم عاجزين..فتخبطوا..قالوا ساحر..قالوا مجنون..وقالوا أشياء لا تخضع لاي منطق..لانهم من قوة المفاجاة فقدوا الحجة والمنطق..والقرآن يواصل التحدي أن يأتوا بمثله..ثم يمعن في التحدي ليقول بعشر سور..ثم يمعن في التحدي ليقول سورة من مثله..كان هذا هو أول اعجاز للقرآن..معجزة تحدت القوم الذين نزل فيهم بما نبغوا فيه..ولكن التحدي في القرآن ومعجزاته ليست للعرب وحدهم..بل هي للعالم أجمع..ومن هنا فقد كان اعجاز القرآن اللغوي..هو تحديه للعرب فيما نبغوا فيه..ولكن التحدي لم يأت للعرب وحدهم..والقرآن جاء لكل الاجناس..وكل الالسنة..فأين التحدي..لغير العرب..ثم هذا الكتاب سيبقى الى أن تقوم الساعة..
+
+**Terjemahan bahasa Indonesia**
+
 Orang yang terkena sihir tidak akan datang kepada penyihir atas kehendaknya sendiri untuk berkata, “Aku akan mempercayai sihir ini dan mendustakan sihir yang lain.” Sebaliknya, orang yang terkena sihir kehilangan kehendak bebasnya di hadapan penyihir.
 
 Maka, ketika kalian mengatakan bahwa Muhammad adalah penyihir, sementara kalian sendiri tidak beriman kepadanya, hal itu menunjukkan bahwa tuduhan kalian tidak benar.
@@ -158,6 +213,14 @@ Kitab ini akan tetap ada hingga hari kiamat. Karena itu, ia harus memuat mukjiza
 
 ### Page_id 11
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+فلابد أنه يحمل معجزة للعالم في كل زمان ومكان.
+ومن هنا كانت هناك معجزات للقرآن..وقت نزوله وفي خلال فترة نزوله..وبعد نزوله..وهي مستمرة..حتى يومنا هذا..ستستمر الى قيام السعة لتظهر لنا آيات الله في الارض..القرآن مزق حواجز الغيب حينما جاء القرآن تحدى في أشياء كثيرة..أولها أنه مزق حواجز الغيب..مزق حواجز الزمان والمكان ... كيف ذلك..حواجز الغيب ثلاثة..أولها حاجز المكان..أي أن أشياء تحدث في نفس اللحظة..ولكن لا أعرف عنها شيئا..لانها تحدث في مكان..وأنا موجود في مكان آخر..ثم هناك حاجز الزمن الماضي..وهو شئ حجبه عني زمن مضى..فأنا لم أشهده..وحاجز المستقبل وهو ما سيحدث غدا..لان حاجز الزمان المستقبل قد حجب عني فلم أشهده..اذن فحواجز الغيب ثلاثة..حاجز المكان..وحاجز الزمن الماضي..وحاجز الزمن المستقبل..إذا قرأنا القرآن وجدنا أنه يمزق حاجز الزمن الماضي..فيخبرنا بما حدث للامم السابقة..ويروى لنا قصص الرسل السابقين..ويحكى لنا أشياء لم يكن أحد يعرفها
+..وعلى لسان من..على لسان نبي أمي..لا يقرأ ولا يكتب..يحكى إذا أسرار الماضي..ويتحدى الذين يكذبون..مزق له الله حجاب وحاجز الزمن الماضي..
+
+**Terjemahan bahasa Indonesia**
+
 Dari sini kita memahami bahwa Al-Qur’an memiliki berbagai kemukjizatan: pada saat diturunkan, selama proses penurunannya, dan setelah penurunannya. Kemukjizatan itu terus berlangsung hingga hari ini dan akan terus berlangsung sampai hari kiamat, untuk memperlihatkan kepada kita tanda-tanda kekuasaan Allah di bumi.
 
 ### Al-Qur’an Menyingkap Tabir Perkara Gaib
@@ -175,6 +238,13 @@ Jika kita membaca Al-Qur’an, kita akan mendapati bahwa Al-Qur’an menyingkap 
 Siapakah yang menyampaikan berita itu? Seorang nabi yang ummi, yang tidak membaca dan tidak menulis. Ia menceritakan rahasia masa lalu dan menantang orang-orang yang mendustakannya. Allah telah menyingkap baginya tabir masa lalu.
 
 ### Page_id 12
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+ويكفى أن تقرأ في القرآن.. (وما كنت وما كنت وما كنت) ..لتعرف كم أخبر الله رسوله بأنباء من غيب الماضي.. (وما كنت بجانب الغربي إذ قضينا الى موسى) .. (وما كنت لديهم إذ يلقون أقلامهم أيهم يكفل مريم) ..أي انك لم تكن هناك يا محمد..ولكن الله هو الذي أخبرك ومزق لك حجاب الزمن الماضي.. (وما كنت ثاويا في أهل مدين تتلو عليهم آياتنا..وما كنت بجانب الغربي إذ قضينا الى موسى الامر..وما كنت بجانب الطور إذ نادينا ولكن رحمة من ربك) ..وهكذا نرى أن القرآن مزق حجاب الزمن الماضي في أكثر من مناسبة ليخبر محمدا ﵇ بالاخبار الصحيحة عمن سبقوه من الرسل والانبياء ويصحح ما حرف من الكتب السماوية التي أنزلها الله وحرفها الرهبان والاحبار ... بل ان الاعجاز هنا جاء في تصحيح ما حدث من تحريف الكتب السماوية التي سبقت القرآن..وكان محمد ﷺ يتحدى بالقرآن أحبار اليهود ورهبان النصارى..ويقول لهم هذا من عند الله..في التوراة أو
+الانجيل..وهذا حرفتموه في التوراة أو الانجيل..ولم يكونوا يستطيعون أن يواجهوا هذا التحدي أن يردوا عليه..ذلك أن التحدي للقرآن في تمزيق حجاب الزمن الماضي..وصل إلى أدق أسرار الرسالات السماوية الماضية فصححها لهم..وبين ما حرفوه منها وما أخفوه..وتحداهم أن يكذبوا ما جاء في القرآن فلم يستطيعوا..ومن ذلك قوله تعالى في سورة مريم (ذلك عيسى ابن مريم قول الحق الذي فيه يمترون) ..
+
+**Terjemahan bahasa Indonesia**
 
 Cukuplah kita membaca ungkapan-ungkapan Al-Qur’an yang berbunyi, “Engkau tidak berada di sana ... engkau tidak berada di sana ... engkau tidak berada di sana ...” untuk mengetahui betapa banyak berita tentang perkara gaib masa lalu yang Allah sampaikan kepada Rasul-Nya.
 
@@ -213,6 +283,12 @@ Di antara ayat yang disebutkan dalam pembahasan ini adalah firman Allah dalam Su
 
 ### Page_id 13
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+ثم جاء الامر الثاني..فمزق الله حجاب المكان لمحمد ﵊..وجاء في أمر من أدق الامور وهو حديث النفس..وهنا وقبل أن نبدأ..أح ب أن نضع في أذهاننا جيدا أن القرآن هو كلام الله المتعبد بتلاوته..وأنه يبقى بلا تعديل ولا تغيير لا يجرؤ أحد على أن يمسه أو يحرقه..ومن هنا فإن هذا الكلام حجة على محمد ﵊ مأخوذة عليه..فإذا أخبر القرآن بشئ..واتضح أنه غير صحيح..كان ذلك هدما للدين كله..يأتي القرآن وقد بينت خطورة ما يقول.. (ويقولون في أنفسهم لولا يعذبنا الله) ما معنى هذا الكلام..معناه امعان في التحدي..فالقرآن هنا لا يقول لهم لقد هتكت حاجز الماضي..وأخبرتكم بأنباء الاولين..ولا يقول لهم سأهتك حاجز المكان وأخبركم بما يدور في بقعة قريبة لا ترونها بل يقول: سأهتك حاجز النفس..وأخبركم بما في أنفسكم..بما في داخل صدوركم..بما لم تهمس به شفاهكم..وكان يكفى لكى يكذبوا محمدا أن يقولوا لم تحدثنا أنفسنا بهذا..لو لم يقولوها بالفعل داخل أنفسهم لكان ذلك أكبر دليل لكي يكذبوا محمدا ويعلنوا أنه يقول كلاما غير صحيح..إذ فالقرآن في هتكه لحجاب المكان..دخل الى داخل النفس البشرية..والى داخل نفوس من..الى داخل نفوس غير المؤمنين الذين يهمهم هدم الاسلام..وقال في كلام متعبد بتلاوته لن يتغير ولا يتبدل..قال: (ألم تر الى الذين نهوا عن النجوى ثم يعودون لما نهوا عنه ويتناجون بالاثم والعدوان ومعصية الرسول وإذا جاءوا حيوك بما لم يحيك به الله ويقولون في أنفسهم لولا
+
+**Terjemahan bahasa Indonesia**
+
 Kemudian datang pembahasan kedua: Allah menyingkap tabir tempat bagi Muhammad ﷺ. Hal ini tampak dalam salah satu perkara yang paling halus, yaitu percakapan batin manusia.
 
 Sebelum melanjutkan, saya ingin menegaskan dalam pikiran kita bahwa Al-Qur’an adalah firman Allah yang membacanya bernilai ibadah. Al-Qur’an tetap terjaga tanpa penambahan maupun perubahan; tidak seorang pun berani mengubah atau menghapusnya. Karena itu, apa yang disampaikan Al-Qur’an merupakan hujah yang mengikat Muhammad ﷺ. Seandainya Al-Qur’an memberitakan sesuatu, lalu ternyata berita itu tidak benar, niscaya hal itu akan meruntuhkan seluruh agama.
@@ -234,6 +310,13 @@ Dalam firman yang dibaca sebagai ibadah dan tidak akan berubah atau berganti itu
 “Tidakkah engkau memperhatikan orang-orang yang telah dilarang mengadakan pembicaraan rahasia, kemudian mereka kembali melakukan apa yang telah dilarang kepada mereka? Mereka mengadakan pembicaraan rahasia untuk berbuat dosa, permusuhan, dan mendurhakai Rasul. Apabila mereka datang kepadamu, mereka mengucapkan salam dengan cara yang tidak ditetapkan Allah untukmu, dan mereka berkata dalam hati mereka, ‘Mengapa Allah tidak menyiksa kita atas apa yang kita katakan?’”
 
 ### Page_id 14
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+يعذبنا الله بما نقول حسبهم جهنم يصلونها فبئس المصير) ..صدق الله العظيم..قال ما يدور في أنفس غير المؤمنين..فهل هناك أكثر من هذا تحديا..لحجاب المكان..انه تحد فوق قدرة كل الاختراعات البشرية التي وصل إليها العلم الان لاختراق حجب المكان..بل ان التحدي ظهر في ما يحرص غير المؤمنين على اخفائه..فالانسان حين يحرص على اخفاء شئ..ويكون غير مؤمن..يأتي اليك فيحلف لك بأن هذا صحيح..وهو غير صحيح في نفسه فقط..ولكن حرصه في أن يخفيه على
+الناس يجعله مؤكد أنه صحيح بالحلف..ويأتي الله ﷾ فيجعل القرآن يمزق نفوس هؤلاء الناس..ويظهر ما فيها امعانا في التحدي..ويقول الله ﷾ (وسيحلفون بالله لو استطعنا لخرجنا معكم يهلكون أنفسهم والله يعلم أنهم لكاذبون) ..ويقول ﷾ (يحلفون لكم لترضوا عنهم فان ترضوا عنهم فان الله لا يرضى عن القوم الفاسقين) ..ويقول ﷾ (ويحلفون على الكذب وهم يعلمون) ..إذا فالقرآن هنا جاء لاناس غير مؤمنين..وهتك حاجز النفس بالنسبة لهم فأخرج ما في صدورهم وعراهم أمام الناس جميعا..وفضح كذبهم..ونشر على الدنيا كلها ما في صدورهم من كذب ورياء ونفاق..أي أنه أهانهم أمام المجتمع كله..ولو كان هذا غير صحيح لقال هؤلاء القوم اننا لم نكذب..اننا لصادقون..والكلام الذي
+
+**Terjemahan bahasa Indonesia**
 
 “Cukuplah bagi mereka Jahanam. Mereka akan memasukinya. Itulah seburuk-buruk tempat kembali.”
 
@@ -264,6 +347,13 @@ Dengan demikian, Al-Qur’an datang kepada orang-orang yang tidak beriman, menyi
 Seandainya berita tersebut tidak benar, tentu orang-orang itu akan berkata, “Kami tidak berdusta. Kami benar-benar jujur. Perkataan yang diklaim Muhammad berasal dari Allah itu tidak benar.”
 
 ### Page_id 15
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+يدعيه محمد بأنه يأتي من عند الله كلام غير صحيح..ولكن هؤلاء بهتوا من أن القرآن مزق حجاب نفوسهم فلم يستطيعوا ردا..وبهتوا لان الله أخرج ما في صدورهم..وعراهم أمام الناس جميعا..فلم يفعلوا شيئا أكثر من انهم تواروا بعد أن افتضحت حقيقتهم..ولو كان هذا القرآن من عند غير الله لما استطاع أن يصل الى داخل
+النفس البشرية..وهي من أدق أسرار الدنيا التي لم يستطع على أن يصل إليها حتى الان..فإذا بالقرآن يأتي متحديا بكلام متعبد به الى يوم القيامة لا يستطيع أحد تبديل حرف فيه ليكشف ما في داخل النفس..ويعرى ما تكتمه عن الناس جميعا..وما هي حريصة على كتمانه..حتى انها تحلف باسم الله كذبا ليصدقوها الناس..يأتي القرآن فيمزق هذا كله..أتريد اعجازا أكثر من ذلك..ثم بعد ذكل مزق القرآن حجاب المستقبل..كان لابد أن يكون الحديث عن المستقبل على عدة مراحل..المرحلة المعاصرة..لكي يعرف أصحاب الرسالة والمؤمنون وغير المؤمنين انه الحق..ومرحلة المستقبل البعيد لكي يعرف كل عصر من العصور التي ستأتي بعد نزول القرآن..أن هذا هو كتاب الله الحق..ومن هنا كان التحدي..بالنسبة للمعاصرين عن أحداث قريبة..وبالنسبة للعالم عن حقائق الكون كله..وهنا أحب أن أنبه الى شئ هام جدا هو استخدام حرف السين في القرآن..فحرف السين كما نعرف في اللغة العربية لا يستخدم الا بالنسبة لاحداث مستقبلة..والقرآن محفوظ ومتعبد به وبتلاوته..وسيظل محفوظا حتى يوم الساعة..ومعنى ذلك أنه لا يمكن تبديله أو تغييره أو انكاره من أحد من المتعبدين به..بل سيظل يتلى هكذا كما أنزل..إذا فأنباء القرآن بأحداث
+
+**Terjemahan bahasa Indonesia**
 
 Akan tetapi, mereka terdiam kebingungan karena Al-Qur’an telah menyingkap tabir jiwa mereka. Mereka tidak mampu memberikan bantahan. Mereka terkejut karena Allah telah mengeluarkan apa yang tersembunyi di dalam dada mereka dan membuka keadaan mereka di hadapan semua orang. Mereka tidak melakukan apa-apa selain menghindar setelah jati diri mereka terbongkar.
 
@@ -302,6 +392,13 @@ Karena itu, berita-berita Al-Qur’an tentang berbagai peristiwa ...
 
 ### Page_id 16
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+مستقبلة يسجل هذه الاحداث على قضية الايمان نفسها..ويطعن الدين في صميمه..خصوصا إذا تبين أن ما تنبأ به القرآن غير صحيح..ومن هنا فلابد أن يكون قائل القرآن متأكدا من أن هذا سيحدث في المستقبل..من من البشر يستطيع أن يتأكد ماذا سيحدث له بعد ساعة واحدة..فما بالك بعد أيام وسنوات..الجواب..لا أحد..ذلك ان قدرة البشر في صنع الاحداث محدودة..فقد حجب عنهم الزمن..وحجب عنهم المكان..فلو قلت مثلا أننى سأبنى عمارة في هذه البقعة بعد عام..أنا لا أضمن اننى سأعيش حتى الساعة القادمة..وبذلك لا أستطيع أن أحكم إذا كنت سأكون موجودا هناك أم لا..هذه واحدة..ثانيا قد تأتي الحكومة مثلا وتبنى مستشفى في هذا المكان..أو قد يقام في هذا المكان سوق أو شارع إذا فأنا لا أستطيع أن أجزم في شئ مادى سيحدث بعد فترة زمنية محدودة..ولكن الذي يستطيع أن يقول هذا يقينا هو الذي يملك القدرة..ومن هنا فانه يستطيع أن يقول يقينا أن هذا سيحدث بعد فترة من الزمن..والذي يملك ذلك هو الله ﷾..فإذا كان الحديث عما سيحدث بعد آلاف السنين فان ذلك فوق طاقة البشر جميعا..ولقد أنبأ القرآن بما سيحدث بعد أعوام قليلة..وبما سيحدث بعد آلاف السنين..فالذي قال هذا هو القادر العالم بأن ذلك سيحدث يقينا وهو الله ﷾..انظر الى قوله ﷾.. (سيهزم الجمع
+ويولون الدبر) ..لقد نزلت سورة القمر هذه في مكة والمسلمين قلة..واذلة..حتى أن عمر بن الخطاب قال: أي جمع هذا الذي سيهزم ونحن لا نستطيع أن نحمى أنفسنا وهكذا يتنبأ القرآن بأن الاسلام سينتصر..في مكة
+
+**Terjemahan bahasa Indonesia**
+
 Berita tentang peristiwa-peristiwa yang akan datang itu menyentuh langsung persoalan keimanan dan dapat mengguncang agama sampai ke dasarnya, terutama jika ternyata apa yang diramalkan Al-Qur’an tidak benar.
 
 Karena itu, pihak yang menyampaikan Al-Qur’an harus benar-benar mengetahui bahwa peristiwa tersebut akan terjadi pada masa depan. Siapakah manusia yang mampu memastikan apa yang akan terjadi pada dirinya satu jam mendatang? Apalagi jika yang dibicarakan adalah beberapa hari atau beberapa tahun kemudian?
@@ -325,6 +422,13 @@ Surah Al-Qamar ini turun di Makkah, ketika kaum Muslimin masih sedikit dan berad
 Dengan demikian, Al-Qur’an meramalkan bahwa Islam akan menang di Makkah.
 
 ### Page_id 17
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+.وأن هؤلاء الجمع الذين تجمعوا لمحاربة الاسلام في مكة سيهزمون ويولون الادبار..ويتنبأ بها متى..والمسلمون قلة..وأذلة..لا يستطيعون حماية أنفسهم..ويطلقها قضية..وهو على يقين من أن الله الذي قالها سيحققها..وبعد ذلك نجد عجبا..الوليد بن المغيرة العدو الالد للاسلام..والمشهور بكبربائه ومكابرته وعناده..يأتي القرآن ويقول هذا الانسان المكابر العنيد.. (سنسمه على الخرطوم) ..أي أنه سيقتل بضربة على أنفه..ويحدد موقع الضربة..وبعد ذلك يأتي في بدر..فتراه قد وسم على خرطومه..أي ضرب على أنفه..من الذي يستطيع أن يحدد موقع الضربة ومكانها..من الذي يستطيع أن يجزم..ماذا سيحدث بعد ساعة واحدة..احداث المستقبل وتحدى القرآن نأتي بعد ذلك الى آية أخرى..الرسول ﵊ يأتي فيقرأ.. (تبت يدا أبي لهب وتب ما أغنى عنه ماله وما كسب..سيصلى نارا ذات لهب وامرأته حمالة
+الحطب في جيدها حبل من مسد) ..هذا قرآن..وفي من..في عم الرسول..وفي من..في عدو الاسلام..ألم يكن أبو لهب يستطيع أن يحارب الاسلام بهذه الاية..ألم يكن يستطيع أن يستخدمها كسلاح ضد القرآن..ضد هذا الدين..قالت له الاية يا أبا لهب أنت ستموت كافرا..ستموت مشركا..وستعذب في النار..وكان يكفى أن يذهب أؤ لهب الى أي جماعة من المسلمين..ويقول أشهد
+
+**Terjemahan bahasa Indonesia**
 
 Al-Qur’an memberitakan bahwa kelompok orang yang berkumpul untuk memerangi Islam di Makkah itu akan dikalahkan dan berbalik mundur. Kapan berita itu disampaikan? Pada saat kaum Muslimin masih sedikit, lemah, dan tidak mampu melindungi diri mereka sendiri.
 
@@ -353,6 +457,13 @@ Ayat tersebut menyatakan kepadanya, “Wahai Abu Lahab, engkau akan mati dalam k
 Sebenarnya, cukup bagi Abu Lahab untuk mendatangi kelompok Muslim mana pun lalu berkata, “Aku bersaksi bahwa tidak ada tuhan selain Allah dan aku bersaksi bahwa Muhammad adalah utusan Allah.”
 
 ### Page_id 18
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+أن لا إله إلا الله وأشهد أن محمد رسول الله..يقولها نفاقا..يقولها رياءا..يقولها ثم يقف وسط القوم يقوم: أن محمدا قد أنبأكم انني سأموت كافرا..وقال ان هذا كلام مبلغ له من الله..وأنا أعلن اسلامي لاثبت لكم أن محمدا كاذب.. (لو كان أبو لهب يملك ذرة واحدة من الذكاء لفعل هذا..ولكن حتى هذا التفكير لم يجرؤ عقل أبي لهب على الوصول إليه..بل بقى كافرا مشركا..ومات وهو كافر..ولم يكن التنبؤ بأن أبا لهب سيموت كافرا..أمرا ممكنا..لان كثيرا من المشركين اهتدوا الى الاسلام كخالد بن الوليد وعمرو بن العاص وعمر بن الخطاب..وغيرهم..كانوا مشركين وأسلموا..فكيف أمكن التنبؤ بأن أبا لهب بالذات لن يسلم ولو نفاقا..وسيموت وهو كافر..المعجزة هنا أن القرآن قد أخبر بما سيقع من عدو..وتحداه في أمر اختياري..كان من الممكن أن
+يقوله ومع ذلك هناك يقين أن ذلك لن يحدث..لماذا..لان الذي قال هذا القرآن..يعلم أنه لن يأتي الى عقل أبي لهب تفكير يكذب به القرآن..هل هناك اعجاز أكثر من هذا..انتقل بعد هذا الى النقطة الثانية..وهي ماذا حمل القرآن لغير الحرب في عصره..ولغير العرب والدنيا كلها بعد عصره..أي ماذا حمل القرآن من أنباء نواميس الله في الارض وقوانينه..التي كانت غيبا على البشرية كلها في عصره وبعد عصره..هنا الامثلة كثيرة..والمجال لا يتسع لها كلها..ولكني سأحاول أن أبين عددا منها فيما يختص بالاعجاز في عصر القرآن لغير العرب..فقد كان هناك أمتان كبيرتان امبراطوريتان بجانب الجزيرة
+
+**Terjemahan bahasa Indonesia**
 
 Ia dapat mengucapkan kalimat itu dengan berpura-pura dan untuk mencari muka. Kemudian ia berdiri di tengah-tengah mereka dan berkata, “Muhammad telah memberitahukan kepada kalian bahwa aku akan mati dalam keadaan kafir. Ia mengatakan bahwa berita ini disampaikan kepadanya dari Allah. Sekarang aku menyatakan keislamanku untuk membuktikan kepada kalian bahwa Muhammad adalah pendusta.”
 
@@ -390,6 +501,14 @@ Pada masa itu terdapat dua bangsa besar dengan dua imperium besar di sekitar Jaz
 
 ### Page_id 19
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+العربية..هما الروم والفرس..الروم أمة مؤمنة..أهل كتاب..ولو أنهم لا يصدقون برسالة محمد الا أن هناك عندهم ايمانا بوجود الله.
+والقيم السماوية..والفرس كانوا أهل كفر والحاد في ذلك الوقت..لا يؤمنون بأي دين من الاديان..إذا فأيهما أقرب الى قلب المؤمنين..الروم باعتبارهم أهل كتاب..وأيهما أقرب الى قلب الملحدين والكفار..الفرس باعتبارهم مشركين وكفرة..قامت الحرب بين الدولتين..فهزم الروم وانتصر الفرس..وهنا فرح المشركون لان الكفر قد انتصر..وحزن المؤمنون
+لان نوعا من الايمان قد انهزم..هنا يتدخل الله ﷾ ليزيل عن المؤمنين هذا الحزن..فيقول في كلام محفوظ متعبد بتلاوته لن يجرؤ ولن يستطيع أحد أن يغير فيه..يقول: (الم غلبت الروم في أدنى الارض..وهم من بعد غلبهم سيغلبون في بضع سنين..له الامر من قبل ومن بعد ويومئذ يفرح المؤمنون بنصر الله..ينصر من يشاء وهو العزيز الرحيم) ..ثم يمضى القرآن ليمعن في التحدي.. (وعد الله لا يخلف الله وعده..ولكن أكثر الناس لا يعلمون) ما هذا..أيستطيع محمد ﷺ أن يتنبأ نتيجة معركة ستحدث بين الروم والفرس بعد بضع سنين..هل يستطيع قائد عسكري مهما بلغت قوته وعبقريته..ونبوغه أن يتنبأ بمصير معركة عسكرية بعد ساعدة واحدة من قيامها..فما بالك أن ذلك يأتي ويقول أنه بعد بضع سنين ستحدث معركة بين الفرس والروم وينتصر فيها الروم..هل أمن محمد ﷺ على نفسه أن يعيش بضع سنين ليشهد هذه المعركة..ولقد وصل الامر بأبي بكر ﵁..انه راهن على صحة ما جاء به القرآن..إذا فقد أصبحت
+
+**Terjemahan bahasa Indonesia**
+
 Dua imperium besar yang berada di sekitar Jazirah Arab adalah Romawi dan Persia.
 
 Bangsa Romawi merupakan kaum yang beriman dan termasuk ahli kitab. Meskipun mereka tidak membenarkan kerasulan Muhammad, mereka tetap memiliki keimanan kepada keberadaan Allah dan nilai-nilai samawi.
@@ -418,6 +537,13 @@ Bahkan, persoalan ini sampai membuat Abu Bakar radhiyallahu ‘anhu bertaruh unt
 
 ### Page_id 20
 
+**Teks Arab asli (Maktabah Syamilah)**
+
+قضية ايمانية كبرى..هذا هو القرآن..كلام الله..وأساس الايمان كله..يأتي ويخبر بحقيقة أرضية قريبة ستحدث لغير العرب..ويقول الكفار أن القرآن كاذب..فيقول المؤمنون ان هذا صدق..ويحدث رهان بين الاثنين..ماذا كان يمكن أن يحدث لو أنه لم تحدث معركة بين
+الروم والفرس..أو لو أنه حدثت معركة وهزم فيها الروم أكان بعد ذلك يصدق أي انسان القرآن أو يؤمن بالدين الجديد..ثم إذا كان القرآن من عند محمد فما الذي يجعله يدخل في قضية غيبية كهذه..لم يطلب منه أحد الدخول فيها أيضيع الدين من أجل مخاطرة لم يطلبها أحد..ولم يتحده فيها انسان..ولكن القائل هو الله..والفاعل هو الله..ومن هنا كان هذا الامر الذي نزل في القرآن يقينا سيحدث..لان قائله ليس عنده حجاب الزمان..وحجاب المكان..ولا أي حجاب وهو الذي يقول ما يفعل..ومن هنا حدثت الحرب..وانتصر الروم على الفرس فعلا..كما تنبأ القرآن..وهكذا تحدى القرآن للكفار وغير المسلمين في وقت نزوله..أي أنه لم يتحد العرب وحدهم..بل تحدى الكفار والمؤمنين من غير العرب..بأن أنبأهم بما سيحدث لهم قبل أن يحدث بسبع أو ثماني سنوات..تحداهم بهذا علهم يؤمنون..إذا انتهينا الى هذا نكون قد أثبتنا أن القرآن تحدى العرب وغير العرب في وقت نزوله..ولكننا قلنا أن القرآن ليس له زمان..وليس له مكان..وأنه سيظل حتى قيام الساعة..فكيف يمكن أن يتحدى الاجيال القادمة..لابد
+
+**Terjemahan bahasa Indonesia**
+
 Inilah Al-Qur’an, firman Allah dan landasan seluruh keimanan. Al-Qur’an datang memberitakan suatu kenyataan duniawi yang akan segera terjadi, berkaitan dengan bangsa-bangsa selain Arab.
 
 Orang-orang kafir mengatakan bahwa Al-Qur’an adalah dusta, sedangkan orang-orang beriman mengatakan bahwa berita itu benar. Perselisihan pun terjadi di antara kedua kelompok tersebut.
@@ -441,6 +567,13 @@ Jika kita telah sampai pada kesimpulan ini, berarti kita telah membuktikan bahwa
 Namun, sebelumnya telah kita katakan bahwa Al-Qur’an tidak terikat oleh zaman dan tidak pula oleh tempat, serta akan terus ada hingga hari kiamat. Lalu, bagaimana Al-Qur’an dapat menantang generasi-generasi yang datang kemudian?
 
 ### Page_id 21
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+أن يكون للقرآن معجزة دائمة..أن يعطى عطاء الكل جيل لم
+يعطه للاجيال السابقة..وقد كان..جاء في القرآن أشياء لو أن أحدا أخبر بها وقت نزوله..لا تهم الذين قالوها بالجنون..ولكنها جاءت للعصور القادمة..جاءت لتتحدى عبر الاجيال الى يومنا..والى الايام القادمة..
+
+**Terjemahan bahasa Indonesia**
 
 Al-Qur’an harus memiliki mukjizat yang terus-menerus, yang memberikan kepada setiap generasi suatu pemberian yang belum pernah diberikan kepada generasi sebelumnya.
 
