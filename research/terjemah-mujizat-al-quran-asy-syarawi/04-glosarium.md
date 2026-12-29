@@ -37,3 +37,10 @@ Glosarium hanya diisi berdasarkan istilah yang benar-benar ditemukan dalam teks 
 | تصديق | Pembenaran / penetapan | Definisi ilmu pada bagian Al-Qur’an dan ilmu | Istilah teknis logika/epistemologi; dibedakan dari taṣawwur. |
 | الغيث | Hujan | Pembahasan air dan kehidupan | Padanan kontekstual. |
 | المزن | Awan pembawa hujan | QS. Al-Waqi‘ah | Padanan kontekstual. |
+
+| المرسلات / الرسل | Para rasul | Pengutusan dan pengingat agama | Gunakan “rasul” untuk tunggal dan “para rasul” untuk jamak. |
+| ليلة القدر | Lailatulqadar / malam kemuliaan | Pembahasan Ramadan | Pertahankan nama istilah; jelaskan makna sesuai konteks. |
+| اللوح المحفوظ | Lauh Mahfuz | Pembahasan turunnya Al-Qur’an | Nama istilah teologis. |
+| التنزيل / الإنزال | Penurunan berangsur-angsur / penurunan | Pembahasan turunnya Al-Qur’an | Pembedaan sementara mengikuti konteks pengarang; perlu konsistensi verifikasi. |
+| الشفع / الوتر | Genap / ganjil | Malam-malam Ramadan | Istilah hitungan malam; perhatikan konteks awal dan akhir Ramadan. |
+| المقام المحمود | Kedudukan terpuji | Syafaat Nabi ﷺ | Istilah Qur’ani; rujukan QS. Al-Isra’ [17]: 79. |
