@@ -320,3 +320,5 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Memperbaiki contoh gambar pada `docs/panduan-memulai.md` yang sebelumnya menunjuk `assets/diagram.png` padahal berkas tersebut tidak tersedia.
 - Memeriksa 12 entri katalog: seluruh ID dan jalur berkas unik, semua berkas ditemukan, dan metadata frontmatter yang diwajibkan cocok dengan `articles/index.json`.
 - Pemeriksaan browser langsung belum dilakukan; validasi visual dan interaksi nyata masih tertunda.
+
+- Memperbarui `ROADMAP.md`: mencatat fondasi pengalaman membaca dan pencarian sidebar yang ternyata sudah diimplementasikan, tetapi masih menunggu audit/validasi.
