@@ -532,3 +532,16 @@ Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Sel
 - Kerangka proyek, checklist, pedoman terjemahan, peta teks, glosarium, verifikasi, dan dokumen kesinambungan sudah dibuat.
 - Belum ada teks yang diterjemahkan. Langkah berikutnya: baca muqaddimah dari Syamilah, periksa data bibliografi pada halaman awal, lalu mulai menerjemahkan.
 - Jangan tertukar dengan معجزات الرسول; proyek ini khusus معجزة القرآن.
+
+
+## Proyek terjemahan معجزة القرآن — posisi 2026-12-29
+
+- Repository: mnaufalfa11/artikel, branch main.
+- Folder: research/terjemah-mujizat-al-quran-asy-syarawi/.
+- Sumber: Maktabah Syamilah book_id 1120, author_id 17, satu jilid, 80 halaman katalog.
+- Draf terjemahan seluruh teks page_id 1–80 telah dibuat di enam file: 00-muqaddimah, 01-mujizat-al-quran, 02-syahadah-al-quran, 03-ayat-allah-di-bumi, 04-al-quran-dan-ilmu, 05-bumi-dihamparkan-dan-berbentuk-bulat.
+- Pendahuluan page_id 1–3 ditandatangani Ahmad Zain; jangan mengatribusikannya kepada asy-Sya‘rawi.
+- Page_id 78–79 berisi pengulangan redaksi; ditandai, tidak digandakan. Page_id 80 berisi kolofon `مطابع المختار الإسلامي دار السلام`; makna identitas Dar al-Salam belum pasti.
+- Status: draf terjemahan selesai, verifikasi dan penyuntingan belum selesai.
+- Langkah berikutnya: audit semua ayat dan terjemahannya; takhrij hadis/nukilan; verifikasi klaim ilmiah dan sejarah; periksa redaksi OCR dan bibliografi; lalu penyuntingan akhir.
+- Pembedaan wajib: proyek ini menerjemahkan معجزة القرآن, bukan معجزات الرسول.
