@@ -1,3 +1,11 @@
+---
+title: Nama Adalah Doa: Adab Memberi Nama Anak Menurut Sunnah
+category: Keluarga
+date: 2026-12-26
+author: Wawasan Keislaman
+tags: ["nama anak", "sunnah", "adab", "keluarga"]
+description: Panduan memberi nama anak menurut sunnah, disertai kutipan ulama dan rujukan Maktabah Syamilah.
+---
 # Nama Adalah Doa: Adab Memberi Nama Anak Menurut Sunnah
 
 *Artikel edukasi Islami untuk orang tua*
