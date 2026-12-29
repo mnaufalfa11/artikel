@@ -9,153 +9,165 @@
 
 ## Page_id 22
 
-**النص العربي**
+**وشهدوا للقرآن وهم كافرون**
 
-وشهدوا للقرآن وهم كافرون
+Mereka memberikan kesaksian tentang kebenaran Al-Qur’an, padahal mereka kafir.
 
-ان ظهور قانون الصدفة..ونظرية داروين..وان المادة خلقت قبل الروح..وكل ما نسمعه اليوم من تشكيك في الايمان في وجود الله ﷾..قد سجله القرآن..وانبانا به..وقال ان المضلين سيأتون ليقولوا لكم أكاذيب عن خلق السموات والارض..وعن قضية خلق الانسان..وإذا لم يكن الحديث عن الاجنة في القرآن..عن يقين كامل..فكان القرآن قد أعطى معه وسيلة هدمه..ذلك ان هذا الكتاب سيستمر الى يوم القيامة..فإذا جاء العلم عبر ألوف السنين وأثبت عدم صحة ما ذكره القرآن ضاعت قضية الايمان كله..ولكن القائل هو الله والفاعل هو الله..ان اعجاز القرآن لم يتوقف..ولن يتوقف..وإذا كان القرآن قد تحدى الكفار في عصر نزوله بأن انبأهم بما يدور داخل صدورهم..وأنبأهم بمصائرهم..فإنه
-يتحدى الكفار حتى في هذا الزمان..في هذا الوقت الذي نعيش فيه بل ويستخدمهم..في ماذا..في إثبات قضية الايمان..تماما كما استخدمهم وقت نزوله في اثبات قضية الايمان..ان هدف الكفار والمضلين عن سبيل الله هو انكار هذا الدين..وانكار وجود الله..ولكن القرآن جاء..وبعد أربعة عشر قرنا..ليستخدم الكفار في إثبات أن دين الله
+**إن ظهور قانون الصدفة.. ونظرية داروين.. وأن المادة خلقت قبل الروح.. وكل ما نسمعه اليوم من تشكيك في الإيمان وفي وجود الله ﷾.. قد سجله القرآن.. وأنبأنا به.**
 
-**Terjemahan Indonesia**
+Munculnya hukum kebetulan, teori Darwin, anggapan bahwa materi diciptakan sebelum ruh, serta berbagai keraguan terhadap keimanan dan keberadaan Allah yang kita dengar sekarang, semuanya telah dicatat dan diberitakan oleh Al-Qur’an.
 
-Munculnya hukum kebetulan, teori Darwin, anggapan bahwa materi diciptakan sebelum ruh, serta berbagai hal yang kita dengar pada masa sekarang berupa keraguan terhadap keimanan dan keberadaan Allah Yang Mahatinggi, semuanya telah dicatat oleh Al-Qur’an dan telah diberitakan kepada kita.
+**وقال إن المضلين سيأتون ليقولوا لكم أكاذيب عن خلق السماوات والأرض.. وعن قضية خلق الإنسان.**
 
-Al-Qur’an menyatakan bahwa orang-orang yang menyesatkan akan datang untuk menyampaikan berbagai kebohongan kepada kalian tentang penciptaan langit dan bumi serta tentang penciptaan manusia.
+Al-Qur’an juga memberitakan bahwa orang-orang yang menyesatkan akan datang menyampaikan kebohongan tentang penciptaan langit dan bumi serta penciptaan manusia.
 
-Seandainya pembicaraan Al-Qur’an mengenai embrio tidak didasarkan pada keyakinan yang pasti, tentu Al-Qur’an sekaligus telah memberikan sarana untuk meruntuhkan dirinya sendiri. Sebab, kitab ini akan terus ada hingga hari kiamat. Jika setelah ribuan tahun ilmu pengetahuan datang dan membuktikan bahwa apa yang disebutkan Al-Qur’an tidak benar, niscaya seluruh perkara keimanan akan runtuh.
+**وإذا لم يكن الحديث عن الأجنة في القرآن عن يقين كامل.. فكان القرآن قد أعطى معه وسيلة هدمه.**
+
+Seandainya pembicaraan Al-Qur’an tentang janin tidak didasarkan pada keyakinan yang sempurna, tentu Al-Qur’an telah memberikan sarana untuk meruntuhkan dirinya sendiri.
+
+**ذلك أن هذا الكتاب سيستمر إلى يوم القيامة.. فإذا جاء العلم عبر ألوف السنين وأثبت عدم صحة ما ذكره القرآن ضاعت قضية الإيمان كله.**
+
+Sebab, kitab ini akan terus ada hingga hari kiamat. Jika setelah ribuan tahun ilmu pengetahuan datang dan membuktikan bahwa keterangan Al-Qur’an tidak benar, niscaya seluruh perkara keimanan akan runtuh.
+
+**ولكن القائل هو الله والفاعل هو الله.**
 
 Akan tetapi, yang berfirman adalah Allah dan yang melakukan segala sesuatu adalah Allah.
 
-Kemukjizatan Al-Qur’an tidak pernah berhenti dan tidak akan pernah berhenti. Jika pada masa turunnya Al-Qur’an ia telah menantang orang-orang kafir dengan memberitahukan apa yang tersembunyi di dalam dada mereka dan memberitahukan nasib mereka, maka Al-Qur’an juga menantang orang-orang kafir pada zaman sekarang, pada masa yang sedang kita jalani ini. Bahkan, Al-Qur’an menggunakan mereka.
+**إن إعجاز القرآن لم يتوقف.. ولن يتوقف.**
 
-Untuk apa? Untuk membuktikan kebenaran keimanan. Persis sebagaimana Al-Qur’an menggunakan mereka pada masa turunnya untuk membuktikan kebenaran keimanan.
+Kemukjizatan Al-Qur’an tidak pernah berhenti dan tidak akan pernah berhenti.
 
-Tujuan orang-orang kafir dan orang-orang yang menyesatkan manusia dari jalan Allah adalah mengingkari agama ini dan mengingkari keberadaan Allah. Akan tetapi, Al-Qur’an datang, dan setelah empat belas abad, justru menggunakan orang-orang kafir untuk membuktikan bahwa agama Allah adalah benar dan bahwa kitab ini merupakan firman Allah yang diturunkan kepada Rasul-Nya, Muhammad ﷺ.
+**وإذا كان القرآن قد تحدى الكفار في عصر نزوله بأن أنبأهم بما يدور داخل صدورهم.. وأنبأهم بمصائرهم.. فإنه يتحدى الكفار حتى في هذا الزمان.. في هذا الوقت الذي نعيش فيه.**
+
+Jika pada masa turunnya Al-Qur’an telah menantang orang-orang kafir dengan memberitahukan apa yang tersembunyi di dalam dada mereka dan memberitahukan nasib mereka, maka Al-Qur’an juga menantang orang-orang kafir pada zaman sekarang, pada masa yang sedang kita jalani.
+
+**بل ويستخدمهم.. في ماذا؟ في إثبات قضية الإيمان.. تماما كما استخدمهم وقت نزوله في إثبات قضية الإيمان.**
+
+Bahkan, Al-Qur’an menggunakan mereka. Untuk apa? Untuk membuktikan kebenaran keimanan, sebagaimana Al-Qur’an menggunakan mereka pada masa turunnya untuk membuktikan kebenaran keimanan.
+
+**إن هدف الكفار والمضلين عن سبيل الله هو إنكار هذا الدين.. وإنكار وجود الله.**
+
+Tujuan orang-orang kafir dan orang-orang yang menyesatkan manusia dari jalan Allah adalah mengingkari agama ini dan mengingkari keberadaan Allah.
+
+**ولكن القرآن جاء.. وبعد أربعة عشر قرنا.. ليستخدم الكفار في إثبات أن دين الله حق.. وأن هذا الكتاب هو كلام الله المنزل على رسوله محمد ﷺ.**
+
+Akan tetapi, setelah empat belas abad, Al-Qur’an justru menggunakan orang-orang kafir untuk membuktikan bahwa agama Allah adalah benar dan bahwa kitab ini merupakan firman Allah yang diturunkan kepada Rasul-Nya, Muhammad ﷺ.
 
 ---
 
 ## Page_id 23
 
-**النص العربي**
-
-حق..وان هذا الكتاب هو كلام الله المنزل على رسوله محمد ﷺ..وهذا هو موضوعنا: عندما يقول الله ﷾ (ولكن أكثر الناس لا يعلمون) ..ويقول (يعلمون ظاهرا من الحياة الدنيا وهم عن الاخرة هم غافلون) ..يكون قد أعطاني أن الانسان يعلم ظاهرا عن الحياة في هذه الدنيا..ولكنه غافل عن أمر الاخرة..أي أن مدى علم الانسان..هو الحياة الدنيا..وان العلم نوعان..نوع مطروح لك لايجاد نشاطك فيه كما تريد..وبلا قيود ولا حدود..ونوع ليس لك الحرية في البحث فيه لانك لا تعلمه..وهذا النوع أفعل كذا..ولا تفعل كذا..تقرب إلى بكذا..وأترك كذا..هذه ليست اجتهاداتك أنت..لان المعبود هو الذي يقترح على العابد ما يعظمه به..والنقاش في شئ يجب أن يتم بين عقول متساوية أو متقاربة في القدرة..ومن منا يملك عقلا يقترب من قدرة الله تعالى..لا أحد..إذا
-فنحن نأخذ افعل ولا تفعل عن الله..وما شرحته لنا السنة..اما نشاطات الحياة الاخرى..وآيات الله في الكون..فالمطلوب أن أبحث فيها وأتأمل..وأصل الى حقائق انتفع بها..فإذا أردنا أن نحدد هذه الموضوعات..نجدها في القرآن..في قوله تعالى (ألم تر ان الله أنزل من السماء ماء فأخرجنا به ثمرات مختلفا ألوانها ومن الجبال جدد بيض وحمر مختلف ألوانها وغرابيب سود..ومن الناس والدواب والانعام مختلف ألوانه كذلك) وهكذا نرى أن الله ﷾ تكلم عن الجماد..وتكلم عن النبات..وتكلم عن الحيوان والانسان..ثم يقول الله ﷾ (انما يخشى الله من عباده العلماء) ..العلماء في ماذا..
-
-**Terjemahan Indonesia**
+**وهذا هو موضوعنا.**
 
 Inilah pembahasan kita.
 
-Ketika Allah berfirman, “Tetapi kebanyakan manusia tidak mengetahui,” dan berfirman, “Mereka hanya mengetahui yang lahir (tampak) dari kehidupan dunia, sedangkan terhadap kehidupan akhirat mereka lalai,” Allah telah menjelaskan kepadaku bahwa manusia hanya mengetahui perkara-perkara yang tampak dari kehidupan dunia ini, sementara mereka lalai terhadap urusan akhirat.
+**عندما يقول الله ﷾: ﴿وَلَكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ﴾.. ويقول: ﴿يَعْلَمُونَ ظَاهِرًا مِنَ الْحَيَاةِ الدُّنْيَا وَهُمْ عَنِ الْآخِرَةِ هُمْ غَافِلُونَ﴾..**
 
-Artinya, jangkauan pengetahuan manusia adalah kehidupan dunia. Pengetahuan itu terbagi menjadi dua jenis.
+Ketika Allah berfirman, “Tetapi kebanyakan manusia tidak mengetahui,” dan berfirman, “Mereka hanya mengetahui yang lahir (tampak) dari kehidupan dunia, sedangkan terhadap kehidupan akhirat mereka lalai,”
 
-Jenis pertama adalah bidang yang dibuka bagi manusia untuk mengembangkan aktivitas dan penelitiannya sesuai keinginannya, tanpa batasan dan tanpa hambatan.
+**يكون قد أعطاني أن الإنسان يعلم ظاهرا عن الحياة في هذه الدنيا.. ولكنه غافل عن أمر الآخرة.**
 
-Jenis kedua adalah perkara yang manusia tidak memiliki kebebasan untuk menelitinya dengan cara menentukan sendiri, karena manusia tidak mengetahui hakikatnya. Dalam perkara ini terdapat perintah: “Lakukanlah ini dan jangan lakukan itu; dekatkanlah diri kepada-Ku dengan ini dan tinggalkanlah itu.”
+Allah telah menjelaskan kepadaku bahwa manusia hanya mengetahui perkara-perkara yang tampak dari kehidupan dunia ini, sementara mereka lalai terhadap urusan akhirat.
+
+**أي أن مدى علم الإنسان.. هو الحياة الدنيا.**
+
+Artinya, jangkauan pengetahuan manusia adalah kehidupan dunia.
+
+**وأن العلم نوعان.. نوع مطروح لك لإيجاد نشاطك فيه كما تريد.. وبلا قيود ولا حدود.**
+
+Pengetahuan itu terbagi menjadi dua jenis. Jenis pertama adalah bidang yang dibuka bagi manusia untuk mengembangkan aktivitas dan penelitiannya sesuai keinginannya, tanpa batasan dan tanpa hambatan.
+
+**ونوع ليس لك الحرية في البحث فيه لأنك لا تعلمه.. وهذا النوع: افعل كذا.. ولا تفعل كذا.. تقرب إليَّ بكذا.. واترك كذا.**
+
+Jenis kedua adalah perkara yang manusia tidak memiliki kebebasan untuk menelitinya dengan menentukan sendiri, karena manusia tidak mengetahui hakikatnya. Dalam perkara ini terdapat perintah: “Lakukanlah ini dan jangan lakukan itu; dekatkanlah diri kepada-Ku dengan ini dan tinggalkanlah itu.”
+
+**هذه ليست اجتهاداتك أنت.. لأن المعبود هو الذي يقترح على العابد ما يعظمه به.**
 
 Hal-hal tersebut bukanlah hasil ijtihad manusia sendiri. Sebab, yang disembahlah yang menentukan bagi hamba bagaimana ia mengagungkan dan beribadah kepada-Nya.
 
+**والنقاش في شيء يجب أن يتم بين عقول متساوية أو متقاربة في القدرة.. ومن منا يملك عقلا يقترب من قدرة الله تعالى؟ لا أحد.**
+
 Pembahasan mengenai suatu perkara seharusnya berlangsung di antara akal-akal yang setara atau berdekatan kemampuannya. Siapakah di antara kita yang memiliki akal yang mendekati kemampuan Allah Ta‘ala? Tidak seorang pun.
+
+**إذا فنحن نأخذ افعل ولا تفعل عن الله.. وما شرحته لنا السنة.**
 
 Karena itu, kita menerima perintah “lakukan” dan “jangan lakukan” dari Allah, serta mengikuti penjelasan yang disampaikan oleh Sunnah kepada kita.
 
+**أما نشاطات الحياة الأخرى.. وآيات الله في الكون.. فالمطلوب أن أبحث فيها وأتأمل.. وأصل إلى حقائق أنتفع بها.**
+
 Adapun aktivitas kehidupan lainnya dan tanda-tanda kekuasaan Allah di alam semesta, manusia dituntut untuk menelitinya, merenungkannya, dan mencapai berbagai pengetahuan yang bermanfaat.
 
-Jika kita hendak menentukan bidang-bidang tersebut, kita akan menemukannya di dalam Al-Qur’an, dalam firman Allah:
+**فإذا أردنا أن نحدد هذه الموضوعات.. نجدها في القرآن.. في قوله تعالى: ﴿أَلَمْ تَرَ أَنَّ اللَّهَ أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجْنَا بِهِ ثَمَرَاتٍ مُخْتَلِفًا أَلْوَانُهَا وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ وَحُمْرٌ مُخْتَلِفٌ أَلْوَانُهَا وَغَرَابِيبُ سُودٌ ۝ وَمِنَ النَّاسِ وَالدَّوَابِّ وَالْأَنْعَامِ مُخْتَلِفٌ أَلْوَانُهُ كَذَلِكَ﴾.**
 
-“Tidakkah engkau melihat bahwa Allah menurunkan air dari langit, lalu dengan air itu Kami mengeluarkan berbagai buah-buahan yang beraneka warna? Dan di antara gunung-gunung terdapat garis-garis putih dan merah yang beraneka macam warnanya, serta ada pula yang hitam pekat. Demikian pula manusia, hewan melata, dan hewan ternak memiliki warna yang bermacam-macam.”
+Jika kita hendak menentukan bidang-bidang tersebut, kita akan menemukannya di dalam Al-Qur’an, dalam firman Allah: “Tidakkah engkau melihat bahwa Allah menurunkan air dari langit, lalu dengan air itu Kami mengeluarkan berbagai buah-buahan yang beraneka warna? Dan di antara gunung-gunung terdapat garis-garis putih dan merah yang beraneka macam warnanya, serta ada pula yang hitam pekat. Demikian pula manusia, hewan melata, dan hewan ternak memiliki warna yang bermacam-macam.”
 
-Dengan demikian, kita melihat bahwa Allah Yang Mahatinggi berbicara tentang benda mati, tumbuh-tumbuhan, hewan, dan manusia.
+**وهكذا نرى أن الله ﷾ تكلم عن الجماد.. وتكلم عن النبات.. وتكلم عن الحيوان والإنسان.**
 
-Kemudian Allah Yang Mahatinggi berfirman:
+Dengan demikian, kita melihat bahwa Allah berbicara tentang benda mati, tumbuh-tumbuhan, hewan, dan manusia.
 
-“Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.”
+**ثم يقول الله ﷾: ﴿إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ﴾.. العلماء في ماذا؟**
 
-Para ulama dalam bidang apa?
+Kemudian Allah berfirman, “Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.” Para ulama dalam bidang apa?
 
 ---
 
 ## Page_id 24
 
-**النص العربي**
-
-فيما يتعلق بخلق الله من الجماد والحيوان والنبات والانسان..ولذلك جاء الله ﷾ بالمتناقضات الموجودة في النوع الواحد..لو أنه جنس واحد لما وجد فيه متناقضات..انما قوله تعالى (ثمرات مختلفا ألوانها) كان يجب أن نلتفت إليها..ولماذا اختلفت ألوانها..وما هي العلاقة بين الالوان والطبيعة..مثلا حينما يتغذى النبات وجد من الدراسة أنه يتغذى بواسطة خاصية الانابيب الشعرية..وهنا نقف قليلا..هل هذه الانابيب الشعرية تميز..هل تستطيع التمييز..إذا جئنا بحوض..ووضعنا فيه سائلا مذابا فيه أصناف مختلفة..ثم جئنا بالانابيب العشرية..نجد أن الماء قد صعد في مستوى أعلى من مستوى الاناء..ولكن هل كل انبوبة ميزت عنصرا أخذته..أم أن كل انبوبة أخذت من جميع العناصر..وهي مذابة..لكن النبات ليس هكذا..اني أزرع الحنظل..بجانب القصب..فيخرج هذا حلوا..وهذا مرا..هذا يأخذ عناصره وهذا يأخذ عناصره من نفس التربة..إذا هناك اختيار..ومن هنا ظهر ما سمى بخاصية الانتخاب..والانتخاب معناه الاختيار بين بديلات..أي أنك تترك هذا وتأخذ هذا..ولذلك قال الله ﷾ (يسقى بماء واحد ونفضل بعضها على بعض في الاكل) ..لكن خاصية الانابيب الشعرية..تتعامل مع السائل كله..بلا تمييز..ومن هنا نعرف أن الخاصية شئ..واختيار النبات للعناصر الغذائية التي يريدها أو يحتاجها شئ آخر..نأتي بعد ذلك للجماد..يقول الله ﷾ (ومن الجبال جدد بيض وحمر مختلف ألوانها وغرابيب
-
-**Terjemahan Indonesia**
+**فيما يتعلق بخلق الله من الجماد والحيوان والنبات والإنسان.**
 
 Dalam perkara yang berkaitan dengan ciptaan Allah, baik benda mati, hewan, tumbuh-tumbuhan, maupun manusia.
 
+**ولذلك جاء الله ﷾ بالمتناقضات الموجودة في النوع الواحد.. لو أنه جنس واحد لما وجد فيه متناقضات.**
+
 Karena itu, Allah Yang Mahatinggi menunjukkan kepada kita berbagai perbedaan yang terdapat di dalam satu jenis makhluk. Seandainya semuanya benar-benar sama dalam satu jenis, tentu tidak akan ditemukan perbedaan-perbedaan tersebut.
+
+**إنما قوله تعالى: ﴿ثَمَرَاتٍ مُخْتَلِفًا أَلْوَانُهَا﴾ كان يجب أن نلتفت إليها.. ولماذا اختلفت ألوانها؟ وما هي العلاقة بين الألوان والطبيعة؟**
 
 Kita perlu memperhatikan firman Allah, “berbagai buah-buahan yang beraneka warna.” Mengapa warna buah-buahan itu berbeda-beda? Apa hubungan antara warna dan alam?
 
-Sebagai contoh, ketika tumbuhan memperoleh makanan, penelitian menemukan bahwa tumbuhan menyerapnya melalui sifat kapilaritas.
+**مثلا حينما يتغذى النبات وجد من الدراسة أنه يتغذى بواسطة خاصية الأنابيب الشعرية.**
+
+Sebagai contoh, penelitian menemukan bahwa tumbuhan menyerap makanan melalui sifat kapilaritas.
+
+**وهنا نقف قليلا.. هل هذه الأنابيب الشعرية تميز؟ هل تستطيع التمييز؟**
 
 Di sini kita berhenti sejenak. Apakah pembuluh-pembuluh kapiler itu mampu membedakan zat?
 
+**إذا جئنا بحوض.. ووضعنا فيه سائلا مذابا فيه أصناف مختلفة.. ثم جئنا بالأنابيب الشعرية.. نجد أن الماء قد صعد في مستوى أعلى من مستوى الإناء.**
+
 Seandainya kita mengambil sebuah wadah dan mengisinya dengan cairan yang di dalamnya terlarut berbagai macam unsur, kemudian kita memasukkan sejumlah pipa kapiler, kita akan mendapati bahwa air naik hingga mencapai ketinggian yang lebih tinggi daripada permukaan cairan di dalam wadah.
+
+**ولكن هل كل أنبوبة ميزت عنصرا أخذته.. أم أن كل أنبوبة أخذت من جميع العناصر.. وهي مذابة؟**
 
 Namun, apakah setiap pipa memilih satu unsur tertentu untuk diambil, ataukah setiap pipa mengambil seluruh unsur yang terlarut di dalam cairan tersebut?
 
-Tumbuhan tidak bekerja seperti itu.
+**لكن النبات ليس هكذا.. إني أزرع الحنظل بجانب القصب.. فيخرج هذا حلوا وهذا مرا.**
 
-Saya menanam tanaman labu pahit di samping tebu. Yang satu tumbuh dengan rasa manis, sedangkan yang lain tumbuh dengan rasa pahit. Masing-masing mengambil unsur yang dibutuhkannya dari tanah yang sama.
+Tumbuhan tidak bekerja seperti itu. Saya menanam tanaman labu pahit di samping tebu. Yang satu tumbuh dengan rasa manis, sedangkan yang lain tumbuh dengan rasa pahit.
 
-Dengan demikian, terdapat suatu proses pemilihan.
+**هذا يأخذ عناصره وهذا يأخذ عناصره من نفس التربة.. إذا هناك اختيار.**
+
+Masing-masing mengambil unsur yang dibutuhkannya dari tanah yang sama. Dengan demikian, terdapat suatu proses pemilihan.
+
+**ومن هنا ظهر ما سمي بخاصية الانتخاب.. والانتخاب معناه الاختيار بين بدائل.. أي أنك تترك هذا وتأخذ هذا.**
 
 Dari sinilah muncul apa yang disebut sebagai sifat seleksi. Seleksi berarti memilih di antara beberapa alternatif: meninggalkan yang satu dan mengambil yang lain.
 
-Karena itu, Allah Yang Mahatinggi berfirman:
+**ولذلك قال الله ﷾: ﴿يُسْقَى بِمَاءٍ وَاحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَى بَعْضٍ فِي الْأُكُلِ﴾.**
 
-“Disirami dengan air yang sama, tetapi Kami lebihkan sebagian tanaman itu atas sebagian yang lain dalam hal rasanya.”
+Karena itu, Allah berfirman, “Disirami dengan air yang sama, tetapi Kami lebihkan sebagian tanaman itu atas sebagian yang lain dalam hal rasanya.”
 
-Adapun sifat kapilaritas bekerja terhadap keseluruhan cairan tanpa membedakan unsur-unsurnya. Dari sini kita mengetahui bahwa sifat kapilaritas adalah satu hal, sedangkan pemilihan unsur hara oleh tumbuhan sesuai dengan apa yang diinginkan atau dibutuhkannya adalah hal yang lain.
+**لكن خاصية الأنابيب الشعرية.. تتعامل مع السائل كله.. بلا تمييز.**
 
-Selanjutnya kita beralih kepada benda mati. Allah berfirman:
+Adapun sifat kapilaritas bekerja terhadap keseluruhan cairan tanpa membedakan unsur-unsurnya.
 
-“Dan di antara gunung-gunung terdapat garis-garis putih dan merah yang beraneka macam warnanya, serta ada pula yang hitam pekat ...”
+**ومن هنا نعرف أن الخاصية شيء.. واختيار النبات للعناصر الغذائية التي يريدها أو يحتاجها شيء آخر.**
 
-**[Kalimat berlanjut pada page_id 25.]**
+Dari sini kita mengetahui bahwa sifat kapilaritas adalah satu hal, sedangkan pemilihan unsur hara oleh tumbuhan sesuai dengan apa yang diinginkan atau dibutuhkannya adalah hal yang lain.
 
----
+**نأتي بعد ذلك للجماد.. يقول الله ﷾: ﴿وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ وَحُمْرٌ مُخْتَلِفٌ أَلْوَانُهَا وَغَرَابِيبُ سُودٌ﴾.**
 
-## Page_id 25
-
-**النص العربي**
-
-سود) ..هذا علم الجماد..وهو علم الان فيه مجلدات..ثم بعد ذلك الانسان..اجناس الوجود كلها..ثم بعد ذلك قال الله (انما يخشى الله من عباده العلماء) ..العلماء في ماذا..بهذه كلها..إذا كلمة العلماء اطلقت على من
-يتفكر في خلق الله..سواء كان جمادا أو حيوانا أو نباتا..والذهن النشط يستطيع أن يصل الى هذه العلوم الارضية..بالملاحظة والتجربة..والدليل على ذلك انك إذا استعرضت تاريخ أي مخترع من المخترعات في الكون التي أراحت الناس..تجد أنها نتيجة لانسان قد لاحظ بدقة..ولم تمر عليه المسألة كباقي الناس والعلم مكانه المعمل والملاحظة والتجربة.
-نحن نتجاوز علم الارض ولكننا أحيانا نتجاوز موضوع العلم..موضع التجربة والمعمل..وذلك عندما أقول مثلا الروح قبل المادة..أو المادة قبل الروح..فهذا بحث في عنصري تكوين الانسان الذي لم نشهد خلقه..ولا نستطيع أن نجرى عليه تجربة..أن هذا يدخل في علم الله..فهو الذي خلق..وهو الذي يستطيع أن يقول لنا كيف تم الخلق..ولذلك يقول الله ﷾ (ما أشهدتهم خلق السموات والارض ولا خلق أنفسهم) ..إذا فهذه مسألة لا يمكن أن يصل فيها العلم البشري الى نتيجة..لماذا؟ لاننا لم نحضر التجربة..ولم نرها بالعين..ولا نستطيع أن تجربها أو نقوم بها..ولكن بالاذن سمعنا عن الله..وهذا أمر غيب عنا..وما دام الامر غيب عنا..فان الله الذي خلقني هو الذي يحدثني..كيف خلقت..أما أنا
-
-**Terjemahan Indonesia**
-
-“... dan hitam pekat.” Inilah pembahasan mengenai benda mati, suatu bidang ilmu yang pada masa sekarang telah dibahas dalam banyak jilid buku.
-
-Setelah itu, Allah berbicara tentang manusia dan berbagai jenis makhluk yang ada.
-
-Kemudian Allah berfirman, “Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.”
-
-Para ulama dalam bidang apa? Dalam seluruh bidang yang telah disebutkan tadi.
-
-Dengan demikian, kata *ulama* mencakup orang-orang yang memikirkan dan meneliti ciptaan Allah, baik benda mati, hewan, maupun tumbuh-tumbuhan.
-
-Pikiran yang aktif dapat mencapai berbagai pengetahuan duniawi melalui pengamatan dan eksperimen. Buktinya, jika kita menelusuri sejarah berbagai penemuan yang memudahkan kehidupan manusia, kita akan mendapati bahwa penemuan-penemuan itu merupakan hasil pengamatan seseorang yang dilakukan dengan teliti. Ia tidak melewatkan suatu persoalan begitu saja sebagaimana kebanyakan orang.
-
-Tempat ilmu pengetahuan adalah laboratorium, pengamatan, dan eksperimen.
-
-Kita dapat melampaui batas-batas ilmu pengetahuan duniawi, tetapi terkadang kita juga melampaui batas bidang yang memang menjadi objek ilmu pengetahuan dan eksperimen. Misalnya, ketika seseorang mengatakan bahwa ruh ada sebelum materi, atau materi ada sebelum ruh.
-
-Pembahasan seperti ini menyangkut dua unsur pembentuk manusia, yang proses penciptaannya tidak kita saksikan dan tidak dapat kita jadikan objek eksperimen.
-
-Perkara tersebut termasuk dalam ilmu Allah. Dialah yang menciptakan, dan Dialah yang mampu memberitahukan kepada kita bagaimana penciptaan itu berlangsung.
-
-Karena itu, Allah Yang Mahatinggi berfirman:
-
-“Aku tidak menghadirkan mereka untuk menyaksikan penciptaan langit dan bumi dan tidak pula penciptaan diri mereka sendiri.”
-
-Dengan demikian, persoalan ini tidak mungkin dicapai oleh ilmu pengetahuan manusia melalui suatu kesimpulan yang pasti. Mengapa? Karena kita tidak hadir ketika proses penciptaan itu berlangsung, tidak melihatnya dengan mata kepala sendiri, dan tidak mampu mengulang atau melakukan eksperimen atasnya.
-
-Namun, melalui wahyu, kita menerima berita dari Allah. Perkara ini termasuk sesuatu yang gaib bagi kita. Selama perkara itu gaib bagi kita, Allah yang telah menciptakan diri kita-lah yang memberitahukan bagaimana kita diciptakan.
+Selanjutnya kita beralih kepada benda mati. Allah berfirman, “Dan di antara gunung-gunung terdapat garis-garis putih dan merah yang beraneka macam warnanya, serta ada pula yang hitam pekat.”
 
 ---
 
