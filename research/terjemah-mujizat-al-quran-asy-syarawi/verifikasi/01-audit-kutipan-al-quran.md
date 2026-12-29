@@ -159,3 +159,21 @@ Teks kitab menampilkan `وَاللَّهُ يَعْلَمُ أَنَّهُمْ �
 - [ ] Membandingkan perbedaan At-Taubah 9:42 dan varian lainnya dengan eksemplar cetak.
 
 **Kesimpulan tambahan:** audit tidak boleh hanya mengandalkan tanda kurung ayat. Petikan dalam tanda kurung biasa pada bagian pertama juga memuat kutipan Al-Qur'an. Sebagian cocok, tetapi ditemukan satu perbedaan kata pada At-Taubah 9:42 yang perlu dicatat.
+
+
+## 7. Penelusuran ungkapan Qur'ani yang disebut tanpa tanda kutip
+
+Pemeriksaan terhadap kalimat pengantar seperti قال الله، يقول الله، dan قول الله menemukan sejumlah ungkapan yang bukan ditampilkan sebagai kutipan ayat lengkap, tetapi jelas merujuk pada redaksi Al-Qur'an.
+
+| Lokasi | Ungkapan dalam teks | Ayat pembanding | Keterangan |
+|---|---|---|---|
+| Bagian kedua, page_id 27 | `خلقتك من تراب` | Fatir 35:11; Ghafir 40:67; Ar-Rum 30:20 | Bentuk yang dipakai pengarang merupakan penyebutan makna dengan dhamir tunggal, bukan redaksi verbatim ayat-ayat yang menggunakan `خلقكم` atau `خلقكم من تراب`. |
+| Bagian kedua, page_id 27 | `من طين` | Al-An'am 6:2 | Potongan redaksi ayat yang sesuai. |
+| Bagian kedua, page_id 27 | `من حمأ مسنون` | Al-Hijr 15:26, 28, 33 | Potongan redaksi ayat yang sesuai; dalam ayat-ayat tersebut hadir dalam konteks `صلصال من حمإ مسنون`. |
+| Bagian kedua, page_id 27 | `من صلصال كالفخار` | Ar-Rahman 55:14 | Potongan redaksi ayat yang sesuai. |
+| Bagian kelima, page_id 59 | `خاتم النبيين` | Al-Ahzab 33:40 | Potongan dari frasa ayat `وَخَاتَمَ النَّبِيِّينَ`; pengarang memakainya sebagai sebutan, bukan kutipan kalimat lengkap. |
+| Bagian kelima, page_id 62 | `معيشة ضنكا` | Taha 20:124 | Potongan ayat yang sesuai; sebelumnya telah muncul dalam kutipan yang lebih panjang. |
+
+Tidak semua penyebutan seperti ini perlu diberi tanda kutip ayat. Dalam penyuntingan akhir, bedakan antara kutipan verbatim, potongan ayat, dan ungkapan yang hanya merujuk pada makna ayat. Jangan menambahkan tanda kutip mushaf pada parafrasa pengarang.
+
+**Status:** penelusuran ungkapan yang disebut tanpa tanda kutip telah dimulai pada bagian kedua dan kelima. Pemeriksaan sistematis untuk seluruh teks masih terbuka.
