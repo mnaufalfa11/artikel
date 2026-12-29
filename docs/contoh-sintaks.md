@@ -4,12 +4,12 @@ date: 2026-12-25
 author: Dokumentasi
 category: Referensi
 tags: [markdown, tabel, codeblock, gambar, sintaks]
-description: Demonstrasi komprehensif seluruh elemen Markdown yang didukung oleh Arsip Tutorial.
+description: Demonstrasi komprehensif seluruh elemen Markdown yang didukung oleh Situs Artikel.
 ---
 
 # Uji Coba Elemen Markdown
 
-Halaman ini mendemonstrasikan berbagai format elemen Markdown yang didukung oleh parser ringan bawaan Arsip Tutorial.
+Halaman ini mendemonstrasikan berbagai format elemen Markdown yang didukung oleh parser ringan bawaan Situs Artikel.
 
 ## 1. Gambar Relatif
 
