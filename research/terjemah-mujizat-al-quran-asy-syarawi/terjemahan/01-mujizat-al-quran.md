@@ -386,3 +386,73 @@ Pada masa itu terdapat dua bangsa besar dengan dua imperium besar di sekitar Jaz
 4. Uraian tentang Al-Walid bin al-Mughirah dan Perang Badar diterjemahkan sebagai argumentasi pengarang. Rincian sejarah dan identifikasi peristiwa perlu diperiksa tersendiri sebelum dijadikan keterangan historis dalam edisi akhir.
 5. Kisah hipotetis tentang Abu Lahab yang dapat berpura-pura masuk Islam merupakan ilustrasi argumentatif pengarang. Jangan mengubahnya menjadi laporan bahwa Abu Lahab pernah benar-benar melakukan tindakan tersebut.
 6. Nama tokoh pada bagian ini ditransliterasikan sebagai Al-Walid bin al-Mughirah, Abu Lahab, Khalid bin al-Walid, Amr bin al-Ash, dan Umar bin al-Khaththab. Konsistensi ejaan akan diperiksa pada penyuntingan akhir.
+
+
+### Page_id 19
+
+Dua imperium besar yang berada di sekitar Jazirah Arab adalah Romawi dan Persia.
+
+Bangsa Romawi merupakan kaum yang beriman dan termasuk ahli kitab. Meskipun mereka tidak membenarkan kerasulan Muhammad, mereka tetap memiliki keimanan kepada keberadaan Allah dan nilai-nilai samawi.
+
+Adapun bangsa Persia pada masa itu, menurut uraian pengarang, merupakan kaum yang kufur dan tidak beragama; mereka tidak beriman kepada agama apa pun.
+
+Lalu, siapakah yang lebih dekat di hati orang-orang beriman? Bangsa Romawi, karena mereka termasuk ahli kitab. Dan siapakah yang lebih dekat di hati orang-orang ateis dan kafir? Bangsa Persia, karena mereka dipandang sebagai kaum musyrik dan kafir.
+
+Peperangan pun terjadi antara kedua negara tersebut. Bangsa Romawi mengalami kekalahan, sedangkan bangsa Persia memperoleh kemenangan. Orang-orang musyrik pun bergembira karena kekufuran telah menang, sementara orang-orang beriman bersedih karena suatu kelompok yang memiliki keimanan telah dikalahkan.
+
+Pada saat itulah Allah Yang Mahatinggi menghilangkan kesedihan orang-orang beriman. Dalam firman yang terjaga dan dibaca sebagai ibadah, yang tidak akan berani dan tidak akan mampu diubah oleh siapa pun, Allah berfirman:
+
+“Alif Lam Mim. Bangsa Romawi telah dikalahkan, di negeri yang terdekat. Namun, setelah kekalahan itu, mereka akan menang dalam beberapa tahun lagi. Segala keputusan berada di tangan Allah, sebelum dan sesudahnya. Pada hari itu orang-orang beriman akan bergembira karena pertolongan Allah. Dia menolong siapa yang Dia kehendaki. Dialah Yang Mahaperkasa lagi Maha Penyayang.”
+
+Kemudian Al-Qur’an melanjutkan tantangannya:
+
+“Itulah janji Allah. Allah tidak akan menyalahi janji-Nya, tetapi kebanyakan manusia tidak mengetahui.”
+
+Apa maksudnya? Apakah Muhammad ﷺ mampu meramalkan hasil peperangan yang akan terjadi antara Romawi dan Persia beberapa tahun kemudian?
+
+Mampukah seorang panglima perang, setinggi apa pun kekuatan, kecerdasan, dan kejeniusannya, meramalkan hasil suatu peperangan bahkan satu jam sebelum perang itu dimulai? Apalagi jika seseorang menyatakan bahwa beberapa tahun kemudian akan terjadi peperangan antara Persia dan Romawi, dan Romawi akan keluar sebagai pemenang.
+
+Apakah Muhammad ﷺ dapat menjamin bahwa dirinya sendiri akan tetap hidup selama beberapa tahun hingga menyaksikan peperangan tersebut?
+
+Bahkan, persoalan ini sampai membuat Abu Bakar radhiyallahu ‘anhu bertaruh untuk membuktikan kebenaran berita yang disampaikan Al-Qur’an. Dengan demikian, perkara ini telah menjadi persoalan keimanan yang besar.
+
+### Page_id 20
+
+Inilah Al-Qur’an, firman Allah dan landasan seluruh keimanan. Al-Qur’an datang memberitakan suatu kenyataan duniawi yang akan segera terjadi, berkaitan dengan bangsa-bangsa selain Arab.
+
+Orang-orang kafir mengatakan bahwa Al-Qur’an adalah dusta, sedangkan orang-orang beriman mengatakan bahwa berita itu benar. Perselisihan pun terjadi di antara kedua kelompok tersebut.
+
+Apa yang mungkin terjadi seandainya peperangan antara Romawi dan Persia tidak terjadi? Atau seandainya peperangan itu terjadi, tetapi Romawi justru mengalami kekalahan? Apakah setelah itu masih ada orang yang akan mempercayai Al-Qur’an atau beriman kepada agama baru tersebut?
+
+Kemudian, jika Al-Qur’an berasal dari Muhammad sendiri, apa yang mendorong beliau memasuki persoalan gaib seperti ini? Tidak seorang pun memintanya untuk membicarakan hal tersebut. Apakah beliau akan mempertaruhkan agama ini demi suatu risiko yang tidak diminta oleh siapa pun dan tidak pula dijadikan tantangan oleh orang lain?
+
+Akan tetapi, yang berfirman adalah Allah dan yang melakukan segala sesuatu adalah Allah.
+
+Karena itu, perkara yang diberitakan dalam Al-Qur’an tersebut pasti akan terjadi. Sebab, Zat yang menyampaikan berita itu tidak terhalang oleh tabir waktu, tabir tempat, ataupun tabir apa pun. Dialah yang berfirman dan Dialah yang mewujudkan apa yang Dia kehendaki.
+
+Maka, peperangan itu benar-benar terjadi dan bangsa Romawi benar-benar menang atas bangsa Persia, sebagaimana yang telah diberitakan Al-Qur’an.
+
+Dengan demikian, Al-Qur’an menantang orang-orang kafir dan orang-orang yang bukan Muslim pada masa turunnya. Tantangannya tidak hanya ditujukan kepada bangsa Arab, tetapi juga kepada orang-orang kafir dan orang-orang beriman dari kalangan bangsa selain Arab. Al-Qur’an memberitahukan kepada mereka apa yang akan terjadi tujuh atau delapan tahun sebelum peristiwa itu terjadi.
+
+Al-Qur’an menantang mereka dengan berita tersebut agar mereka beriman.
+
+Jika kita telah sampai pada kesimpulan ini, berarti kita telah membuktikan bahwa Al-Qur’an menantang bangsa Arab dan bangsa-bangsa selain Arab pada masa turunnya.
+
+Namun, sebelumnya telah kita katakan bahwa Al-Qur’an tidak terikat oleh zaman dan tidak pula oleh tempat, serta akan terus ada hingga hari kiamat. Lalu, bagaimana Al-Qur’an dapat menantang generasi-generasi yang datang kemudian?
+
+### Page_id 21
+
+Al-Qur’an harus memiliki mukjizat yang terus-menerus, yang memberikan kepada setiap generasi suatu pemberian yang belum pernah diberikan kepada generasi sebelumnya.
+
+Dan hal itu benar-benar terjadi.
+
+Di dalam Al-Qur’an terdapat berbagai hal yang seandainya seseorang menyampaikannya pada masa turunnya Al-Qur’an, orang-orang yang mendengarnya mungkin akan menuduhnya gila. Akan tetapi, hal-hal tersebut hadir untuk generasi-generasi yang datang kemudian. Semua itu datang untuk menjadi tantangan lintas generasi hingga masa kita sekarang dan masa-masa yang akan datang.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `الم غلبت الروم ...` adalah QS. Ar-Rum [30]: 1–5. Terjemahan ayat perlu diselaraskan pada tahap akhir dengan satu edisi terjemahan Al-Qur’an Indonesia yang dipilih.
+2. Frasa `في أدنى الأرض` diterjemahkan mengikuti redaksi ayat sebagai “di negeri yang terdekat”. Perdebatan makna geografis frasa ini tidak dibahas di dalam tubuh terjemahan.
+3. Keterangan pengarang bahwa bangsa Persia saat itu tidak beriman kepada agama apa pun merupakan generalisasi yang memerlukan pemeriksaan historis. Terjemahan mempertahankan pernyataan pengarang, bukan mengesahkannya sebagai kesimpulan sejarah.
+4. Peristiwa perang Romawi-Persia dan taruhan Abu Bakar disebut oleh pengarang sebagai bagian dari argumentasinya. Detail kronologi dan riwayat taruhan perlu ditelusuri secara terpisah jika kelak disertakan dalam catatan ilmiah.
+5. Pengarang menyebut rentang tujuh atau delapan tahun. Ayat menggunakan ungkapan `بضع سنين`; jangan mengubahnya menjadi angka pasti tanpa menjelaskan bahwa angka tersebut merupakan keterangan dalam uraian pengarang.
+6. Bagian utama dengan judul `معجزة القرآن` pada daftar isi dimulai di page_id 4 dan bagian berikutnya dimulai di page_id 22. Dengan demikian, bagian ini berakhir pada page_id 21.
