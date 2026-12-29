@@ -9,12 +9,12 @@ Dokumen ini menjadi sumber konteks utama untuk melanjutkan pengembangan proyek d
 - **Branch utama:** `main`
 - **Situs GitHub Pages:** https://mnaufalfa11.github.io/artikel/
 - **Bahasa utama:** Indonesia
-- **Jenis situs:** situs statis untuk membaca artikel dan tutorial berbasis Markdown.
+- **Jenis situs:** situs statis untuk membaca tulisan keislaman dan dokumentasi teknis berbasis Markdown.
 - **Build:** saat ini tidak memerlukan proses build.
 
 ## Tujuan
 
-Menggabungkan tulisan keislaman dan tutorial teknis dalam satu situs bernama **Artikel**. Situs harus sederhana, nyaman dibaca, mudah dikelola, dan tetap ringan pada perangkat seluler.
+Menggabungkan tulisan keislaman dan dokumentasi teknis dalam satu situs bernama **Artikel**. Situs harus sederhana, nyaman dibaca, mudah dikelola, dan tetap ringan pada perangkat seluler.
 
 Konten artikel disimpan sebagai berkas Markdown. Daftar artikel dan metadata dikelola melalui `articles/index.json`.
 
