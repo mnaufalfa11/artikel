@@ -108,3 +108,10 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Temuan yang dikonfirmasi: kolom prosa desktop tidak dibatasi terpisah dari kontainer 1040px; target sentuh menu ponsel diperkirakan 37–38px; CSS masih memiliki selector lama/override; RTL otomatis baru diterapkan pada blockquote Arab.
 - Ukuran isi artikel ponsel sekitar 15.7px / line-height 1.72 masih wajar. Beranda ringkas tetap sesuai keputusan.
 - Tidak ada kode UI yang diubah. Rincian tercatat pada docs/audit-ui-2026-12-29.md.
+## Pembenahan tampilan (2026-12-29)
+- Lebar kolom prosa dibatasi 780px, wadah artikel 820px; target sentuh header minimal 44px; tinggi header/offset heading diselaraskan.
+- Menu header menandai halaman aktif dengan aria-current.
+- Parser menerapkan RTL pada paragraf, item daftar, dan sel tabel dengan teks Arab dominan; teks campuran yang didominasi Latin tidak dipaksa RTL.
+- Versi aset: style.css?v=6 dan app.js?v=7.
+- Commit kode: style.css d4045878e71406b8da1af24e52d0269a0133507f; app.js ceb70bfbeaf981a88908188f0b202ae12d0e5d5e dan 750a6e7246e2646a75da016e5ded6934857f9b87; index.html 7928e6382751cdc99eca6251110bb53c4812e2da.
+- Sumber GitHub terbaru sudah memuat perbaikan, tetapi GitHub Pages masih mengembalikan CSS lama saat pemeriksaan terakhir. Validasi visual publik masih menunggu pembaruan deployment/cache.
