@@ -714,3 +714,116 @@ Sebelum risalah Muhammad ﷺ, langit tidak menuntut para rasul selain sekadar me
 5. Klaim statistik mengenai Swedia, bunuh diri, dan penyakit saraf/kejiwaan adalah keterangan pengarang yang tidak disertai sumber dalam teks. Data tersebut harus diverifikasi berdasarkan tahun dan indikator statistik sebelum dicantumkan sebagai fakta dalam edisi ilmiah.
 6. Perbandingan siswa rajin dan tidak rajin merupakan ilustrasi moral pengarang. Pertahankan sebagai argumen retoris, bukan data pendidikan.
 7. Kalimat terakhir page_id 63 belum lengkap dan berlanjut ke page_id 64.
+
+
+### Page_id 64
+
+... orang-orang yang melanggar perintah Allah.
+
+Allah telah menyebutkan hal ini di dalam Al-Qur’an. Di antara mereka ada yang Kami tenggelamkan, ada yang Kami benamkan ke dalam bumi, dan ada pula yang ditimpa suara keras yang membinasakan.
+
+Pada masa umat-umat terdahulu, langitlah yang menghukum orang-orang yang durhaka, sedangkan tugas para rasul adalah menyampaikan risalah.
+
+Namun, pada masa Rasulullah ﷺ, Allah menjadikan agama Islam berada dalam perlindungan-Nya, dan Allah-lah yang menangani orang-orang yang melanggar ajaran-Nya.
+
+Orang yang melanggar ajaran Allah akan mengalami kehidupan yang sempit di dunia, selain azab di akhirat.
+
+Karena itu, risalah Muhammad ﷺ merupakan rahmat bagi seluruh alam, baik bagi orang-orang kafir maupun orang-orang beriman.
+
+Allah tidak segera menurunkan azab kepada mereka di dunia sebagaimana azab yang dahulu disegerakan kepada orang-orang yang menentang para rasul pada umat-umat terdahulu. Mereka diberi kesempatan untuk bertobat.
+
+Allah berfirman:
+
+“Allah tidak akan menyiksa mereka selama engkau (Muhammad) berada di tengah-tengah mereka. Dan Allah tidak akan menyiksa mereka selama mereka memohon ampun.”
+
+Dengan demikian, Allah telah mengutus Nabi-Nya sebagai rahmat bagi seluruh dunia, tanpa membedakan orang beriman dan orang yang tidak beriman. Risalah itu menjadi rahmat yang melindungi mereka dari azab Allah di dunia dan membuka di hadapan mereka pintu-pintu tobat dari berbagai kemaksiatan, sehingga Allah mengampuni mereka di akhirat.
+
+Inilah makna ayat yang mulia:
+
+“Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
+
+### Lailatulqadar
+
+### Page_id 65
+
+Lailatulqadar adalah malam ketika Al-Qur’an diturunkan.
+
+Al-Qur’an bersifat azali karena merupakan sifat Allah Yang Mahatinggi. Karena itu, pada malam tersebut Al-Qur’an diturunkan dari Lauh Mahfuz ke langit dunia untuk memulai pelaksanaan tugasnya melalui perintah dan larangan.
+
+Jika kita memperhatikan perbedaan antara tahun kamariah dan tahun syamsiah, kita akan mendapati bahwa Lailatulqadar bergerak melewati seluruh musim dalam setahun.
+
+Bulan Ramadan terkadang datang pada musim semi, musim gugur, musim panas, dan musim dingin. Artinya, Ramadan berputar melalui seluruh musim dalam setahun.
+
+Tidak ada bulan dalam kalender syamsiah yang tidak pernah dilewati oleh Ramadan atau sebagian bulan Ramadan. Seiring berjalannya waktu, Lailatulqadar pun akan melewati seluruh bagian tahun.
+
+Pemilihan waktu malam memiliki alasan tersendiri, karena malam merupakan waktu ketika ibadah dapat dilakukan dengan lebih khusyuk kepada Allah semata. Pada malam hari terdapat ketenangan dan kejernihan, serta ketulusan dalam mengungkapkan diri.
+
+Orang yang beribadah kepada Allah demi mencari pujian manusia tidak akan mampu melaksanakan ibadah malam. Orang yang ingin dikenal sebagai orang saleh karena riya atau kemunafikan juga tidak akan mampu melaksanakan ibadah malam.
+
+Orang yang melaksanakan ibadah malam adalah orang yang tunduk dan khusyuk kepada Allah Yang Mahatinggi serta beriman kepada-Nya.
+
+Ketika Allah memilih suatu waktu, tempat, atau seseorang untuk dianugerahi karunia-Nya dan dipilih untuk mengemban risalah atau menyampaikan pedoman-Nya kepada makhluk, pilihan tersebut merupakan kebaikan bagi seluruh umat manusia.
+
+Pemilihan Makkah sebagai tempat berdirinya Baitullah al-Haram, misalnya, sekaligus merupakan kemuliaan bagi seluruh dunia. Orang-orang dari berbagai penjuru dunia datang ke sana untuk berhaji, melaksanakan manasik, bertobat kepada Allah, memohon ampun kepada-Nya, lalu kembali ke negeri masing-masing dalam keadaan diampuni dosa-dosanya.
+
+### Page_id 66
+
+Dengan demikian, kebaikan tersebut tidak hanya terbatas bagi Makkah, tetapi meluas sehingga mencakup rahmat Allah bagi seluruh alam.
+
+Rasulullah ﷺ diutus sebagai rahmat bagi seluruh alam. Kita semua berdoa agar beliau dianugerahi kemuliaan dan kedudukan yang terpuji.
+
+Sesungguhnya, ketika kita berdoa untuk beliau, kita juga berdoa untuk diri kita sendiri. Sebab, melalui kedudukan terpuji yang akan beliau tempati pada hari kiamat, beliau akan memberikan syafaat kepada kita semua. Dengan demikian, kebaikan dan rahmat akan sampai kepada kita melalui beliau.
+
+Demikian pula pemilihan Lailatulqadar. Malam itu dipilih agar karunia dan rahmat Allah meliputi seluruh dunia.
+
+Agar dapat menjalani kehidupan dunia dengan aman, jiwa manusia harus terbebas dari beberapa hal.
+
+Pertama, rasa takut. Rasa takut biasanya muncul karena sesuatu yang diketahui.
+
+Kedua, kegelisahan dan kesedihan yang masuk ke dalam hati. Hal ini dapat muncul karena sesuatu yang tidak diketahui atau tidak dapat dipastikan.
+
+Ketiga, tipu daya, yaitu ketika orang lain merencanakan sesuatu untuk mencelakakanmu.
+
+Lailatulqadar merupakan malam keselamatan dan keamanan, karena malam itu mengingatkan kita kepada Al-Qur’an. Jika kita mengikutinya, Al-Qur’an akan menghilangkan rasa takut, kegelisahan, dan kesedihan dari diri kita.
+
+Imam Ja‘far ash-Shadiq pernah berkata:
+
+“Aku heran kepada orang yang merasa takut: mengapa ia tidak segera berlindung kepada firman Allah, ‘Cukuplah Allah menjadi penolong kami dan Allah adalah sebaik-baik pelindung’?”
+
+Sebab, setelah itu Allah berfirman:
+
+“Maka mereka kembali dengan nikmat dan karunia dari Allah, tanpa ditimpa suatu bencana.”
+
+Ia juga berkata:
+
+“Aku heran kepada orang yang dilanda kesedihan: mengapa ia tidak segera berlindung kepada firman Allah, ‘Tidak ada tuhan selain Engkau. Mahasuci Engkau. Sesungguhnya aku termasuk orang-orang yang zalim’?”
+
+Sebab, setelah itu Allah berfirman:
+
+“Maka Kami memperkenankan doanya dan menyelamatkannya dari kedukaan. Demikianlah Kami menyelamatkan orang-orang yang beriman.”
+
+Ia juga berkata:
+
+“Aku heran kepada orang yang ditipu daya: mengapa ia tidak segera berlindung kepada firman Allah, ‘Aku menyerahkan urusanku kepada Allah. Sesungguhnya Allah Maha Melihat hamba-hamba-Nya’?”
+
+Sebab, setelah itu Allah berfirman:
+
+“Maka Allah memeliharanya dari kejahatan tipu daya yang mereka rencanakan.”
+
+Ia juga berkata:
+
+“Aku heran kepada orang yang menginginkan dunia dan perhiasannya, mengapa ia tidak segera berlindung kepada firman Allah Yang Mahasuci dan Mahatinggi ...”
+
+**[Kutipan berlanjut pada page_id 67.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Keterangan mengenai umat terdahulu yang ditenggelamkan, dibenamkan ke bumi, atau ditimpa suara keras merupakan rangkuman kisah azab dalam Al-Qur’an. Rujukan spesifik perlu diperiksa sesuai contoh yang dimaksud.
+2. Kutipan `وما كان الله ليعذبهم وأنت فيهم وما كان الله معذبهم وهم يستغفرون` merujuk pada QS. Al-Anfal [8]: 33.
+3. Uraian tentang Al-Qur’an yang turun dari Lauh Mahfuz ke langit dunia pada Lailatulqadar merupakan pandangan teologis pengarang. Rujukan yang berkaitan antara lain QS. Al-Qadr [97]: 1 dan QS. Al-Baqarah [2]: 185; pembahasan tentang tahapan turunnya Al-Qur’an perlu dicatat secara terpisah.
+4. Pernyataan bahwa Lailatulqadar akan melewati seluruh hari dalam tahun syamsiah merupakan penjelasan pengarang berdasarkan perputaran kalender kamariah. Jangan mengubahnya menjadi klaim astronomis dengan tanggal tertentu.
+5. Kutipan doa `حسبنا الله ونعم الوكيل` berkaitan dengan QS. Ali ‘Imran [3]: 173–174.
+6. Doa Nabi Yunus `لا إله إلا أنت سبحانك إني كنت من الظالمين` dan jawaban Allah merujuk pada QS. Al-Anbiya’ [21]: 87–88.
+7. Doa `وأفوض أمري إلى الله إن الله بصير بالعباد` dan perlindungan Allah dari tipu daya merujuk pada QS. Ghafir [40]: 44–45.
+8. Atribusi rangkaian ungkapan “Aku heran kepada orang yang ...” kepada Imam Ja‘far ash-Shadiq belum diverifikasi. Perlu ditelusuri sumber awalnya; jangan menyebutnya sebagai hadis Nabi.
+9. Kutipan terakhir pada page_id 66 belum lengkap dan berlanjut pada page_id 67.
