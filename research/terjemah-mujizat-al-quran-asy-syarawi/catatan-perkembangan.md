@@ -48,3 +48,12 @@
 - Menambahkan catatan verifikasi khusus untuk klaim biologis dan tafsir ayat yang memerlukan pemeriksaan ilmiah/tafsir terpisah.
 - Terjemahan bagian ketiga selesai, tetapi belum melewati penyuntingan dan verifikasi akhir.
 - Langkah berikutnya: mulai bagian `القرآن والعلم` pada page_id 36.
+
+
+## 2026-12-29 — Penyelesaian terjemahan bagian keempat
+
+- Menyelesaikan terjemahan `القرآن والعلم` page_id 36–42 dan menyimpannya di `terjemahan/04-al-quran-dan-ilmu.md`.
+- Bagian ini membahas pemilihan lafaz Al-Qur’an, mukjizat bahasa dan berita gaib, hubungan ayat kauniyah dengan generasi, tantangan penciptaan lalat, air, kematian, lima perkara gaib, serta definisi ilmu melalui taṣawwur dan taṣdīq.
+- Menambahkan catatan verifikasi atas tafsir ayat, klaim ilmiah, dan terminologi logika.
+- Terjemahan bagian keempat selesai, tetapi belum melalui penyuntingan dan verifikasi akhir.
+- Langkah berikutnya: mulai bagian `والأرض مددنا وهي كرة` pada page_id 43.
