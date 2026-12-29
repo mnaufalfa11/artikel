@@ -334,3 +334,5 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Parser Markdown masih merupakan parser ringan buatan sendiri; dukungan sintaks kompleks dan penanganan HTML mentah perlu diuji/ditentukan secara terpisah sebelum membuka kontribusi konten dari pihak yang tidak dipercaya.
 
 **Langkah berikutnya:** lakukan pengujian browser untuk alur beranda → kategori → artikel → kembali, rute tidak valid, pencarian, navigasi keyboard, dan sidebar ponsel. Jangan mulai Tahap 3 sebelum validasi Tahap 1–2 selesai.
+
+**Koreksi roadmap berdasarkan pemeriksaan kode:** Tahap 3 bukan benar-benar kosong. Tipografi dasar, metadata artikel, daftar isi otomatis, RTL dasar, navigasi sebelumnya/berikutnya, dan tautan Beranda sudah ada. Pencarian sidebar juga sudah berjalan. Status `ROADMAP.md` diperbarui agar pengembangan berikutnya mengaudit dan memvalidasi fitur yang ada, bukan membangunnya ulang.
