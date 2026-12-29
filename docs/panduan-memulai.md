@@ -71,10 +71,10 @@ Buka berkas `articles/index.json` dan tambahkan entri artikel Anda pada array `a
 ```
 
 ### 3. Tambahkan Gambar ke docs/assets/
-Simpan aset visual seperti diagram atau foto di `docs/assets/` dan rujuk di Markdown:
+Simpan aset visual seperti diagram atau foto di `docs/assets/` dan rujuk dengan jalur relatif. Contoh berikut memakai logo yang sudah tersedia di repositori:
 
 ```markdown
-![Diagram Alur](assets/diagram.png)
+![Logo Artikel](assets/logo.svg)
 ```
 
-Sistem akan otomatis menyesuaikan jalur relatif gambar agar tetap terbaca dengan baik.
+Jika memakai nama berkas lain, pastikan berkas tersebut benar-benar sudah disimpan di `docs/assets/`.
