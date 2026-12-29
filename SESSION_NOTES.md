@@ -307,3 +307,8 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 
 **Langkah berikutnya:** selesaikan audit metadata dan jalur aset/tautan sebelum melanjutkan validasi UI Tahap 1–2 pada `ROADMAP.md`.
 
+**Tambahan audit metadata:**
+- Artikel Nama Adalah Doa kini memiliki frontmatter lengkap yang diselaraskan dengan indeks.
+- Deskripsi frontmatter pada Tawassul dan Istighatsah, Panduan Memulai Situs Artikel, serta Uji Coba Elemen Markdown diselaraskan dengan metadata indeks.
+- Frontmatter GPT vs MS-DOS/MBR dan Memilih EXT4, Btrfs, atau XFS dilengkapi metadata penulis `Dokumentasi`.
+- `PROJECT_CONTEXT.md` diselaraskan dengan identitas situs yang menghimpun tulisan keislaman dan dokumentasi teknis.
