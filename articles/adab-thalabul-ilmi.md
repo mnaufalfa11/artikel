@@ -3,7 +3,7 @@ title: Adab Menuntut Ilmu
 category: Adab
 date: 2026-12-25
 author: Wawasan Keislaman
-tags: [ilmu, adab, belajar]
+tags: ["ilmu", "adab", "belajar"]
 description: Prinsip-prinsip dasar menjaga adab dalam perjalanan menuntut ilmu.
 ---
 
