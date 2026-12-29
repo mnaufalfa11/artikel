@@ -8,6 +8,9 @@
 
 ---
 
+> **Status naskah:** Terjemahan kerja yang diterbitkan untuk dibaca dan ditinjau. Pemenggalan paragraf merupakan rekonstruksi editorial. Naskah belum selesai diverifikasi terhadap edisi cetak; kutipan ayat, hadis, bacaan OCR, dan klaim ilmiah masih dalam proses pemeriksaan.
+
+
 ### Page_id 33
 
 **نأتي بعد هذا إلى نقاط سأمر عليها بسرعة؛ لأن آيات الله كثيرة جدا في الأرض، وكلها تنطق بإعجاز القرآن.**
