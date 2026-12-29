@@ -213,3 +213,77 @@ Ketika saya sendiri tidak dapat merasakan gerakan tersebut, Allah Yang Mahatingg
 6. Uraian mengenai dua kemungkinan matahari menghadap atau tidak menghadap bumi datar adalah ilustrasi pengarang, bukan model astronomi lengkap.
 7. Perumpamaan ruangan tertutup yang bergerak bersama penghuninya digunakan untuk menjelaskan gerak relatif. Penyuntingan akhir perlu menjaga agar analogi tersebut tidak dianggap sebagai uraian lengkap tentang kerangka acuan rotasi bumi.
 8. Teks Syamilah pada page_id 48 terbaca `الجابل` pada kutipan ayat; bentuk yang benar dalam ayat adalah `الجبال`. Terjemahan mengikuti teks ayat yang dikenal dan mencatat kemungkinan salah ketik/OCR.
+
+
+### Page_id 49
+
+“... seperti jalannya awan.”
+
+Jika engkau menganggapnya demikian, itu hanyalah dugaan, bukan kenyataan. Sebab, gunung-gunung yang engkau lihat di hadapanmu, yang tampak diam, kokoh, dan tidak bergerak, sebenarnya tidak demikian.
+
+Allah hendak memberitahukan kepada kita bahwa gunung-gunung yang kokoh, yang menjadi pasak-pasak bumi dan tampak diam, tetap, serta kuat sehingga engkau tidak mampu menghancurkan atau menyingkirkannya, sesungguhnya berjalan di hadapanmu seperti jalannya awan, sementara engkau tidak menyadarinya.
+
+Ketika engkau merasa heran dan bertanya setelah mendengar ayat ini, “Bagaimana mungkin gunung-gunung berjalan seperti awan, padahal semuanya tampak kokoh di hadapanku dan tidak berpindah dari tempatnya?” Allah berfirman kepadamu:
+
+“Itulah ciptaan Allah yang menyempurnakan segala sesuatu.”
+
+Jika seseorang mengatakan bahwa peristiwa itu terjadi di akhirat, kita menjawab bahwa bumi pada saat itu bukan lagi bumi yang sama. Gunung-gunung akan berguncang dan bergerak, sesuai dengan firman Allah tentang hari ketika bumi diganti dengan bumi yang lain.
+
+Lagi pula, apakah di akhirat masih ada dugaan seperti itu? Sama sekali tidak. Di akhirat kita akan melihat berbagai kenyataan secara langsung dan dengan keyakinan yang nyata. Kita akan mengetahui segala sesuatu sebagaimana hakikatnya: surga, neraka, pahala, perhitungan amal, dan segala sesuatu lainnya.
+
+Dengan demikian, makna firman Allah, “Engkau mengira gunung-gunung itu diam,” adalah bahwa ketika engkau berdiri di hadapan gunung-gunung tersebut, engkau mengira semuanya diam, padahal gunung-gunung itu berjalan seperti jalannya awan.
+
+Selanjutnya, Allah menggunakan ungkapan “seperti jalannya awan”.
+
+Sebagaimana telah saya katakan, pemilihan kata dalam Al-Qur’an sangatlah cermat.
+
+“Seperti jalannya awan.”
+
+Mengapa Allah Yang Mahatinggi tidak mengatakan, misalnya, “seperti jalannya angin”, “seperti jalannya badai”, “seperti jalannya gelombang”, atau menggunakan ungkapan lainnya?
+
+Karena awan tidak bergerak dengan kekuatannya sendiri. Awan digerakkan oleh kekuatan dari luar dirinya, yaitu angin.
+
+### Page_id 50
+
+Ketika awan bergerak dari satu tempat ke tempat lain, awan tidak melaju dengan kekuatannya sendiri. Angin datang dan membawanya dari tempat semula menuju tempat yang lain.
+
+Seakan-akan Allah Yang Mahatinggi hendak mengatakan kepada kita, “Perhatikanlah! Gerakan gunung bukanlah gerakan yang berasal dari dirinya sendiri, sebagaimana gerakan bumi dan gerakan angin.”
+
+Gunung tidak bergerak dengan sendirinya, yakni tidak berpindah dari satu tempat ke tempat lain di permukaan bumi. Tempatnya tetap. Namun, gunung-gunung itu berjalan di hadapan kalian seperti jalannya awan, yaitu bergerak mengikuti gerakan bumi, sebagaimana angin menggerakkan awan.
+
+Mengapa Allah tidak berfirman, “Engkau melihat gunung-gunung dan mengira semuanya diam, padahal semuanya berjalan,” atau “berlari”, atau “bergerak”, atau “berpindah dari satu tempat ke tempat lain”?
+
+Sama sekali bukan demikian. Al-Qur’an menghindari seluruh ungkapan yang dapat memberikan kesan bahwa gunung bergerak dengan kekuatannya sendiri.
+
+Artinya, yang bergerak dengan sendirinya adalah bumi, sedangkan gunung-gunung mengikuti gerakan tersebut. Gunung-gunung itu berjalan di hadapanmu seperti awan yang tidak memiliki kemampuan untuk bergerak dengan kekuatannya sendiri.
+
+Tidakkah engkau melihat betapa cermatnya ungkapan dan penggambaran Al-Qur’an mengenai perputaran bumi?
+
+Mungkinkah Muhammad menyampaikan perkataan seperti ini atau mencapai pengetahuan semacam ini? Bukankah hal tersebut merupakan suatu kemukjizatan?
+
+Ketika para ilmuwan mengatakan bahwa bumi berputar pada porosnya, kita mengatakan bahwa kenyataan ini telah disinggung oleh Al-Qur’an. Bahkan, Al-Qur’an memberikan penjelasan yang terperinci tentangnya: segala sesuatu yang berada di bumi mengikuti gerakan bumi, termasuk gunung-gunung yang sangat besar dan menjulang tinggi.
+
+Tentu saja hal itu berlaku di dunia ini. Adapun di akhirat, Allah akan menghancurkan gunung-gunung sehancur-hancurnya. Pada saat itu tidak ada lagi dugaan, melainkan keyakinan yang nyata.
+
+Dengan demikian, Al-Qur’an telah menyingkap tabir masa depan dan kemudian menyentuh persoalan-persoalan alam semesta melalui kemampuan berpikir manusia, bahkan sejak empat belas abad yang lalu.
+
+### Page_id 51
+
+Hal ini menunjukkan bahwa Al-Qur’an telah menyingkap tabir masa depan bagi seluruh umat manusia.
+
+Namun, sebagian orang masih memperdebatkan penciptaan manusia. Perdebatan itu merupakan upaya untuk menyesatkan manusia dan mengingkari tanda-tanda kekuasaan Allah di alam semesta.
+
+Hal ini juga termasuk kemukjizatan Al-Qur’an. Keberadaan orang-orang yang menyesatkan di dunia dan upaya mereka untuk menyesatkan manusia serta memerangi agama Allah merupakan bagian dari berita yang telah disampaikan Al-Qur’an.
+
+Sebab, Allah Yang Mahatinggi telah memberitahukan kepada kita tentang mereka sebelum mereka muncul.
+
+Saya telah menjelaskan persoalan ini secara terperinci dalam bab kedua.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `صنع الله الذي أتقن كل شيء` merupakan bagian dari QS. An-Naml [27]: 88.
+2. Ungkapan tentang hari ketika bumi diganti dengan bumi yang lain merujuk pada QS. Ibrahim [14]: 48.
+3. Ayat tentang gunung yang tampak diam tetapi berjalan seperti awan adalah QS. An-Naml [27]: 88. Konteks ayat ini dan penafsiran ulama perlu dikaji secara komparatif; penafsiran sebagai gerak rotasi bumi adalah penjelasan pengarang dalam kitab ini.
+4. Pengarang membedakan gerak gunung secara mandiri dan gerak gunung yang mengikuti bumi. Terjemahan mempertahankan pembedaan tersebut tanpa menambah uraian fisika di luar teks.
+5. Ungkapan `أوتاد الأرض` diterjemahkan “pasak-pasak bumi”. Hubungannya dengan ayat-ayat lain tentang gunung perlu diperiksa dalam kajian tafsir tersendiri.
+6. Pernyataan bahwa seluruh benda di bumi mengikuti gerak bumi merupakan uraian pengarang. Verifikasi ilmiah atas gerak rotasi dan kerangka acuan harus dilakukan secara terpisah dari penerjemahan.
