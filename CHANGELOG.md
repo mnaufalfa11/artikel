@@ -322,3 +322,5 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Pemeriksaan browser langsung belum dilakukan; validasi visual dan interaksi nyata masih tertunda.
 
 - Memperbarui `ROADMAP.md`: mencatat fondasi pengalaman membaca dan pencarian sidebar yang ternyata sudah diimplementasikan, tetapi masih menunggu audit/validasi.
+
+- Memperbaiki tampilan kegagalan inisialisasi katalog agar pesan error terlihat ketika `articles/index.json` gagal dimuat atau tidak dapat diproses.
