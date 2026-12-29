@@ -386,7 +386,31 @@ Ketika Al-Qur’an memberitakan hal ini, seakan-akan Al-Qur’an menantang ilmu 
 
 ## Page_id 32
 
-[Belum lengkap: teks Arab atau terjemahan halaman tidak ditemukan.]
+**النص العربي**
+
+[Teks Arab belum berhasil diambil.]
+
+**Terjemahan Indonesia**
+
+Tidak seorang pun manusia menyaksikan proses tersebut ketika Al-Qur’an diturunkan, bahkan selama ratusan tahun setelahnya.
+
+Namun, Al-Qur’an mencatatnya agar kalian mengetahui, ketika kelak Aku memberikan ilmu yang memungkinkan kalian memahami tahapan-tahapan janin, bahwa Zat yang menyampaikan berita tersebut adalah Sang Pencipta.
+
+Tidak mungkin ada seseorang yang dapat menyampaikan perkataan seperti ini, menantang kebenarannya sepanjang zaman, dan menyingkap tabir untuk memberitakan sesuatu yang sebelumnya tidak diketahui atau dipahami umat manusia, kecuali jika yang menyampaikannya adalah Allah.
+
+Jika bukan Allah, bagaimana mungkin seorang manusia, siapa pun dia dan setinggi apa pun ilmunya, dapat memastikan bahwa setelah puluhan atau ratusan tahun tidak akan muncul sesuatu yang bertentangan dengan perkataannya dan membuktikan bahwa perkataannya tidak benar?
+
+Seandainya pembicaraan ini bukan berasal dari Allah dan tidak didasarkan pada keyakinan yang sempurna, tentu Al-Qur’an telah memberikan sarana untuk meruntuhkan dirinya sendiri.
+
+Cukup bagi seseorang untuk mengatakan, “Al-Qur’an menyebutkan tahapan-tahapan janin seperti ini, tetapi kemajuan ilmu pengetahuan telah membuktikan bahwa keterangan tersebut tidak benar.” Pernyataan seperti itu saja sudah cukup untuk meruntuhkan dasar agama dan menjadikan Al-Qur’an seolah-olah memberikan kepada orang-orang kafir senjata paling kuat untuk menghancurkannya.
+
+Pihak yang mengungkap ilmu embriologi, menurut pengarang, benar-benar yakin bahwa apa yang disampaikannya adalah kebenaran dan bahwa perkembangan ilmu pengetahuan pada masa mendatang tidak akan menghasilkan sesuatu yang bertentangan dengannya.
+
+Pengarang menyatakan bahwa penelitian-penelitian terbaru mengenai janin telah membuktikan kebenaran apa yang disebutkan Al-Qur’an sejak empat belas abad yang lalu. Menurutnya, penelitian tersebut tidak berbeda dari Al-Qur’an dalam satu pun perinciannya.
+
+Padahal, perkara ini sebelumnya merupakan sesuatu yang gaib dan tidak pernah dibicarakan manusia sebelum Al-Qur’an datang. Meskipun demikian, Al-Qur’an telah menyebutkannya secara terperinci dan menentukan tahapan-tahapannya. Setelah itu, ilmu pengetahuan datang untuk membuktikan kenyataan tersebut.
+
+Dengan demikian, menurut pengarang, pihak yang menyampaikan Al-Qur’an pastilah Allah, karena hanya Allah yang mengetahui segala sesuatu dengan pengetahuan yang pasti.
 
 ## Catatan teks
 
