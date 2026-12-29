@@ -521,3 +521,14 @@ Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Sel
 - Aturan khusus <=340px dipertahankan kembali pada sumber final; commit `442c77ec0848f702a853fd1e0f510b843365f3a7`.
 - Raw GitHub `main/style.css` mengonfirmasi blok override akhir lama sudah tidak ada, breakpoint <=340px tersedia, dan aturan footer artikel sudah berada pada sumber final.
 - GitHub Pages masih menyajikan aset lama saat diperiksa; HTML publik belum memanggil `style.css?v=9`. Jangan minta pengguna menguji hasil konsolidasi sampai deployment/cache publik berubah.
+
+
+## Proyek baru — penerjemahan معجزة القرآن (2026-12-29)
+
+- Proyek berada di research/terjemah-mujizat-al-quran-asy-syarawi/ pada repository mnaufalfa11/artikel, branch main.
+- Kitab yang dipilih: معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi; Maktabah Syamilah book ID 1120, author ID 17.
+- Metadata Syamilah: satu jilid, 80 halaman, teks tersedia. Editor/tahqiq, penerbit, dan edisi belum tercatat.
+- Daftar isi berisi مقدمة (page_id 1), معجزة القرآن (4), وشهدوا للقرآن وهم كافرون (22), آيات الله في الارض (33), القرآن والعلم (36), والأرض مددنا وهي كرة (43).
+- Kerangka proyek, checklist, pedoman terjemahan, peta teks, glosarium, verifikasi, dan dokumen kesinambungan sudah dibuat.
+- Belum ada teks yang diterjemahkan. Langkah berikutnya: baca muqaddimah dari Syamilah, periksa data bibliografi pada halaman awal, lalu mulai menerjemahkan.
+- Jangan tertukar dengan معجزات الرسول; proyek ini khusus معجزة القرآن.
