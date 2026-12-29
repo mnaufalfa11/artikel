@@ -1040,8 +1040,9 @@
       renderCategoryPage(match ? match[0] : category);
       return;
     }
+    const articleViewVisible = dom.appLayout && !dom.appLayout.classList.contains('hidden');
     const targetAnchor = document.getElementById(rawHash);
-    if (targetAnchor && state.currentArticle) {
+    if (articleViewVisible && targetAnchor && state.currentArticle) {
       targetAnchor.scrollIntoView({ behavior: 'smooth' });
       return;
     }
@@ -1061,7 +1062,8 @@
     window.addEventListener('hashchange', () => {
       const hash = window.location.hash.replace(/^#/, '').trim();
       // Jika hash merujuk ke elemen id heading dalam artikel saat ini, biarkan browser scroll
-      if (document.getElementById(hash)) {
+      const articleViewVisible = dom.appLayout && !dom.appLayout.classList.contains('hidden');
+      if (articleViewVisible && state.currentArticle && document.getElementById(hash)) {
         return;
       }
       handleRoute();
