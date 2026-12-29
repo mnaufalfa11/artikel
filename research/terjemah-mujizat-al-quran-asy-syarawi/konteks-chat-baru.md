@@ -24,7 +24,7 @@ Jangan pisahkan semua teks Arab ke satu bagian dan semua terjemahan ke bagian la
 
 ## Posisi terakhir
 - `terjemahan/00-muqaddimah.md` — page_id 1–3; sudah diubah ke format Arab–terjemahan berpasangan.
-- `terjemahan/01-mujizat-al-quran.md` — page_id 4–21; draf Indonesia tersedia, format dwibahasa belum diterapkan.
+- `terjemahan/01-mujizat-al-quran.md` — page_id 4–21; teks Arab sumber per unit halaman sudah ditambahkan, diikuti terjemahan Indonesia. Penyelarasan paragraf satu-per-satu masih perlu dikerjakan.
 - `terjemahan/02-syahadah-al-quran.md` — page_id 22–32; draf Indonesia tersedia, format dwibahasa belum diterapkan.
 - `terjemahan/03-ayat-allah-di-bumi.md` — page_id 33–35; draf Indonesia tersedia, format dwibahasa belum diterapkan.
 - `terjemahan/04-al-quran-dan-ilmu.md` — page_id 36–42; draf Indonesia tersedia, format dwibahasa belum diterapkan.
@@ -33,7 +33,7 @@ Jangan pisahkan semua teks Arab ke satu bagian dan semua terjemahan ke bagian la
 Page_id 78–79 dalam teks Syamilah mengulang redaksi yang sudah muncul; pengulangan ditandai dan tidak diterjemahkan dua kali. Page_id 80 memuat kolofon.
 
 ## Tahap proyek sekarang
-Penerjemahan draf bahasa Indonesia telah mencakup page_id 1–80. Pekerjaan berikutnya adalah mengonversi lima berkas utama ke format Arab asli dan terjemahan berpasangan, kemudian melakukan verifikasi:
+Penerjemahan draf bahasa Indonesia telah mencakup page_id 1–80. Format Arab–Indonesia sudah diterapkan pada pengantar dan teks Arab sumber per unit halaman sudah ditambahkan pada berkas bagian pertama. Pekerjaan berikutnya adalah menyelaraskan paragraf Arab dan Indonesia secara satu-per-satu pada berkas 01, kemudian mengonversi berkas 02–05. Setelah itu lakukan verifikasi:
 - redaksi Syamilah yang janggal atau rusak OCR;
 - identifikasi dan penyelarasan ayat Al-Qur’an;
 - takhrij hadis dan nukilan yang dinisbatkan kepada ulama;
@@ -52,4 +52,4 @@ Penerjemahan draf bahasa Indonesia telah mencakup page_id 1–80. Pekerjaan beri
 7. Jangan menyebut naskah final sebelum audit paragraf, rujukan, atribusi, dan penyuntingan selesai.
 
 ## Langkah berikutnya
-Konversi `terjemahan/01-mujizat-al-quran.md` (page_id 4–21) ke format Arab–terjemahan berpasangan. Lanjutkan berurutan ke berkas 02–05. Setelah format semua berkas seragam, lakukan audit rujukan Al-Qur’an, takhrij hadis dan nukilan, audit klaim ilmiah/sejarah, lalu penyuntingan bahasa akhir.
+Selesaikan penyelarasan paragraf Arab dan terjemahan pada `terjemahan/01-mujizat-al-quran.md` (page_id 4–21). Lanjutkan berurutan ke berkas 02–05. Setelah format semua berkas seragam, lakukan audit rujukan Al-Qur’an, takhrij hadis dan nukilan, audit klaim ilmiah/sejarah, lalu penyuntingan bahasa akhir.
