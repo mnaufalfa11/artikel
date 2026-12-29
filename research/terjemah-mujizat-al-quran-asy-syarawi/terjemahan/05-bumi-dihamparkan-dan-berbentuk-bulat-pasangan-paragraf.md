@@ -158,6 +158,118 @@ Artinya, kenyataan-kenyataan yang pada akhirnya dicapai oleh ilmu pengetahuan me
 
 ---
 
+## Page_id 46
+
+**الأساسية.. الحقائق التي خلق على أساسها الكون يمسها القرآن على أنها حقائق علمية.. سواء وصلت إليها أنت بالعلم أم لم تصل.**
+
+Yaitu kenyataan-kenyataan mendasar yang menjadi landasan penciptaan alam semesta. Al-Qur’an menyentuh kenyataan-kenyataan tersebut sebagai fakta, baik manusia telah mencapainya melalui ilmu pengetahuan maupun belum.
+
+**ولنبدأ باستعراض بعض من هذه الحقائق.**
+
+Marilah kita mulai meninjau sebagian dari kenyataan tersebut.
+
+**الحقيقة الأولى: كروية الأرض.**
+
+Fakta pertama: bumi berbentuk bulat.
+
+**وأعتقد أنه في عهد النبي ﷺ لم يكن أحد من البشر يعرف شيئا عن كروية الأرض.. أو لم يكن ذلك قد وصل إلى علم أحد.**
+
+Saya berpendapat bahwa pada masa Nabi ﷺ tidak seorang pun manusia mengetahui sesuatu tentang kebulatan bumi, atau setidaknya pengetahuan tersebut belum sampai kepada mereka.
+
+**وهنا يأتي القرآن ويقول: ﴿وَالْأَرْضَ مَدَدْنَاهَا﴾.. ويلاحظ دقة تعبير القرآن في ألفاظه.**
+
+Di sinilah Al-Qur’an datang dan berfirman, “Dan bumi telah Kami hamparkan.” Kita perlu memperhatikan ketepatan ungkapan Al-Qur’an dalam memilih kata-katanya.
+
+**لقد اختار اللفظ الوحيد المناسب للعصر الذي نزل فيه والعصور القادمة.. فكلمة مددناها تعطي المعنى للاثنين معا.**
+
+Al-Qur’an memilih satu kata yang paling sesuai dengan zaman ketika ia diturunkan sekaligus dengan zaman-zaman yang akan datang. Kata *madadnāhā* (Kami hamparkan) memberikan makna yang sesuai bagi kedua keadaan tersebut.
+
+**عندما يقول: ﴿وَالْأَرْضَ مَدَدْنَاهَا﴾ أي بسطناها.. لا تنشأ مشكلة.. لأن الأرض تظهر أمام الناس منبسطة في ذلك الوقت.**
+
+Ketika Allah berfirman, “Dan bumi telah Kami hamparkan,” yakni Kami bentangkan, tidak timbul persoalan. Sebab, pada masa itu bumi tampak terbentang di hadapan manusia.
+
+**فإذا مر الزمن وثبت أن الأرض كروية.. نجد هذا اللفظ هو المناسب تماما الذي يصف لنا بدقة كروية الأرض.**
+
+Namun, ketika waktu berlalu dan kebulatan bumi terbukti, kita mendapati bahwa kata tersebut tetap sangat tepat untuk menggambarkan kebulatan bumi.
+
+**ثم نتأمل قول الله تعالى: ﴿يُكَوِّرُ اللَّيْلَ عَلَى النَّهَارِ﴾.**
+
+Selanjutnya, marilah kita merenungkan firman Allah Ta‘ala, “Dia menggulung malam di atas siang.”
+
+**لماذا استخدم الله ﷾ كلمة يكور؟ ولم يقل يبسط الليل والنهار.. ما دامت الأرض منبسطة؟**
+
+Mengapa Allah menggunakan kata *yukawwir* (menggulung)? Mengapa Allah tidak mengatakan bahwa Dia membentangkan malam dan siang, jika bumi memang datar?
+
+**إنك لو جئت بشيء ولففته حول كرة.. فتقول إنك كورت هذا القماش.. أي جعلته يأخذ شكل الكرة الملفوف حولها.**
+
+Jika engkau mengambil sesuatu lalu membungkusnya mengelilingi sebuah bola, engkau dapat mengatakan bahwa engkau telah menggulung kain tersebut, yakni membuat kain itu mengikuti bentuk bola yang dibungkusnya.
+
+**ومعنى قول الله تعالى: ﴿يُكَوِّرُ اللَّيْلَ عَلَى النَّهَارِ﴾.. أي يجعلهما يحيطان بالكرة الأرضية.**
+
+Makna firman Allah, “Dia menggulung malam di atas siang,” adalah bahwa Allah menjadikan keduanya melingkupi bola bumi.
+
+**ومن إعجاز القرآن أن الليل والنهار مكوران حول الكرة الأرضية في كل وقت.**
+
+Salah satu kemukjizatan Al-Qur’an, menurut pengarang, adalah bahwa malam dan siang digulung mengelilingi bumi yang berbentuk bola pada setiap waktu.
+
+---
+
+## Page_id 47
+
+**أي أن الله لم يقل: يكور الليل ثم يكور النهار.. ولكنه قال: يكور الليل على النهار.**
+
+Allah tidak mengatakan, “Dia menggulung malam, kemudian menggulung siang.” Akan tetapi, Allah berfirman, “Dia menggulung malam di atas siang.”
+
+**واستخدام كلمة على هنا تستحق وقفة.. لتتصور مدى انطباقها على كروية الأرض.**
+
+Penggunaan kata “di atas” di sini patut direnungkan agar kita dapat membayangkan betapa tepatnya ungkapan tersebut dengan kebulatan bumi.
+
+**﴿يُكَوِّرُ اللَّيْلَ وَالنَّهَارَ﴾ ومعناه أنهما موجودان في نفس الوقت حول الكرة الأرضية.. وهذا ما نبأ به القرآن منذ أربعة عشر قرنا ولم يصل إلى علم البشر إلا في الفترة الأخيرة.**
+
+“Dia menggulung malam dan siang” bermakna bahwa keduanya hadir pada waktu yang sama di sekeliling bumi. Inilah yang telah diberitakan Al-Qur’an sejak empat belas abad lalu, sedangkan manusia baru mengetahui hal tersebut pada masa belakangan.
+
+**وقضية كروية الأرض مسها القرآن في أكثر من مكان.. لأنها حقيقة كونية كبرى.**
+
+Persoalan kebulatan bumi telah disinggung Al-Qur’an di lebih dari satu tempat, karena hal itu merupakan salah satu kenyataan besar tentang alam semesta.
+
+**ثم نتأمل قوله ﷾: ﴿وَلَا اللَّيْلُ سَابِقُ النَّهَارِ﴾.**
+
+Selanjutnya, marilah kita merenungkan firman Allah, “Dan malam tidak mendahului siang.”
+
+**معناه أنه يرد عليهم في قضية في عصرهم ليصححها لهم.. فهم يقولون إن النهار يسبق الليل.**
+
+Menurut pengarang, ayat tersebut menanggapi dan meluruskan suatu pemahaman yang berkembang pada masa itu. Mereka mengatakan bahwa siang mendahului malam.
+
+**يبدأ اليوم بشروق الشمس وينتهي بغروبها.. ثم يأتي بعد ذلك الليل.. أي أن النهار يسبق الليل.**
+
+Hari dimulai dengan terbitnya matahari dan berakhir dengan terbenamnya matahari, kemudian malam datang. Dengan demikian, menurut pemahaman mereka, siang mendahului malam.
+
+**فيأتي الله ﷾ ويقول: ﴿وَلَا اللَّيْلُ سَابِقُ النَّهَارِ﴾.. لا النهار يسبق الليل ولا الليل يسبق النهار.**
+
+Kemudian Allah berfirman, “Dan malam tidak mendahului siang.” Allah membantah anggapan bahwa siang mendahului malam. Allah menyatakan bahwa siang tidak mendahului malam dan malam pun tidak mendahului siang.
+
+**وهذا إعلان لهم بأن الأرض كروية.. وأن الليل والنهار موجودان في وقت واحد على سطحها.**
+
+Menurut pengarang, hal ini merupakan pemberitahuan bahwa bumi berbentuk bulat dan bahwa malam serta siang hadir secara bersamaan di permukaannya.
+
+**فلو أن الأرض مبسوطة.. فإن الأمر لا يخرج عن حالتين.**
+
+Seandainya bumi berbentuk datar, persoalannya hanya memiliki dua kemungkinan.
+
+**الحالة الأولى.. أن الله قد خلق الشمس مواجهة للأرض المسطحة.. وفي هذه الحالة يكون النهار موجودا أولا.. ثم يغيب الله الشمس فيأتي الليل ثانيا.**
+
+Kemungkinan pertama, Allah menciptakan matahari menghadap permukaan bumi yang datar. Dalam keadaan ini, siang akan ada terlebih dahulu. Kemudian Allah menyembunyikan matahari, lalu malam datang setelahnya.
+
+**أو أنه خلق الشمس غير مواجهة لسطح الأرض.. وفي هذه الحالة يكون الليل موجودا أولا.. ثم تطلع الشمس على السطح فيأتي النهار.**
+
+Kemungkinan kedua, Allah menciptakan matahari tidak menghadap permukaan bumi. Dalam keadaan ini, malam akan ada terlebih dahulu. Kemudian matahari terbit di atas permukaan bumi dan siang pun datang.
+
+**لا يخرج الأمر عن هذين الشيئين.. فعندما يقول الله: ﴿وَلَا اللَّيْلُ سَابِقُ النَّهَارِ﴾.. ينفي أن النهار يسبق الليل أو الليل يسبق النهار.**
+
+Menurut pengarang, persoalannya tidak keluar dari dua kemungkinan tersebut. Ketika Allah berfirman, “Dan malam tidak mendahului siang,” Allah meniadakan kemungkinan bahwa siang mendahului malam ataupun malam mendahului siang.
+
+---
+
 ## Page_id 48
 
 **يسبق الليل.. أو أن الليل يسبق النهار.. حيث إنهما لا يسبق أحدهما الآخر منذ متى؟ منذ بداية خلق الأرض.. أو منذ خلق الله الأرض.**
@@ -1423,112 +1535,6 @@ Jika jumlahnya melebihi seribu, mereka akan menyebutnya dengan mengulang kata se
 **إذن الألف قمة العدد.. فكأن الله أراد أن يقول: ﴿إِنَّ لَيْلَةَ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ﴾.. أي أنها خير من أضخم شيء يعرفون به...**
 
 Dengan demikian, seribu merupakan puncak bilangan yang dikenal oleh mereka. Seakan-akan Allah hendak mengatakan bahwa Lailatulqadar lebih baik daripada jumlah terbesar yang mereka kenal ...
-
-## Page_id 71
-
-**النص العربي**
-
-لكن أكانت ليلة القدر لها وجود..بمعنى آخر حتى أن الله ﷾ اختارها لينزل فيها القرآن..من الجائز..فهي زمان التقدير الاصيل للاحداث..زمان نزول قدر الله الى السماء الدنيا كان يتم في هذه الليلة..فلانها الزمان لتقدير الاشياء اختارها الله لميلاد أو لانزال أكبر حدث بالنسبة للبشرية..اذن أخذت كلمة ليلة القدر من ماذا..انها كانت ذات قدر قبل أن ينزل الله فيها القرآن..فاختارها الله لينزل فيها أعظم قدر..أو أنها أخذت القدر بنزول القرآن فيها.. (تنزل الملائكة والروح فيها باذن ربهم من كل أمر) ..وعلى هذا يمكن أن تكون هذه الليلة زمانا لتجليات الحق ﷾ وعطاءاته لعباده..وبعد ذلك أخذها لتكون محلا لتجليات الحق على آخر ما يشرق به على عباده..وهو القرآن..فليلة القدر هنا يمكن أن يكون معناها الشرف..ويمكن أن يكون معناها تقدير الاشياء..فان أخذت بمعنى الشرف..فقد أخذته من القرآن..وإن كانت بمعنى تقدير الاشياء..فلا مانع أن تكون محلا لتقدير الاشياء..وخير ما قدر فيها القرآن.
-ليلة القدر أخذت القدر من جهتين..التقدير والقدر..ثم يضخم الله الليلة..وما أدراك ما ليلة القدر..ما أدراك..أدرى هنا فعل ماض..ومعناها ما أحد ادراك بليلة
-القدر..وما دام الله قد نفى أن يكون أحد قد أدرى نبيه بليلة القدر..فكأنه لا يعرف قدرها إلا الله ﷾..فإذا أردت أن تعرف قدرها فاسمع من الله.
-ألف شهر لماذا؟ القرآن حين يتكلم في ادراك أو يدريك..لابد أن نلاحظ شيئا..ما أدراك معناها انه لم يوجد أحد قد أدراك معناها
-
-**Terjemahan Indonesia**
-
-Namun, apakah Lailatulqadar telah ada sebelum Allah memilihnya sebagai malam diturunkannya Al-Qur’an?
-
-Hal itu mungkin saja.
-
-Malam tersebut merupakan waktu penetapan awal berbagai peristiwa. Penurunan ketetapan Allah ke langit dunia berlangsung pada malam itu.
-
-Karena malam tersebut merupakan waktu penetapan berbagai perkara, Allah memilihnya untuk menjadi waktu kelahiran atau penurunan peristiwa terbesar bagi umat manusia, yaitu Al-Qur’an.
-
-Lalu, dari mana malam itu memperoleh nama *Lailatulqadar*?
-
-Apakah malam itu telah memiliki kedudukan yang agung sebelum Al-Qur’an diturunkan, kemudian Allah memilihnya sebagai waktu turunnya ketetapan terbesar?
-
-Ataukah malam itu memperoleh kemuliaannya karena Al-Qur’an diturunkan di dalamnya?
-
-Allah berfirman:
-
-“Pada malam itu turun para malaikat dan Ruh (Jibril) dengan izin Tuhannya untuk mengatur segala urusan.”
-
-Berdasarkan hal tersebut, malam itu mungkin merupakan waktu ketika berbagai manifestasi kebenaran dan karunia Allah diberikan kepada para hamba-Nya.
-
-Kemudian Allah memilihnya sebagai tempat bagi manifestasi kebenaran dan karunia-Nya yang paling agung, yaitu Al-Qur’an.
-
-Dengan demikian, makna *Lailatulqadar* dapat berupa malam kemuliaan dan dapat pula berarti malam penetapan berbagai perkara.
-
-Jika dimaknai sebagai malam kemuliaan, kemuliaan itu diperolehnya karena Al-Qur’an. Jika dimaknai sebagai malam penetapan berbagai perkara, tidak ada halangan untuk memahaminya sebagai waktu penetapan berbagai perkara. Dan sebaik-baik perkara yang ditetapkan pada malam itu adalah Al-Qur’an.
-
-Dengan demikian, Lailatulqadar memperoleh makna *qadr* dari dua sisi: penetapan dan kemuliaan.
-
-Kemudian Allah mengagungkan malam tersebut dengan firman-Nya:
-
-“Dan tahukah engkau apakah malam kemuliaan itu?”
-
-Ungkapan “tahukah engkau” menggunakan bentuk kata kerja lampau. Maknanya, belum ada seorang pun yang memberitahukan kepadamu tentang Lailatulqadar.
-
-Selama Allah menyatakan bahwa belum ada seorang pun yang memberitahukan kepada Nabi-Nya tentang Lailatulqadar, seakan-akan tidak ada yang mengetahui hakikat kemuliaannya kecuali Allah Yang Mahatinggi.
-
-Karena itu, jika engkau ingin mengetahui kemuliaan malam tersebut, dengarkanlah penjelasan dari Allah.
-
----
-
-## Page_id 72
-
-**النص العربي**
-
-انه لم يوجد احد قد ادراك قبل الان..ويدريك معناه أن أحدا لم يدرك في الماضي..وأن أحدا لن يدريك في المستقبل..اذن ما يدريك لا يمكن أن يدرك أو يعرف..انما ما ادراك في الزمن الماضي..معناها أن أحدا لم يخبرك بشئ عنها حتى الان..ولكن الله سيدريك الان..وهنا ادراكه الله وقال ليلة القدر خير من ألف شهر..فإذا قرأت في القرآن ما أدراك فاعلم أن الله سيدريك..وإذا قرأت ما يدريك فاعلم أن ذلك من مكنونات الغيب..وأن الله لا يدريك بها..ولا تقال هذه الكلمة..وما أدراك ما ليلة القدر..إلا إذا كان القدر عظيما لا يمكن أن يستوعبه أحد باجتهاده أو بعلمه..إلا الله..وهذا تفخيم لليلة القدر..فكان الخير فيها أكثر من أن يدركه البشر..وإنما يدركه من اختارها لانزال خير ما أنزل..ثم يقول الله ﷾ (ليلة القدر خير من الف شهر) ..هنا تفضيل الليلة على ألف شهر لابد أن
-نقف امامه..فما دامت ألف شهر والسنة ١٢ شهرا..كان الالف شهر فيها ثمانون عاما..أي ثمانون ليلة قدر..اذن هي خير من ألف شهر..ولكن هل هي مفضلة على مكررها..أي أنه خلال الثمانين عامة القادمة ستتكرر ليلة القدر ثمانين مرة..فهل ليلة القدر التي نحن فيها الان خير من ثمانين ليلة قدر قادمة..ولماذا اختيرت الالف بالذات..لان ﷾ كان يخاطب العرب بعقولهم..وقد كان العرب يعتقدون أن الالف هي نهاية الارقام..ولذلك إذا زادوا عليها كرروا كذا ألفا..فلم يكونوا مثلا يعرفون المليون أو البليون..اذن الالف قمة العدد..فكان الله أراد أن يقول (إن ليلة القدر خير من ألف شهر) ..أي أنها خير من أضخم شئ يعرفون به
-
-**Terjemahan Indonesia**
-
-### Seribu Bulan
-
-Mengapa Allah menyebut seribu bulan?
-
-Ketika Al-Qur’an menggunakan ungkapan “tahukah engkau” atau “siapakah yang memberitahukan kepadamu”, kita harus memperhatikan satu hal.
-
-Ungkapan *mā adrāka* bermakna bahwa sebelumnya belum ada seorang pun yang memberitahukan kepadamu tentang perkara tersebut. Namun, sekarang Allah akan memberitahukannya kepadamu.
-
-Adapun ungkapan *mā yudrīka*, menurut penjelasan pengarang, menunjukkan bahwa tidak ada seorang pun yang mengetahuinya pada masa lalu dan tidak pula ada yang akan memberitahukannya kepadamu pada masa mendatang.
-
-Dengan demikian, ungkapan *mā yudrīka* menunjukkan perkara yang tidak dapat diketahui atau dipahami manusia, karena termasuk rahasia gaib yang tidak diberitahukan Allah kepadanya.
-
-Adapun jika engkau membaca ungkapan *mā adrāka*, ketahuilah bahwa Allah akan memberitahukan kepadamu.
-
-Jika engkau membaca *mā yudrīka*, ketahuilah bahwa perkara tersebut termasuk rahasia gaib yang tidak diberitahukan Allah kepadamu.
-
-Ungkapan “Dan tahukah engkau apakah malam kemuliaan itu?” digunakan karena kemuliaan malam tersebut sangat agung, sehingga tidak dapat dijangkau oleh kemampuan dan pengetahuan manusia kecuali melalui pemberitahuan Allah.
-
-Hal ini merupakan bentuk pengagungan terhadap Lailatulqadar. Kebaikan yang terdapat di dalamnya terlalu besar untuk dijangkau manusia dengan kemampuan dan pengetahuannya sendiri. Hanya Allah yang mengetahui hakikatnya, karena Dialah yang memilih malam tersebut sebagai waktu turunnya sebaik-baik pemberian.
-
-Kemudian Allah Yang Mahatinggi berfirman:
-
-“Malam kemuliaan itu lebih baik daripada seribu bulan.”
-
-Keutamaan malam tersebut dibandingkan seribu bulan perlu kita renungkan.
-
-Jika satu tahun terdiri dari dua belas bulan, seribu bulan setara dengan sekitar delapan puluh tiga tahun dan empat bulan.
-
-Dengan demikian, Lailatulqadar lebih baik daripada seribu bulan. Namun, apakah malam tersebut lebih utama daripada malam-malam Lailatulqadar yang akan datang?
-
-Artinya, selama kurang lebih delapan puluh tahun mendatang, Lailatulqadar akan berulang sekitar delapan puluh kali. Apakah Lailatulqadar yang sedang kita jalani sekarang lebih baik daripada delapan puluh Lailatulqadar yang akan datang?
-
-Mengapa angka seribu yang dipilih secara khusus?
-
-Allah Yang Mahatinggi berbicara kepada bangsa Arab sesuai dengan pemahaman mereka. Bangsa Arab pada masa itu menganggap seribu sebagai batas tertinggi bilangan. Jika jumlahnya melebihi seribu, mereka akan menyebutnya dengan mengulang kata seribu beberapa kali.
-
-Mereka, misalnya, belum mengenal istilah satu juta atau satu miliar sebagaimana penggunaan angka pada masa sekarang.
-
-Dengan demikian, seribu merupakan puncak bilangan yang dikenal oleh mereka.
-
-Seakan-akan Allah hendak mengatakan, “Sesungguhnya malam Lailatulqadar lebih baik daripada seribu bulan,” yakni lebih baik daripada jumlah terbesar yang mereka kenal.
-
-**[Kalimat berlanjut pada page_id 73.]**
-
----
 
 ## Page_id 73
 
