@@ -86,6 +86,16 @@
    * Menyelaraskan URL aset gambar relatif
    * Mendukung gambar dari direktori docs/assets/
    */
+  function isSafeUrl(url, allowDataImage = false) {
+    const value = String(url || '').trim();
+    if (!value) return false;
+    if (/^(https?:|mailto:|tel:|\\/\\/)/i.test(value)) return true;
+    if (allowDataImage && /^data:image\\/(?:png|jpeg|gif|webp);/i.test(value)) return true;
+    // Skema lain seperti javascript:, vbscript:, dan file: tidak diizinkan.
+    if (/^[a-z][a-z0-9+.-]*:/i.test(value)) return false;
+    return true;
+  }
+
   function resolveAssetUrl(url) {
     if (!url) return '';
     const clean = url.trim();
@@ -424,6 +434,7 @@
     str = str.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, alt, url) => {
       const cleanUrl = resolveAssetUrl(url);
       const safeAlt = escapeHtml(alt);
+      if (!isSafeUrl(cleanUrl, true)) return safeAlt;
       return `<figure><img src="${escapeHtml(cleanUrl)}" alt="${safeAlt}" loading="lazy"><figcaption>${safeAlt}</figcaption></figure>`;
     });
 
@@ -431,12 +442,13 @@
     str = str.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, label, url) => {
       const cleanUrl = url.trim();
       const safeLabel = parseInline(label);
+      if (!isSafeUrl(cleanUrl)) return safeLabel;
       // Jika merujuk ke dokumen .md lokal, arahkan ke hash router
-      if (/\.md($|#)/i.test(cleanUrl) && !/^(https?:|\/\/)/i.test(cleanUrl)) {
-        const hashTarget = cleanUrl.replace(/^docs\//, '').replace(/\.md$/, '');
-        return `<a href="#${hashTarget}">${safeLabel}</a>`;
+      if (/\\.md($|#)/i.test(cleanUrl) && !/^(https?:|\\/\\/)/i.test(cleanUrl)) {
+        const hashTarget = cleanUrl.replace(/^docs\\//, '').replace(/\\.md$/, '');
+        return `<a href="#${escapeHtml(hashTarget)}">${safeLabel}</a>`;
       }
-      const isExternal = /^(https?:|\/\/)/i.test(cleanUrl);
+      const isExternal = /^(https?:|\\/\\/)/i.test(cleanUrl);
       return `<a href="${escapeHtml(cleanUrl)}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''}>${safeLabel}</a>`;
     });
 
@@ -716,15 +728,8 @@
       });
     }
 
-    // Jika masih belum ditemukan namun ada artikel tersedia, pilih yang pertama
-    if (!article && state.articles.length > 0) {
-      article = state.articles[0];
-      window.location.hash = article.id;
-      return;
-    }
-
     if (!article) {
-      renderError('Artikel Tidak Ditemukan', 'Belum ada artikel yang terdaftar dalam berkas articles/index.json.');
+      renderError('Artikel Tidak Ditemukan', `Tidak ada artikel dengan ID atau jalur "${id}" dalam articles/index.json.`);
       return;
     }
 
@@ -776,12 +781,7 @@
       renderArticleView(mergedMeta, content, readingMinutes);
     } catch (err) {
       console.error(err);
-      const firstArticle = state.articles[0];
-      if (allowFirstArticleFallback && firstArticle && firstArticle.id !== article.id) {
-        window.location.hash = firstArticle.id;
-        return;
-      }
-      renderError('Gagal Memuat Berkas', `Terjadi kesalahan saat memuat artikel: ${err.message}.`);
+      renderError('Gagal Memuat Berkas', `Terjadi kesalahan saat memuat artikel "${article.title}": ${err.message}.`);
     }
   }
 
