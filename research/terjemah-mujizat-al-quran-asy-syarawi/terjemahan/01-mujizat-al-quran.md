@@ -209,3 +209,92 @@ Di antara ayat yang disebutkan dalam pembahasan ini adalah firman Allah dalam Su
 7. **Kutipan tentang Gunung Thur:** merujuk pada QS. Al-Qashash [28]: 46.
 8. **Kutipan “Itulah Isa putra Maryam ...”:** merujuk pada QS. Maryam [19]: 34.
 9. Teks Syamilah pada page_id 11 memuat `قيام السعة`; konteks menunjukkan `قيام الساعة` (hari kiamat). Terjemahan mengikuti makna konteks dan ejaan sumber perlu diperiksa.
+
+
+### Page_id 13
+
+Kemudian datang pembahasan kedua: Allah menyingkap tabir tempat bagi Muhammad ﷺ. Hal ini tampak dalam salah satu perkara yang paling halus, yaitu percakapan batin manusia.
+
+Sebelum melanjutkan, saya ingin menegaskan dalam pikiran kita bahwa Al-Qur’an adalah firman Allah yang membacanya bernilai ibadah. Al-Qur’an tetap terjaga tanpa penambahan maupun perubahan; tidak seorang pun berani mengubah atau menghapusnya. Karena itu, apa yang disampaikan Al-Qur’an merupakan hujah yang mengikat Muhammad ﷺ. Seandainya Al-Qur’an memberitakan sesuatu, lalu ternyata berita itu tidak benar, niscaya hal itu akan meruntuhkan seluruh agama.
+
+Al-Qur’an datang dengan berita yang menunjukkan betapa serius tantangan tersebut. Allah berfirman:
+
+“Dan mereka berkata dalam hati mereka, ‘Mengapa Allah tidak menyiksa kita atas apa yang kita katakan?’”
+
+Apa makna perkataan ini? Maknanya adalah tantangan yang sangat kuat. Di sini Al-Qur’an tidak sekadar berkata kepada mereka, “Aku telah menyingkap tabir masa lalu dan memberitahukan kepada kalian berita umat-umat terdahulu.” Al-Qur’an juga tidak berkata, “Aku akan menyingkap tabir tempat dan memberitahukan kepada kalian apa yang terjadi di suatu tempat dekat yang tidak dapat kalian lihat.”
+
+Sebaliknya, Al-Qur’an berkata, “Aku akan menyingkap tabir jiwa. Aku akan memberitahukan kepada kalian apa yang ada dalam diri kalian, apa yang tersembunyi di dalam dada kalian, dan apa yang bahkan tidak dibisikkan oleh bibir kalian.”
+
+Sebenarnya, cukup bagi mereka untuk mendustakan Muhammad dengan mengatakan, “Kami tidak pernah membicarakan hal itu dalam hati kami.” Seandainya mereka memang tidak mengatakannya dalam batin mereka, hal itu akan menjadi bukti paling kuat untuk mendustakan Muhammad dan menyatakan bahwa beliau menyampaikan sesuatu yang tidak benar.
+
+Dengan demikian, ketika Al-Qur’an menyingkap tabir tempat, ia masuk ke dalam jiwa manusia. Jiwa siapa? Jiwa orang-orang yang tidak beriman, yang berkepentingan untuk menghancurkan Islam.
+
+Dalam firman yang dibaca sebagai ibadah dan tidak akan berubah atau berganti itu, Allah berfirman:
+
+“Tidakkah engkau memperhatikan orang-orang yang telah dilarang mengadakan pembicaraan rahasia, kemudian mereka kembali melakukan apa yang telah dilarang kepada mereka? Mereka mengadakan pembicaraan rahasia untuk berbuat dosa, permusuhan, dan mendurhakai Rasul. Apabila mereka datang kepadamu, mereka mengucapkan salam dengan cara yang tidak ditetapkan Allah untukmu, dan mereka berkata dalam hati mereka, ‘Mengapa Allah tidak menyiksa kita atas apa yang kita katakan?’”
+
+### Page_id 14
+
+“Cukuplah bagi mereka Jahanam. Mereka akan memasukinya. Itulah seburuk-buruk tempat kembali.”
+
+Mahabenarlah Allah.
+
+Al-Qur’an memberitahukan apa yang bergejolak dalam jiwa orang-orang yang tidak beriman. Adakah tantangan yang lebih besar daripada ini terhadap tabir tempat?
+
+Ini merupakan tantangan yang melampaui kemampuan seluruh penemuan manusia yang hingga sekarang telah dicapai oleh ilmu pengetahuan untuk menyingkap tabir tempat.
+
+Bahkan, tantangan tersebut tampak dalam perkara-perkara yang sangat dijaga kerahasiaannya oleh orang-orang yang tidak beriman. Ketika seseorang berusaha menyembunyikan sesuatu dan ia tidak beriman, ia dapat datang kepadamu lalu bersumpah bahwa sesuatu itu benar, padahal di dalam hatinya ia mengetahui bahwa hal itu tidak benar. Keinginannya untuk menyembunyikan perkara tersebut dari orang lain membuatnya semakin bersikeras menyatakan kebenarannya dengan sumpah.
+
+Kemudian Allah Yang Mahatinggi menjadikan Al-Qur’an menyingkap jiwa orang-orang itu, memperlihatkan apa yang ada di dalamnya, sebagai bentuk tantangan yang semakin nyata.
+
+Allah berfirman:
+
+“Mereka akan bersumpah dengan nama Allah, ‘Jika kami sanggup, niscaya kami akan berangkat bersama kalian.’ Mereka membinasakan diri mereka sendiri, dan Allah mengetahui bahwa sesungguhnya mereka benar-benar pendusta.”
+
+Allah juga berfirman:
+
+“Mereka bersumpah kepada kalian agar kalian berkenan kepada mereka. Jika kalian berkenan kepada mereka, sesungguhnya Allah tidak berkenan kepada kaum yang fasik.”
+
+Allah juga berfirman:
+
+“Mereka bersumpah atas kebohongan, padahal mereka mengetahui.”
+
+Dengan demikian, Al-Qur’an datang kepada orang-orang yang tidak beriman, menyingkap tabir jiwa mereka, mengeluarkan apa yang tersembunyi di dalam dada mereka, dan membuka keadaan mereka di hadapan seluruh manusia. Al-Qur’an mengungkap kebohongan mereka serta menyebarkan kepada seluruh dunia apa yang tersimpan dalam batin mereka berupa kebohongan, kepura-puraan, dan kemunafikan. Dengan kata lain, Al-Qur’an mempermalukan mereka di hadapan masyarakat seluruhnya.
+
+Seandainya berita tersebut tidak benar, tentu orang-orang itu akan berkata, “Kami tidak berdusta. Kami benar-benar jujur. Perkataan yang diklaim Muhammad berasal dari Allah itu tidak benar.”
+
+### Page_id 15
+
+Akan tetapi, mereka terdiam kebingungan karena Al-Qur’an telah menyingkap tabir jiwa mereka. Mereka tidak mampu memberikan bantahan. Mereka terkejut karena Allah telah mengeluarkan apa yang tersembunyi di dalam dada mereka dan membuka keadaan mereka di hadapan semua orang. Mereka tidak melakukan apa-apa selain menghindar setelah jati diri mereka terbongkar.
+
+Seandainya Al-Qur’an berasal dari selain Allah, tentu ia tidak akan mampu menjangkau bagian terdalam jiwa manusia. Jiwa manusia merupakan salah satu rahasia paling halus di dunia, yang hingga sekarang belum mampu dijangkau manusia.
+
+Namun, Al-Qur’an datang dengan tantangan melalui firman yang dibaca sebagai ibadah hingga hari kiamat. Tidak seorang pun mampu mengganti satu huruf pun darinya. Al-Qur’an mengungkap apa yang ada di dalam jiwa dan membuka apa yang disembunyikan manusia dari orang lain, sesuatu yang sangat ingin mereka rahasiakan, bahkan sampai-sampai mereka bersumpah dengan nama Allah secara dusta agar orang lain mempercayai mereka.
+
+Al-Qur’an datang lalu menyingkap semua itu. Adakah kemukjizatan yang lebih besar daripada ini?
+
+Setelah itu, Al-Qur’an menyingkap tabir masa depan.
+
+Pembicaraan tentang masa depan harus berlangsung melalui beberapa tahap. Tahap pertama adalah masa yang sezaman dengan turunnya Al-Qur’an, agar para pengemban risalah, orang-orang beriman, dan orang-orang yang tidak beriman mengetahui bahwa Al-Qur’an adalah kebenaran.
+
+Tahap berikutnya adalah masa depan yang jauh, agar setiap generasi yang datang setelah turunnya Al-Qur’an mengetahui bahwa kitab ini benar-benar kitab Allah.
+
+Dari sinilah muncul tantangan tersebut: bagi orang-orang yang hidup sezaman dengan turunnya Al-Qur’an, tantangan itu berkaitan dengan peristiwa-peristiwa yang akan terjadi dalam waktu dekat; sedangkan bagi seluruh umat manusia, tantangan itu berkaitan dengan berbagai kenyataan tentang alam semesta.
+
+Di sini saya ingin mengingatkan satu hal yang sangat penting, yaitu penggunaan huruf *sīn* (س) dalam Al-Qur’an. Sebagaimana kita ketahui dalam bahasa Arab, huruf *sīn* digunakan untuk menunjukkan peristiwa yang akan datang.
+
+Al-Qur’an terjaga dan pembacaannya bernilai ibadah. Ia akan terus terpelihara hingga hari kiamat. Artinya, tidak seorang pun dari kalangan orang-orang yang membacanya sebagai ibadah dapat mengganti, mengubah, atau mengingkarinya. Al-Qur’an akan terus dibaca sebagaimana diturunkan.
+
+Karena itu, berita-berita Al-Qur’an tentang berbagai peristiwa ...
+
+**[Teks berlanjut pada page_id 16; kalimat terakhir belum selesai dan akan diteruskan pada bagian berikutnya.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Ayat tentang pembicaraan rahasia dan ucapan dalam hati pada page_id 13–14 merujuk pada QS. Al-Mujadilah [58]: 8.
+2. Kutipan `وسيحلفون بالله لو استطعنا لخرجنا معكم` merujuk pada QS. At-Taubah [9]: 42.
+3. Kutipan `يحلفون لكم لترضوا عنهم` merujuk pada QS. At-Taubah [9]: 96.
+4. Kutipan `ويحلفون على الكذب وهم يعلمون` merujuk pada QS. Al-Mujadilah [58]: 14.
+5. Penjelasan tentang huruf *sīn* (س) sebagai penanda masa depan merupakan keterangan pengarang. Pada tahap verifikasi, contoh-contoh ayat yang dimaksud perlu diperiksa satu per satu.
+6. Pengarang menggunakan istilah “tabir tempat” ketika membahas penyingkapan isi batin manusia. Terjemahan mempertahankan kerangka istilah tersebut agar alur argumentasinya tidak diubah.
+7. Klaim bahwa ilmu pengetahuan belum mampu menjangkau rahasia batin manusia adalah pernyataan pengarang dalam konteks argumentasinya, bukan kesimpulan ilmiah yang diverifikasi oleh penerjemah.
