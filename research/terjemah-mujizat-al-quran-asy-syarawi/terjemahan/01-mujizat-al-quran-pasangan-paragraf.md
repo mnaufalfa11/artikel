@@ -3,7 +3,7 @@
 
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120.  
-**Cakupan tahap ini:** page_id 4–9.
+**Cakupan tahap ini:** page_id 4–12.
 
 **Catatan penyunting:** Batas paragraf dalam berkas ini direkonstruksi secara editorial, bukan disalin dari tata letak paragraf edisi cetak. Paragraf sengaja dibuat pendek agar mudah dibaca dan dipelajari. Setiap paragraf Arab langsung diikuti terjemahan Indonesianya. Tanda baca dan pemenggalan paragraf merupakan bantuan penyunting; teks Arab tetap mengikuti bacaan Syamilah.
 
@@ -501,4 +501,244 @@ Jika Muhammad adalah penyihir dan telah menyihir orang-orang, mengapa beliau tid
 **إن المسحور لا يخشع للساحر بإرادته، ولا يأتي ليقول...**
 
 Orang yang terkena sihir tidak tunduk kepada penyihir atas kehendaknya sendiri, dan tidak datang untuk berkata...
+
+
+
+---
+
+## Page_id 10
+
+**له سأصدق هذا السحر، وأكذب بهذا السحر؟**
+
+Apakah orang yang terkena sihir akan datang kepada penyihir untuk berkata, “Aku akan mempercayai sihir ini dan mendustakan sihir yang lain”?
+
+**إنما المسحور مسلوب الإرادة أمام الساحر.**
+
+Sebaliknya, orang yang terkena sihir kehilangan kehendak bebasnya di hadapan penyihir.
+
+**فكونكم تقولون إنه ساحر وأنتم لا تؤمنون به دليل على أنكم كاذبون.**
+
+Maka, ketika kalian mengatakan bahwa Muhammad adalah penyihir, sementara kalian sendiri tidak beriman kepadanya, hal itu menunjukkan bahwa tuduhan kalian tidak benar.
+
+**ثم قالوا: شاعر.**
+
+Kemudian mereka mengatakan bahwa beliau adalah penyair.
+
+**محمد لم يقل الشعر في حياته، وأنتم تعرفون.**
+
+Padahal Muhammad tidak pernah menggubah syair sepanjang hidupnya, dan kalian mengetahui hal itu.
+
+**فلماذا فجأة تتهمونه بالشعر؟**
+
+Mengapa tiba-tiba kalian menuduhnya sebagai penyair?
+
+**ثم قالوا: مجنون.**
+
+Setelah itu mereka mengatakan bahwa beliau gila.
+
+**هل المجنون يكون على خلق أنك لا تعرف ماذا سيفعل معك في الدقيقة التالية؟**
+
+Apakah orang gila memiliki akhlak seperti seseorang yang kalian kenal, sementara kalian sendiri tidak tahu apa yang akan dilakukannya pada menit berikutnya?
+
+**فهل المجنون يكون على خلق عظيم كالنبي ﷺ، الذي يعرفون خلقه جيدا، والذي كانوا يلقبونه قبل الرسالة بالأمين؟**
+
+Apakah orang gila memiliki akhlak yang agung seperti Nabi ﷺ, yang kalian kenal betul akhlaknya dan sebelum diangkat menjadi rasul kalian juluki sebagai al-Amin?
+
+**الذي حدث أنهم انبهروا، ذهلوا.**
+
+Yang sebenarnya terjadi adalah mereka terpesona dan terperanjat.
+
+**هم ملوك البلاغة والفصاحة وأساتينها، فجاءهم كلام أعجزهم.**
+
+Mereka adalah para penguasa dan tokoh besar dalam bidang balaghah dan kefasihan, tetapi mereka dihadapkan pada perkataan yang membuat mereka tidak berdaya.
+
+**وجدوا أنفسهم عاجزين، فتخبطوا.**
+
+Mereka mendapati diri mereka tidak mampu, lalu kebingungan.
+
+**قالوا: ساحر، قالوا: مجنون، وقالوا أشياء لا تخضع لأي منطق.**
+
+Mereka berkata, “Penyihir!” Mereka berkata, “Orang gila!” Mereka melontarkan berbagai tuduhan yang tidak masuk akal.
+
+**لأنهم من قوة المفاجأة فقدوا الحجة والمنطق.**
+
+Karena begitu kuatnya keterkejutan yang mereka alami, mereka kehilangan argumentasi dan nalar.
+
+**والقرآن يواصل التحدي أن يأتوا بمثله.**
+
+Al-Qur’an terus melanjutkan tantangannya agar mereka mendatangkan sesuatu yang serupa dengannya.
+
+**ثم يمعن في التحدي ليقول: بعشر سور.**
+
+Kemudian tantangan itu ditingkatkan dengan meminta mereka mendatangkan sepuluh surah.
+
+**ثم يمعن في التحدي ليقول: سورة من مثله.**
+
+Setelah itu tantangannya ditingkatkan lagi dengan meminta mereka mendatangkan satu surah yang serupa dengannya.
+
+**كان هذا هو أول إعجاز للقرآن: معجزة تحدت القوم الذين نزل فيهم بما نبغوا فيه.**
+
+Inilah bentuk kemukjizatan Al-Qur’an yang pertama: sebuah mukjizat yang menantang kaum yang kepadanya Al-Qur’an diturunkan melalui bidang yang menjadi keunggulan mereka.
+
+**ولكن التحدي في القرآن ومعجزاته ليست للعرب وحدهم، بل هي للعالم أجمع.**
+
+Namun, tantangan Al-Qur’an dan kemukjizatannya tidak hanya ditujukan kepada bangsa Arab. Tantangan itu berlaku bagi seluruh dunia.
+
+**ومن هنا فقد كان إعجاز القرآن اللغوي هو تحديه للعرب فيما نبغوا فيه.**
+
+Karena itu, kemukjizatan bahasa Al-Qur’an merupakan tantangannya kepada bangsa Arab dalam bidang yang mereka kuasai.
+
+**ولكن التحدي لم يأت للعرب وحدهم، والقرآن جاء لكل الأجناس وكل الألسنة.**
+
+Akan tetapi, tantangan tersebut tidak hanya ditujukan kepada bangsa Arab. Al-Qur’an diturunkan bagi seluruh bangsa dan seluruh bahasa.
+
+**فأين التحدي لغير العرب؟**
+
+Lalu, di manakah bentuk tantangannya bagi bangsa-bangsa selain Arab?
+
+**ثم هذا الكتاب سيبقى إلى أن تقوم الساعة.**
+
+Kitab ini akan tetap ada hingga hari kiamat.
+
+---
+
+## Page_id 11
+
+**فلابد أنه يحمل معجزة للعالم في كل زمان ومكان.**
+
+Karena itu, Al-Qur’an harus memuat mukjizat bagi seluruh dunia, pada setiap zaman dan tempat.
+
+**ومن هنا كانت هناك معجزات للقرآن وقت نزوله، وفي خلال فترة نزوله، وبعد نزوله.**
+
+Dari sini kita memahami bahwa Al-Qur’an memiliki berbagai kemukjizatan pada saat diturunkan, selama proses penurunannya, dan setelah penurunannya.
+
+**وهي مستمرة حتى يومنا هذا، وستستمر إلى قيام الساعة لتظهر لنا آيات الله في الأرض.**
+
+Kemukjizatan itu terus berlangsung hingga hari ini dan akan terus berlangsung sampai hari kiamat, untuk memperlihatkan kepada kita tanda-tanda kekuasaan Allah di bumi.
+
+### Al-Qur’an Menyingkap Tabir Perkara Gaib
+
+**القرآن مزق حواجز الغيب.**
+
+Al-Qur’an menyingkap tabir perkara gaib.
+
+**حينما جاء القرآن تحدى في أشياء كثيرة، أولها أنه مزق حواجز الغيب، مزق حواجز الزمان والمكان.**
+
+Ketika Al-Qur’an datang, ia menantang manusia dalam banyak perkara. Tantangan yang pertama adalah bahwa Al-Qur’an menyingkap tabir perkara gaib, yaitu tabir yang membatasi manusia dari pengetahuan tentang waktu dan tempat.
+
+**كيف ذلك؟**
+
+Bagaimana hal itu terjadi?
+
+**حواجز الغيب ثلاثة.**
+
+Tabir perkara gaib ada tiga.
+
+**أولها حاجز المكان، أي أن أشياء تحدث في نفس اللحظة، ولكن لا أعرف عنها شيئا؛ لأنها تحدث في مكان، وأنا موجود في مكان آخر.**
+
+Pertama, tabir tempat: berbagai peristiwa terjadi pada saat yang sama, tetapi saya tidak mengetahui apa pun tentangnya karena peristiwa itu berlangsung di tempat lain, sementara saya berada di tempat yang berbeda.
+
+**ثم هناك حاجز الزمن الماضي، وهو شيء حجبه عني زمن مضى، فأنا لم أشهده.**
+
+Kemudian ada tabir masa lalu, yaitu sesuatu yang telah tertutup oleh waktu yang telah berlalu sehingga saya tidak menyaksikannya.
+
+**وحاجز المستقبل، وهو ما سيحدث غدا؛ لأن حاجز الزمن المستقبل قد حجب عني فلم أشهده.**
+
+Ada pula tabir masa depan, yaitu sesuatu yang akan terjadi esok hari, tetapi tertutup dari pengetahuan saya karena berada di masa depan.
+
+**إذن فحواجز الغيب ثلاثة: حاجز المكان، وحاجز الزمن الماضي، وحاجز الزمن المستقبل.**
+
+Dengan demikian, tabir perkara gaib ada tiga: tabir tempat, tabir masa lalu, dan tabir masa depan.
+
+**إذا قرأنا القرآن وجدنا أنه يمزق حاجز الزمن الماضي.**
+
+Jika kita membaca Al-Qur’an, kita akan mendapati bahwa Al-Qur’an menyingkap tabir masa lalu.
+
+**فيخبرنا بما حدث للأمم السابقة، ويروي لنا قصص الرسل السابقين.**
+
+Al-Qur’an memberitahukan kepada kita apa yang terjadi pada umat-umat terdahulu dan meriwayatkan kisah para rasul sebelumnya.
+
+**ويحكي لنا أشياء لم يكن أحد يعرفها.**
+
+Al-Qur’an juga menceritakan berbagai hal yang tidak diketahui siapa pun.
+
+**وعلى لسان من؟ على لسان نبي أمي، لا يقرأ ولا يكتب.**
+
+Siapakah yang menyampaikan berita itu? Seorang nabi yang ummi, yang tidak membaca dan tidak menulis.
+
+**يحكي إذن أسرار الماضي، ويتحدى الذين يكذبون.**
+
+Ia menceritakan rahasia masa lalu dan menantang orang-orang yang mendustakannya.
+
+**مزق له الله حجاب وحاجز الزمن الماضي.**
+
+Allah telah menyingkap baginya tabir masa lalu.
+
+---
+
+## Page_id 12
+
+**ويكفي أن تقرأ في القرآن: (وما كنت، وما كنت، وما كنت)، لتعرف كم أخبر الله رسوله بأنباء من غيب الماضي.**
+
+Cukuplah kita membaca ungkapan-ungkapan Al-Qur’an yang berbunyi, “Engkau tidak berada di sana ... engkau tidak berada di sana ... engkau tidak berada di sana ...” untuk mengetahui betapa banyak berita tentang perkara gaib masa lalu yang Allah sampaikan kepada Rasul-Nya.
+
+**(وما كنت بجانب الغربي إذ قضينا إلى موسى).**
+
+“Engkau tidak berada di sisi barat ketika Kami menetapkan keputusan kepada Musa.”
+
+**(وما كنت لديهم إذ يلقون أقلامهم أيهم يكفل مريم).**
+
+“Engkau tidak berada di sisi mereka ketika mereka melemparkan pena-pena mereka untuk menentukan siapa di antara mereka yang akan memelihara Maryam.”
+
+**أي إنك لم تكن هناك يا محمد، ولكن الله هو الذي أخبرك ومزق لك حجاب الزمن الماضي.**
+
+Artinya, wahai Muhammad, engkau tidak berada di sana. Akan tetapi, Allah-lah yang memberitahukan hal itu kepadamu dan menyingkap tabir masa lalu bagimu.
+
+**(وما كنت ثاويا في أهل مدين تتلو عليهم آياتنا، وما كنت بجانب الغربي إذ قضينا إلى موسى الأمر، وما كنت بجانب الطور إذ نادينا ولكن رحمة من ربك).**
+
+“Engkau tidak tinggal bersama penduduk Madyan untuk membacakan ayat-ayat Kami kepada mereka. Engkau juga tidak berada di sisi barat ketika Kami menetapkan perintah kepada Musa, dan engkau tidak berada di sisi Gunung Thur ketika Kami menyeru. Akan tetapi, semua itu merupakan rahmat dari Tuhanmu.”
+
+**وهكذا نرى أن القرآن مزق حجاب الزمن الماضي في أكثر من مناسبة.**
+
+Dengan demikian, kita melihat bahwa Al-Qur’an menyingkap tabir masa lalu dalam banyak kesempatan.
+
+**ليخبر محمدا ﵇ بالأخبار الصحيحة عمن سبقوه من الرسل والأنبياء.**
+
+Al-Qur’an memberitahukan kepada Muhammad ﷺ berita yang benar tentang para rasul dan nabi yang mendahuluinya.
+
+**ويصحح ما حرف من الكتب السماوية التي أنزلها الله وحرفها الرهبان والأحبار.**
+
+Al-Qur’an juga meluruskan hal-hal yang telah diselewengkan dari kitab-kitab samawi yang diturunkan Allah, tetapi kemudian diubah oleh para rahib dan pendeta.
+
+**بل إن الإعجاز هنا جاء في تصحيح ما حدث من تحريف الكتب السماوية التي سبقت القرآن.**
+
+Bahkan, salah satu bentuk kemukjizatan di sini adalah pelurusan terhadap penyimpangan yang terjadi pada kitab-kitab samawi sebelum Al-Qur’an.
+
+**وكان محمد ﷺ يتحدى بالقرآن أحبار اليهود ورهبان النصارى.**
+
+Muhammad ﷺ menantang para pendeta Yahudi dan para rahib Nasrani dengan Al-Qur’an.
+
+**ويقول لهم: هذا من عند الله، في التوراة أو الإنجيل، وهذا حرفتموه في التوراة أو الإنجيل.**
+
+Beliau mengatakan kepada mereka, “Ini berasal dari Allah dan terdapat dalam Taurat atau Injil; sedangkan bagian ini telah kalian selewengkan dari Taurat atau Injil.”
+
+**ولم يكونوا يستطيعون أن يواجهوا هذا التحدي أو يردوا عليه.**
+
+Mereka tidak mampu menghadapi tantangan tersebut dan tidak sanggup memberikan bantahan.
+
+**ذلك أن التحدي للقرآن في تمزيق حجاب الزمن الماضي وصل إلى أدق أسرار الرسالات السماوية الماضية.**
+
+Tantangan Al-Qur’an dalam menyingkap tabir masa lalu mencapai rahasia-rahasia paling terperinci dari risalah-risalah samawi terdahulu.
+
+**فصححها لهم، وبين ما حرفوه منها وما أخفوه.**
+
+Al-Qur’an meluruskan hal-hal tersebut bagi mereka, menjelaskan apa yang telah mereka selewengkan dan sembunyikan.
+
+**وتحداهم أن يكذبوا ما جاء في القرآن فلم يستطيعوا.**
+
+Al-Qur’an menantang mereka untuk mendustakan apa yang disampaikannya, tetapi mereka tidak mampu melakukannya.
+
+**ومن ذلك قوله تعالى في سورة مريم: (ذلك عيسى ابن مريم قول الحق الذي فيه يمترون).**
+
+Di antara ayat yang disebutkan dalam pembahasan ini adalah firman Allah dalam Surah Maryam: “Itulah Isa putra Maryam, perkataan yang benar, yang mereka perselisihkan.”
 
