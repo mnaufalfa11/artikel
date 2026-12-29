@@ -3,8 +3,8 @@ title: Uji Coba Elemen Markdown
 date: 2026-12-25
 author: Dokumentasi
 category: Referensi
-tags: [markdown, tabel, codeblock, gambar, sintaks]
-description: Demonstrasi komprehensif seluruh elemen Markdown yang didukung oleh Situs Artikel.
+tags: ["markdown", "tabel", "codeblock", "gambar"]
+description: Demonstrasi lengkap heading, list, blockquote, kode program, tabel, dan gambar dari docs/assets/.
 ---
 
 # Uji Coba Elemen Markdown
