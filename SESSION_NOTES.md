@@ -406,3 +406,12 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Tombol hapus pencarian diberi `type="button"` agar tidak berperilaku sebagai tombol submit jika kelak berada di dalam form.
 - Input pencarian diberi `aria-label`; placeholder saja tidak cukup sebagai nama aksesibel yang andal.
 - Referensi DOM lama `brand-link` yang tidak memiliki elemen pasangan dan tidak dipakai di logika aplikasi dihapus.
+
+
+## 2026-12-29 — Keputusan akhir: pembaca tanpa sidebar
+
+- Pengguna menetapkan bahwa sidebar tidak diperlukan.
+- Sidebar dan seluruh mekanisme terkait dihapus, bukan sekadar disembunyikan.
+- Pembaca kembali ke Beranda untuk menjelajahi daftar artikel/kategori. Header utama tetap menyediakan Beranda, Kategori, dan Tentang; navigasi sebelumnya/berikutnya tetap ada.
+- Catatan audit sebelumnya yang menyatakan pencarian sidebar sebagai fitur aktif kini tidak berlaku.
+- Uji browser desktop/ponsel setelah penghapusan masih perlu dilakukan.
