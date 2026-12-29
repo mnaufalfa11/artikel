@@ -422,17 +422,17 @@
   function parseInline(text) {
     if (!text) return '';
 
-    // Escape HTML mentah sebelum membangun elemen Markdown.
-    // Parser ini hanya mendukung HTML yang dihasilkannya sendiri, bukan HTML dari konten.
-    const safeText = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
-
     // Amankan inline code terlebih dahulu agar isinya tidak terformat
     const inlineCodes = [];
-    let str = safeText.replace(/`([^`]+)`/g, (m, code) => {
+    let str = text.replace(/`([^`]+)`/g, (m, code) => {
       const id = inlineCodes.length;
-      inlineCodes.push(`<code>${escapeHtml(code)}</code>`);
-      return `%%INLINECODE_${id}%%`;
+      inlineCodes.push('<code>' + escapeHtml(code) + '</code>');
+      return '%%INLINECODE_' + id + '%%';
     });
+
+    // Escape HTML mentah. Parser hanya mengizinkan elemen HTML yang dibangunnya sendiri.
+    // Inline code sudah dipisahkan sehingga karakter < dan > di dalamnya tetap tampil benar.
+    str = str.replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
     // Gambar: ![alt](url)
     str = str.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, alt, url) => {
