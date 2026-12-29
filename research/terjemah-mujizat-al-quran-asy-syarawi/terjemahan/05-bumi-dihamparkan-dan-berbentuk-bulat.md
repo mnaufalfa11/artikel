@@ -496,3 +496,104 @@ Beliau bersabda:
 6. Pernyataan bahwa manusia tidak membutuhkan rasul seandainya terus menjaga agama sejak awal merupakan pandangan teologis pengarang. Catat sebagai argumen dalam teks, bukan rumusan akidah yang telah diverifikasi dari seluruh literatur.
 7. Kisah Ibrahim dan Luth diutus pada masa yang sama merujuk pada tradisi kisah para nabi; sumber dan rincian historisnya perlu ditelusuri jika hendak diberi catatan rujukan.
 8. Kutipan hadis tentang amanah yang dicabut dari hati manusia belum selesai pada page_id 57. Jangan menganggap kutipan ini lengkap sebelum membaca page_id 58 dan menelusuri sumber hadisnya.
+
+
+### Page_id 58
+
+Ketika seseorang lalai terhadap agamanya, amanah dicabut dari hatinya, yaitu cahaya keimanan. Bekasnya tetap ada seperti bekas luka bakar ringan.
+
+Kemudian ia tidur lagi, yakni kembali lalai. Bekasnya menjadi seperti bekas luka bakar yang lebih dalam, sebagaimana ketika bara api diletakkan di tangan atau digelindingkan di atas kaki, lalu kulit melepuh dan tampak menonjol, meskipun tidak ada luka terbuka.
+
+Demikianlah cara kelalaian memasuki jiwa manusia. Seseorang tertidur dan lalai sedikit demi sedikit, kemudian kembali lalai pada perkara yang lain.
+
+Dalam hadis yang lain disebutkan bahwa berbagai fitnah ditampakkan kepada hati seperti anyaman tikar, helai demi helai. Maksudnya, sebagaimana tikar dianyam dengan memasukkan helai pertama, kemudian helai kedua, lalu helai ketiga.
+
+Hati mana pun yang menerima fitnah itu akan diberi satu titik hitam. Adapun hati yang mengingkarinya akan diberi satu titik putih. Hingga akhirnya hati manusia terbagi menjadi dua macam.
+
+Pertama, hati yang putih seperti batu yang licin. Fitnah tidak akan membahayakannya selama langit dan bumi masih ada.
+
+Kedua, hati yang hitam keabu-abuan, yang tidak lagi mengenali perkara yang baik dan tidak mengingkari perkara yang mungkar. Itulah hati yang tertutup oleh karat, sebagaimana disebutkan dalam firman Allah Yang Mahatinggi:
+
+“Sekali-kali tidak! Bahkan, apa yang mereka kerjakan itu telah menutupi hati mereka.”
+
+Artinya, hubungan mereka dengan Allah telah berakhir akibat kelalaian mereka yang menyeluruh terhadap hukum-hukum agama.
+
+Dengan demikian, seluruh rangkaian pengutusan para rasul datang untuk mengingatkan manusia tentang perjanjian pertama yang diberikan kepada Adam, yang diungkapkan Allah melalui firman-Nya:
+
+“Jika benar-benar datang petunjuk-Ku kepadamu ...”
+
+Akan tetapi, kelalaian dapat muncul dalam hati manusia. Karena rahmat-Nya, Allah mengutus seorang rasul untuk mengingatkan manusia kepada pedoman hidup, pada setiap zaman dan tempat.
+
+Junjungan kita Muhammad ﷺ diutus pada masa terputusnya pengutusan para rasul. Kita memperhatikan bahwa risalah beliau tidak ditujukan kepada kaum tertentu dan tidak pula kepada bangsa manusia tertentu, berbeda dengan para rasul sebelumnya.
+
+### Page_id 59
+
+Allah berfirman kepada Nabi-Nya:
+
+“Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
+
+Kemudian Allah berfirman:
+
+“Untuk seluruh manusia.”
+
+Dengan demikian, risalah Nabi ﷺ memiliki sifat universal dari segi tempat.
+
+Kemudian Allah menyatakan bahwa beliau adalah penutup para nabi. Artinya, risalah tersebut juga memiliki sifat universal dari segi waktu.
+
+Jadi, risalah itu mencakup seluruh tempat dan seluruh zaman. Karena itu, syariat harus hadir untuk setiap zaman dan setiap tempat.
+
+Namun, mengapa risalah Nabi ﷺ memiliki cakupan tempat dan waktu yang universal?
+
+Hal ini juga merupakan salah satu kemukjizatan Al-Qur’an.
+
+Allah Yang Mahatinggi mengetahui bahwa seluruh penyakit dan persoalan umat manusia pada akhirnya akan menjadi persoalan yang sama.
+
+Semakin maju dunia dan semakin erat hubungan antarmanusia, semakin serupa pula berbagai persoalan yang mereka hadapi.
+
+Sebelum risalah Muhammad ﷺ, dunia masih terpisah-pisah. Belum ada hubungan yang kuat antara masyarakat manusia yang satu dan masyarakat lainnya.
+
+Setiap masyarakat hidup dan berakhir tanpa mengetahui keadaan masyarakat lain yang berada jauh darinya. Hubungan antarmasyarakat yang berbeda hampir tidak ada karena jarak yang jauh, sarana transportasi yang lemah atau bahkan tidak tersedia, serta ilmu pengetahuan yang belum berkembang sehingga manusia dapat saling berhubungan dalam waktu singkat.
+
+Karena itu, setiap masyarakat memiliki persoalan, penyakit, penyimpangan, dan kelalaian terhadap agama yang khas bagi mereka sendiri.
+
+Para rasul datang kepada masyarakat-masyarakat tersebut untuk mengingatkan mereka kepada pedoman Allah. Akan tetapi, setiap rasul diutus kepada masyarakat tertentu, seperti kaum ‘Ad, Tsamud, kaum Luth, dan yang lainnya.
+
+Bahkan, sebagaimana telah saya katakan, terkadang Allah Yang Mahatinggi mengutus lebih dari seorang rasul pada waktu yang sama. Seorang rasul diutus untuk menangani persoalan suatu masyarakat, sedangkan rasul yang lain menangani masyarakat yang berbeda, sebagaimana yang terjadi pada Luth dan Ibrahim.
+
+### Page_id 60
+
+Pada masa itu terdapat keterpisahan antarmasyarakat. Keterpisahan tersebut menyebabkan persoalan yang mereka hadapi berbeda-beda, sehingga para rasul diutus kepada setiap masyarakat untuk mengingatkan penduduknya.
+
+Akan tetapi, sekarang, setelah dunia saling terhubung dan mengalami kemajuan, berbagai persoalan manusia menjadi serupa atau bahkan berkisar pada satu lingkup persoalan yang sama.
+
+Sesuatu terjadi di Amerika, lalu satu jam kemudian engkau sudah mengetahuinya. Hampir terjadi keseragaman persoalan di seluruh dunia.
+
+Persoalan manusia di negara maju dan negara yang belum maju menjadi serupa, karena hubungan antarmanusia semakin erat. Ketika suatu peristiwa terjadi, seluruh dunia mengetahuinya hanya dalam beberapa menit.
+
+Selama berbagai persoalan manusia menjadi serupa sebagai akibat dari hubungan antarmanusia yang semakin luas, tentu diperlukan satu pedoman penyelesaian yang menyeluruh.
+
+Demikianlah Allah Yang Mahatinggi telah memberitahukan kepada kita di dalam Al-Qur’an sejak masa turunnya bahwa dunia akan berkembang hingga menjadi satu kesatuan, dan bahwa berbagai persoalan manusia akan semakin serupa akibat hubungan yang cepat di antara berbagai wilayahnya.
+
+Karena itu, diperlukan satu pedoman penyelesaian.
+
+Maka, agama ini diutus sebagai rahmat bagi seluruh alam.
+
+Inilah makna ungkapan “rahmat bagi seluruh alam”: rahmat bagi seluruh dunia yang berbagai persoalannya semakin serupa, sehingga diperlukan satu penanganan yang mencakup semuanya.
+
+Selama Rasulullah ﷺ adalah penutup para nabi, hal itu berarti agama yang beliau bawa akan menangani berbagai persoalan dunia. Agama tersebut akan menjadi rahmat bagi seluruh alam pada setiap zaman hingga hari kiamat.
+
+Makna penyembuhan, makna rahmat, dan makna ayat yang mulia ini adalah bahwa tidak ada satu pun persoalan di dunia yang menyentuh kehidupan umat manusia, melainkan di dalam pedoman Allah terdapat sesuatu yang dapat menanganinya ...
+
+**[Kalimat berlanjut pada page_id 61.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Hadis tentang amanah yang dicabut dari hati manusia pada page_id 57–58 perlu ditakhrij. Redaksinya dikenal dalam riwayat Hudzaifah mengenai pencabutan amanah; jangan menetapkan sumber dan nomor hadis sebelum pencocokan lafaz.
+2. Hadis tentang fitnah yang ditampakkan kepada hati seperti anyaman tikar helai demi helai juga perlu ditakhrij dan dibandingkan redaksi lengkapnya.
+3. Kutipan `كلا بل ران على قلوبهم` merujuk pada QS. Al-Muthaffifin [83]: 14.
+4. Kutipan `فأما يأتينكم مني هدى` pada bagian sebelumnya merujuk pada QS. Al-Baqarah [2]: 38.
+5. Kutipan `وما أرسلناك إلا رحمة للعالمين` merujuk pada QS. Al-Anbiya’ [21]: 107.
+6. Ungkapan “untuk seluruh manusia” berkaitan dengan QS. Saba’ [34]: 28, sedangkan “penutup para nabi” merujuk pada QS. Al-Ahzab [33]: 40.
+7. Pengarang mengemukakan teori bahwa globalisasi membuat persoalan manusia menjadi serupa dan karena itu membutuhkan satu pedoman universal. Ini merupakan argumentasi sosial pengarang dan perlu dibedakan dari klaim sejarah yang harus diverifikasi.
+8. Pada page_id 60, teks Syamilah terbaca `حدث النقاء بشري`; konteks mengarah pada `حدث التقاء بشري` atau meningkatnya hubungan antarmanusia. Terjemahan mengikuti konteks dan redaksi perlu diperiksa pada cetakan.
+9. Bagian ini belum selesai; kalimat terakhir berlanjut pada page_id 61.
