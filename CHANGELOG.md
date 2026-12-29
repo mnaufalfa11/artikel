@@ -311,3 +311,12 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Menyelaraskan metadata deskripsi antara indeks dan frontmatter pada dokumen yang diperiksa.
 - Melengkapi metadata penulis pada dua dokumentasi teknis yang sebelumnya belum mencantumkannya di frontmatter.
 - Memperbarui `PROJECT_CONTEXT.md` agar identitas situs konsisten dengan koleksi Keislaman dan Tutorial.
+
+## 2026-12-29 — Audit teknis aplikasi dan aset
+
+- Mengubah rute ID artikel yang tidak dikenal agar menampilkan pesan **Artikel Tidak Ditemukan**, bukan diam-diam membuka artikel pertama.
+- Mengubah kegagalan pengambilan berkas Markdown agar menampilkan pesan kesalahan yang sebenarnya, bukan mengalihkan pembaca ke artikel pertama.
+- Menambahkan pemeriksaan skema URL pada tautan dan gambar Markdown untuk menolak skema berbahaya seperti `javascript:`, `vbscript:`, dan `file:`.
+- Memperbaiki contoh gambar pada `docs/panduan-memulai.md` yang sebelumnya menunjuk `assets/diagram.png` padahal berkas tersebut tidak tersedia.
+- Memeriksa 12 entri katalog: seluruh ID dan jalur berkas unik, semua berkas ditemukan, dan metadata frontmatter yang diwajibkan cocok dengan `articles/index.json`.
+- Pemeriksaan browser langsung belum dilakukan; validasi visual dan interaksi nyata masih tertunda.
