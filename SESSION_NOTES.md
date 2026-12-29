@@ -357,3 +357,26 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Audit validasi struktur `articles/index.json` dan ketahanan data tidak lengkap/salah tipe.
 - Audit perilaku navigasi hash, tautan lokal `.md`, TOC, dan tombol salin kode.
 - Setelah itu lakukan uji browser desktop dan ponsel; jangan menandai validasi UI selesai sebelum pengujian benar-benar dilakukan.
+
+
+## 2026-12-29 — Audit struktur katalog dan tautan konten
+
+**Hasil pemeriksaan `articles/index.json`:**
+- JSON berhasil diparse.
+- Katalog memiliki 12 entri.
+- Seluruh entri memiliki field inti: `id`, `title`, `file`, `category`, `date`, `author`, `description`, dan `tags`.
+- Tipe `id`, `title`, dan `file` valid; `tags` berupa array string.
+- Tidak ditemukan ID atau jalur file duplikat.
+
+**Hasil pemeriksaan tautan Markdown:**
+- Seluruh 12 dokumen diperiksa.
+- Terdapat 80 tautan/gambar Markdown yang terdeteksi; dua dokumen Tutorial memiliki empat tautan lokal.
+- Seluruh tautan lokal ke dokumen Markdown dan aset yang diperiksa memiliki target yang ditemukan di repositori.
+- Tidak ditemukan target lokal yang hilang.
+- Pemeriksaan ini tidak memverifikasi status HTTP tautan eksternal atau kebenaran isi halaman eksternal.
+
+**Infrastruktur pengujian:**
+- Pohon repositori berisi 98 entri dan tidak ditemukan konfigurasi test runner atau workflow GitHub Actions.
+- Akses browser terhubung tidak tersedia pada sesi ini. Karena itu, pemeriksaan visual, interaksi, dan uji runtime belum dapat dinyatakan lulus.
+
+**Langkah berikutnya:** lanjutkan audit perilaku route dan kontrol interaktif secara statis, lalu lakukan pengujian browser nyata ketika konteks browser terhubung tersedia.
