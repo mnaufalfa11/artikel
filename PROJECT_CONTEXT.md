@@ -32,7 +32,7 @@ Konten artikel disimpan sebagai berkas Markdown. Daftar artikel dan metadata dik
 
 Landing page berada pada root situs. Header memuat Beranda, Kategori (dropdown dinamis), dan Tentang. Beranda memiliki tiga bagian utama: pengenalan situs, daftar kategori yang dapat diklik, dan daftar seluruh judul artikel yang dapat dibuka langsung. Kategori dan daftar artikel dibangun dinamis dari `articles/index.json`; daftar artikel diurutkan dari tanggal terbaru dan hanya menampilkan judul. Halaman kategori serta Tentang menggunakan hash route.
 
-Pembaca artikel lama tetap dipertahankan sebagai tampilan terpisah. Sidebar pencarian dan daftar artikel tampil saat sebuah artikel dibuka. Validasi visual dan fungsional lintas perangkat masih perlu dilakukan.
+Pembaca artikel ditampilkan sebagai halaman terpisah tanpa sidebar. Pembaca kembali ke Beranda melalui menu header, lalu menjelajahi artikel melalui daftar di Beranda atau halaman kategori. Navigasi artikel sebelumnya/berikutnya tetap tersedia. Validasi visual dan fungsional lintas perangkat masih perlu dilakukan.
 
 Struktur dan fungsi pemuatan Markdown yang sudah ada perlu dipertahankan selama perombakan antarmuka, kecuali ada alasan teknis yang jelas untuk mengubahnya.
 
@@ -85,3 +85,11 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Pertahankan konten Markdown dan metadata yang sudah ada.
 - Setelah perubahan, perbarui `CHANGELOG.md`, `ROADMAP.md`, dan `SESSION_NOTES.md`.
 - Jika keputusan desain berubah, perbarui dokumen ini dan `ROADMAP.md`.
+
+
+## Keputusan navigasi pembaca artikel (2026-12-29)
+
+- Sidebar daftar artikel dan pencarian di halaman pembaca dihapus seluruhnya.
+- Pembaca kembali ke Beranda melalui menu header untuk menjelajahi daftar artikel dan kategori.
+- Header tetap memuat Beranda, Kategori (dropdown dinamis), dan Tentang.
+- Navigasi artikel sebelumnya/berikutnya tetap dipertahankan.
