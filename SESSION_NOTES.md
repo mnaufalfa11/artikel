@@ -415,3 +415,5 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Pembaca kembali ke Beranda untuk menjelajahi daftar artikel/kategori. Header utama tetap menyediakan Beranda, Kategori, dan Tentang; navigasi sebelumnya/berikutnya tetap ada.
 - Catatan audit sebelumnya yang menyatakan pencarian sidebar sebagai fitur aktif kini tidak berlaku.
 - Uji browser desktop/ponsel setelah penghapusan masih perlu dilakukan.
+
+**Koreksi catatan historis:** rencana uji sidebar ponsel dan keterangan pencarian sidebar pada catatan audit sebelumnya sudah tidak berlaku setelah keputusan penghapusan sidebar. Fokus uji berikutnya adalah alur Beranda → kategori/daftar artikel → artikel → kembali ke Beranda.
