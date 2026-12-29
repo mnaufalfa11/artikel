@@ -597,3 +597,120 @@ Makna penyembuhan, makna rahmat, dan makna ayat yang mulia ini adalah bahwa tida
 7. Pengarang mengemukakan teori bahwa globalisasi membuat persoalan manusia menjadi serupa dan karena itu membutuhkan satu pedoman universal. Ini merupakan argumentasi sosial pengarang dan perlu dibedakan dari klaim sejarah yang harus diverifikasi.
 8. Pada page_id 60, teks Syamilah terbaca `حدث النقاء بشري`; konteks mengarah pada `حدث التقاء بشري` atau meningkatnya hubungan antarmanusia. Terjemahan mengikuti konteks dan redaksi perlu diperiksa pada cetakan.
 9. Bagian ini belum selesai; kalimat terakhir berlanjut pada page_id 61.
+
+
+### Page_id 61
+
+Persoalan ini kita sebut sebagai sesuatu yang diobati, karena ketika hukum-hukum agama datang, hukum-hukum tersebut menangani kenyataan yang telah ada di tengah masyarakat dan kerusakan yang telah menyebar. Hukum-hukum itu datang untuk mengobati kerusakan tersebut agar manusia terbebas darinya.
+
+Setelah itu, ketika kita mengikuti ajaran Allah, kerusakan, penyakit sosial, dan berbagai persoalan masyarakat tidak akan muncul dalam kehidupan kita.
+
+Dalam keadaan seperti ini, agama menjadi perlindungan bagi kita dari berbagai penyakit dan penyimpangan masyarakat.
+
+Karena itu, Allah berfirman di dalam Al-Qur’an:
+
+“Dan Kami turunkan dari Al-Qur’an sesuatu yang menjadi penawar dan rahmat.”
+
+Makna “penawar” adalah bahwa Al-Qur’an menangani penyimpangan dan kerusakan yang terdapat dalam masyarakat.
+
+Adapun makna “rahmat” adalah bahwa Al-Qur’an mencegah berbagai penyakit sosial itu muncul di tengah masyarakat. Itulah hakikat rahmat.
+
+Rasulullah ﷺ diutus untuk seluruh alam secara umum, mencakup seluruh zaman dan tempat, dengan membawa prinsip-prinsip. Prinsip-prinsip tersebut merupakan rahmat.
+
+Makna rahmat adalah bahwa jika kita mengikuti prinsip-prinsip tersebut, kerusakan tidak akan terjadi dalam masyarakat sehingga kita tidak perlu terus-menerus mengobatinya.
+
+Ketika kita lalai terhadap prinsip-prinsip tersebut, kelalaian itu menimbulkan dampak buruk dalam masyarakat. Kita kemudian mulai memikirkan cara mengobatinya dan mendapati bahwa kita telah meninggalkan prinsip-prinsip tertentu yang diperintahkan Allah.
+
+Maka, pengobatan harus dimulai dengan kembali kepada pedoman Allah.
+
+Dengan demikian, makna firman Allah, “Dan Kami tidak mengutus engkau melainkan sebagai rahmat bagi seluruh alam,” adalah bahwa engkau datang membawa pedoman dari Kami untuk disampaikan kepada manusia.
+
+Seandainya mereka mengikuti pedoman tersebut, rahmat akan meliputi mereka, sehingga tidak akan ada kesengsaraan manusia dan kerusakan di tengah masyarakat.
+
+Agama bukan hanya membahas kehidupan akhirat. Agama juga mengatur kehidupan manusia di dunia dan mengatur seluruh gerak kehidupannya.
+
+Adapun akhirat adalah tempat pemberian balasan, yaitu balasan atas kepatuhanmu terhadap pedoman tersebut.
+
+### Page_id 62
+
+Adapun perintah Allah dan kepatuhan atau ketidakpatuhan manusia terhadapnya, serta penerapan ajaran agama, semuanya ditujukan kepada manusia yang hidup di dunia.
+
+Hal ini sesuai dengan firman Allah:
+
+“Agar engkau memberi peringatan kepada orang yang hidup.”
+
+Balasan atas suatu perkara bukanlah perkara itu sendiri.
+
+Karena itu, agama tidak terbatas pada perkara-perkara gaib saja. Orang yang beriman kepada Allah akan membenarkan perkara gaib karena berita tersebut datang dari Allah.
+
+Adapun orang yang tidak beriman, baginya yang tersedia hanyalah kenyataan kehidupan. Karena itu, kenyataan kehidupan harus menunjukkan kepada kita bahwa pedoman yang datang dari Allah, jika diikuti sebagaimana yang dikehendaki Allah, akan menghilangkan kesengsaraan dari masyarakat.
+
+Karena itu, kita mendapati Al-Qur’an menjelaskan persoalan tersebut dengan sangat terperinci:
+
+“Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka. Dan barang siapa berpaling dari peringatan-Ku, maka sesungguhnya baginya kehidupan yang sempit.”
+
+Kemudian Allah berfirman:
+
+“Dan Kami akan mengumpulkannya pada hari Kiamat dalam keadaan buta.”
+
+Firman Allah, “baginya kehidupan yang sempit,” menunjukkan bahwa ajaran Allah diturunkan untuk melindungi manusia dari kesempitan dan kesengsaraan hidup di dunia.
+
+Kesengsaraan manusia tidak hanya berkaitan dengan ekonomi dan tidak terbatas pada persoalan harta.
+
+Makna kehidupan yang sempit adalah kehidupan yang terasa sesak. Hal itu memiliki banyak sebab.
+
+Seseorang mungkin memiliki harta yang sangat melimpah, tetapi tetap merasa sempit dalam menjalani hidupnya. Sebab, jiwa manusia memiliki berbagai sisi. Harta mungkin dapat memenuhi salah satu sisi tersebut, tetapi sisi-sisi lainnya masih dapat mengalami kesempitan dan kesengsaraan.
+
+Karena itu, kita mendapati seseorang yang memiliki harta sangat banyak, tetapi suatu keadaan dalam hidupnya dapat mendorongnya untuk bunuh diri.
+
+Mengapa demikian?
+
+Saya pernah memberikan contoh tentang Swedia, yang disebut sebagai salah satu negara dengan tingkat kemakmuran hidup per kapita tertinggi di dunia. Meskipun demikian, menurut statistik yang dikutip pengarang, negara tersebut termasuk negara dengan angka bunuh diri serta penyakit saraf dan kejiwaan yang tinggi.
+
+Persoalannya bukan hanya persoalan materi. Kesengsaraan hidup tidak boleh dipahami hanya dari sisi harta. Masih ada berbagai sisi lain yang dapat menyebabkan seseorang mengalami kesengsaraan manusiawi yang lebih berat daripada kemiskinan.
+
+### Page_id 63
+
+### Jika Prinsip Dilanggar, Aib Akan Terbuka
+
+Sekarang kita telah sampai pada kesimpulan bahwa Rasulullah ﷺ diutus secara universal untuk seluruh zaman dan tempat dengan membawa prinsip-prinsip yang merupakan rahmat.
+
+Jika prinsip-prinsip tersebut diikuti, kita akan selamat dari kesengsaraan di dunia dan memperoleh balasan di akhirat. Itulah rahmat.
+
+Semua ini membantu kita memahami apa yang terjadi pada Adam.
+
+Allah Yang Mahatinggi melarang Adam mendekati pohon tertentu. Namun, ketika Adam dan pasangannya memakan buah dari pohon tersebut, tampaklah aurat mereka.
+
+Artinya, aurat itu tersingkap ketika mereka melanggar larangan.
+
+Demikian pula, setiap aib yang muncul dalam suatu masyarakat, jika ditelusuri sebab-sebabnya, akan ditemukan bahwa hal tersebut terjadi karena salah satu prinsip Allah tidak diterapkan di bumi.
+
+Seandainya hal itu tidak terjadi, keindahan dalam kehidupan tidak akan tampak.
+
+Jika orang yang lurus dan orang yang tidak lurus memiliki keadaan yang sama dalam kehidupan, hal itu bukanlah keindahan.
+
+Seandainya siswa yang rajin belajar dan siswa yang tidak pernah belajar sama-sama lulus, hal itu juga bukan keindahan dalam kehidupan. Bahkan, keadaan tersebut justru merupakan keindahan yang melahirkan keburukan, karena orang yang bersungguh-sungguh disamakan dengan orang yang tidak bersungguh-sungguh. Akibatnya, tidak seorang pun akan terdorong untuk belajar dengan tekun.
+
+Seandainya tidak ada kesengsaraan dan kerusakan pada lingkungan yang menjauh dari pedoman Allah, hal itu tidak akan menjadi keindahan dan tidak pula menjadi bukti kebenaran agama.
+
+Bukti kebenaran agama, menurut pengarang, adalah bahwa kelompok masyarakat yang menjauh dari pedoman Allah akan mengalami kesengsaraan, penyakit sosial, kerusakan, dan penyimpangan.
+
+Dengan demikian, Allah Yang Mahatinggi menunjukkan di dalam kehidupan dunia, melalui kenyataan yang dialami manusia, kebenaran pedoman dan ajaran-Nya.
+
+### Dibukanya Pintu Tobat bagi Manusia
+
+Namun, ada makna yang lebih luas yang ingin saya tambahkan.
+
+Sebelum risalah Muhammad ﷺ, langit tidak menuntut para rasul selain sekadar menyampaikan risalah. Adapun pelaksanaan hukuman dan pendisiplinan ...
+
+**[Kalimat berlanjut pada page_id 64.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `وننزل من القرآن ما هو شفاء ورحمة` merujuk pada QS. Al-Isra’ [17]: 82.
+2. Kutipan `لتنذر من كان حيا` merujuk pada QS. Yasin [36]: 70.
+3. Kutipan `فمن اتبع هداي فلا يضل ولا يشقى` dan `ومن أعرض عن ذكري فإن له معيشة ضنكا` serta `ونحشره يوم القيامة أعمى` merujuk pada QS. Thaha [20]: 123–124.
+4. Kisah Adam dan pohon terlarang berkaitan dengan QS. Al-A‘raf [7]: 22 dan ayat-ayat lain tentang kisah Adam. Rujukan spesifik perlu disesuaikan dengan konteks yang dimaksud.
+5. Klaim statistik mengenai Swedia, bunuh diri, dan penyakit saraf/kejiwaan adalah keterangan pengarang yang tidak disertai sumber dalam teks. Data tersebut harus diverifikasi berdasarkan tahun dan indikator statistik sebelum dicantumkan sebagai fakta dalam edisi ilmiah.
+6. Perbandingan siswa rajin dan tidak rajin merupakan ilustrasi moral pengarang. Pertahankan sebagai argumen retoris, bukan data pendidikan.
+7. Kalimat terakhir page_id 63 belum lengkap dan berlanjut ke page_id 64.
