@@ -139,3 +139,12 @@
 - Tidak mengubah redaksi naskah terjemahan secara diam-diam. Bentuk pengarang dipertahankan dan perbedaannya dicatat dalam laporan audit.
 - Laporan diperbarui di `verifikasi/01-audit-kutipan-al-quran.md`.
 - Pekerjaan tersisa: menelusuri kutipan yang tidak ditandai dengan kurung ayat, memeriksa terjemahan Indonesia ayat, dan membandingkan bacaan yang berbeda dengan eksemplar cetak.
+
+
+## 2026-12-29 — Audit petikan ayat dalam tanda kurung biasa
+
+- Memeriksa petikan Al-Qur'an yang pada bagian pertama ditulis dengan tanda kurung biasa, bukan kurung ayat.
+- Memastikan kecocokan petikan Al-Anbiya' 21:69, Asy-Syu'ara' 26:62–63, Al-Hijr 15:9, Al-Qasas 28:44–46, Ali 'Imran 3:44, Maryam 19:34, Al-Mujadilah 58:8 dan 14, serta At-Taubah 9:96.
+- Menemukan perbedaan pada At-Taubah 9:42: teks kitab terbaca أَنَّهُمْ, sedangkan mushaf berbunyi إِنَّهُمْ. Juga mencatat bahwa rangkaian Al-Qasas 28:45–46 merupakan gabungan dua ayat berurutan.
+- Memperbarui `verifikasi/01-audit-kutipan-al-quran.md` dengan tabel petikan, rujukan, dan status.
+- Pekerjaan yang tersisa: menelusuri ayat yang disebut tanpa tanda kutip, membandingkan varian dengan cetakan, dan memeriksa terjemahan Indonesianya.
