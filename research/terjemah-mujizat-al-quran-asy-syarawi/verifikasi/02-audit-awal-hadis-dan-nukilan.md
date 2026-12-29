@@ -48,3 +48,56 @@ Beberapa hasil seperti قال علي atau قال ابن merupakan kecocokan kata
 - [ ] Jika kutipan tidak ditemukan, menyatakan bahwa kutipan itu belum ditemukan dalam sumber yang diperiksa, bukan langsung menyatakannya palsu.
 
 **Kesimpulan:** pada tahap pencarian awal ini belum ada hadis atau nukilan ulama yang dapat dicatat sebagai temuan terverifikasi. Pemeriksaan belum selesai dan perlu dilanjutkan dengan pembacaan halaman demi halaman.
+
+## 5. Temuan lanjutan: perkataan yang dinisbatkan kepada Ja‘far bin Muhammad
+
+Pembacaan menyeluruh pada halaman cetak 68 (page_id 66) menemukan kutipan yang diperkenalkan oleh asy-Sya‘rawi dengan kalimat:
+
+وكان الامام جعفر الصادق يقول
+
+Redaksi yang dikutip dimulai dengan:
+
+عجبت لمن خاف كيف لا يفزع الى قول الله: حسبنا الله ونعم الوكيل
+
+### A. Jejak kutipan dalam sumber Syamilah
+
+1. **تنبيه الغافلين بأحاديث سيد الأنبياء والمرسلين**, karya Abu al-Laits as-Samarqandi (w. 373 H), page_id 524–525, halaman cetak 548–549. Pada page_id 524, teks secara eksplisit berbunyi:
+
+وعن جعفر بن محمد رضي الله تعالى عنهما، قال: عجبت ممن يبتلى بأربع، كيف يغفل عن أربع...
+
+Kutipan berlanjut pada page_id 525. Di sana terdapat rangkaian nasihat tentang orang yang tertimpa kesusahan, kesedihan, takut terhadap keburukan, dan takut terhadap makar manusia. Redaksinya tidak sama persis dengan versi asy-Sya‘rawi.
+
+2. **سراج الملوك**, karya Abu Bakr ath-Thurthusyi (w. 520 H), page_id 195, halaman cetak 198. Teksnya menyebut secara eksplisit:
+
+قال جعفر بن محمد الصادق: عجبت لمن بلي بخمس كيف يغفل عن خمس...
+
+Diikuti lima bagian nasihat, termasuk bagian tentang takut dan tawakal. Ini merupakan saksi tekstual lain yang secara eksplisit menisbatkan perkataan tersebut kepada Ja‘far bin Muhammad ash-Shadiq.
+
+3. **تفسير القرآن العظيم**, karya ‘Ilmuddin as-Sakhawi al-Muqri’ (w. 643 H), jilid 1, halaman 94 (page_id 85). Di sini rangkaian serupa dinukil dengan atribusi yang lebih umum: وعن بعضهم. Karena nama Ja‘far tidak disebut pada lokasi ini, sumber tersebut hanya menjadi saksi bagi peredaran redaksi, bukan bukti atribusi kepada Ja‘far.
+
+### B. Perbandingan dengan teks asy-Sya‘rawi
+
+Teks asy-Sya‘rawi pada page_id 66 tidak menyalin seluruh bentuk yang ditemukan dalam dua sumber lebih awal. Ia menyajikan rangkaian yang lebih ringkas dan memakai susunan berbeda, misalnya:
+
+- خوف — حسبنا الله ونعم الوكيل
+- غمّ — لا إله إلا أنت سبحانك إني كنت من الظالمين
+- مكر — وأفوض أمري إلى الله إن الله بصير بالعباد
+- طلب الدنيا وزينتها — ما شاء الله لا قوة إلا بالله
+
+Sementara itu, teks dalam *تنبيه الغافلين* memulai rangkaian dengan ابتلي بالهمّ, kemudian الغمّ, الخوف من السوء, ومكر الناس, serta الرغبة في الجنة. *سراج الملوك* menyebut lima cobaan dan lima jawaban, dengan urutan dan redaksi yang juga tidak sepenuhnya sama.
+
+### C. Status atribusi
+
+- **Keberadaan kutipan dalam kitab asy-Sya‘rawi:** terverifikasi pada page_id 66, bagian teks utama.
+- **Atribusi kepada Ja‘far bin Muhammad ash-Shadiq dalam tradisi kutipan:** didukung oleh dua sumber Syamilah yang menyebut nama secara eksplisit, yaitu *تنبيه الغافلين* dan *سراج الملوك*.
+- **Keaslian perkataan sebagai ucapan Ja‘far:** belum dapat dipastikan hanya dari dua karya yang menukilkannya. Keduanya adalah saksi transmisi kutipan, bukan tulisan Ja‘far sendiri dan bukan sanad yang telah diperiksa.
+- **Status sebagai hadis Nabi ﷺ:** tidak ada dasar untuk menyebutnya hadis Nabi. Dalam sumber yang diperiksa, perkataan itu dinisbatkan kepada Ja‘far bin Muhammad, bukan kepada Rasulullah ﷺ.
+- **Bentuk teks yang dipakai asy-Sya‘rawi:** lebih tepat diperlakukan sebagai nukilan ringkas/parafrasa dari perkataan yang beredar atas nama Ja‘far, bukan kutipan verbatim yang sudah dibuktikan dari sumber primer.
+
+### D. Rujukan
+
+- Abu al-Laits as-Samarqandi, *تنبيه الغافلين بأحاديث سيد الأنبياء والمرسلين*, cetakan digital Syamilah, halaman 548–549 (page_id 524–525): https://shamela.ws/book/10488/524 dan https://shamela.ws/book/10488/525.
+- Abu Bakr ath-Thurthusyi, *سراج الملوك*, cetakan digital Syamilah, halaman 198 (page_id 195): https://shamela.ws/book/1585/195.
+- ‘Ilmuddin as-Sakhawi al-Muqri’, *تفسير القرآن العظيم*, jilid 1, halaman 94 (page_id 85): https://shamela.ws/book/533/85.
+
+**Catatan metodologis:** tanggal wafat pengarang bukan tanggal penulisan kitab. Urutan kronologis pengarang hanya menunjukkan bahwa bentuk kutipan sudah beredar dalam sumber yang lebih awal daripada *سراج الملوك*; hal itu belum menetapkan asal-usul perkataan atau membuktikan sanadnya.
