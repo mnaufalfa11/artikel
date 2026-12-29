@@ -23,8 +23,8 @@
 - [x] معجزة القرآن (page_id 4–21), telah diterjemahkan secara bertahap dan disimpan di 01-mujizat-al-quran.md. Verifikasi akhir masih diperlukan.
 - [x] وشهدوا للقرآن وهم كافرون (page_id 22–32), diterjemahkan di 02-syahadah-al-quran.md; verifikasi akhir masih diperlukan.
 - [x] آيات الله في الارض (page_id 33–35), diterjemahkan di 03-ayat-allah-di-bumi.md; verifikasi akhir masih diperlukan.
-- [ ] القرآن والعلم (page_id 36); bagian berikutnya yang akan dikerjakan.
-- [ ] والأرض مددنا وهي كرة (page_id 43).
+- [x] القرآن والعلم (page_id 36–42), diterjemahkan di 04-al-quran-dan-ilmu.md; verifikasi akhir masih diperlukan.
+- [ ] والأرض مددنا وهي كرة (page_id 43); bagian berikutnya yang akan dikerjakan.
 - [ ] Memastikan seluruh halaman hingga akhir kitab telah diterjemahkan.
 
 ## Tahap 4 — Verifikasi
