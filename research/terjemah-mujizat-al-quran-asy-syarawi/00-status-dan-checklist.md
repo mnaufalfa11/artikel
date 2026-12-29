@@ -1,6 +1,6 @@
 # Status dan Checklist
 
-**Status umum:** seluruh teks yang tersedia dalam katalog Syamilah (page_id 1–80) telah diterjemahkan sebagai draf kerja. Proyek sekarang memasuki tahap verifikasi sumber, rujukan, dan penyuntingan. Terjemahan belum boleh dianggap sebagai edisi final.
+**Status umum:** draf terjemahan bahasa Indonesia page_id 1–80 telah dibuat. Format dwibahasa paragraf demi paragraf baru diterapkan pada pengantar (page_id 1–3). Lima berkas bagian utama masih harus dikonversi dengan mencocokkan teks Arab sumber. Verifikasi isi dan penyuntingan final tetap terbuka.
 
 **Objek:** معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi.  
 **Sumber:** Maktabah Syamilah, book ID 1120, author ID 17.
@@ -20,15 +20,17 @@
 - [x] Menetapkan prinsip penerjemahan dan pemisahan catatan.
 - [x] Membuat glosarium awal.
 - [x] Membuat catatan verifikasi teks, ayat, hadis, dan klaim ilmiah.
+- [x] Menetapkan format Arab asli diikuti terjemahan untuk setiap paragraf.
+- [ ] Menerapkan format dwibahasa paragraf demi paragraf pada kelima berkas bagian utama.
 - [ ] Menyelesaikan satu sistem transliterasi dan penyuntingan konsistensi seluruh naskah.
 
-## Tahap 3 — Penerjemahan
+## Tahap 3 — Penerjemahan draf
 - [x] مقدمة (page_id 1–3), diterjemahkan di `terjemahan/00-muqaddimah.md`; pengantar ditandatangani Ahmad Zain.
-- [x] معجزة القرآن (page_id 4–21), diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
-- [x] وشهدوا للقرآن وهم كافرون (page_id 22–32), diterjemahkan di `terjemahan/02-syahadah-al-quran.md`.
-- [x] آيات الله في الارض (page_id 33–35), diterjemahkan di `terjemahan/03-ayat-allah-di-bumi.md`.
-- [x] القرآن والعلم (page_id 36–42), diterjemahkan di `terjemahan/04-al-quran-dan-ilmu.md`.
-- [x] والأرض مددنا وهي كرة (page_id 43–80), diterjemahkan di `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat.md`.
+- [x] معجزة القرآن (page_id 4–21), draf terjemahan tersedia.
+- [x] وشهدوا للقرآن وهم كافرون (page_id 22–32), draf terjemahan tersedia.
+- [x] آيات الله في الارض (page_id 33–35), draf terjemahan tersedia.
+- [x] القرآن والعلم (page_id 36–42), draf terjemahan tersedia.
+- [x] والأرض مددنا وهي كرة (page_id 43–80), draf terjemahan tersedia.
 - [x] Mencakup seluruh page_id 1–80 pada teks Syamilah.
 - [x] Mencatat bahwa page_id 78–79 mengulang redaksi yang telah muncul sebelumnya; page_id 80 memuat kolofon.
 
