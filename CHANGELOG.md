@@ -1,3 +1,11 @@
+## 2026-12-29 — Audit UI awal
+
+- Memeriksa struktur HTML, stylesheet, rendering Beranda/kategori/artikel, metadata 12 dokumen, dan respons halaman publik GitHub Pages (HTTP 200).
+- Mencatat temuan: lebar kolom baca desktop berpotensi terlalu lebar; target sentuh navigasi ponsel perlu dinaikkan; stylesheet masih mengandung selector lama dan override berulang; RTL belum otomatis mencakup paragraf/tabel Arab di luar blockquote; offset scroll heading sedikit berbeda dari tinggi header; status halaman aktif belum ditandai eksplisit.
+- Memastikan keputusan desain tetap: beranda ringkas, daftar judul tanpa kartu besar, header tiga menu, dan pembaca tanpa sidebar.
+- Tidak mengubah HTML/CSS/JS pada tahap audit ini agar perubahan visual tidak dibuat tanpa baseline yang dapat dibandingkan.
+- Detail dan urutan tindak lanjut: `docs/audit-ui-2026-12-29.md`.
+
 ## 2026-12-27
 
 ### Pencarian frasa langsung Baqiyyah–Umar bin Harun
