@@ -30,3 +30,12 @@
 - Menambahkan catatan rujukan ayat dan masalah teks yang tampak rusak/OCR; sejumlah klaim historis masih perlu verifikasi.
 - Bagian pertama selesai diterjemahkan, tetapi belum melewati penyuntingan dan verifikasi akhir.
 - Langkah berikutnya: mulai bagian `وشهدوا للقرآن وهم كافرون` pada page_id 22.
+
+
+## 2026-12-29 — Penyelesaian terjemahan bagian kedua
+
+- Menyelesaikan terjemahan bagian `وشهدوا للقرآن وهم كافرون` dari page_id 22 sampai 32 dan menyimpannya di `terjemahan/02-syahadah-al-quran.md`.
+- Bagian ini membahas kritik terhadap teori penciptaan, batas ilmu empiris dan perkara gaib, pengamatan terhadap alam, tahapan penciptaan manusia, serta argumen pengarang mengenai embriologi.
+- Menambahkan glosarium istilah dan catatan verifikasi, terutama untuk klaim ilmiah yang perlu diperiksa secara independen.
+- Terjemahan bagian kedua selesai, tetapi belum melewati penyuntingan dan verifikasi akhir.
+- Langkah berikutnya: mulai bagian `آيات الله في الارض` pada page_id 33.
