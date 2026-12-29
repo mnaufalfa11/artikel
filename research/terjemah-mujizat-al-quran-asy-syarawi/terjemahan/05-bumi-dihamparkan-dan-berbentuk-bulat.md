@@ -287,3 +287,106 @@ Saya telah menjelaskan persoalan ini secara terperinci dalam bab kedua.
 4. Pengarang membedakan gerak gunung secara mandiri dan gerak gunung yang mengikuti bumi. Terjemahan mempertahankan pembedaan tersebut tanpa menambah uraian fisika di luar teks.
 5. Ungkapan `أوتاد الأرض` diterjemahkan “pasak-pasak bumi”. Hubungannya dengan ayat-ayat lain tentang gunung perlu diperiksa dalam kajian tafsir tersendiri.
 6. Pernyataan bahwa seluruh benda di bumi mengikuti gerak bumi merupakan uraian pengarang. Verifikasi ilmiah atas gerak rotasi dan kerangka acuan harus dilakukan secara terpisah dari penerjemahan.
+
+
+### Page_id 52
+
+### “Kami Tidak Mengutus Engkau Melainkan sebagai Rahmat bagi Seluruh Alam”
+
+Bulan Ramadan adalah bulan Al-Qur’an. Ia merupakan bulan rahmat, ampunan, dan [lafaz terakhir dalam teks Syamilah: `التسوية`, perlu diperiksa]. Pada bulan inilah risalah diturunkan kepada Muhammad ﷺ, dan risalah itu merupakan rahmat, rahmat bagi seluruh alam.
+
+Hal ini sesuai dengan firman Allah Yang Mahatinggi:
+
+“Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
+
+Pembahasan ini berkaitan dengan penafsiran makna ayat yang mulia tersebut.
+
+Kita memperhatikan bahwa rombongan para rasul, ketika Allah mengutus mereka kepada para hamba-Nya, setiap rasul datang membawa rahmat.
+
+Bagaimana hal itu dapat dipahami?
+
+Jika kita memperhatikan manusia pertama dan membandingkannya dengan keadaan dunia sekarang, kita akan memperoleh suatu kenyataan penting: sesuatu yang jumlahnya bertambah pada masa mendatang, jika kita menelusurinya ke masa lalu, jumlahnya akan semakin sedikit.
+
+Sebagai contoh, jika kita memperhatikan jumlah penduduk dan pertambahannya, kita mendapati bahwa pada tahun 1970-an jumlah penduduk lebih besar daripada tahun 1960-an. Pada tahun 1960-an jumlahnya lebih besar daripada tahun 1950-an dan 1940-an.
+
+Dengan demikian, jumlah penduduk terus bertambah seiring berjalannya waktu.
+
+Jika kita bergerak dengan arah sebaliknya, melawan arah waktu, jumlah tersebut tentu akan semakin berkurang hingga kita mencapai titik awal, yaitu titik ketika pertambahan penduduk manusia pertama kali dimulai.
+
+Titik itu adalah awal penciptaan, yaitu Adam dan Hawa.
+
+Grafik penurunan jumlah penduduk yang kita susun berdasarkan pertumbuhan populasi tentu akan membawa kita kembali kepada titik awal tersebut.
+
+Agar manusia dapat berkembang biak dan jumlahnya bertambah, harus ada laki-laki dan perempuan. Jika awal penciptaan hanya berupa seorang laki-laki atau seorang perempuan saja, pertambahan manusia seperti yang kita saksikan tidak akan terjadi.
+
+### Page_id 53
+
+Inilah yang diberitahukan Al-Qur’an al-Karim kepada kita tentang awal penciptaan:
+
+“Dia menciptakan kalian dari diri yang satu, kemudian darinya Dia menjadikan pasangannya, dan dari keduanya Dia mengembangbiakkan banyak laki-laki dan perempuan.”
+
+Dari laki-laki dan perempuan itu lahirlah keturunan mereka. Di antara keturunan tersebut kemudian terdapat laki-laki dan perempuan yang juga melanjutkan proses perkembangbiakan.
+
+Demikian seterusnya. Setiap pasangan laki-laki dan perempuan menjadi sebab bertambahnya generasi manusia yang baru, hingga jumlah manusia terus berkembang.
+
+Melalui proses tersebut selama ribuan tahun, bahkan puluhan ribu tahun, umat manusia mencapai jumlah yang sangat besar seperti yang hidup di bumi sekarang.
+
+Selanjutnya, kita sampai kepada satu persoalan yang sangat penting.
+
+Manusia yang diciptakan Allah, yang memakmurkan bumi dan membangun seluruh peradaban serta kemajuan yang kita saksikan sekarang, tentu membutuhkan suatu sarana untuk saling memahami.
+
+Tanpa adanya sarana komunikasi, peradaban tidak mungkin terbentuk dan kehidupan bersama yang sesungguhnya tidak mungkin terwujud.
+
+Sarana itu adalah bahasa atau kata-kata. Sebagaimana dikatakan para ilmuwan, bahasa merupakan hasil peniruan.
+
+Apa yang didengar oleh telinga, itulah yang diucapkan oleh lidah.
+
+Jika seseorang dilahirkan dalam keadaan tuli dan tidak dapat mendengar, ia tidak akan berbicara.
+
+Dengan demikian, bahasa bukanlah golongan darah, bukan lingkungan, bukan bangsa, dan bukan pula keturunan. Bahasa adalah sesuatu yang didengar oleh telinga, kemudian diucapkan oleh manusia.
+
+Seandainya saya membawa seorang anak berkebangsaan Prancis, Amerika, Belanda, Afrika, atau dari bangsa mana pun di dunia, lalu menempatkannya di lingkungan yang menggunakan bahasa Arab dan membiarkannya tanpa mendengar bahasa lain selain bahasa Arab, niscaya ia akan berbicara dengan bahasa Arab.
+
+Hal itu tetap berlaku meskipun asal-usul, bangsa, darah, dan keturunannya bukan Arab.
+
+Sebaliknya, jika seorang anak berasal dari negeri Arab dan keturunan Arab, tetapi tidak pernah mendengar bahasa Arab, ia akan berbicara dengan bahasa sehari-hari yang didengar oleh telinganya.
+
+### Page_id 54
+
+Apa yang didengar telinga akan diucapkan oleh lidah.
+
+Dengan demikian, mengucapkan kata-kata yang memiliki makna tidak akan berguna jika kata-kata itu belum pernah didengar sebelumnya.
+
+Jika engkau membawa seseorang dari luar negeri yang belum pernah mendengar bahasa Arab, kemudian mengucapkan kata-kata Arab di hadapannya, ia tidak akan memahami apa pun. Demikian pula, jika seseorang berbicara dengan kata-kata non-Arab di hadapan orang Arab, orang Arab itu juga tidak akan memahaminya.
+
+### Allah Mengajarkan kepada Adam Nama-Nama
+
+Selanjutnya, kita kembali kepada awal dunia.
+
+Jika dunia bermula dari seorang laki-laki dan seorang perempuan, sebagaimana telah kita jelaskan, bagaimana keduanya berbicara? Bagaimana keduanya saling memahami?
+
+Tentu keduanya harus terlebih dahulu mendengar sesuatu yang kemudian terbiasa didengar oleh telinga mereka. Setelah itu, lidah mereka mengucapkannya dan mereka berbicara dengannya.
+
+Namun, bagaimana keduanya dapat mendengar, padahal merekalah manusia pertama dan titik awal umat manusia? Dari siapa mereka mendengar?
+
+Berarti harus ada sumber pendengaran yang bukan berasal dari jenis mereka sendiri, karena merekalah asal mula umat manusia.
+
+Sebagaimana kita ketahui, dalam kehidupan manusia, orang yang tidak dapat mendengar tidak dapat berbicara.
+
+Dengan demikian, pasti ada pengajar lain yang mengajarkan bahasa kepada mereka.
+
+Karena itu, keimanan kepada keberadaan Allah merupakan suatu keniscayaan dari sudut bahasa. Allah Yang Mahatinggi pasti telah berbicara kepada Adam sehingga Adam mendengar. Allah juga berbicara kepada Adam dan Hawa sehingga Hawa mendengar. Dari situlah bahasa, yaitu bahasa komunikasi dan saling memahami, bermula melalui apa yang diajarkan Allah kepada keduanya.
+
+Inilah kenyataan yang harus diterima selama seluruh umat manusia bermula dari seorang laki-laki dan seorang perempuan, dan antara laki-laki dan perempuan tersebut telah terjadi komunikasi serta saling memahami.
+
+Berarti, keduanya pasti telah mendengar perkataan.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `وما أرسلناك إلا رحمة للعالمين` merujuk pada QS. Al-Anbiya’ [21]: 107.
+2. Teks Syamilah pada page_id 52 menyebut Ramadan sebagai bulan “الرحمة والمغفرة والتسوية”. Kata `التسوية` tidak jelas dalam konteks ini dan perlu diperiksa pada cetakan; karena itu tidak dipaksakan padanannya.
+3. Kutipan tentang penciptaan manusia dari satu jiwa dan pasangannya merujuk pada QS. An-Nisa’ [4]: 1. Terjemahan kutipan perlu diselaraskan dengan edisi terjemahan Al-Qur’an yang dipilih.
+4. Pembahasan tentang pertumbuhan penduduk dan penarikan grafik mundur menuju Adam dan Hawa merupakan argumentasi pengarang. Ini bukan pembuktian demografis yang disertai data statistik dalam teks.
+5. Pernyataan bahwa bahasa merupakan hasil peniruan dan bahwa orang yang lahir tuli tidak berbicara merupakan generalisasi pengarang. Perlu pemeriksaan linguistik dan ilmu bahasa, serta kehati-hatian agar tidak menyederhanakan kemampuan bahasa komunitas tuli.
+6. Gagasan bahwa bahasa Adam dan Hawa diajarkan langsung oleh Allah merupakan argumentasi teologis pengarang. Ayat yang menjadi kaitan pembahasan adalah QS. Al-Baqarah [2]: 31, `وعلم آدم الأسماء كلها`.
+7. Teks page_id 53 memiliki kerusakan karakter pada frasa `اضافة خلق ج ديد`; terjemahan mengikuti maksud “bertambahnya generasi manusia yang baru”.
