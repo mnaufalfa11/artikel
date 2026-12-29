@@ -125,3 +125,37 @@ Daftar ini mencatat lokasi ayat yang berhasil ditemukan, bukan penilaian terhada
 - [ ] Memastikan rujukan surah dan nomor ayat dicantumkan konsisten pada naskah terbit.
 
 **Kesimpulan:** pencocokan 80 potongan unik telah dilakukan. Sebagian besar cocok dengan ayat yang dapat diidentifikasi. Namun, enam redaksi perlu diperlakukan sebagai parafrasa, gabungan, atau varian teks, bukan kutipan mushaf verbatim. Audit belum tuntas karena kutipan tak bertanda, terjemahan Indonesia, dan pemeriksaan eksemplar cetak masih tersisa.
+
+
+## 6. Pemeriksaan petikan Al-Qur'an yang ditulis dalam tanda kurung biasa
+
+Pemeriksaan tambahan dilakukan pada petikan Arab di bagian pertama yang menggunakan tanda kurung biasa `(...)`, bukan tanda ayat `﴿...﴾`. Petikan-petikan ini juga perlu masuk dalam cakupan audit karena sebagian jelas merupakan kutipan ayat.
+
+| Lokasi | Petikan dalam teks | Rujukan mushaf | Hasil |
+|---|---|---|---|
+| Bagian pertama, page_id 5–6 | `قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ` | Al-Anbiya' 21:69 | Cocok dengan teks mushaf. |
+| Bagian pertama, page_id 7 | `كَلَّا إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ` | Asy-Syu'ara' 26:62 | Cocok sebagai petikan ayat; teks lengkap diawali `قَالَ`. |
+| Bagian pertama, page_id 7 | `اضْرِبْ بِعَصَاكَ الْبَحْرَ فَانْفَلَقَ` | Asy-Syu'ara' 26:63 | Cocok sebagai petikan bagian tengah ayat; teks lengkap diawali `فَأَوْحَيْنَا إِلَى مُوسَى أَنِ`. |
+| Bagian pertama, page_id 8 | `إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ` | Al-Hijr 15:9 | Cocok dengan teks mushaf. |
+| Bagian pertama, page_id 12 | `وَمَا كُنْتَ بِجَانِبِ الْغَرْبِيِّ إِذْ قَضَيْنَا إِلَى مُوسَى` | Al-Qasas 28:44 | Cocok sebagai petikan parsial; teks mushaf meneruskan dengan `الْأَمْرَ وَمَا كُنْتَ مِنَ الشَّاهِدِينَ`. |
+| Bagian pertama, page_id 12 | `وَمَا كُنْتَ لَدَيْهِمْ إِذْ يُلْقُونَ أَقْلَامَهُمْ أَيُّهُمْ يَكْفُلُ مَرْيَمَ` | Ali 'Imran 3:44 | Cocok sebagai petikan parsial. |
+| Bagian pertama, page_id 12 | `وَمَا كُنْتَ ثَاوِيًا فِي أَهْلِ مَدْيَنَ تَتْلُو عَلَيْهِمْ آيَاتِنَا، وَمَا كُنْتَ بِجَانِبِ الطُّورِ إِذْ نَادَيْنَا وَلَكِنْ رَحْمَةً مِنْ رَبِّكَ` | Al-Qasas 28:45–46 | Kedua bagian cocok dengan ayat masing-masing, tetapi merupakan gabungan dua ayat yang berurutan, bukan satu ayat tunggal. |
+| Bagian pertama, page_id 12 | `ذَلِكَ عِيسَى ابْنُ مَرْيَمَ قَوْلَ الْحَقِّ الَّذِي فِيهِ يَمْتَرُونَ` | Maryam 19:34 | Cocok dengan teks mushaf. |
+| Bagian pertama, page_id 13–14 | `وَيَقُولُونَ فِي أَنْفُسِهِمْ لَوْلَا يُعَذِّبُنَا اللَّهُ` | Al-Mujadilah 58:8 | Cocok sebagai petikan parsial. |
+| Bagian pertama, page_id 14 | `وَسَيَحْلِفُونَ بِاللَّهِ لَوِ اسْتَطَعْنَا لَخَرَجْنَا مَعَكُمْ يُهْلِكُونَ أَنْفُسَهُمْ وَاللَّهُ يَعْلَمُ أَنَّهُمْ لَكَاذِبُونَ` | At-Taubah 9:42 | Ada perbedaan: teks kitab terbaca `أَنَّهُمْ`, sedangkan mushaf berbunyi `إِنَّهُمْ`. Perlu dibandingkan dengan cetakan. |
+| Bagian pertama, page_id 14 | `يَحْلِفُونَ لَكُمْ لِتَرْضَوْا عَنْهُمْ فَإِنْ تَرْضَوْا عَنْهُمْ فَإِنَّ اللَّهَ لَا يَرْضَى عَنِ الْقَوْمِ الْفَاسِقِينَ` | At-Taubah 9:96 | Cocok dengan teks mushaf. |
+| Bagian pertama, page_id 14 | `وَيَحْلِفُونَ عَلَى الْكَذِبِ وَهُمْ يَعْلَمُونَ` | Al-Mujadilah 58:14 | Cocok dengan teks mushaf. |
+
+### Catatan khusus: At-Taubah 9:42
+
+Teks kitab menampilkan `وَاللَّهُ يَعْلَمُ أَنَّهُمْ لَكَاذِبُونَ`, sedangkan teks mushaf riwayat Hafs adalah `وَاللَّهُ يَعْلَمُ إِنَّهُمْ لَكَاذِبُونَ`. Perbedaan `أنهم / إنهم` harus dipertahankan dalam catatan varian sampai eksemplar cetak diperiksa. Jangan membetulkannya secara diam-diam di teks sumber.
+
+### Status cakupan setelah pemeriksaan tanda kurung biasa
+
+- [x] Memeriksa petikan ayat bertanda kurung biasa yang ditemukan pada bagian pertama.
+- [x] Menambahkan satu perbedaan redaksi baru pada At-Taubah 9:42 (page_id 14).
+- [x] Mengidentifikasi satu rangkaian kutipan gabungan dua ayat Al-Qasas 28:45–46.
+- [ ] Memeriksa apakah masih ada ayat yang dikutip tanpa tanda kurung atau hanya disebut secara tidak langsung di bagian lain.
+- [ ] Membandingkan perbedaan At-Taubah 9:42 dan varian lainnya dengan eksemplar cetak.
+
+**Kesimpulan tambahan:** audit tidak boleh hanya mengandalkan tanda kurung ayat. Petikan dalam tanda kurung biasa pada bagian pertama juga memuat kutipan Al-Qur'an. Sebagian cocok, tetapi ditemukan satu perbedaan kata pada At-Taubah 9:42 yang perlu dicatat.
