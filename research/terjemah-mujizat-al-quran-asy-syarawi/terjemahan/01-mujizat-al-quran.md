@@ -62,3 +62,75 @@ Bagaimana peristiwanya? Ketika kaum Fir‘aun mengejar kaum Musa, kaum Musa berk
 5. **الاستطراق:** uraian pengarang mengenai karakteristik permukaan air diterjemahkan secara kontekstual, bukan sebagai istilah fisika modern yang presisi. Perlu diperhatikan bahwa uraian ini adalah penjelasan pengarang.
 6. **Kutipan ayat:** ungkapan “Wahai api, jadilah dingin dan keselamatan bagi Ibrahim” merujuk pada QS. Al-Anbiya’ [21]: 69. Identitas ayat perlu dicantumkan dalam tahap verifikasi rujukan.
 7. Bagian ini memuat uraian teologis dan contoh mukjizat para nabi. Terjemahan mempertahankan cara pengarang menyampaikan argumennya; catatan ini tidak dimaksudkan sebagai verifikasi independen atas seluruh uraian.
+
+
+### Page_id 7
+
+Musa mengucapkannya dengan lantang dan penuh keyakinan. Mengapa? Karena ia tidak mengklaim akan selamat dengan mengandalkan sebab-sebab manusiawi. Ia tidak berkata, “Aku akan selamat karena kita akan naik ke gunung tertentu,” atau, “Kita akan menyeberangi laut dengan cara tertentu.” Sebaliknya, ia berkata:
+
+“Sekali-kali tidak! Sesungguhnya Tuhanku bersamaku; Dia akan memberi petunjuk kepadaku.”
+
+Dengan demikian, Musa memindahkan persoalan itu dari hukum dan perhitungan manusia menuju kekuasaan Allah. Kemudian Allah berfirman, “Pukullah laut itu dengan tongkatmu,” lalu laut pun terbelah.
+
+### Mukjizat Al-Qur’an dan Perbedaannya
+
+Perlu diperhatikan bahwa mukjizat Al-Qur’an berbeda dari mukjizat para rasul terdahulu. Mukjizat para rasul terdahulu menyalahi hukum kebiasaan alam dan menjadi tantangan yang membuktikan bahwa orang yang melalui tangannya mukjizat itu terjadi adalah rasul yang benar dari Allah.
+
+Namun, mukjizat-mukjizat tersebut merupakan mukjizat yang bersifat alamiah dan dapat disaksikan secara langsung. Orang yang menyaksikannya akan beriman kepadanya. Adapun orang yang tidak menyaksikannya, peristiwa itu kemudian menjadi sebuah berita baginya; ia bisa saja mempercayainya atau tidak. Seandainya peristiwa tersebut tidak disebutkan dalam Al-Qur’an, mungkin saja orang akan mengatakan bahwa peristiwa itu tidak pernah terjadi.
+
+Jadi, mukjizat alamiah yang dapat dirasakan dan disaksikan manusia terjadi satu kali. Orang yang menyaksikannya dapat beriman kepadanya, sedangkan bagi orang yang tidak menyaksikannya, peristiwa itu menjadi berita setelahnya.
+
+Akan tetapi, mukjizat Nabi ﷺ adalah mukjizat rasional yang tetap ada dan abadi. Setiap orang dapat menyatakan, “Muhammad adalah utusan Allah,” dan mukjizat yang menjadi buktinya adalah Al-Qur’an.
+
+Ada hal lain. Jika kita memperhatikan mukjizat-mukjizat terdahulu, kita akan mendapati bahwa mukjizat tersebut merupakan perbuatan Allah. Suatu perbuatan dapat berakhir setelah Allah melakukannya. Laut pernah terbelah untuk Musa, kemudian kembali seperti sediakala. Api tidak membakar Ibrahim, tetapi setelah itu kembali kepada sifatnya semula.
+
+### Page_id 8
+
+Adapun mukjizat Nabi ﷺ merupakan salah satu sifat Allah, yaitu firman-Nya. Suatu perbuatan tetap berlangsung selama pelakunya mempertahankannya, sedangkan suatu sifat tetap ada selama Zat yang memiliki sifat itu tetap ada.
+
+Perlu diperhatikan pula bahwa mukjizat Al-Qur’an berbeda dari mukjizat para rasul dalam sisi yang lain. Para rasul terdahulu memiliki mukjizat dan juga kitab yang menjadi pedoman. Mukjizat Musa adalah tongkat, sedangkan pedomannya adalah Taurat. Mukjizat Isa berkaitan dengan pengobatan, sedangkan pedomannya adalah Injil.
+
+Adapun Rasulullah ﷺ, mukjizat beliau adalah pedoman beliau itu sendiri. Dengan demikian, pedoman tersebut senantiasa terjaga oleh mukjizat, dan mukjizat itu tetap berada di dalam pedoman tersebut.
+
+Karena itu, kitab-kitab sebelum Al-Qur’an termasuk dalam lingkup tugas yang dibebankan kepada manusia. Artinya, Allah Yang Mahasuci dan Mahatinggi membebankan kepada para hamba-Nya tugas untuk menjaga kitab tersebut.
+
+Adapun mengenai Al-Qur’an, Allah berfirman:
+
+“Sesungguhnya Kamilah yang menurunkan Al-Qur’an, dan sesungguhnya Kami benar-benar menjaganya.”
+
+Mengapa demikian? Pertama, karena Al-Qur’an adalah mukjizat. Sebagai mukjizat, teksnya harus tetap terjaga sebagaimana adanya; jika tidak, kemukjizatannya akan hilang.
+
+Kedua, Allah telah menguji manusia dalam menjaga kitab-kitab sebelumnya. Mereka melupakan sebagian dari apa yang telah diperingatkan kepada mereka. Bagian yang tidak mereka lupakan, mereka sembunyikan. Bagian yang tidak mereka sembunyikan, mereka putarbalikkan dengan lidah mereka dan mereka selewengkan dari tempatnya. Dengan demikian, kita melihat adanya berbagai bentuk pengubahan, pelupaan, dan penyimpangan. Kemudian mereka mendatangkan hal-hal dari diri mereka sendiri dan mengatakan bahwa semua itu berasal dari Allah, demi memperoleh keuntungan yang sedikit.
+
+Karena itu, Allah Yang Mahatinggi menetapkan untuk menjaga Al-Qur’an.
+
+Jika kita membuat dua garis perkembangan, yaitu garis penerapan Al-Qur’an dan pengamalan ajaran-ajarannya, serta garis pemeliharaan Al-Qur’an, kita akan melihat bahwa semakin berlalunya waktu, penerapan Al-Qur’an semakin melemah, sedangkan pemeliharaan Al-Qur’an semakin meningkat. Seandainya kita menerapkan pedoman Al-Qur’an dengan benar, tentu keadaan tersebut akan menjadi sesuatu yang wajar. Akan tetapi, kelalaian kita terhadap ajaran Al-Qur’an sebagai pedoman perilaku dalam kehidupan tidak sejalan dengan semakin meningkatnya perhatian terhadap pemeliharaan Al-Qur’an.
+
+### Page_id 9
+
+Kita mendapati Al-Qur’an berada di mana-mana: di setiap rumah, kantor, dan kendaraan. Bahkan, orang yang bukan Muslim pun ikut menjaga dan membawanya. Kita menemukan, misalnya, seseorang dari Jerman yang berpikir untuk menuliskan Al-Qur’an dalam satu halaman dengan bentuk yang indah.
+
+Mengapa ia melakukan hal itu terhadap Al-Qur’an sebelum melakukannya terhadap kitab-kitab samawi lainnya? Apa yang mendorong negara seperti Jepang dan Italia untuk berlomba-lomba mencetak mushaf dengan bentuk yang indah dan elegan?
+
+Hal itu terjadi karena Allah Yang Mahatinggi hendak menunjukkan kepada kita bahwa Dialah yang menjaga Al-Qur’an. Semakin kita menjauh dari pedoman Al-Qur’an, semakin besar pula upaya kita dalam memelihara dan memperhatikannya. Hal ini menunjukkan bahwa yang menjaga Al-Qur’an adalah Allah, bukan manusia yang bertugas menjalankan pedoman tersebut.
+
+### Mukjizat Al-Qur’an bagi Seluruh Dunia
+
+Setelah menetapkan tiga unsur yang menjadi keistimewaan mukjizat Al-Qur’an, kita beralih kepada pembahasan berikutnya.
+
+Al-Qur’an adalah firman Allah yang membacanya bernilai ibadah. Al-Qur’an datang dengan sesuatu yang menjadi keunggulan bangsa Arab, yaitu kaum yang menjadi tempat diturunkannya Al-Qur’an, kaum Muhammad ﷺ. Mereka dikenal memiliki balaghah, kefasihan, penyampaian yang baik, tutur kata yang indah, dan ungkapan yang lancar.
+
+Al-Qur’an menantang mereka dalam bidang tersebut. Ketika mendengarnya, mereka terpesona. Akan tetapi, kesombongan dan sikap keras kepala menghalangi mereka. Mereka berkata, “Ia adalah penyihir.”
+
+Jawabannya sangat sederhana: apakah orang yang terkena sihir masih memiliki kebebasan memilih di hadapan penyihir? Jika Muhammad adalah penyihir dan telah menyihir orang-orang, mengapa beliau tidak menyihir kalian juga agar mengikuti beliau?
+
+Orang yang terkena sihir tidak tunduk kepada penyihir atas kehendaknya sendiri. Ia tidak datang untuk berkata, “Aku akan mempercayai sihir ini dan mengingkari sihir yang lain.” Orang yang terkena sihir justru kehilangan kehendak bebasnya di hadapan penyihir.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Ungkapan Musa `كلا إن معي ربي سيهدين` merujuk pada QS. Asy-Syu‘ara’ [26]: 62.
+2. Kutipan `إنا نحن نزلنا الذكر وإنا له لحافظون` merujuk pada QS. Al-Hijr [15]: 9.
+3. Pada page_id 8, redaksi `الفعل باق بابقاء الفاعل له` diterjemahkan secara dekat sebagai “suatu perbuatan tetap berlangsung selama pelakunya mempertahankannya”. Rumusan ini perlu dibaca sebagai penjelasan konseptual pengarang, bukan kaidah yang dirumuskan ulang oleh penerjemah.
+4. Pada page_id 9 terdapat kemungkinan salah ketik pada `أداد` (konteks menghendaki `ازداد`) dan `الغناية` (konteks menghendaki `العناية`). Terjemahan mengikuti makna kontekstual; redaksi perlu dibandingkan dengan cetakan.
+5. Uraian mengenai mushaf di Jerman, Jepang, dan Italia merupakan contoh yang dikemukakan pengarang. Kebenaran rincian historisnya belum diverifikasi secara terpisah.
+6. Pernyataan bahwa kitab-kitab sebelum Al-Qur’an berada dalam tanggung jawab pemeliharaan manusia merupakan argumentasi pengarang pada bagian ini. Jangan mengubahnya menjadi kesimpulan penerjemah tanpa pembahasan sumber tersendiri.
