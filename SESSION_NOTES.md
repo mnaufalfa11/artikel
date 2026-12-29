@@ -289,3 +289,21 @@ Berkas yang diperbarui:
 Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab khusus **Riwayat Pendidikan dan Pembentukan Intelektual**, dengan rincian pendidikan awal, tempat/majelis belajar, register guru individual, matriks guru per disiplin, kurikulum/kitab yang dipelajari, metode tahammul dan transmisi, sanad hadis, pendidikan bahasa-sastra, hubungan tasawuf/Shadhiliyyah, aktivitas mengajar, murid, manuskrip/sama'at/ijazat, kronologi pendidikan, dan batas bukti. Ditambahkan standar pencatatan setiap guru, kategori bukti hubungan guru-murid, protokol pencarian, serta daftar pertanyaan penelitian wajib. Hubungan spiritual, patronase, dan ijazah Burdah tidak boleh otomatis disamakan dengan hubungan guru-murid dalam ilmu agama.
 
 **Tugas prioritas berikutnya:** lakukan audit sumber klasik di Maktabah Syamilah untuk menemukan bukti eksplisit tentang guru dan pendidikan Muhammad bin Sa'id sendiri; jangan mengisi nama guru dari dugaan atau mengutip ensiklopedia modern sebagai fakta tanpa melacak sumber awalnya.
+
+## 2026-12-29 — Pembenahan awal sebelum pengembangan UI
+
+**Selesai:**
+- Identitas lama “Arsip Tutorial” dibersihkan dari README, deskripsi HTML, teks landing page/tentang, komentar CSS, dan dua dokumen panduan yang diperiksa.
+- Nama koleksi **Tutorial** tetap dipertahankan sebagai keputusan struktur konten, bukan dianggap sebagai sisa identitas lama.
+- README dan `docs/panduan-memulai.md` kini menunjuk `articles/index.json` sebagai indeks tunggal.
+- Panduan kini menjelaskan penyimpanan Markdown: `articles/` untuk Keislaman dan `docs/` untuk Tutorial.
+- Metadata penulis artikel Adab Menuntut Ilmu dan MCP Shamela diperbarui agar tidak memakai label “Arsip Tutorial”.
+
+**Belum selesai:**
+- Audit kesesuaian seluruh metadata di `articles/index.json` dengan frontmatter setiap berkas Markdown.
+- Audit seluruh tautan internal, jalur gambar, route hash, pencarian, dropdown kategori, serta fallback artikel tidak ditemukan.
+- Validasi visual dan fungsional pada browser desktop dan ponsel.
+- Pemeriksaan isi seluruh dokumen penelitian belum dilakukan baris demi baris; perubahan kali ini tidak mengubah substansi penelitian.
+
+**Langkah berikutnya:** selesaikan audit metadata dan jalur aset/tautan sebelum melanjutkan validasi UI Tahap 1–2 pada `ROADMAP.md`.
+
