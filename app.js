@@ -11,6 +11,7 @@
   const state = {
     articles: [],
     currentArticle: null,
+    routeVersion: 0,
     tocItems: [],
     siteConfig: {
       siteTitle: 'Artikel',
@@ -723,7 +724,7 @@
     });
   }
 
-  async function loadArticleById(id) {
+  async function loadArticleById(id, routeVersion) {
     let article = state.articles.find(a => a.id === id);
     
     // Fallback: pencarian berdasarkan file name atau id
@@ -769,6 +770,7 @@
       }
 
       const rawMarkdown = await res.text();
+      if (routeVersion !== state.routeVersion) return;
       const { meta, content } = parseFrontmatter(rawMarkdown);
 
       // Gabungkan metadata dari frontmatter dengan metadata index.json
@@ -788,6 +790,7 @@
 
       renderArticleView(mergedMeta, content, readingMinutes);
     } catch (err) {
+      if (routeVersion !== state.routeVersion) return;
       console.error(err);
       renderError('Gagal Memuat Berkas', `Terjadi kesalahan saat memuat artikel "${article.title}": ${err.message}.`);
     }
@@ -1015,6 +1018,7 @@
   }
 
   function handleRoute() {
+    const routeVersion = ++state.routeVersion;
     const rawHash = window.location.hash.replace(/^#/, '').trim();
     if (!rawHash || rawHash === 'beranda') {
       renderHomePage();
@@ -1041,7 +1045,7 @@
       targetAnchor.scrollIntoView({ behavior: 'smooth' });
       return;
     }
-    loadArticleById(rawHash);
+    loadArticleById(rawHash, routeVersion);
   }
 
   // =========================================================================
