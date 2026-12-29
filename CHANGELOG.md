@@ -446,3 +446,11 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Pemeriksaan katalog ulang menemukan 12 artikel dengan ID dan path unik; metadata index dan frontmatter konsisten pada field wajib yang diperiksa.
 - Screenshot otomatis berhasil dibuat pada viewport 390px dan 1440px, tetapi URL gambar tidak dapat dibuka untuk inspeksi visual pada sesi ini. Status validasi visual tetap terbuka.
 - Tidak ada perubahan kode aplikasi pada langkah verifikasi ini.
+
+## 2026-12-29 — Perbaikan navigasi artikel pada ponsel
+
+- Memperbaiki footer navigasi artikel yang membuat kartu Sebelumnya/Selanjutnya menyempit dan memecah judul secara berlebihan.
+- Kolom footer kini memiliki pembagian flex seimbang; kartu memakai lebar penuh.
+- Pada layar <=600px, kedua kartu ditampilkan bertumpuk vertikal agar judul lebih mudah dibaca.
+- Cache stylesheet dinaikkan menjadi `style.css?v=8`.
+- Menunggu verifikasi deployment dan screenshot ulang dari pengguna.
