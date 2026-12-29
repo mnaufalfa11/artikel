@@ -85,3 +85,43 @@ Daftar ini merupakan sampel pemeriksaan, bukan klaim bahwa seluruh 80 potongan t
 - [ ] Memeriksa konsistensi penulisan nama surah, nomor ayat, dan tanda kutip.
 
 **Kesimpulan sementara:** belum ditemukan alasan untuk mengubah kutipan-kutipan kitab secara massal. Tiga perbedaan di atas harus diperlakukan sebagai varian teks kitab sampai cetakan dapat diperiksa.
+
+## 4. Hasil pencocokan lanjutan terhadap indeks Al-Qur'an
+
+Pada tahap lanjutan, seluruh **80 potongan unik** yang ditandai dengan kurung ayat `﴿...﴾` dalam enam berkas pasangan paragraf dicari satu per satu melalui indeks Al-Qur'an riwayat Hafs di Maktabah Syamilah. Hasil pencarian mengonfirmasi lokasi ayat bagi sebagian besar potongan. Potongan yang sama dan pengulangan ayat dihitung sebagai satu redaksi unik dalam inventaris ini.
+
+Pencarian indeks adalah alat penunjuk lokasi, bukan pemeriksaan otomatis yang menjamin kesesuaian seluruh karakter. Karena itu, temuan di bawah diperiksa kembali dengan membuka ayat lengkap dan membandingkan redaksi yang relevan.
+
+### Temuan tambahan yang perlu diberi catatan
+
+| Lokasi teks kitab | Redaksi dalam naskah | Teks Al-Qur'an / pembanding | Catatan |
+|---|---|---|---|
+| Page_id 47 | `يُكَوِّرُ اللَّيْلَ وَالنَّهَارَ` | Az-Zumar 39:5: `يُكَوِّرُ اللَّيْلَ عَلَى النَّهَارِ وَيُكَوِّرُ النَّهَارَ عَلَى اللَّيْلِ` | Redaksi kitab merupakan ringkasan/parafrasa, bukan kutipan verbatim ayat. Di halaman yang sama, pengarang juga mengutip bagian `يُكَوِّرُ اللَّيْلَ عَلَى النَّهَارِ` dengan benar. |
+| Page_id 53 | `خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً` | An-Nisa' 4:1 berbunyi `خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا...`; Al-A'raf 7:189 memuat `وَجَعَلَ مِنْهَا زَوْجَهَا` | Redaksi dalam kitab menggabungkan unsur dari dua ayat. Jangan disajikan sebagai kutipan verbatim dari satu ayat. |
+| Page_id 55 | `فَأَمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى` (tanpa harakat lengkap dalam teks sumber) | Al-Baqarah 2:38: `فَإِمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى` | Perbedaan `فأما / فإما` tetap menjadi varian teks kitab sampai eksemplar cetak diperiksa. Di bagian lain, kitab juga mengutip bentuk `فإما` yang sesuai mushaf. |
+| Page_id 59 | `لِلنَّاسِ كَافَّةً` | Saba' 34:28: `كَافَّةً لِلنَّاسِ` | Urutan kata terbalik. Ini bukan kutipan ayat secara harfiah. |
+| Page_id 62 | `لِتُنْذِرَ مَنْ كَانَ حَيًّا` | Yasin 36:70: `لِيُنْذِرَ مَنْ كَانَ حَيًّا` | Perbedaan huruf awal verba: `ت` pada naskah, `ي` pada mushaf. Perlu dibandingkan dengan cetakan. |
+| Page_id 72 | `إِنَّ لَيْلَةَ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ` | Al-Qadr 97:3: `لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ` | Tambahan `إنّ` menjadikan redaksi tersebut bukan kutipan verbatim ayat. Konteks pengarang memakai ungkapan “seakan-akan Allah hendak mengatakan”, sehingga lebih tepat dibaca sebagai penjelasan/parafrasa, bukan teks mushaf. |
+
+### Catatan vokalisasi
+
+Pada kutipan Saba' 34:3, teks naskah menampilkan `أَصْغَرَ`, sedangkan bentuk mushaf yang diperiksa adalah `أَصْغَرُ`. Ini perlu diperiksa pada cetakan dan tidak boleh langsung dianggap kesalahan teks dasar; bisa jadi harakat ditambahkan pada tahap digitalisasi atau penyuntingan.
+
+### Kutipan yang terkonfirmasi pada tahap ini
+
+Pencarian dan pembacaan ayat lengkap mengonfirmasi, antara lain: Al-Qamar 54:45; Al-Qalam 68:16; Al-Masad 111:1–5; Ar-Rum 30:6–7; Fatir 35:27–28; Ar-Ra'd 13:4; Al-Kahf 18:51; Al-Hijr 15:29; Sad 38:72; Al-Mu'minun 23:13–14; An-Nisa' 4:56; Az-Zalzalah 99:7–8; Saba' 34:3; Al-Ma'arij 70:40; An-Nahl 16:8; Yusuf 12:105; Al-Hijr 15:19 dan Qaf 50:7; Yasin 36:40; Al-Hajj 22:73; Al-An'am 6:91 dan Az-Zumar 39:67; Al-Waqi'ah 56:68–69; An-Nisa' 4:78; Luqman 31:34; Fussilat 41:53; Az-Zumar 39:5; An-Naml 27:88; Ibrahim 14:48; Al-Anbiya' 21:107, 87–88; Al-A'raf 7:189; Al-Baqarah 2:30–31, 38; Taha 20:123–124; Al-Mutaffifin 83:14; Saba' 34:28; Al-Isra' 17:82, 105; Ghafir 40:44–45; Al-Kahf 18:23–24, 39; Asy-Syu'ara' 26:193; Al-Qadr 97:1–5; An-Nazi'at 79:5; Al-Baqarah 2:185; Muhammad 47:17; dan Al-Anfal 8:25.
+
+Daftar ini mencatat lokasi ayat yang berhasil ditemukan, bukan penilaian terhadap tafsir atau klaim pengarang yang dibangun di atas ayat-ayat tersebut.
+
+## 5. Status audit setelah pencocokan lanjutan
+
+- [x] Menginventarisasi 80 potongan unik bertanda ayat.
+- [x] Mencari seluruh 80 potongan pada indeks Al-Qur'an riwayat Hafs di Maktabah Syamilah.
+- [x] Memeriksa ayat lengkap untuk temuan perbedaan yang teridentifikasi.
+- [x] Mencatat enam masalah redaksi utama (parafrasa, gabungan ayat, urutan kata, perbedaan huruf, atau tambahan kata) serta satu catatan vokalisasi.
+- [ ] Memeriksa ulang seluruh kutipan yang tidak ditandai dengan kurung ayat, termasuk petikan dalam tanda kurung atau penyebutan ayat secara tidak langsung.
+- [ ] Membandingkan varian teks dengan eksemplar cetak.
+- [ ] Memeriksa terjemahan Indonesia setiap kutipan ayat.
+- [ ] Memastikan rujukan surah dan nomor ayat dicantumkan konsisten pada naskah terbit.
+
+**Kesimpulan:** pencocokan 80 potongan unik telah dilakukan. Sebagian besar cocok dengan ayat yang dapat diidentifikasi. Namun, enam redaksi perlu diperlakukan sebagai parafrasa, gabungan, atau varian teks, bukan kutipan mushaf verbatim. Audit belum tuntas karena kutipan tak bertanda, terjemahan Indonesia, dan pemeriksaan eksemplar cetak masih tersisa.
