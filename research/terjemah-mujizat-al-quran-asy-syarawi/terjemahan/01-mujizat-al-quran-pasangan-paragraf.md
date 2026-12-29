@@ -893,3 +893,274 @@ Dengan kata lain, Al-Qur’an mempermalukan mereka di hadapan masyarakat seluruh
 Seandainya berita tersebut tidak benar, tentu orang-orang itu akan berkata, “Kami tidak berdusta. Kami benar-benar jujur. Adapun perkataan yang...”
 
 *Kalimat terakhir berlanjut pada page_id 15.*
+
+
+---
+
+# Lanjutan: Page_id 15–21
+
+**Catatan penyunting:** Halaman 15–21 melanjutkan bagian yang sebelumnya telah direkonstruksi pada halaman 4–14. Pasangan berikut disusun per halaman agar tidak memutus kesinambungan. Pemenggalan menjadi paragraf pendek masih perlu diselaraskan secara editorial.
+
+## Page_id 15
+
+**النص العربي**
+
+يدعيه محمد بأنه يأتي من عند الله كلام غير صحيح..ولكن هؤلاء بهتوا من أن القرآن مزق حجاب نفوسهم فلم يستطيعوا ردا..وبهتوا لان الله أخرج ما في صدورهم..وعراهم أمام الناس جميعا..فلم يفعلوا شيئا أكثر من انهم تواروا بعد أن افتضحت حقيقتهم..ولو كان هذا القرآن من عند غير الله لما استطاع أن يصل الى داخل
+النفس البشرية..وهي من أدق أسرار الدنيا التي لم يستطع على أن يصل إليها حتى الان..فإذا بالقرآن يأتي متحديا بكلام متعبد به الى يوم القيامة لا يستطيع أحد تبديل حرف فيه ليكشف ما في داخل النفس..ويعرى ما تكتمه عن الناس جميعا..وما هي حريصة على كتمانه..حتى انها تحلف باسم الله كذبا ليصدقوها الناس..يأتي القرآن فيمزق هذا كله..أتريد اعجازا أكثر من ذلك..ثم بعد ذكل مزق القرآن حجاب المستقبل..كان لابد أن يكون الحديث عن المستقبل على عدة مراحل..المرحلة المعاصرة..لكي يعرف أصحاب الرسالة والمؤمنون وغير المؤمنين انه الحق..ومرحلة المستقبل البعيد لكي يعرف كل عصر من العصور التي ستأتي بعد نزول القرآن..أن هذا هو كتاب الله الحق..ومن هنا كان التحدي..بالنسبة للمعاصرين عن أحداث قريبة..وبالنسبة للعالم عن حقائق الكون كله..وهنا أحب أن أنبه الى شئ هام جدا هو استخدام حرف السين في القرآن..فحرف السين كما نعرف في اللغة العربية لا يستخدم الا بالنسبة لاحداث مستقبلة..والقرآن محفوظ ومتعبد به وبتلاوته..وسيظل محفوظا حتى يوم الساعة..ومعنى ذلك أنه لا يمكن تبديله أو تغييره أو انكاره من أحد من المتعبدين به..بل سيظل يتلى هكذا كما أنزل..إذا فأنباء القرآن بأحداث
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+يدعيه محمد بأنه يأتي من عند الله كلام غير صحيح..ولكن هؤلاء بهتوا من أن القرآن مزق حجاب نفوسهم فلم يستطيعوا ردا..وبهتوا لان الله أخرج ما في صدورهم..وعراهم أمام الناس جميعا..فلم يفعلوا شيئا أكثر من انهم تواروا بعد أن افتضحت حقيقتهم..ولو كان هذا القرآن من عند غير الله لما استطاع أن يصل الى داخل
+النفس البشرية..وهي من أدق أسرار الدنيا التي لم يستطع على أن يصل إليها حتى الان..فإذا بالقرآن يأتي متحديا بكلام متعبد به الى يوم القيامة لا يستطيع أحد تبديل حرف فيه ليكشف ما في داخل النفس..ويعرى ما تكتمه عن الناس جميعا..وما هي حريصة على كتمانه..حتى انها تحلف باسم الله كذبا ليصدقوها الناس..يأتي القرآن فيمزق هذا كله..أتريد اعجازا أكثر من ذلك..ثم بعد ذكل مزق القرآن حجاب المستقبل..كان لابد أن يكون الحديث عن المستقبل على عدة مراحل..المرحلة المعاصرة..لكي يعرف أصحاب الرسالة والمؤمنون وغير المؤمنين انه الحق..ومرحلة المستقبل البعيد لكي يعرف كل عصر من العصور التي ستأتي بعد نزول القرآن..أن هذا هو كتاب الله الحق..ومن هنا كان التحدي..بالنسبة للمعاصرين عن أحداث قريبة..وبالنسبة للعالم عن حقائق الكون كله..وهنا أحب أن أنبه الى شئ هام جدا هو استخدام حرف السين في القرآن..فحرف السين كما نعرف في اللغة العربية لا يستخدم الا بالنسبة لاحداث مستقبلة..والقرآن محفوظ ومتعبد به وبتلاوته..وسيظل محفوظا حتى يوم الساعة..ومعنى ذلك أنه لا يمكن تبديله أو تغييره أو انكاره من أحد من المتعبدين به..بل سيظل يتلى هكذا كما أنزل..إذا فأنباء القرآن بأحداث
+
+**Terjemahan bahasa Indonesia**
+
+Akan tetapi, mereka terdiam kebingungan karena Al-Qur’an telah menyingkap tabir jiwa mereka. Mereka tidak mampu memberikan bantahan. Mereka terkejut karena Allah telah mengeluarkan apa yang tersembunyi di dalam dada mereka dan membuka keadaan mereka di hadapan semua orang. Mereka tidak melakukan apa-apa selain menghindar setelah jati diri mereka terbongkar.
+
+Seandainya Al-Qur’an berasal dari selain Allah, tentu ia tidak akan mampu menjangkau bagian terdalam jiwa manusia. Jiwa manusia merupakan salah satu rahasia paling halus di dunia, yang hingga sekarang belum mampu dijangkau manusia.
+
+Namun, Al-Qur’an datang dengan tantangan melalui firman yang dibaca sebagai ibadah hingga hari kiamat. Tidak seorang pun mampu mengganti satu huruf pun darinya. Al-Qur’an mengungkap apa yang ada di dalam jiwa dan membuka apa yang disembunyikan manusia dari orang lain, sesuatu yang sangat ingin mereka rahasiakan, bahkan sampai-sampai mereka bersumpah dengan nama Allah secara dusta agar orang lain mempercayai mereka.
+
+Al-Qur’an datang lalu menyingkap semua itu. Adakah kemukjizatan yang lebih besar daripada ini?
+
+Setelah itu, Al-Qur’an menyingkap tabir masa depan.
+
+Pembicaraan tentang masa depan harus berlangsung melalui beberapa tahap. Tahap pertama adalah masa yang sezaman dengan turunnya Al-Qur’an, agar para pengemban risalah, orang-orang beriman, dan orang-orang yang tidak beriman mengetahui bahwa Al-Qur’an adalah kebenaran.
+
+Tahap berikutnya adalah masa depan yang jauh, agar setiap generasi yang datang setelah turunnya Al-Qur’an mengetahui bahwa kitab ini benar-benar kitab Allah.
+
+Dari sinilah muncul tantangan tersebut: bagi orang-orang yang hidup sezaman dengan turunnya Al-Qur’an, tantangan itu berkaitan dengan peristiwa-peristiwa yang akan terjadi dalam waktu dekat; sedangkan bagi seluruh umat manusia, tantangan itu berkaitan dengan berbagai kenyataan tentang alam semesta.
+
+Di sini saya ingin mengingatkan satu hal yang sangat penting, yaitu penggunaan huruf *sīn* (س) dalam Al-Qur’an. Sebagaimana kita ketahui dalam bahasa Arab, huruf *sīn* digunakan untuk menunjukkan peristiwa yang akan datang.
+
+Al-Qur’an terjaga dan pembacaannya bernilai ibadah. Ia akan terus terpelihara hingga hari kiamat. Artinya, tidak seorang pun dari kalangan orang-orang yang membacanya sebagai ibadah dapat mengganti, mengubah, atau mengingkarinya. Al-Qur’an akan terus dibaca sebagaimana diturunkan.
+
+Karena itu, berita-berita Al-Qur’an tentang berbagai peristiwa ...
+
+**[Teks berlanjut pada page_id 16; kalimat terakhir belum selesai dan akan diteruskan pada bagian berikutnya.]**
+
+## Page_id 16
+
+**النص العربي**
+
+مستقبلة يسجل هذه الاحداث على قضية الايمان نفسها..ويطعن الدين في صميمه..خصوصا إذا تبين أن ما تنبأ به القرآن غير صحيح..ومن هنا فلابد أن يكون قائل القرآن متأكدا من أن هذا سيحدث في المستقبل..من من البشر يستطيع أن يتأكد ماذا سيحدث له بعد ساعة واحدة..فما بالك بعد أيام وسنوات..الجواب..لا أحد..ذلك ان قدرة البشر في صنع الاحداث محدودة..فقد حجب عنهم الزمن..وحجب عنهم المكان..فلو قلت مثلا أننى سأبنى عمارة في هذه البقعة بعد عام..أنا لا أضمن اننى سأعيش حتى الساعة القادمة..وبذلك لا أستطيع أن أحكم إذا كنت سأكون موجودا هناك أم لا..هذه واحدة..ثانيا قد تأتي الحكومة مثلا وتبنى مستشفى في هذا المكان..أو قد يقام في هذا المكان سوق أو شارع إذا فأنا لا أستطيع أن أجزم في شئ مادى سيحدث بعد فترة زمنية محدودة..ولكن الذي يستطيع أن يقول هذا يقينا هو الذي يملك القدرة..ومن هنا فانه يستطيع أن يقول يقينا أن هذا سيحدث بعد فترة من الزمن..والذي يملك ذلك هو الله ﷾..فإذا كان الحديث عما سيحدث بعد آلاف السنين فان ذلك فوق طاقة البشر جميعا..ولقد أنبأ القرآن بما سيحدث بعد أعوام قليلة..وبما سيحدث بعد آلاف السنين..فالذي قال هذا هو القادر العالم بأن ذلك سيحدث يقينا وهو الله ﷾..انظر الى قوله ﷾.. (سيهزم الجمع
+ويولون الدبر) ..لقد نزلت سورة القمر هذه في مكة والمسلمين قلة..واذلة..حتى أن عمر بن الخطاب قال: أي جمع هذا الذي سيهزم ونحن لا نستطيع أن نحمى أنفسنا وهكذا يتنبأ القرآن بأن الاسلام سينتصر..في مكة
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+مستقبلة يسجل هذه الاحداث على قضية الايمان نفسها..ويطعن الدين في صميمه..خصوصا إذا تبين أن ما تنبأ به القرآن غير صحيح..ومن هنا فلابد أن يكون قائل القرآن متأكدا من أن هذا سيحدث في المستقبل..من من البشر يستطيع أن يتأكد ماذا سيحدث له بعد ساعة واحدة..فما بالك بعد أيام وسنوات..الجواب..لا أحد..ذلك ان قدرة البشر في صنع الاحداث محدودة..فقد حجب عنهم الزمن..وحجب عنهم المكان..فلو قلت مثلا أننى سأبنى عمارة في هذه البقعة بعد عام..أنا لا أضمن اننى سأعيش حتى الساعة القادمة..وبذلك لا أستطيع أن أحكم إذا كنت سأكون موجودا هناك أم لا..هذه واحدة..ثانيا قد تأتي الحكومة مثلا وتبنى مستشفى في هذا المكان..أو قد يقام في هذا المكان سوق أو شارع إذا فأنا لا أستطيع أن أجزم في شئ مادى سيحدث بعد فترة زمنية محدودة..ولكن الذي يستطيع أن يقول هذا يقينا هو الذي يملك القدرة..ومن هنا فانه يستطيع أن يقول يقينا أن هذا سيحدث بعد فترة من الزمن..والذي يملك ذلك هو الله ﷾..فإذا كان الحديث عما سيحدث بعد آلاف السنين فان ذلك فوق طاقة البشر جميعا..ولقد أنبأ القرآن بما سيحدث بعد أعوام قليلة..وبما سيحدث بعد آلاف السنين..فالذي قال هذا هو القادر العالم بأن ذلك سيحدث يقينا وهو الله ﷾..انظر الى قوله ﷾.. (سيهزم الجمع
+ويولون الدبر) ..لقد نزلت سورة القمر هذه في مكة والمسلمين قلة..واذلة..حتى أن عمر بن الخطاب قال: أي جمع هذا الذي سيهزم ونحن لا نستطيع أن نحمى أنفسنا وهكذا يتنبأ القرآن بأن الاسلام سينتصر..في مكة
+
+**Terjemahan bahasa Indonesia**
+
+Berita tentang peristiwa-peristiwa yang akan datang itu menyentuh langsung persoalan keimanan dan dapat mengguncang agama sampai ke dasarnya, terutama jika ternyata apa yang diramalkan Al-Qur’an tidak benar.
+
+Karena itu, pihak yang menyampaikan Al-Qur’an harus benar-benar mengetahui bahwa peristiwa tersebut akan terjadi pada masa depan. Siapakah manusia yang mampu memastikan apa yang akan terjadi pada dirinya satu jam mendatang? Apalagi jika yang dibicarakan adalah beberapa hari atau beberapa tahun kemudian?
+
+Jawabannya: tidak seorang pun. Kemampuan manusia dalam menentukan dan mengendalikan peristiwa sangat terbatas. Masa depan dan tempat-tempat yang belum dijangkaunya tertutup dari pengetahuan manusia.
+
+Misalnya, jika saya mengatakan bahwa setahun lagi saya akan membangun sebuah gedung di tempat ini, saya tidak dapat menjamin bahwa saya masih hidup satu jam dari sekarang. Karena itu, saya tidak dapat memastikan apakah saya akan berada di tempat tersebut atau tidak.
+
+Kedua, pemerintah, misalnya, mungkin saja membangun rumah sakit di tempat ini. Atau mungkin di tempat ini akan didirikan pasar atau dibangun jalan. Jadi, saya tidak dapat memastikan sesuatu yang bersifat material akan terjadi setelah suatu rentang waktu tertentu.
+
+Akan tetapi, pihak yang mampu menyatakan hal itu dengan pasti adalah pihak yang memiliki kekuasaan untuk mewujudkannya. Dialah yang dapat memastikan bahwa sesuatu akan terjadi setelah jangka waktu tertentu. Yang memiliki kemampuan tersebut adalah Allah Yang Mahatinggi.
+
+Jika yang dibicarakan adalah peristiwa yang akan terjadi ribuan tahun kemudian, hal itu berada di luar kemampuan seluruh manusia. Al-Qur’an telah memberitakan apa yang akan terjadi beberapa tahun kemudian dan apa yang akan terjadi ribuan tahun kemudian. Yang menyampaikan berita tersebut adalah Zat Yang Mahakuasa dan mengetahui dengan pasti bahwa hal itu akan terjadi, yaitu Allah Yang Mahatinggi.
+
+Perhatikan firman Allah:
+
+“Golongan itu pasti akan dikalahkan dan mereka akan berbalik mundur.”
+
+Surah Al-Qamar ini turun di Makkah, ketika kaum Muslimin masih sedikit dan berada dalam keadaan lemah. Bahkan, Umar bin al-Khaththab pernah berkata, “Pasukan mana yang akan dikalahkan itu, sementara kita sendiri tidak mampu melindungi diri?”
+
+Dengan demikian, Al-Qur’an meramalkan bahwa Islam akan menang di Makkah.
+
+## Page_id 17
+
+**النص العربي**
+
+.وأن هؤلاء الجمع الذين تجمعوا لمحاربة الاسلام في مكة سيهزمون ويولون الادبار..ويتنبأ بها متى..والمسلمون قلة..وأذلة..لا يستطيعون حماية أنفسهم..ويطلقها قضية..وهو على يقين من أن الله الذي قالها سيحققها..وبعد ذلك نجد عجبا..الوليد بن المغيرة العدو الالد للاسلام..والمشهور بكبربائه ومكابرته وعناده..يأتي القرآن ويقول هذا الانسان المكابر العنيد.. (سنسمه على الخرطوم) ..أي أنه سيقتل بضربة على أنفه..ويحدد موقع الضربة..وبعد ذلك يأتي في بدر..فتراه قد وسم على خرطومه..أي ضرب على أنفه..من الذي يستطيع أن يحدد موقع الضربة ومكانها..من الذي يستطيع أن يجزم..ماذا سيحدث بعد ساعة واحدة..احداث المستقبل وتحدى القرآن نأتي بعد ذلك الى آية أخرى..الرسول ﵊ يأتي فيقرأ.. (تبت يدا أبي لهب وتب ما أغنى عنه ماله وما كسب..سيصلى نارا ذات لهب وامرأته حمالة
+الحطب في جيدها حبل من مسد) ..هذا قرآن..وفي من..في عم الرسول..وفي من..في عدو الاسلام..ألم يكن أبو لهب يستطيع أن يحارب الاسلام بهذه الاية..ألم يكن يستطيع أن يستخدمها كسلاح ضد القرآن..ضد هذا الدين..قالت له الاية يا أبا لهب أنت ستموت كافرا..ستموت مشركا..وستعذب في النار..وكان يكفى أن يذهب أؤ لهب الى أي جماعة من المسلمين..ويقول أشهد
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+.وأن هؤلاء الجمع الذين تجمعوا لمحاربة الاسلام في مكة سيهزمون ويولون الادبار..ويتنبأ بها متى..والمسلمون قلة..وأذلة..لا يستطيعون حماية أنفسهم..ويطلقها قضية..وهو على يقين من أن الله الذي قالها سيحققها..وبعد ذلك نجد عجبا..الوليد بن المغيرة العدو الالد للاسلام..والمشهور بكبربائه ومكابرته وعناده..يأتي القرآن ويقول هذا الانسان المكابر العنيد.. (سنسمه على الخرطوم) ..أي أنه سيقتل بضربة على أنفه..ويحدد موقع الضربة..وبعد ذلك يأتي في بدر..فتراه قد وسم على خرطومه..أي ضرب على أنفه..من الذي يستطيع أن يحدد موقع الضربة ومكانها..من الذي يستطيع أن يجزم..ماذا سيحدث بعد ساعة واحدة..احداث المستقبل وتحدى القرآن نأتي بعد ذلك الى آية أخرى..الرسول ﵊ يأتي فيقرأ.. (تبت يدا أبي لهب وتب ما أغنى عنه ماله وما كسب..سيصلى نارا ذات لهب وامرأته حمالة
+الحطب في جيدها حبل من مسد) ..هذا قرآن..وفي من..في عم الرسول..وفي من..في عدو الاسلام..ألم يكن أبو لهب يستطيع أن يحارب الاسلام بهذه الاية..ألم يكن يستطيع أن يستخدمها كسلاح ضد القرآن..ضد هذا الدين..قالت له الاية يا أبا لهب أنت ستموت كافرا..ستموت مشركا..وستعذب في النار..وكان يكفى أن يذهب أؤ لهب الى أي جماعة من المسلمين..ويقول أشهد
+
+**Terjemahan bahasa Indonesia**
+
+Al-Qur’an memberitakan bahwa kelompok orang yang berkumpul untuk memerangi Islam di Makkah itu akan dikalahkan dan berbalik mundur. Kapan berita itu disampaikan? Pada saat kaum Muslimin masih sedikit, lemah, dan tidak mampu melindungi diri mereka sendiri.
+
+Al-Qur’an menyampaikan berita tersebut sebagai suatu kepastian, dengan keyakinan bahwa Allah yang menyampaikan firman itu akan mewujudkannya.
+
+Setelah itu, kita menemukan hal yang mengagumkan. Al-Walid bin al-Mughirah, musuh Islam yang sangat keras, terkenal karena kesombongan, sikap membangkang, dan keras kepalanya. Al-Qur’an menyatakan tentang orang ini:
+
+“Kelak akan Kami beri tanda pada belalainya.”
+
+Artinya, ia akan terbunuh setelah menerima pukulan pada hidungnya. Bahkan, Al-Qur’an menyebutkan letak pukulan tersebut. Kemudian, dalam Perang Badar, kita melihat bahwa ia benar-benar diberi tanda pada belalainya, yakni dipukul pada hidungnya.
+
+Siapakah yang mampu menentukan letak dan tempat suatu pukulan? Siapakah yang mampu memastikan apa yang akan terjadi bahkan satu jam kemudian?
+
+### Peristiwa Masa Depan dan Tantangan Al-Qur’an
+
+Selanjutnya, kita beralih kepada ayat yang lain. Rasulullah ﷺ datang dan membacakan:
+
+“Binasalah kedua tangan Abu Lahab dan benar-benar binasalah dia. Tidaklah berguna baginya hartanya dan apa yang dia usahakan. Kelak dia akan masuk ke dalam api yang bergejolak. Begitu pula istrinya, pembawa kayu bakar, yang di lehernya terdapat tali dari sabut.”
+
+Ini adalah ayat-ayat Al-Qur’an. Tentang siapa ayat-ayat ini berbicara? Tentang paman Rasulullah sendiri. Tentang siapa lagi? Tentang musuh Islam.
+
+Bukankah Abu Lahab dapat menggunakan ayat ini untuk memerangi Islam? Bukankah ia dapat menjadikannya senjata untuk menyerang Al-Qur’an dan agama ini?
+
+Ayat tersebut menyatakan kepadanya, “Wahai Abu Lahab, engkau akan mati dalam keadaan kafir dan musyrik, dan engkau akan disiksa di dalam neraka.”
+
+Sebenarnya, cukup bagi Abu Lahab untuk mendatangi kelompok Muslim mana pun lalu berkata, “Aku bersaksi bahwa tidak ada tuhan selain Allah dan aku bersaksi bahwa Muhammad adalah utusan Allah.”
+
+## Page_id 18
+
+**النص العربي**
+
+أن لا إله إلا الله وأشهد أن محمد رسول الله..يقولها نفاقا..يقولها رياءا..يقولها ثم يقف وسط القوم يقوم: أن محمدا قد أنبأكم انني سأموت كافرا..وقال ان هذا كلام مبلغ له من الله..وأنا أعلن اسلامي لاثبت لكم أن محمدا كاذب.. (لو كان أبو لهب يملك ذرة واحدة من الذكاء لفعل هذا..ولكن حتى هذا التفكير لم يجرؤ عقل أبي لهب على الوصول إليه..بل بقى كافرا مشركا..ومات وهو كافر..ولم يكن التنبؤ بأن أبا لهب سيموت كافرا..أمرا ممكنا..لان كثيرا من المشركين اهتدوا الى الاسلام كخالد بن الوليد وعمرو بن العاص وعمر بن الخطاب..وغيرهم..كانوا مشركين وأسلموا..فكيف أمكن التنبؤ بأن أبا لهب بالذات لن يسلم ولو نفاقا..وسيموت وهو كافر..المعجزة هنا أن القرآن قد أخبر بما سيقع من عدو..وتحداه في أمر اختياري..كان من الممكن أن
+يقوله ومع ذلك هناك يقين أن ذلك لن يحدث..لماذا..لان الذي قال هذا القرآن..يعلم أنه لن يأتي الى عقل أبي لهب تفكير يكذب به القرآن..هل هناك اعجاز أكثر من هذا..انتقل بعد هذا الى النقطة الثانية..وهي ماذا حمل القرآن لغير الحرب في عصره..ولغير العرب والدنيا كلها بعد عصره..أي ماذا حمل القرآن من أنباء نواميس الله في الارض وقوانينه..التي كانت غيبا على البشرية كلها في عصره وبعد عصره..هنا الامثلة كثيرة..والمجال لا يتسع لها كلها..ولكني سأحاول أن أبين عددا منها فيما يختص بالاعجاز في عصر القرآن لغير العرب..فقد كان هناك أمتان كبيرتان امبراطوريتان بجانب الجزيرة
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+أن لا إله إلا الله وأشهد أن محمد رسول الله..يقولها نفاقا..يقولها رياءا..يقولها ثم يقف وسط القوم يقوم: أن محمدا قد أنبأكم انني سأموت كافرا..وقال ان هذا كلام مبلغ له من الله..وأنا أعلن اسلامي لاثبت لكم أن محمدا كاذب.. (لو كان أبو لهب يملك ذرة واحدة من الذكاء لفعل هذا..ولكن حتى هذا التفكير لم يجرؤ عقل أبي لهب على الوصول إليه..بل بقى كافرا مشركا..ومات وهو كافر..ولم يكن التنبؤ بأن أبا لهب سيموت كافرا..أمرا ممكنا..لان كثيرا من المشركين اهتدوا الى الاسلام كخالد بن الوليد وعمرو بن العاص وعمر بن الخطاب..وغيرهم..كانوا مشركين وأسلموا..فكيف أمكن التنبؤ بأن أبا لهب بالذات لن يسلم ولو نفاقا..وسيموت وهو كافر..المعجزة هنا أن القرآن قد أخبر بما سيقع من عدو..وتحداه في أمر اختياري..كان من الممكن أن
+يقوله ومع ذلك هناك يقين أن ذلك لن يحدث..لماذا..لان الذي قال هذا القرآن..يعلم أنه لن يأتي الى عقل أبي لهب تفكير يكذب به القرآن..هل هناك اعجاز أكثر من هذا..انتقل بعد هذا الى النقطة الثانية..وهي ماذا حمل القرآن لغير الحرب في عصره..ولغير العرب والدنيا كلها بعد عصره..أي ماذا حمل القرآن من أنباء نواميس الله في الارض وقوانينه..التي كانت غيبا على البشرية كلها في عصره وبعد عصره..هنا الامثلة كثيرة..والمجال لا يتسع لها كلها..ولكني سأحاول أن أبين عددا منها فيما يختص بالاعجاز في عصر القرآن لغير العرب..فقد كان هناك أمتان كبيرتان امبراطوريتان بجانب الجزيرة
+
+**Terjemahan bahasa Indonesia**
+
+Ia dapat mengucapkan kalimat itu dengan berpura-pura dan untuk mencari muka. Kemudian ia berdiri di tengah-tengah mereka dan berkata, “Muhammad telah memberitahukan kepada kalian bahwa aku akan mati dalam keadaan kafir. Ia mengatakan bahwa berita ini disampaikan kepadanya dari Allah. Sekarang aku menyatakan keislamanku untuk membuktikan kepada kalian bahwa Muhammad adalah pendusta.”
+
+Seandainya Abu Lahab memiliki sedikit saja kecerdasan, menurut pengarang, ia dapat melakukan hal tersebut. Akan tetapi, bahkan pemikiran seperti itu tidak berani terlintas dalam benaknya. Ia tetap kafir dan musyrik, lalu meninggal dalam keadaan kafir.
+
+Ramalan bahwa Abu Lahab akan mati dalam keadaan kafir bukanlah perkara yang mudah dipastikan. Banyak orang musyrik yang kemudian memperoleh petunjuk dan masuk Islam, seperti Khalid bin al-Walid, Amr bin al-Ash, Umar bin al-Khaththab, dan yang lainnya. Mereka sebelumnya musyrik, kemudian masuk Islam.
+
+Lalu, bagaimana mungkin dapat diramalkan bahwa Abu Lahab secara khusus tidak akan masuk Islam, bahkan sekadar berpura-pura, dan bahwa ia akan meninggal dalam keadaan kafir?
+
+Di sinilah letak kemukjizatannya: Al-Qur’an memberitakan apa yang akan dilakukan oleh seorang musuh dan menantangnya dalam perkara yang sebenarnya berada dalam wilayah pilihan manusia. Abu Lahab sebenarnya dapat saja mengucapkan pernyataan keislaman itu. Namun, terdapat kepastian bahwa hal tersebut tidak akan terjadi.
+
+Mengapa? Karena Zat yang menurunkan Al-Qur’an mengetahui bahwa gagasan untuk mendustakan Al-Qur’an dengan cara seperti itu tidak akan muncul dalam pikiran Abu Lahab.
+
+Adakah kemukjizatan yang lebih besar daripada ini?
+
+Setelah itu, kita beralih kepada persoalan kedua: apa yang dibawa Al-Qur’an selain berita tentang peperangan pada masa itu, dan apa yang dibawanya bagi bangsa-bangsa selain Arab serta seluruh dunia setelah masa tersebut?
+
+Dengan kata lain, berita apa yang dibawa Al-Qur’an mengenai hukum-hukum Allah di bumi dan ketentuan-ketentuan-Nya, yang pada masa turunnya Al-Qur’an maupun sesudahnya masih merupakan perkara gaib bagi seluruh umat manusia?
+
+Contohnya sangat banyak dan ruang pembahasan tidak memungkinkan untuk menguraikan semuanya. Namun, saya akan berusaha menjelaskan sejumlah contoh yang berkaitan dengan kemukjizatan Al-Qur’an pada masa turunnya, khususnya yang ditujukan kepada bangsa-bangsa selain Arab.
+
+Pada masa itu terdapat dua bangsa besar dengan dua imperium besar di sekitar Jazirah Arab ...
+
+**[Teks berlanjut pada page_id 19; kalimat terakhir belum selesai.]**
+
+## Page_id 19
+
+**النص العربي**
+
+العربية..هما الروم والفرس..الروم أمة مؤمنة..أهل كتاب..ولو أنهم لا يصدقون برسالة محمد الا أن هناك عندهم ايمانا بوجود الله.
+والقيم السماوية..والفرس كانوا أهل كفر والحاد في ذلك الوقت..لا يؤمنون بأي دين من الاديان..إذا فأيهما أقرب الى قلب المؤمنين..الروم باعتبارهم أهل كتاب..وأيهما أقرب الى قلب الملحدين والكفار..الفرس باعتبارهم مشركين وكفرة..قامت الحرب بين الدولتين..فهزم الروم وانتصر الفرس..وهنا فرح المشركون لان الكفر قد انتصر..وحزن المؤمنون
+لان نوعا من الايمان قد انهزم..هنا يتدخل الله ﷾ ليزيل عن المؤمنين هذا الحزن..فيقول في كلام محفوظ متعبد بتلاوته لن يجرؤ ولن يستطيع أحد أن يغير فيه..يقول: (الم غلبت الروم في أدنى الارض..وهم من بعد غلبهم سيغلبون في بضع سنين..له الامر من قبل ومن بعد ويومئذ يفرح المؤمنون بنصر الله..ينصر من يشاء وهو العزيز الرحيم) ..ثم يمضى القرآن ليمعن في التحدي.. (وعد الله لا يخلف الله وعده..ولكن أكثر الناس لا يعلمون) ما هذا..أيستطيع محمد ﷺ أن يتنبأ نتيجة معركة ستحدث بين الروم والفرس بعد بضع سنين..هل يستطيع قائد عسكري مهما بلغت قوته وعبقريته..ونبوغه أن يتنبأ بمصير معركة عسكرية بعد ساعدة واحدة من قيامها..فما بالك أن ذلك يأتي ويقول أنه بعد بضع سنين ستحدث معركة بين الفرس والروم وينتصر فيها الروم..هل أمن محمد ﷺ على نفسه أن يعيش بضع سنين ليشهد هذه المعركة..ولقد وصل الامر بأبي بكر ﵁..انه راهن على صحة ما جاء به القرآن..إذا فقد أصبحت
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+العربية..هما الروم والفرس..الروم أمة مؤمنة..أهل كتاب..ولو أنهم لا يصدقون برسالة محمد الا أن هناك عندهم ايمانا بوجود الله.
+والقيم السماوية..والفرس كانوا أهل كفر والحاد في ذلك الوقت..لا يؤمنون بأي دين من الاديان..إذا فأيهما أقرب الى قلب المؤمنين..الروم باعتبارهم أهل كتاب..وأيهما أقرب الى قلب الملحدين والكفار..الفرس باعتبارهم مشركين وكفرة..قامت الحرب بين الدولتين..فهزم الروم وانتصر الفرس..وهنا فرح المشركون لان الكفر قد انتصر..وحزن المؤمنون
+لان نوعا من الايمان قد انهزم..هنا يتدخل الله ﷾ ليزيل عن المؤمنين هذا الحزن..فيقول في كلام محفوظ متعبد بتلاوته لن يجرؤ ولن يستطيع أحد أن يغير فيه..يقول: (الم غلبت الروم في أدنى الارض..وهم من بعد غلبهم سيغلبون في بضع سنين..له الامر من قبل ومن بعد ويومئذ يفرح المؤمنون بنصر الله..ينصر من يشاء وهو العزيز الرحيم) ..ثم يمضى القرآن ليمعن في التحدي.. (وعد الله لا يخلف الله وعده..ولكن أكثر الناس لا يعلمون) ما هذا..أيستطيع محمد ﷺ أن يتنبأ نتيجة معركة ستحدث بين الروم والفرس بعد بضع سنين..هل يستطيع قائد عسكري مهما بلغت قوته وعبقريته..ونبوغه أن يتنبأ بمصير معركة عسكرية بعد ساعدة واحدة من قيامها..فما بالك أن ذلك يأتي ويقول أنه بعد بضع سنين ستحدث معركة بين الفرس والروم وينتصر فيها الروم..هل أمن محمد ﷺ على نفسه أن يعيش بضع سنين ليشهد هذه المعركة..ولقد وصل الامر بأبي بكر ﵁..انه راهن على صحة ما جاء به القرآن..إذا فقد أصبحت
+
+**Terjemahan bahasa Indonesia**
+
+Dua imperium besar yang berada di sekitar Jazirah Arab adalah Romawi dan Persia.
+
+Bangsa Romawi merupakan kaum yang beriman dan termasuk ahli kitab. Meskipun mereka tidak membenarkan kerasulan Muhammad, mereka tetap memiliki keimanan kepada keberadaan Allah dan nilai-nilai samawi.
+
+Adapun bangsa Persia pada masa itu, menurut uraian pengarang, merupakan kaum yang kufur dan tidak beragama; mereka tidak beriman kepada agama apa pun.
+
+Lalu, siapakah yang lebih dekat di hati orang-orang beriman? Bangsa Romawi, karena mereka termasuk ahli kitab. Dan siapakah yang lebih dekat di hati orang-orang ateis dan kafir? Bangsa Persia, karena mereka dipandang sebagai kaum musyrik dan kafir.
+
+Peperangan pun terjadi antara kedua negara tersebut. Bangsa Romawi mengalami kekalahan, sedangkan bangsa Persia memperoleh kemenangan. Orang-orang musyrik pun bergembira karena kekufuran telah menang, sementara orang-orang beriman bersedih karena suatu kelompok yang memiliki keimanan telah dikalahkan.
+
+Pada saat itulah Allah Yang Mahatinggi menghilangkan kesedihan orang-orang beriman. Dalam firman yang terjaga dan dibaca sebagai ibadah, yang tidak akan berani dan tidak akan mampu diubah oleh siapa pun, Allah berfirman:
+
+“Alif Lam Mim. Bangsa Romawi telah dikalahkan, di negeri yang terdekat. Namun, setelah kekalahan itu, mereka akan menang dalam beberapa tahun lagi. Segala keputusan berada di tangan Allah, sebelum dan sesudahnya. Pada hari itu orang-orang beriman akan bergembira karena pertolongan Allah. Dia menolong siapa yang Dia kehendaki. Dialah Yang Mahaperkasa lagi Maha Penyayang.”
+
+Kemudian Al-Qur’an melanjutkan tantangannya:
+
+“Itulah janji Allah. Allah tidak akan menyalahi janji-Nya, tetapi kebanyakan manusia tidak mengetahui.”
+
+Apa maksudnya? Apakah Muhammad ﷺ mampu meramalkan hasil peperangan yang akan terjadi antara Romawi dan Persia beberapa tahun kemudian?
+
+Mampukah seorang panglima perang, setinggi apa pun kekuatan, kecerdasan, dan kejeniusannya, meramalkan hasil suatu peperangan bahkan satu jam sebelum perang itu dimulai? Apalagi jika seseorang menyatakan bahwa beberapa tahun kemudian akan terjadi peperangan antara Persia dan Romawi, dan Romawi akan keluar sebagai pemenang.
+
+Apakah Muhammad ﷺ dapat menjamin bahwa dirinya sendiri akan tetap hidup selama beberapa tahun hingga menyaksikan peperangan tersebut?
+
+Bahkan, persoalan ini sampai membuat Abu Bakar radhiyallahu ‘anhu bertaruh untuk membuktikan kebenaran berita yang disampaikan Al-Qur’an. Dengan demikian, perkara ini telah menjadi persoalan keimanan yang besar.
+
+## Page_id 20
+
+**النص العربي**
+
+قضية ايمانية كبرى..هذا هو القرآن..كلام الله..وأساس الايمان كله..يأتي ويخبر بحقيقة أرضية قريبة ستحدث لغير العرب..ويقول الكفار أن القرآن كاذب..فيقول المؤمنون ان هذا صدق..ويحدث رهان بين الاثنين..ماذا كان يمكن أن يحدث لو أنه لم تحدث معركة بين
+الروم والفرس..أو لو أنه حدثت معركة وهزم فيها الروم أكان بعد ذلك يصدق أي انسان القرآن أو يؤمن بالدين الجديد..ثم إذا كان القرآن من عند محمد فما الذي يجعله يدخل في قضية غيبية كهذه..لم يطلب منه أحد الدخول فيها أيضيع الدين من أجل مخاطرة لم يطلبها أحد..ولم يتحده فيها انسان..ولكن القائل هو الله..والفاعل هو الله..ومن هنا كان هذا الامر الذي نزل في القرآن يقينا سيحدث..لان قائله ليس عنده حجاب الزمان..وحجاب المكان..ولا أي حجاب وهو الذي يقول ما يفعل..ومن هنا حدثت الحرب..وانتصر الروم على الفرس فعلا..كما تنبأ القرآن..وهكذا تحدى القرآن للكفار وغير المسلمين في وقت نزوله..أي أنه لم يتحد العرب وحدهم..بل تحدى الكفار والمؤمنين من غير العرب..بأن أنبأهم بما سيحدث لهم قبل أن يحدث بسبع أو ثماني سنوات..تحداهم بهذا علهم يؤمنون..إذا انتهينا الى هذا نكون قد أثبتنا أن القرآن تحدى العرب وغير العرب في وقت نزوله..ولكننا قلنا أن القرآن ليس له زمان..وليس له مكان..وأنه سيظل حتى قيام الساعة..فكيف يمكن أن يتحدى الاجيال القادمة..لابد
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+قضية ايمانية كبرى..هذا هو القرآن..كلام الله..وأساس الايمان كله..يأتي ويخبر بحقيقة أرضية قريبة ستحدث لغير العرب..ويقول الكفار أن القرآن كاذب..فيقول المؤمنون ان هذا صدق..ويحدث رهان بين الاثنين..ماذا كان يمكن أن يحدث لو أنه لم تحدث معركة بين
+الروم والفرس..أو لو أنه حدثت معركة وهزم فيها الروم أكان بعد ذلك يصدق أي انسان القرآن أو يؤمن بالدين الجديد..ثم إذا كان القرآن من عند محمد فما الذي يجعله يدخل في قضية غيبية كهذه..لم يطلب منه أحد الدخول فيها أيضيع الدين من أجل مخاطرة لم يطلبها أحد..ولم يتحده فيها انسان..ولكن القائل هو الله..والفاعل هو الله..ومن هنا كان هذا الامر الذي نزل في القرآن يقينا سيحدث..لان قائله ليس عنده حجاب الزمان..وحجاب المكان..ولا أي حجاب وهو الذي يقول ما يفعل..ومن هنا حدثت الحرب..وانتصر الروم على الفرس فعلا..كما تنبأ القرآن..وهكذا تحدى القرآن للكفار وغير المسلمين في وقت نزوله..أي أنه لم يتحد العرب وحدهم..بل تحدى الكفار والمؤمنين من غير العرب..بأن أنبأهم بما سيحدث لهم قبل أن يحدث بسبع أو ثماني سنوات..تحداهم بهذا علهم يؤمنون..إذا انتهينا الى هذا نكون قد أثبتنا أن القرآن تحدى العرب وغير العرب في وقت نزوله..ولكننا قلنا أن القرآن ليس له زمان..وليس له مكان..وأنه سيظل حتى قيام الساعة..فكيف يمكن أن يتحدى الاجيال القادمة..لابد
+
+**Terjemahan bahasa Indonesia**
+
+Inilah Al-Qur’an, firman Allah dan landasan seluruh keimanan. Al-Qur’an datang memberitakan suatu kenyataan duniawi yang akan segera terjadi, berkaitan dengan bangsa-bangsa selain Arab.
+
+Orang-orang kafir mengatakan bahwa Al-Qur’an adalah dusta, sedangkan orang-orang beriman mengatakan bahwa berita itu benar. Perselisihan pun terjadi di antara kedua kelompok tersebut.
+
+Apa yang mungkin terjadi seandainya peperangan antara Romawi dan Persia tidak terjadi? Atau seandainya peperangan itu terjadi, tetapi Romawi justru mengalami kekalahan? Apakah setelah itu masih ada orang yang akan mempercayai Al-Qur’an atau beriman kepada agama baru tersebut?
+
+Kemudian, jika Al-Qur’an berasal dari Muhammad sendiri, apa yang mendorong beliau memasuki persoalan gaib seperti ini? Tidak seorang pun memintanya untuk membicarakan hal tersebut. Apakah beliau akan mempertaruhkan agama ini demi suatu risiko yang tidak diminta oleh siapa pun dan tidak pula dijadikan tantangan oleh orang lain?
+
+Akan tetapi, yang berfirman adalah Allah dan yang melakukan segala sesuatu adalah Allah.
+
+Karena itu, perkara yang diberitakan dalam Al-Qur’an tersebut pasti akan terjadi. Sebab, Zat yang menyampaikan berita itu tidak terhalang oleh tabir waktu, tabir tempat, ataupun tabir apa pun. Dialah yang berfirman dan Dialah yang mewujudkan apa yang Dia kehendaki.
+
+Maka, peperangan itu benar-benar terjadi dan bangsa Romawi benar-benar menang atas bangsa Persia, sebagaimana yang telah diberitakan Al-Qur’an.
+
+Dengan demikian, Al-Qur’an menantang orang-orang kafir dan orang-orang yang bukan Muslim pada masa turunnya. Tantangannya tidak hanya ditujukan kepada bangsa Arab, tetapi juga kepada orang-orang kafir dan orang-orang beriman dari kalangan bangsa selain Arab. Al-Qur’an memberitahukan kepada mereka apa yang akan terjadi tujuh atau delapan tahun sebelum peristiwa itu terjadi.
+
+Al-Qur’an menantang mereka dengan berita tersebut agar mereka beriman.
+
+Jika kita telah sampai pada kesimpulan ini, berarti kita telah membuktikan bahwa Al-Qur’an menantang bangsa Arab dan bangsa-bangsa selain Arab pada masa turunnya.
+
+Namun, sebelumnya telah kita katakan bahwa Al-Qur’an tidak terikat oleh zaman dan tidak pula oleh tempat, serta akan terus ada hingga hari kiamat. Lalu, bagaimana Al-Qur’an dapat menantang generasi-generasi yang datang kemudian?
+
+## Page_id 21
+
+**النص العربي**
+
+أن يكون للقرآن معجزة دائمة..أن يعطى عطاء الكل جيل لم
+يعطه للاجيال السابقة..وقد كان..جاء في القرآن أشياء لو أن أحدا أخبر بها وقت نزوله..لا تهم الذين قالوها بالجنون..ولكنها جاءت للعصور القادمة..جاءت لتتحدى عبر الاجيال الى يومنا..والى الايام القادمة..
+
+**Terjemahan Indonesia**
+
+**Teks Arab asli (Maktabah Syamilah)**
+
+أن يكون للقرآن معجزة دائمة..أن يعطى عطاء الكل جيل لم
+يعطه للاجيال السابقة..وقد كان..جاء في القرآن أشياء لو أن أحدا أخبر بها وقت نزوله..لا تهم الذين قالوها بالجنون..ولكنها جاءت للعصور القادمة..جاءت لتتحدى عبر الاجيال الى يومنا..والى الايام القادمة..
+
+**Terjemahan bahasa Indonesia**
+
+Al-Qur’an harus memiliki mukjizat yang terus-menerus, yang memberikan kepada setiap generasi suatu pemberian yang belum pernah diberikan kepada generasi sebelumnya.
+
+Dan hal itu benar-benar terjadi.
+
+Di dalam Al-Qur’an terdapat berbagai hal yang seandainya seseorang menyampaikannya pada masa turunnya Al-Qur’an, orang-orang yang mendengarnya mungkin akan menuduhnya gila. Akan tetapi, hal-hal tersebut hadir untuk generasi-generasi yang datang kemudian. Semua itu datang untuk menjadi tantangan lintas generasi hingga masa kita sekarang dan masa-masa yang akan datang.
