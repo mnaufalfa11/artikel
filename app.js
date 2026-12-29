@@ -194,8 +194,8 @@
 
   // Deteksi teks Arab dominan agar paragraf campuran tidak dipaksa menjadi RTL.
   function getTextDirectionAttributes(value) {
-    const arabicCount = (String(value || '').match(/[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]/g) || []).length;
-    const latinCount = (String(value || '').match(/[A-Za-z\\u00C0-\\u024F]/g) || []).length;
+    const arabicCount = (String(value || '').match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g) || []).length;
+    const latinCount = (String(value || '').match(/[A-Za-z\u00C0-\u024F]/g) || []).length;
     if (arabicCount >= 2 && arabicCount >= latinCount) {
       return ' lang="ar" dir="rtl" class="arabic-text"';
     }
