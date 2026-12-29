@@ -119,3 +119,12 @@
 - Kesimpulan dibatasi sebagai belum ditemukannya kutipan yang dapat diidentifikasi melalui pencarian awal, bukan bukti bahwa seluruh kitab bebas dari hadis atau nukilan.
 - Menyimpan metode, hasil, batas, dan tindak lanjut pada `verifikasi/02-audit-awal-hadis-dan-nukilan.md`.
 - Tahap berikutnya: membaca ulang page_id 1–80 untuk mengidentifikasi kutipan yang tidak memakai formula periwayatan baku, kemudian melakukan takhrij atau verifikasi atribusi hanya pada temuan yang jelas.
+
+
+## 2026-12-29 — Verifikasi nukilan Ja‘far bin Muhammad ash-Shadiq
+
+- Pembacaan halaman penuh page_id 1–80 menemukan pada page_id 66 (halaman cetak 68) sebuah nukilan yang oleh asy-Sya‘rawi dinisbatkan kepada Imam Ja‘far ash-Shadiq.
+- Memverifikasi redaksi dan atribusi pembanding dalam *تنبيه الغافلين* karya Abu al-Laits as-Samarqandi (w. 373 H), page_id 524–525, serta *سراج الملوك* karya Abu Bakr ath-Thurthusyi (w. 520 H), page_id 195. Keduanya menyebut Ja‘far bin Muhammad secara eksplisit, dengan varian redaksi dan susunan.
+- Menemukan saksi redaksi lain dalam tafsir as-Sakhawi, tetapi pada lokasi tersebut atribusinya hanya berbunyi وعن بعضهم.
+- Kesimpulan dibatasi: atribusi kepada Ja‘far memang tercatat dalam tradisi kutipan dan memiliki saksi dalam dua karya; keaslian ucapan sebagai perkataan Ja‘far belum dipastikan karena sumber primer atau sanadnya belum ditelusuri. Kutipan ini bukan hadis Nabi ﷺ.
+- Memperluas laporan pada `verifikasi/02-audit-awal-hadis-dan-nukilan.md` dengan perbandingan redaksi, status atribusi, dan rujukan halaman.
