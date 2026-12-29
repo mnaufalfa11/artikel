@@ -4,7 +4,7 @@
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120, page_id 36–42.
 
-**Catatan penyunting:** Teks Arab mengikuti bacaan Syamilah, sedangkan terjemahan dipindahkan dari draf yang telah ada. Untuk menjaga kesinambungan, pasangan tahap ini disusun per halaman sumber. Pemenggalan paragraf pendek dan penyelarasan kalimat per kalimat masih perlu dilakukan pada penyuntingan berikutnya. Kerusakan OCR ditandai, bukan diperbaiki berdasarkan dugaan.
+**Catatan penyunting:** Teks Arab mengikuti bacaan Syamilah dan telah direkonstruksi menjadi paragraf-paragraf pendek. Setiap paragraf Arab langsung diikuti terjemahan Indonesia. Pemenggalan merupakan keputusan editorial, bukan klaim tentang tata letak cetakan asli. Kerusakan OCR ditandai, bukan diperbaiki berdasarkan dugaan.
 
 ---
 
