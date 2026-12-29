@@ -77,7 +77,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target sentuh header 44px, token tinggi header diselaraskan, status menu aktif ditambahkan, dan deteksi RTL untuk paragraf/item daftar/sel tabel Arab dominan. Kode sudah ada di branch main. Sumber raw GitHub memuat perubahan, tetapi GitHub Pages masih mengembalikan stylesheet lama saat pemeriksaan terakhir; validasi publik belum selesai. Prioritas berikutnya: tunggu/periksa deployment Pages, lalu uji tampilan 320/390/768/1440px dan RTL pada konten nyata. Konsolidasi penuh CSS lama tetap ditunda sampai ada baseline visual yang dapat dibandingkan. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Sidebar pembaca telah dihapus.
+Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target sentuh header 44px, token tinggi header diselaraskan, status menu aktif ditambahkan, dan deteksi RTL untuk paragraf/item daftar/sel tabel Arab dominan. Kode sudah ada di branch main. Sumber raw GitHub memuat perubahan, tetapi GitHub Pages masih mengembalikan stylesheet lama saat pemeriksaan terakhir; validasi publik belum selesai. Prioritas berikutnya: validasi visual/overflow 320/390/768/1440px dan RTL pada konten nyata. Konsolidasi penuh CSS lama tetap ditunda sampai ada baseline visual yang dapat dibandingkan. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Sidebar pembaca telah dihapus.
 
 
 ## Catatan publikasi konten (2026-12-27)
@@ -97,6 +97,14 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [x] Menyelaraskan token tinggi header dengan offset heading.
 - [x] Menandai menu aktif melalui aria-current.
 - [x] Menerapkan RTL otomatis pada paragraf, item daftar, dan sel tabel dengan teks Arab dominan.
-- [ ] Memastikan GitHub Pages telah memuat CSS/JS terbaru.
+- [x] Memastikan GitHub Pages telah memuat CSS/JS terbaru (HTML publik memanggil style.css?v=6 dan app.js?v=7; isi aset terbaru terverifikasi 2026-12-29).
 - [ ] Validasi visual dan overflow pada 320px, 390px, 768px, dan 1440px.
 - [ ] Konsolidasi selector CSS lama setelah baseline visual diperiksa.
+
+## Verifikasi deployment lanjutan (2026-12-29)
+- [x] GitHub Pages menyajikan referensi `style.css?v=6` dan `app.js?v=7`.
+- [x] CSS publik memuat batas prosa 780px dan target sentuh navigasi 44px.
+- [x] JavaScript publik memuat helper deteksi teks Arab dan pembaruan status navigasi aktif.
+- [x] Pemeriksaan struktur katalog: 12 artikel, ID dan path unik, metadata index/frontmatter konsisten pada field yang diperiksa.
+- [ ] Validasi visual/overflow pada 320px, 390px, 768px, dan 1440px tetap terbuka karena screenshot otomatis belum dapat diperiksa sebagai gambar.
+- [ ] Konsolidasi selector CSS berulang tetap ditunda sampai baseline visual dapat diperiksa.
