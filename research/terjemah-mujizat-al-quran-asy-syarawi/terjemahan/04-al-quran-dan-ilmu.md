@@ -237,3 +237,45 @@ Namun, bagaimana jika saya yakin terhadap suatu pernyataan, padahal pernyataan i
 6. Penjelasan bahwa ilmu terdiri atas tahap *taṣawwur* dan *taṣdīq* merupakan kerangka epistemologis yang dipakai pengarang. Istilah Arab dipertahankan agar dapat dibandingkan dengan literatur ilmu kalam dan logika.
 7. Klaim bahwa Al-Qur’an menyebut bumi berputar, bumi bulat, dan sejumlah temuan ilmiah lainnya merupakan pernyataan pengarang. Masing-masing perlu diverifikasi secara terpisah dari segi redaksi ayat, tafsir, dan sains; jangan menganggap seluruhnya sebagai makna eksplisit ayat.
 8. Contoh menempatkan seseorang dalam lingkungan steril untuk menantang kematian merupakan ilustrasi retoris pengarang, bukan eksperimen medis.
+
+
+### Page_id 42
+
+... itulah kebodohan: suatu pernyataan yang diyakini secara pasti, padahal tidak sesuai dengan kenyataan.
+
+Sumber malapetaka di dunia ini adalah kebodohan. Orang yang belum mengetahui suatu hubungan atau kenyataan ilmiah masih dapat mempelajarinya. Akan tetapi, bencana yang sebenarnya adalah ketika seseorang meyakini secara pasti suatu perkara yang dusta, kemudian mengerahkan segala upaya untuk membuktikan sesuatu yang tidak benar.
+
+Inilah yang sedang dialami umat manusia.
+
+Ketika kita berbicara tentang Al-Qur’an dan ilmu pengetahuan, ilmu pengetahuan yang dimaksud di sini adalah ilmu manusia mengenai berbagai sisi alam semesta.
+
+Allah berfirman:
+
+“Mereka hanya mengetahui yang lahir (tampak) dari kehidupan dunia.”
+
+Terkadang kita mengklaim suatu hal sebagai kenyataan ilmiah, padahal hal itu bukan kenyataan ilmiah. Terkadang kita juga mengklaim suatu hal sebagai kenyataan Al-Qur’an, padahal hal itu bukan kenyataan Al-Qur’an.
+
+Contoh pertama adalah ketika seseorang mengklaim suatu teori atau dugaan sebagai kenyataan ilmiah. Adapun contoh kedua adalah ketika seseorang mengklaim sesuatu sebagai kenyataan Al-Qur’an, padahal bukan demikian.
+
+Apa contohnya?
+
+Seseorang datang dan mengatakan bahwa bumi itu datar. Ia berdalil dengan firman Allah Yang Mahatinggi:
+
+“Dan bumi telah Kami hamparkan.”
+
+Artinya, menurutnya, bumi telah dibentangkan, karena kata *madd* berarti membentangkan.
+
+Ia memahami hal tersebut sebagai suatu kenyataan Al-Qur’an yang pasti. Bahkan, setelah manusia keluar dari atmosfer bumi dan melihat bahwa bumi berbentuk bulat, orang ini tetap menolak mempercayai ilmu pengetahuan. Ia berkata, “Tidak! Bumi itu datar. Demikianlah yang dikatakan Al-Qur’an.”
+
+Kita katakan kepadanya, “Engkau keliru dalam memahami kenyataan Al-Qur’an. Dalil yang engkau kemukakan tidak mendukung pendapat yang engkau klaim, bahkan justru bertentangan dengannya.”
+
+Sebab, jika bumi itu datar, bentuknya tentu tidak keluar dari beberapa kemungkinan: persegi, segitiga, persegi panjang, jajaran genjang, trapesium, atau bentuk lain yang memiliki sisi-sisi berbeda.
+
+Singkatnya, silakan engkau membayangkan bentuk bumi apa pun selain bentuk bola atau bentuk bulat.
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Kutipan `يعلمون ظاهرا من الحياة الدنيا` merujuk pada QS. Ar-Rum [30]: 7.
+2. Kutipan `والأرض مددناها` kembali dibahas sebagai contoh kesalahan dalam mengubah pemahaman suatu ungkapan Al-Qur’an menjadi klaim literal yang kaku.
+3. Uraian bentuk-bentuk geometri pada page_id 42 merupakan argumen pengarang. Terjemahan mempertahankan alur argumentasinya, tetapi tidak menambahkan pembuktian geometri atau geodesi yang tidak terdapat dalam teks.
+4. Bagian `القرآن والعلم` (title_id 5) mencakup page_id 36–42. Bagian selanjutnya dalam daftar isi dimulai pada page_id 43.
