@@ -934,19 +934,31 @@
       btn.addEventListener('click', async () => {
         const rawCode = decodeURIComponent(btn.getAttribute('data-code') || '');
         try {
+          let copied = false;
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            await navigator.clipboard.writeText(rawCode);
-          } else {
-            // Fallback manual
+            try {
+              await navigator.clipboard.writeText(rawCode);
+              copied = true;
+            } catch (clipboardError) {
+              // Coba fallback manual jika Clipboard API ditolak browser.
+            }
+          }
+
+          if (!copied) {
             const textarea = document.createElement('textarea');
             textarea.value = rawCode;
             textarea.style.position = 'fixed';
             textarea.style.opacity = '0';
             document.body.appendChild(textarea);
-            textarea.select();
-            document.execCommand('copy');
-            document.body.removeChild(textarea);
+            try {
+              textarea.select();
+              copied = document.execCommand('copy');
+            } finally {
+              document.body.removeChild(textarea);
+            }
           }
+
+          if (!copied) throw new Error('Browser menolak penyalinan otomatis.');
 
           btn.textContent = 'Disalin!';
           btn.classList.add('copied');
