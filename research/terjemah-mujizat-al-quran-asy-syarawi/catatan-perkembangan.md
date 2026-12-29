@@ -109,3 +109,13 @@
 - Catatan perbedaan dan rujukan mushaf disimpan dalam `verifikasi/01-audit-kutipan-al-quran.md` dan pada bagian akhir berkas page_id 43–80.
 - Audit belum dianggap selesai: inventarisasi 80 potongan tidak sama dengan kolasi tuntas seluruhnya terhadap cetakan dan mushaf.
 - Langkah berikutnya: melanjutkan pemeriksaan seluruh potongan ayat, kemudian memeriksa hadis dan nukilan ulama.
+
+
+## 2026-12-29 — Audit awal hadis dan nukilan
+
+- Menelusuri teks kitab book_id 1120 melalui frasa قال رسول الله، عن رسول الله، عن النبي، حديث رسول الله، قال صلى الله عليه وسلم، روى، serta beberapa formula atribusi sahabat dan ulama.
+- Hasil pencarian awal belum mengidentifikasi matan hadis atau nukilan sahabat/ulama yang jelas untuk ditakhrij atau diverifikasi.
+- Memeriksa layanan penanda ayat/hadis/isnad pada sejumlah halaman hasil pencarian; tidak ditemukan penanda hadis atau sanad pada halaman sampel tersebut.
+- Kesimpulan dibatasi sebagai belum ditemukannya kutipan yang dapat diidentifikasi melalui pencarian awal, bukan bukti bahwa seluruh kitab bebas dari hadis atau nukilan.
+- Menyimpan metode, hasil, batas, dan tindak lanjut pada `verifikasi/02-audit-awal-hadis-dan-nukilan.md`.
+- Tahap berikutnya: membaca ulang page_id 1–80 untuk mengidentifikasi kutipan yang tidak memakai formula periwayatan baku, kemudian melakukan takhrij atau verifikasi atribusi hanya pada temuan yang jelas.
