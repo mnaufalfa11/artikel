@@ -115,3 +115,10 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Versi aset: style.css?v=6 dan app.js?v=7.
 - Commit kode: style.css d4045878e71406b8da1af24e52d0269a0133507f; app.js ceb70bfbeaf981a88908188f0b202ae12d0e5d5e dan 750a6e7246e2646a75da016e5ded6934857f9b87; index.html 7928e6382751cdc99eca6251110bb53c4812e2da.
 - Sumber GitHub terbaru sudah memuat perbaikan, tetapi GitHub Pages masih mengembalikan CSS lama saat pemeriksaan terakhir. Validasi visual publik masih menunggu pembaruan deployment/cache.
+
+## Perbaikan navigasi artikel mobile (2026-12-29)
+- Screenshot pengguna menunjukkan kartu Sebelumnya/Selanjutnya menyempit pada ponsel sehingga judul terpecah menjadi banyak baris.
+- CSS diperbaiki: kedua kolom footer diberi dasar flex yang seimbang dan `min-width:0`; kartu memakai lebar penuh. Pada viewport <=600px, kartu ditumpuk vertikal dengan lebar 100%.
+- CSS cache version dinaikkan ke `style.css?v=8`.
+- Commit: style.css `92b06b0422c643b2dc5d83555e4ae2ca37bba4de`; index.html `273e6aff49e741e0b2ef08414ccef01e27afc9eb`.
+- Perlu validasi ulang screenshot ponsel setelah GitHub Pages memperbarui deployment. Desktop belum diuji sesuai keputusan pengguna.
