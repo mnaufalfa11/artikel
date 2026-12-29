@@ -3,7 +3,7 @@
 
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120.  
-**Cakupan tahap ini:** page_id 4–6.
+**Cakupan tahap ini:** page_id 4–9.
 
 **Catatan penyunting:** Batas paragraf dalam berkas ini direkonstruksi secara editorial, bukan disalin dari tata letak paragraf edisi cetak. Paragraf sengaja dibuat pendek agar mudah dibaca dan dipelajari. Setiap paragraf Arab langsung diikuti terjemahan Indonesianya. Tanda baca dan pemenggalan paragraf merupakan bantuan penyunting; teks Arab tetap mengikuti bacaan Syamilah.
 
@@ -240,3 +240,265 @@ Menurut perhitungan manusia, persoalannya jelas dan tidak membutuhkan penjelasan
 ## Catatan untuk edisi Word
 
 Pemenggalan paragraf Arab dan Indonesia dalam edisi ini merupakan rekonstruksi penyunting untuk kebutuhan pembelajaran bahasa Arab. Paragraf dibuat relatif pendek agar pembaca dapat mencocokkan kosakata, susunan kalimat, dan makna teks secara bertahap. Pemenggalan ini tidak dimaksudkan sebagai representasi tata letak paragraf dalam edisi cetak sumber.
+
+
+---
+
+## Page_id 7
+
+**وقالها بملء فيه، قالها وهو واثق تماما.**
+
+Musa mengucapkannya dengan lantang dan penuh keyakinan.
+
+**لماذا؟ لأنه لم يزعم أنه سينجو بأسباب البشر.**
+
+Mengapa? Karena ia tidak mengklaim akan selamat dengan mengandalkan sebab-sebab manusiawi.
+
+**لم يقل: إنني سأنجو لأننا سنصعد إلى جبل كذا، أو سنعبر البحر بطريقة كذا.**
+
+Ia tidak berkata, “Aku akan selamat karena kita akan naik ke gunung tertentu,” atau, “Kita akan menyeberangi laut dengan cara tertentu.”
+
+**وإنما قال: (كلا، إن معي ربي سيهدين).**
+
+Sebaliknya, ia berkata, “Sekali-kali tidak! Sesungguhnya Tuhanku bersamaku; Dia akan memberi petunjuk kepadaku.”
+
+**ونقل المسألة من قانون الإنسان إلى قدرة الله.**
+
+Dengan demikian, Musa memindahkan persoalan itu dari hukum dan perhitungan manusia menuju kekuasaan Allah.
+
+**وهنا قال الله: (اضرب بعصاك البحر)، فانفلق.**
+
+Kemudian Allah berfirman, “Pukullah laut itu dengan tongkatmu,” lalu laut pun terbelah.
+
+### Mukjizat Al-Qur’an dan Perbedaannya
+
+**يلاحظ أن معجزة القرآن تختلف عن معجزات الرسل السابقين.**
+
+Perlu diperhatikan bahwa mukjizat Al-Qur’an berbeda dari mukjizat para rasul terdahulu.
+
+**معجزات الرسل خرقت النواميس، وتحدت، وأثبتت أن الذي جاءت على يديه رسول صادق من الله.**
+
+Mukjizat para rasul terdahulu menyalahi hukum kebiasaan alam dan menjadi tantangan yang membuktikan bahwa orang yang melalui tangannya mukjizat itu terjadi adalah rasul yang benar dari Allah.
+
+**ولكنها معجزات كونية.**
+
+Namun, mukjizat-mukjizat tersebut merupakan mukjizat yang bersifat alamiah.
+
+**من رآها فقد آمن بها، ومن لم يرها صارت عنده خبرا؛ إن شاء صدقه وإن شاء لم يصدقه.**
+
+Orang yang menyaksikannya akan beriman kepadanya. Adapun orang yang tidak menyaksikannya, peristiwa itu kemudian menjadi sebuah berita baginya; ia bisa saja mempercayainya atau tidak.
+
+**ولو لم ترد في القرآن لكان من الممكن أن يقال إنها لم تحدث.**
+
+Seandainya peristiwa tersebut tidak disebutkan dalam Al-Qur’an, mungkin saja orang akan mengatakan bahwa peristiwa itu tidak pernah terjadi.
+
+**إذن فالمعجزة الكونية المحسة، أي التي يحس بها الإنسان ويراها، تقع مرة واحدة.**
+
+Jadi, mukjizat alamiah yang dapat dirasakan dan disaksikan manusia terjadi satu kali.
+
+**من رآها فقد آمن بها، ومن لم يرها تصبح خبرا بعد ذلك.**
+
+Orang yang menyaksikannya dapat beriman kepadanya, sedangkan bagi orang yang tidak menyaksikannya, peristiwa itu menjadi berita setelahnya.
+
+**ولكن معجزة النبي ﷺ معجزة عقلية باقية خالدة.**
+
+Akan tetapi, mukjizat Nabi ﷺ adalah mukjizat rasional yang tetap ada dan abadi.
+
+**يستطيع كل واحد أن يقول: محمد رسول الله، وهذه معجزة وهي القرآن.**
+
+Setiap orang dapat menyatakan, “Muhammad adalah utusan Allah,” dan mukjizat yang menjadi buktinya adalah Al-Qur’an.
+
+**شيء آخر: إذا نظرنا إلى المعجزات السابقة، وجدنا هذه المعجزات فعل من أفعال الله.**
+
+Ada hal lain. Jika kita memperhatikan mukjizat-mukjizat terdahulu, kita akan mendapati bahwa mukjizat tersebut merupakan perbuatan Allah.
+
+**وفعل الله من الممكن أن ينتهي بعد أن يفعله الله.**
+
+Suatu perbuatan dapat berakhir setelah Allah melakukannya.
+
+**البحر انشق لموسى ثم عاد إلى طبيعته.**
+
+Laut pernah terbelah untuk Musa, kemudian kembali seperti sediakala.
+
+**النار لم تحرق إبراهيم، ولكنها عادت إلى خاصيتها بعد ذلك.**
+
+Api tidak membakar Ibrahim, tetapi setelah itu kembali kepada sifatnya semula.
+
+---
+
+## Page_id 8
+
+**ولكن معجزة النبي ﷺ صفة من صفات الله، وهي كلامه.**
+
+Adapun mukjizat Nabi ﷺ merupakan salah satu sifat Allah, yaitu firman-Nya.
+
+**والفعل باق بإبقاء الفاعل له، والصفة باقية ببقاء الفاعل نفسه.**
+
+Suatu perbuatan tetap berlangsung selama pelakunya mempertahankannya, sedangkan suatu sifat tetap ada selama Zat yang memiliki sifat itu tetap ada.
+
+**ويلاحظ أيضا في معجزة القرآن أنها اختلفت عن معجزات الرسل اختلافا آخر.**
+
+Perlu diperhatikan pula bahwa mukjizat Al-Qur’an berbeda dari mukjizat para rasul dalam sisi yang lain.
+
+**كان رسول كانت له معجزة، وله كتاب منهج.**
+
+Para rasul terdahulu memiliki mukjizat dan juga kitab yang menjadi pedoman.
+
+**معجزة موسى العصا، ومنهجه التوراة.**
+
+Mukjizat Musa adalah tongkat, sedangkan pedomannya adalah Taurat.
+
+**ومعجزة عيسى الطب، ومنهجه الإنجيل.**
+
+Mukjizat Isa berkaitan dengan pengobatan, sedangkan pedomannya adalah Injil.
+
+**ولكن رسول الله ﷺ معجزته هي عين منهجه.**
+
+Adapun Rasulullah ﷺ, mukjizat beliau adalah pedoman beliau itu sendiri.
+
+**ليظل المنهج محروسا بالمعجزة، وتظل المعجزة في المنهج.**
+
+Dengan demikian, pedoman tersebut senantiasa terjaga oleh mukjizat, dan mukjizat itu tetap berada di dalam pedoman tersebut.
+
+**ومن هنا فقد كانت الكتب السابقة للقرآن داخلة في نطاق التكليف.**
+
+Karena itu, kitab-kitab sebelum Al-Qur’an termasuk dalam lingkup tugas yang dibebankan kepada manusia.
+
+**بمعنى أن الله سبحانه وتعالى كان يكلف عباده بالمحافظة على الكتاب.**
+
+Artinya, Allah Yang Mahasuci dan Mahatinggi membebankan kepada para hamba-Nya tugas untuk menjaga kitab tersebut.
+
+**أما القرآن فقد قال الله ﷾ عنه: (إنا نحن نزلنا الذكر وإنا له لحافظون).**
+
+Adapun mengenai Al-Qur’an, Allah berfirman, “Sesungguhnya Kamilah yang menurunkan Al-Qur’an, dan sesungguhnya Kami benar-benar menjaganya.”
+
+**لماذا؟**
+
+Mengapa demikian?
+
+**أولا: لأن القرآن معجزة، وكونه معجزة لابد أن يبقى بهذا النص وإلا ضاع الإعجاز.**
+
+Pertama, karena Al-Qur’an adalah mukjizat. Sebagai mukjizat, teksnya harus tetap terjaga sebagaimana adanya; jika tidak, kemukjizatannya akan hilang.
+
+**وثانيا: لأن الله جرب عباده في الحفاظ على الكتب السابقة.**
+
+Kedua, Allah telah menguji manusia dalam menjaga kitab-kitab sebelumnya.
+
+**فنسوا حظا مما ذكروا به.**
+
+Mereka melupakan sebagian dari apa yang telah diperingatkan kepada mereka.
+
+**والذي لم ينسوه كتموا بعضه.**
+
+Bagian yang tidak mereka lupakan, mereka sembunyikan.
+
+**والذي لم يكتموه يلوون ألسنتهم به ويحرفونه عن موضعه.**
+
+Bagian yang tidak mereka sembunyikan, mereka putarbalikkan dengan lidah mereka dan mereka selewengkan dari tempatnya.
+
+**وهكذا نرى أنه كان هناك أكثر من نوع المسخ والنسيان والتحريف.**
+
+Dengan demikian, kita melihat adanya berbagai bentuk pengubahan, pelupaan, dan penyimpangan.
+
+**ثم جاءوا بأشياء من عندهم وقالوا إنها من عند الله ليشتروا بها ثمنا قليلا.**
+
+Kemudian mereka mendatangkan hal-hal dari diri mereka sendiri dan mengatakan bahwa semua itu berasal dari Allah, demi memperoleh keuntungan yang sedikit.
+
+**ومن هنا فإن الله ﷾ قرر أن يحافظ على القرآن.**
+
+Karena itu, Allah Yang Mahatinggi menetapkan untuk menjaga Al-Qur’an.
+
+**ولو أخذنا خطين: خط تطبيق القرآن والعمل بتعاليمه، وخط المحافظة على القرآن، نرى أن خط تطبيق القرآن كلما مر الزمن ضعف، وخط المحافظة على القرآن كلما مر الزمن ازداد.**
+
+Jika kita membuat dua garis perkembangan, yaitu garis penerapan Al-Qur’an dan pengamalan ajaran-ajarannya, serta garis pemeliharaan Al-Qur’an, kita akan melihat bahwa semakin berlalunya waktu, penerapan Al-Qur’an semakin melemah, sedangkan pemeliharaan Al-Qur’an semakin meningkat.
+
+**لو كنا نطبق...**
+
+Seandainya kita menerapkan...
+
+---
+
+## Page_id 9
+
+**المنهج تطبيقا سليما لكان هذا أمرا طبيعيا.**
+
+Pedoman itu dengan benar, tentu keadaan tersebut akan menjadi sesuatu yang wajar.
+
+**ولكن غفلتنا عن تعاليم القرآن كسلوك في الحياة لا تتمشى مع ازدياد الحفاظ على القرآن.**
+
+Akan tetapi, kelalaian kita terhadap ajaran Al-Qur’an sebagai pedoman perilaku dalam kehidupan tidak sejalan dengan semakin meningkatnya perhatian terhadap pemeliharaan Al-Qur’an.
+
+**نجد القرآن في كل مكان، في كل منزل ومكتب وسيارة.**
+
+Kita mendapati Al-Qur’an berada di mana-mana: di setiap rumah, kantor, dan kendaraan.
+
+**حتى غير المسلم يحافظ على القرآن ويحمله.**
+
+Bahkan, orang yang bukan Muslim pun ikut menjaga dan membawanya.
+
+**فنجد شخصا ألمانيا مثلا يفكر في أن يكتب القرآن في صفحة واحدة، بشكل جميل.**
+
+Kita menemukan, misalnya, seseorang dari Jerman yang berpikir untuk menuliskan Al-Qur’an dalam satu halaman dengan bentuk yang indah.
+
+**فلماذا يفعل ذلك مع القرآن قبل أن يفعله مع الكتب السماوية الأخرى؟**
+
+Mengapa ia melakukan hal itu terhadap Al-Qur’an sebelum melakukannya terhadap kitab-kitab samawi lainnya?
+
+**وما الذي يجعل دولة كاليابان وإيطاليا تتفننان في طباعة المصحف بشكل جميل أنيق؟**
+
+Apa yang mendorong negara seperti Jepang dan Italia untuk berlomba-lomba mencetak mushaf dengan bentuk yang indah dan elegan?
+
+**إن ذلك يحدث لأن الله ﷾ يريد أن يدلل لنا على أنه يحفظ القرآن.**
+
+Hal itu terjadi karena Allah Yang Mahatinggi hendak menunjukkan kepada kita bahwa Dialah yang menjaga Al-Qur’an.
+
+**وكلما ابتعدنا عن المنهج، ازددنا في حفظ القرآن والعناية به.**
+
+Semakin kita menjauh dari pedoman Al-Qur’an, semakin besar pula upaya kita dalam memelihara dan memperhatikannya.
+
+**ليدلل على أن الذي يحفظه هو الله، وليس القائمين على المنهج.**
+
+Hal ini menunjukkan bahwa yang menjaga Al-Qur’an adalah Allah, bukan manusia yang bertugas menjalankan pedoman tersebut.
+
+### Mukjizat Al-Qur’an bagi Seluruh Dunia
+
+**فإذا حددنا هذه العناصر الثلاثة التي تمتاز بها معجزة القرآن، ننتقل بعد ذلك إلى نقطة أخرى.**
+
+Setelah menetapkan tiga unsur yang menjadi keistimewaan mukjizat Al-Qur’an, kita beralih kepada pembahasan berikutnya.
+
+**القرآن كلام الله المتعبد بتلاوته.**
+
+Al-Qur’an adalah firman Allah yang membacanya bernilai ibadah.
+
+**جاء من جنس ما نبغ فيه العرب، القوم الذين نزل فيهم، قوم محمد ﷺ.**
+
+Al-Qur’an datang dengan sesuatu yang menjadi keunggulan bangsa Arab, yaitu kaum yang menjadi tempat diturunkannya Al-Qur’an, kaum Muhammad ﷺ.
+
+**عرفوا بالبلاغة والفصاحة، وحسن الأداء، وجمال المنطق، وسلاسة التعبير.**
+
+Mereka dikenal memiliki balaghah, kefasihan, penyampaian yang baik, tutur kata yang indah, dan ungkapan yang lancar.
+
+**فيتحداهم القرآن في هذا.**
+
+Al-Qur’an menantang mereka dalam bidang tersebut.
+
+**فلما سمعوه انبهروا، ولكن العناد أوقفهم.**
+
+Ketika mendengarnya, mereka terpesona. Akan tetapi, kesombongan dan sikap keras kepala menghalangi mereka.
+
+**قالوا: ساحر.**
+
+Mereka berkata, “Ia adalah penyihir.”
+
+**والرد هنا بسيط جدا: هل يملك المسحور اختيارا مع الساحر؟**
+
+Jawabannya sangat sederhana: apakah orang yang terkena sihir masih memiliki kebebasan memilih di hadapan penyihir?
+
+**إذا كان محمد ساحرا، فقد سحر الناس، فلماذا لم يسحركم أنتم حتى تتبعوه؟**
+
+Jika Muhammad adalah penyihir dan telah menyihir orang-orang, mengapa beliau tidak menyihir kalian juga agar mengikuti beliau?
+
+**إن المسحور لا يخشع للساحر بإرادته، ولا يأتي ليقول...**
+
+Orang yang terkena sihir tidak tunduk kepada penyihir atas kehendaknya sendiri, dan tidak datang untuk berkata...
+
