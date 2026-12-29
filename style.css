@@ -877,5 +877,5 @@ a:hover {
 }
 
 
-.article-footer > div { min-width: 0; }
+.article-footer > div { flex: 1 1 0; min-width: 0; }
 .article-nav-title { overflow-wrap: break-word; }
