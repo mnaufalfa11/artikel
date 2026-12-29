@@ -47,3 +47,10 @@ Proyek ini khusus menerjemahkan **معجزة القرآن**, bukan **معجزا�
 - Pendahuluan page_id 1–3 telah diterjemahkan ke `terjemahan/00-muqaddimah.md`; teks pengantar ditandatangani Ahmad Zain.
 - Bagian utama `معجزة القرآن` page_id 4–6 telah diterjemahkan ke `terjemahan/01-mujizat-al-quran.md`; bagian ini masih berlanjut hingga page_id 21.
 - Catatan verifikasi dan glosarium mulai diisi. Proyek masih dalam tahap penerjemahan, belum masuk penyuntingan akhir.
+
+
+## Kemajuan penerjemahan
+- Pendahuluan page_id 1–3 selesai diterjemahkan di `terjemahan/00-muqaddimah.md` (pengantar Ahmad Zain).
+- Bagian `معجزة القرآن` page_id 4–21 selesai diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
+- Verifikasi akhir dan penyuntingan bagian pertama masih terbuka; beberapa isu teks/OCR, ayat, dan klaim sejarah telah dicatat.
+- Bagian berikutnya: `وشهدوا للقرآن وهم كافرون` (page_id 22–32).
