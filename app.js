@@ -89,8 +89,8 @@
   function isSafeUrl(url, allowDataImage = false) {
     const value = String(url || '').trim();
     if (!value) return false;
-    if (/^(https?:|mailto:|tel:|\\/\\/)/i.test(value)) return true;
-    if (allowDataImage && /^data:image\\/(?:png|jpeg|gif|webp);/i.test(value)) return true;
+    if (/^(https?:|mailto:|tel:|\/\/)/i.test(value)) return true;
+    if (allowDataImage && /^data:image\/(?:png|jpeg|gif|webp);/i.test(value)) return true;
     // Skema lain seperti javascript:, vbscript:, dan file: tidak diizinkan.
     if (/^[a-z][a-z0-9+.-]*:/i.test(value)) return false;
     return true;
@@ -444,11 +444,11 @@
       const safeLabel = parseInline(label);
       if (!isSafeUrl(cleanUrl)) return safeLabel;
       // Jika merujuk ke dokumen .md lokal, arahkan ke hash router
-      if (/\\.md($|#)/i.test(cleanUrl) && !/^(https?:|\\/\\/)/i.test(cleanUrl)) {
-        const hashTarget = cleanUrl.replace(/^docs\\//, '').replace(/\\.md$/, '');
+      if (/\.md($|#)/i.test(cleanUrl) && !/^(https?:|\/\/)/i.test(cleanUrl)) {
+        const hashTarget = cleanUrl.replace(/^docs\//, '').replace(/\.md$/, '');
         return `<a href="#${escapeHtml(hashTarget)}">${safeLabel}</a>`;
       }
-      const isExternal = /^(https?:|\\/\\/)/i.test(cleanUrl);
+      const isExternal = /^(https?:|\/\/)/i.test(cleanUrl);
       return `<a href="${escapeHtml(cleanUrl)}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ''}>${safeLabel}</a>`;
     });
 
@@ -717,7 +717,7 @@
     });
   }
 
-  async function loadArticleById(id, allowFirstArticleFallback = true) {
+  async function loadArticleById(id) {
     let article = state.articles.find(a => a.id === id);
     
     // Fallback: pencarian berdasarkan file name atau id
