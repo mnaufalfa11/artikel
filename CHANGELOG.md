@@ -464,3 +464,14 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Cache stylesheet dinaikkan menjadi `style.css?v=9`.
 - Pemeriksaan kurung kurawal CSS seimbang; uji visual pascakonsolidasi masih diperlukan.- Koreksi akhir mempertahankan aturan navigasi header untuk viewport <=340px (commit `442c77ec0848f702a853fd1e0f510b843365f3a7`).
 - Sumber `main/style.css` terverifikasi telah terkonsolidasi; GitHub Pages belum menyajikan referensi `style.css?v=9` pada pemeriksaan terakhir.
+
+
+## 2026-12-29 — Pembentukan proyek penerjemahan معجزة القرآن
+
+- Membuat proyek terpisah di research/terjemah-mujizat-al-quran-asy-syarawi/.
+- Memverifikasi katalog Syamilah: معجزة القرآن, pengarang الشعراوي (author ID 17), book ID 1120; satu jilid dan 80 halaman menurut metadata.
+- Mengambil daftar isi enam bagian dan page_id awal.
+- Membuat README, status/checklist, identitas bibliografi, metode penerjemahan, peta teks, glosarium, catatan verifikasi, catatan perkembangan, konteks sesi baru, panduan perintah, dan folder terjemahan.
+- Menandai data edisi/penerbit/editor sebagai belum diketahui; tidak mengarang bibliografi.
+- Menegaskan objek penelitian adalah معجزة القرآن, bukan معجزات الرسول.
+- Belum ada teks yang diterjemahkan. Tugas berikutnya membaca muqaddimah dan memulai terjemahan secara berurutan.
