@@ -437,3 +437,12 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Belum dilakukan uji browser langsung setelah perubahan ini.
 
 **Koreksi catatan historis:** entri audit sebelumnya yang menyebut sidebar/pencarian sidebar sebagai fitur aktif merekam kondisi kode pada saat itu, bukan keputusan desain final. Keputusan terbaru pada 2026-12-29 menggantinya: sidebar dihapus seluruhnya.
+
+
+## 2026-12-29 — Verifikasi deployment pembenahan UI
+
+- GitHub Pages kini menyajikan referensi aset `style.css?v=6` dan `app.js?v=7` pada HTML publik.
+- Isi stylesheet publik memuat batas prosa 780px dan target sentuh navigasi 44px; JavaScript publik memuat helper RTL teks Arab dan pembaruan status navigasi aktif.
+- Pemeriksaan katalog ulang menemukan 12 artikel dengan ID dan path unik; metadata index dan frontmatter konsisten pada field wajib yang diperiksa.
+- Screenshot otomatis berhasil dibuat pada viewport 390px dan 1440px, tetapi URL gambar tidak dapat dibuka untuk inspeksi visual pada sesi ini. Status validasi visual tetap terbuka.
+- Tidak ada perubahan kode aplikasi pada langkah verifikasi ini.
