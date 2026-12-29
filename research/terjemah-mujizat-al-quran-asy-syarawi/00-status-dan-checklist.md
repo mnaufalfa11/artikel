@@ -21,8 +21,8 @@
 ## Tahap 3 — Penerjemahan
 - [x] مقدمة (page_id 1–3), diterjemahkan; pengantar ditandatangani Ahmad Zain.
 - [x] معجزة القرآن (page_id 4–21), telah diterjemahkan secara bertahap dan disimpan di 01-mujizat-al-quran.md. Verifikasi akhir masih diperlukan.
-- [ ] وشهدوا للقرآن وهم كافرون (page_id 22); bagian berikutnya yang akan dikerjakan.
-- [ ] آيات الله في الارض (page_id 33).
+- [x] وشهدوا للقرآن وهم كافرون (page_id 22–32), diterjemahkan di 02-syahadah-al-quran.md; verifikasi akhir masih diperlukan.
+- [ ] آيات الله في الارض (page_id 33); bagian berikutnya yang akan dikerjakan.
 - [ ] القرآن والعلم (page_id 36).
 - [ ] والأرض مددنا وهي كرة (page_id 43).
 - [ ] Memastikan seluruh halaman hingga akhir kitab telah diterjemahkan.
