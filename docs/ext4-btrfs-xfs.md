@@ -2,6 +2,7 @@
 title: Memilih EXT4, Btrfs, atau XFS
 category: Penyimpanan
 date: 2026-12-25
+author: Dokumentasi
 tags: [linux, filesystem, ext4, btrfs, xfs]
 description: Ringkasan karakteristik dan skenario penggunaan EXT4, Btrfs, dan XFS.
 ---
