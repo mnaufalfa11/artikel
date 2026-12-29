@@ -77,7 +77,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Audit tampilan lanjutan telah dicatat di docs/audit-ui-2026-12-29.md. Temuan CSS terbaru mengonfirmasi kolom prosa desktop belum dibatasi terpisah, target sentuh header ponsel diperkirakan 37–38px, CSS masih memiliki aturan lama/override, dan RTL otomatis belum mencakup paragraf/tabel. Ukuran huruf isi ponsel masih wajar. Tangkapan desktop/ponsel berhasil diminta, tetapi belum dapat diperiksa sebagai gambar; validasi visual langsung tetap terbuka. Tidak ada kode UI yang diubah. Prioritas: memperoleh baseline visual yang dapat diperiksa, lalu memperbaiki lebar baca dan target sentuh, validasi RTL, serta konsolidasi CSS. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Sidebar pembaca telah dihapus; eksplorasi artikel berpusat pada Beranda dan halaman kategori.
+Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target sentuh header 44px, token tinggi header diselaraskan, status menu aktif ditambahkan, dan deteksi RTL untuk paragraf/item daftar/sel tabel Arab dominan. Kode sudah ada di branch main. Sumber raw GitHub memuat perubahan, tetapi GitHub Pages masih mengembalikan stylesheet lama saat pemeriksaan terakhir; validasi publik belum selesai. Prioritas berikutnya: tunggu/periksa deployment Pages, lalu uji tampilan 320/390/768/1440px dan RTL pada konten nyata. Konsolidasi penuh CSS lama tetap ditunda sampai ada baseline visual yang dapat dibandingkan. Uji navigasi kategori/artikel, tautan internal, dan daftar isi telah dilaporkan normal oleh pengguna. Sidebar pembaca telah dihapus.
 
 
 ## Catatan publikasi konten (2026-12-27)
@@ -90,3 +90,13 @@ Audit tampilan lanjutan telah dicatat di docs/audit-ui-2026-12-29.md. Temuan CSS
 ## Pembaruan audit tampilan (2026-12-29)
 - Pemeriksaan lanjutan mengonfirmasi temuan kolom baca, target sentuh, CSS bertumpuk, dan cakupan RTL.
 - Tidak mengubah status validasi visual menjadi selesai karena tangkapan layar belum dapat diperiksa secara langsung.
+
+## Implementasi pembenahan tampilan (2026-12-29)
+- [x] Membatasi kolom prosa desktop hingga 780px dan wadah artikel 820px.
+- [x] Menaikkan target sentuh header menjadi minimal 44px, termasuk penyesuaian layar <=340px.
+- [x] Menyelaraskan token tinggi header dengan offset heading.
+- [x] Menandai menu aktif melalui aria-current.
+- [x] Menerapkan RTL otomatis pada paragraf, item daftar, dan sel tabel dengan teks Arab dominan.
+- [ ] Memastikan GitHub Pages telah memuat CSS/JS terbaru.
+- [ ] Validasi visual dan overflow pada 320px, 390px, 768px, dan 1440px.
+- [ ] Konsolidasi selector CSS lama setelah baseline visual diperiksa.
