@@ -516,4 +516,4 @@ Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Sel
 - Penyesuaian kolom footer: `04fcd31e206bf08c2ccca7d583b538e7fdeffe23`.
 - Cache stylesheet: `23eb0103478788ee3c912c50add0207aa725988b`.
 
-**Pemeriksaan:** kurung kurawal seimbang; enam media query tersisa (dua breakpoint 600px untuk kelompok komponen berbeda, satu 900px, satu 340px, satu reduced-motion, serta satu breakpoint tambahan 600px untuk elemen landing yang tetap terpisah). Belum ada uji browser visual pascakonsolidasi. Lanjutkan dengan verifikasi publik dan screenshot ponsel; desktop ditunda sampai pengguna memakai komputer.
+**Pemeriksaan:** kurung kurawal seimbang; enam media query tersisa: tiga kelompok aturan pada 600px, satu pada 900px, satu pada 340px, dan satu reduced-motion. Belum ada uji browser visual pascakonsolidasi. Lanjutkan dengan verifikasi publik dan screenshot ponsel; desktop ditunda sampai pengguna memakai komputer.
