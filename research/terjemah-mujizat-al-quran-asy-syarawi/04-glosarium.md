@@ -18,3 +18,12 @@ Glosarium hanya diisi berdasarkan istilah yang benar-benar ditemukan dalam teks 
 | حديث النفس | Percakapan batin | Penyingkapan isi jiwa | Diterjemahkan sesuai konteks pembicaraan dalam diri. |
 | بضع سنين | Beberapa tahun | QS. Ar-Rum dan berita masa depan | Jangan diubah menjadi jumlah pasti dalam terjemahan. |
 | أهل الكتاب | Ahli kitab | Pembahasan Romawi | Dipertahankan sebagai istilah keagamaan. |
+
+| الانتخاب | Seleksi / pemilihan | Uraian pengarang tentang tumbuhan dan unsur hara | Bedakan dari kapilaritas; ini istilah penjelas dalam teks. |
+| حمأ مسنون | Lumpur hitam yang diberi bentuk | Tahapan penciptaan jasad manusia | Padanan kerja; perlu konsistensi dengan tafsir dan konteks ayat. |
+| صلصال كالفخار | Tanah liat kering seperti tembikar | Tahapan penciptaan jasad manusia | Padanan kerja. |
+| نطفة | Air mani | Tahapan janin | Padanan sesuai konteks QS. Al-Mu’minun. |
+| علقة | Sesuatu yang melekat | Tahapan janin | Padanan literal-kontekstual; jangan memaksakan istilah embriologi modern. |
+| مضغة | Segumpal daging | Tahapan janin | Padanan yang umum dalam terjemahan ayat. |
+| قرار مكين | Tempat yang kukuh | Tahapan janin | Padanan kerja untuk konteks rahim. |
+| حجاب المستقبل | Tabir masa depan | Pembahasan berita masa depan | Istilah kerangka penjelasan pengarang. |
