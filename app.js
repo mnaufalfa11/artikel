@@ -646,7 +646,7 @@
     const content = `
       <section class="landing-hero">
         <h1>Gagasan, pengetahuan, dan panduan dalam satu ruang.</h1>
-        <p class="hero-description">Artikel keislaman dan tutorial teknis yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
+        <p class="hero-description">Tulisan keislaman dan dokumentasi teknis yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
       </section>
       <section class="browse-section home-categories-section">
         <div class="section-heading"><h2>Kategori</h2></div>
@@ -679,7 +679,7 @@
     showLanding(`
       <section class="landing-page-heading">
         <p class="eyebrow">TENTANG</p><h1>Tentang Artikel</h1>
-        <p>Artikel adalah ruang dokumentasi untuk tulisan keislaman dan tutorial teknis. Konten disimpan dalam format Markdown agar mudah dibaca, diperbarui, dan dikembangkan.</p>
+        <p>Artikel menghimpun tulisan keislaman dan dokumentasi teknis. Konten disimpan dalam format Markdown agar mudah dibaca, diperbarui, dan dikembangkan.</p>
         <a class="text-link" href="#beranda">← Kembali ke beranda</a>
       </section>
       <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`, 'Tentang');
