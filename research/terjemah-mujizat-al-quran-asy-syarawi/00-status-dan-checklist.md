@@ -81,6 +81,8 @@
 - [x] Mencocokkan 80 potongan unik bertanda ayat dengan indeks Al-Qur'an riwayat Hafs di Maktabah Syamilah.
 - [x] Memeriksa lokasi ayat untuk kutipan parsial dan kutipan yang muncul berulang.
 - [x] Mencatat enam redaksi yang berupa parafrasa, gabungan ayat, pembalikan urutan, perbedaan huruf, atau penambahan kata; satu perbedaan harakat juga ditandai.
-- [ ] Memeriksa petikan ayat yang tidak memakai penanda kurung ayat.
+- [x] Memeriksa petikan ayat bertanda kurung biasa pada bagian pertama; pemeriksaan penyebutan ayat tanpa tanda kutip di bagian lain masih terbuka.
 - [ ] Memeriksa terjemahan Indonesia setiap kutipan dan membandingkan varian dengan eksemplar cetak.
 - Rincian: `verifikasi/01-audit-kutipan-al-quran.md`.
+
+- [x] Memeriksa petikan Al-Qur'an dalam tanda kurung biasa pada bagian pertama; ditemukan satu perbedaan tambahan pada At-Taubah 9:42 (أَنَّهُمْ / إِنَّهُمْ).
