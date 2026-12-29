@@ -452,3 +452,22 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 **Perubahan kode:** tidak ada. Jangan mengubah CSS sebelum baseline visual dapat diperiksa dan dibandingkan.
 
 **Langkah berikutnya:** dapatkan pemeriksaan visual langsung pada 320px, 390px, 768px, dan 1440px; kemudian prioritaskan lebar kolom baca, tinggi target sentuh, pengujian RTL, dan konsolidasi CSS. Jangan mengulang uji navigasi kategori/artikel, tautan internal, dan daftar isi yang telah dilaporkan normal oleh pengguna.
+## 2026-12-29 — Eksekusi pembenahan tampilan
+
+**Perubahan yang sudah masuk branch main:**
+- style.css: batas kolom prosa 780px, wadah artikel 820px, target sentuh header 44px, penyesuaian header pada layar <=340px, token tinggi header 68px desktop/60px ponsel, gaya menu aktif, dan tipografi Arab.
+- app.js: deteksi teks Arab dominan untuk paragraf, item daftar, serta sel tabel; sel Arab diratakan ke kanan. Teks campuran yang lebih dominan Latin tetap mengikuti arah normal.
+- index.html: cache version style.css?v=6 dan app.js?v=7.
+
+**Verifikasi:**
+- Raw GitHub mengembalikan sumber terbaru dengan perbaikan yang dimaksud.
+- GitHub Pages pada pemeriksaan terakhir masih menyajikan CSS lama. Jangan menyebut perubahan sudah terlihat di situs publik sampai pemeriksaan ulang menunjukkan CSS v6.
+- Render HTML artikel publik berhasil, tetapi belum membuktikan stylesheet terbaru terpasang.
+- Screenshot desktop/ponsel berhasil diminta, tetapi belum dapat diperiksa sebagai gambar. Belum ada klaim uji visual manual.
+
+**Belum selesai:**
+- Konsolidasi penuh selector CSS lama/override berulang.
+- Uji visual dan overflow pada 320px, 390px, 768px, 1440px.
+- Validasi tampilan paragraf Arab, teks campuran, dan sel tabel Arab di browser yang memuat app.js terbaru.
+
+**Langkah berikutnya:** periksa ulang deployment GitHub Pages/cache aset. Setelah CSS/JS terbaru tampil, lakukan uji visual ukuran layar dan perbaiki hanya jika ada temuan nyata. Jangan mengulang pengujian navigasi, tautan internal, dan TOC yang telah dilaporkan normal.
