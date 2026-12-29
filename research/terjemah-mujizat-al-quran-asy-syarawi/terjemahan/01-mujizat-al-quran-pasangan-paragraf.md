@@ -3,7 +3,7 @@
 
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120.  
-**Cakupan tahap ini:** page_id 4–12.
+**Cakupan tahap ini:** page_id 4–14.
 
 **Catatan penyunting:** Batas paragraf dalam berkas ini direkonstruksi secara editorial, bukan disalin dari tata letak paragraf edisi cetak. Paragraf sengaja dibuat pendek agar mudah dibaca dan dipelajari. Setiap paragraf Arab langsung diikuti terjemahan Indonesianya. Tanda baca dan pemenggalan paragraf merupakan bantuan penyunting; teks Arab tetap mengikuti bacaan Syamilah.
 
@@ -742,3 +742,154 @@ Al-Qur’an menantang mereka untuk mendustakan apa yang disampaikannya, tetapi m
 
 Di antara ayat yang disebutkan dalam pembahasan ini adalah firman Allah dalam Surah Maryam: “Itulah Isa putra Maryam, perkataan yang benar, yang mereka perselisihkan.”
 
+
+
+---
+
+## Page_id 13
+
+### Al-Qur’an Menyingkap Isi Hati
+
+**ثم جاء الأمر الثاني، فمزق الله حجاب المكان لمحمد ﵊.**
+
+Kemudian datang pembahasan kedua: Allah menyingkap tabir tempat bagi Muhammad ﷺ.
+
+**وجاء في أمر من أدق الأمور، وهو حديث النفس.**
+
+Hal ini tampak dalam salah satu perkara yang paling halus, yaitu percakapan batin manusia.
+
+**وهنا وقبل أن نبدأ، أحب أن نضع في أذهاننا جيدا أن القرآن هو كلام الله المتعبد بتلاوته.**
+
+Sebelum melanjutkan, saya ingin menegaskan dalam pikiran kita bahwa Al-Qur’an adalah firman Allah yang membacanya bernilai ibadah.
+
+**وأنه يبقى بلا تعديل ولا تغيير، لا يجرؤ أحد على أن يمسه أو يحرقه.**
+
+Al-Qur’an tetap terjaga tanpa penambahan maupun perubahan; tidak seorang pun berani mengubah atau menghapusnya.
+
+**ومن هنا فإن هذا الكلام حجة على محمد ﵊ مأخوذة عليه.**
+
+Karena itu, apa yang disampaikan Al-Qur’an merupakan hujah yang mengikat Muhammad ﷺ.
+
+**فإذا أخبر القرآن بشيء واتضح أنه غير صحيح، كان ذلك هدما للدين كله.**
+
+Seandainya Al-Qur’an memberitakan sesuatu, lalu ternyata berita itu tidak benar, niscaya hal itu akan meruntuhkan seluruh agama.
+
+**يأتي القرآن وقد بينت خطورة ما يقول: (ويقولون في أنفسهم لولا يعذبنا الله).**
+
+Al-Qur’an datang dengan berita yang menunjukkan betapa serius tantangan tersebut. Allah berfirman, “Mereka berkata dalam hati mereka, ‘Mengapa Allah tidak menyiksa kita?’”
+
+**ما معنى هذا الكلام؟**
+
+Apa makna perkataan ini?
+
+**معناه إمعان في التحدي.**
+
+Maknanya adalah tantangan yang sangat kuat.
+
+**فالقرآن هنا لا يقول لهم: لقد هتكت حاجز الماضي وأخبرتكم بأنباء الأولين.**
+
+Di sini Al-Qur’an tidak sekadar berkata kepada mereka, “Aku telah menyingkap tabir masa lalu dan memberitahukan kepada kalian berita umat-umat terdahulu.”
+
+**ولا يقول لهم: سأهتك حاجز المكان وأخبركم بما يدور في بقعة قريبة لا ترونها.**
+
+Al-Qur’an juga tidak berkata, “Aku akan menyingkap tabir tempat dan memberitahukan kepada kalian apa yang terjadi di suatu tempat dekat yang tidak dapat kalian lihat.”
+
+**بل يقول: سأهتك حاجز النفس، وأخبركم بما في أنفسكم، بما في داخل صدوركم، بما لم تهمس به شفاهكم.**
+
+Sebaliknya, Al-Qur’an berkata, “Aku akan menyingkap tabir jiwa. Aku akan memberitahukan kepada kalian apa yang ada dalam diri kalian, apa yang tersembunyi di dalam dada kalian, dan apa yang bahkan tidak dibisikkan oleh bibir kalian.”
+
+**وكان يكفي لكي يكذبوا محمدا أن يقولوا: لم تحدثنا أنفسنا بهذا.**
+
+Sebenarnya, cukup bagi mereka untuk mendustakan Muhammad dengan mengatakan, “Kami tidak pernah membicarakan hal itu dalam hati kami.”
+
+**لو لم يقولوها بالفعل داخل أنفسهم لكان ذلك أكبر دليل لكي يكذبوا محمدا ويعلنوا أنه يقول كلاما غير صحيح.**
+
+Seandainya mereka memang tidak mengatakannya dalam batin mereka, hal itu akan menjadi bukti paling kuat untuk mendustakan Muhammad dan menyatakan bahwa beliau menyampaikan sesuatu yang tidak benar.
+
+**إذن فالقرآن في هتكه لحجاب المكان دخل إلى داخل النفس البشرية.**
+
+Dengan demikian, ketika Al-Qur’an menyingkap tabir tempat, ia masuk ke dalam jiwa manusia.
+
+**وإلى داخل نفوس من؟ إلى داخل نفوس غير المؤمنين الذين يهمهم هدم الإسلام.**
+
+Jiwa siapa? Jiwa orang-orang yang tidak beriman, yang berkepentingan untuk menghancurkan Islam.
+
+**وقال في كلام متعبد بتلاوته لن يتغير ولا يتبدل، قال: (ألم تر إلى الذين نهوا عن النجوى ثم يعودون لما نهوا عنه ويتناجون بالإثم والعدوان ومعصية الرسول وإذا جاءوك حيوك بما لم يحيك به الله ويقولون في أنفسهم لولا...**
+
+Dalam firman yang dibaca sebagai ibadah dan tidak akan berubah atau berganti itu, Allah berfirman: “Tidakkah engkau memperhatikan orang-orang yang telah dilarang mengadakan pembicaraan rahasia, kemudian mereka kembali melakukan apa yang telah dilarang kepada mereka? Mereka mengadakan pembicaraan rahasia untuk berbuat dosa, permusuhan, dan mendurhakai Rasul. Apabila mereka datang kepadamu, mereka mengucapkan salam dengan cara yang tidak ditetapkan Allah untukmu, dan mereka berkata dalam hati mereka, ‘Mengapa Allah tidak...’”
+
+*Kalimat Arab dan ayat berlanjut pada page_id 14.*
+
+---
+
+## Page_id 14
+
+**يعذبنا الله بما نقول، حسبهم جهنم يصلونها فبئس المصير.**
+
+“Allah tidak menyiksa kita atas apa yang kita katakan?” Cukuplah bagi mereka Jahanam. Mereka akan memasukinya. Itulah seburuk-buruk tempat kembali.
+
+**صدق الله العظيم.**
+
+Mahabenarlah Allah.
+
+**قال ما يدور في أنفس غير المؤمنين.**
+
+Al-Qur’an memberitahukan apa yang bergejolak dalam jiwa orang-orang yang tidak beriman.
+
+**فهل هناك أكثر من هذا تحديا لحجاب المكان؟**
+
+Adakah tantangan yang lebih besar daripada ini terhadap tabir tempat?
+
+**إنه تحد فوق قدرة كل الاختراعات البشرية التي وصل إليها العلم الآن لاختراق حجب المكان.**
+
+Ini merupakan tantangan yang melampaui kemampuan seluruh penemuan manusia yang hingga sekarang telah dicapai oleh ilmu pengetahuan untuk menyingkap tabir tempat.
+
+**بل إن التحدي ظهر فيما يحرص غير المؤمنين على إخفائه.**
+
+Bahkan, tantangan tersebut tampak dalam perkara-perkara yang sangat dijaga kerahasiaannya oleh orang-orang yang tidak beriman.
+
+**فالإنسان حين يحرص على إخفاء شيء، ويكون غير مؤمن، يأتي إليك فيحلف لك بأن هذا صحيح.**
+
+Ketika seseorang berusaha menyembunyikan sesuatu dan ia tidak beriman, ia dapat datang kepadamu lalu bersumpah bahwa sesuatu itu benar.
+
+**وهو غير صحيح في نفسه فقط، ولكن حرصه في أن يخفيه على الناس يجعله يؤكد أنه صحيح بالحلف.**
+
+Padahal di dalam hatinya ia mengetahui bahwa hal itu tidak benar. Keinginannya untuk menyembunyikan perkara tersebut dari orang lain membuatnya semakin bersikeras menyatakan kebenarannya dengan sumpah.
+
+**ويأتي الله ﷾ فيجعل القرآن يمزق نفوس هؤلاء الناس، ويظهر ما فيها إمعانا في التحدي.**
+
+Kemudian Allah Yang Mahatinggi menjadikan Al-Qur’an menyingkap jiwa orang-orang itu, memperlihatkan apa yang ada di dalamnya, sebagai bentuk tantangan yang semakin nyata.
+
+**ويقول الله ﷾: (وسيحلفون بالله لو استطعنا لخرجنا معكم يهلكون أنفسهم والله يعلم أنهم لكاذبون).**
+
+Allah berfirman, “Mereka akan bersumpah dengan nama Allah, ‘Jika kami sanggup, niscaya kami akan berangkat bersama kalian.’ Mereka membinasakan diri mereka sendiri, dan Allah mengetahui bahwa sesungguhnya mereka benar-benar pendusta.”
+
+**ويقول ﷾: (يحلفون لكم لترضوا عنهم فإن ترضوا عنهم فإن الله لا يرضى عن القوم الفاسقين).**
+
+Allah juga berfirman, “Mereka bersumpah kepada kalian agar kalian berkenan kepada mereka. Jika kalian berkenan kepada mereka, sesungguhnya Allah tidak berkenan kepada kaum yang fasik.”
+
+**ويقول ﷾: (ويحلفون على الكذب وهم يعلمون).**
+
+Allah juga berfirman, “Mereka bersumpah atas kebohongan, padahal mereka mengetahui.”
+
+**إذا فالقرآن هنا جاء لأناس غير مؤمنين، وهتك حاجز النفس بالنسبة لهم.**
+
+Dengan demikian, Al-Qur’an datang kepada orang-orang yang tidak beriman dan menyingkap tabir jiwa mereka.
+
+**فأخرج ما في صدورهم وعراهم أمام الناس جميعا.**
+
+Al-Qur’an mengeluarkan apa yang tersembunyi di dalam dada mereka dan membuka keadaan mereka di hadapan seluruh manusia.
+
+**وفضح كذبهم، ونشر على الدنيا كلها ما في صدورهم من كذب ورياء ونفاق.**
+
+Al-Qur’an mengungkap kebohongan mereka serta menyebarkan kepada seluruh dunia apa yang tersimpan dalam batin mereka berupa kebohongan, kepura-puraan, dan kemunafikan.
+
+**أي أنه أهانهم أمام المجتمع كله.**
+
+Dengan kata lain, Al-Qur’an mempermalukan mereka di hadapan masyarakat seluruhnya.
+
+**ولو كان هذا غير صحيح لقال هؤلاء القوم: إننا لم نكذب، إننا لصادقون، والكلام الذي...**
+
+Seandainya berita tersebut tidak benar, tentu orang-orang itu akan berkata, “Kami tidak berdusta. Kami benar-benar jujur. Adapun perkataan yang...”
+
+*Kalimat terakhir berlanjut pada page_id 15.*
