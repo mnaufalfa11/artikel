@@ -37,3 +37,15 @@ Catat masalah yang ditemukan selama pembacaan dan penerjemahan. Jangan menghapus
 | V-026 | القرآن والعلم, page_id 39–40 | Klaim manusia tidak mampu membuat air/sungai dan ilustrasi tantangan kematian | Terbuka | Pertahankan sebagai retorika pengarang; hindari mengubahnya menjadi klaim teknis. |
 | V-027 | القرآن والعلم, page_id 40 | Teks lima perkara gaib rusak pada `بأرض أرض تموت` | Terbuka | Redaksi ayat QS. Luqman [31]: 34 ialah `بأي أرض تموت`. |
 | V-028 | القرآن والعلم, page_id 41–42 | Definisi ilmu sebagai pernyataan faktual, diyakini pasti, dan memiliki bukti | Terbuka | Periksa istilah teknis `تصور` dan `تصديق` dalam tradisi logika. |
+
+| V-029 | معجزة القرآن, page_id 4–21 | Seluruh bagian utama pertama telah diterjemahkan | Perlu verifikasi | Bandingkan kembali paragraf demi paragraf dengan teks Syamilah dan cetakan jika tersedia. |
+| V-030 | وشهدوا للقرآن وهم كافرون, page_id 22–32 | Seluruh bagian kedua telah diterjemahkan | Perlu verifikasi | Periksa rujukan ayat dan klaim ilmiah/embriologi. |
+| V-031 | آيات الله في الارض, page_id 33–35 | Seluruh bagian ketiga telah diterjemahkan | Perlu verifikasi | Periksa klaim tentang reseptor nyeri, ukuran atom, dan penentuan jenis kelamin. |
+| V-032 | القرآن والعلم, page_id 36–42 | Seluruh bagian keempat telah diterjemahkan | Perlu verifikasi | Periksa tafsir ayat, konsep ilmiah, dan istilah taṣawwur/taṣdīq. |
+| V-033 | والأرض مددنا وهي كرة, page_id 43–80 | Seluruh bagian terakhir telah diterjemahkan | Perlu verifikasi | Periksa argumentasi bumi bulat/rotasi, Lailatulqadar, hadis, dan seluruh kutipan. |
+| V-034 | Page_id 78–79 | Redaksi berulang pada data Syamilah | Terbuka | Bandingkan dengan eksemplar cetak untuk memastikan apakah pengulangan berasal dari buku atau duplikasi digital. |
+| V-035 | Page_id 80 | Kolofon `مطابع المختار الإسلامي دار السلام` | Terbuka | Identifikasi percetakan, lokasi, penerbit, dan edisi melalui eksemplar cetak. |
+| V-036 | والأرض مددنا وهي كرة, page_id 76 | Frasa `نضح الشر على الخبر` janggal | Terbuka | Periksa cetakan; jangan menebak koreksi redaksi. |
+| V-037 | Lailatulqadar, page_id 73 | Riwayat orang beribadah/berjihad seribu tahun | Terbuka | Telusuri sumber riwayat sebelum memberi atribusi atau penilaian. |
+| V-038 | Lailatulqadar, page_id 76–77 | Riwayat Nabi ﷺ hendak memberitahukan malam Lailatulqadar lalu dua orang bertengkar | Terbuka | Takhrij dan cocokkan redaksi hadis. |
+| V-039 | Lailatulqadar, page_id 66–67 | Ungkapan yang dinisbatkan kepada Ja‘far ash-Shadiq | Terbuka | Telusuri sumber awal dan pastikan atribusinya. |
