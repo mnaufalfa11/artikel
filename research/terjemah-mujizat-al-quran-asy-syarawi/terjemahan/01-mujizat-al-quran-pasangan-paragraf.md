@@ -3,7 +3,7 @@
 
 **Pengarang:** Muhammad Mutawalli asy-Sya‘rawi  
 **Sumber teks Arab:** Maktabah Syamilah, *معجزة القرآن*, book ID 1120.  
-**Cakupan tahap ini:** page_id 4–14.
+**Cakupan:** page_id 4–21.
 
 **Catatan penyunting:** Batas paragraf dalam berkas ini direkonstruksi secara editorial, bukan disalin dari tata letak paragraf edisi cetak. Paragraf sengaja dibuat pendek agar mudah dibaca dan dipelajari. Setiap paragraf Arab langsung diikuti terjemahan Indonesianya. Tanda baca dan pemenggalan paragraf merupakan bantuan penyunting; teks Arab tetap mengikuti bacaan Syamilah.
 
