@@ -546,6 +546,62 @@ Allah kemudian melanjutkan firman-Nya kepada Adam, “Jika benar-benar datang pe
 
 Dalam ayat yang lain Allah berfirman, “Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka.”
 
+## Page_id 56
+
+**﴿فَمَنِ اتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشْقَى﴾.**
+
+“Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka.”
+
+**إذن بعد أن خلق الله الإنسان.. وعلمه وسيلة التعبير عما في نفسه لغيره.. جاء الدين أو المنهج.**
+
+Dengan demikian, setelah Allah menciptakan manusia dan mengajarkan kepadanya sarana untuk mengungkapkan apa yang ada dalam dirinya kepada orang lain, datanglah agama atau pedoman hidup.
+
+**هذا الدين هو لتنظيم حركة خلافة الإنسان في الأرض.**
+
+Agama ini bertujuan mengatur pelaksanaan tugas manusia sebagai khalifah di bumi.
+
+**والمفروض أن ينقل آدم الدين لأولاده بما علمه الله من لغة الكلام.. وأن يقوم الأبناء بدورهم بنقل الدين إلى أبنائهم.. وهكذا.**
+
+Sepatutnya Adam menyampaikan agama kepada anak-anaknya melalui bahasa yang telah Allah ajarkan kepadanya. Anak-anaknya kemudian menyampaikan agama itu kepada anak-anak mereka, dan demikian seterusnya.
+
+**إلا أن علم الدين يختلف عن كل العلوم الأخرى.**
+
+Akan tetapi, ilmu agama berbeda dari seluruh ilmu lainnya.
+
+**ذلك أن التعليم في النواحي الأخرى.. أو في العلوم الدنيوية.. كالكيمياء والطبيعة والهندسة وغيرها.. لا يقتضي من الإنسان أن يغير سلوكه في الحياة على مقتضى ما علم.**
+
+Pengajaran dalam bidang-bidang lain atau ilmu pengetahuan duniawi, seperti kimia, fisika, teknik, dan sebagainya, tidak mengharuskan seseorang mengubah perilakunya dalam kehidupan berdasarkan apa yang telah dipelajarinya.
+
+**بمعنى أنه يكفي أن يستوعب النظرية ويفهمها ويطبقها.. أما حياته فهو حر فيها.. يفعل ما يريده.. ولا يفعل ما يريد.**
+
+Artinya, cukup bagi seseorang untuk memahami suatu teori, mengerti isinya, dan menerapkannya. Adapun kehidupannya sendiri, ia bebas menjalaninya. Ia boleh melakukan apa yang diinginkannya dan meninggalkan apa yang tidak diinginkannya.
+
+**أي أنني لا أطلب منه شيئا يقيد حركته في الحياة.**
+
+Dalam hal itu, saya tidak menuntut darinya sesuatu yang membatasi gerak dan perilakunya dalam kehidupan.
+
+**ولكن عندما أعلمه الدين.. فأنا أعلمه شيئا يؤثر في سلوكه وحياته.. وأقول له: افعل هذا ولا تفعل هذا.**
+
+Namun, ketika saya mengajarkan agama kepadanya, saya mengajarkan sesuatu yang memengaruhi perilaku dan kehidupannya. Saya mengatakan kepadanya, “Lakukan ini dan jangan lakukan itu.”
+
+**وتأتي كلمة لا تفعل لتتصادم مع هوى النفس وشهواتها.**
+
+Kata “jangan lakukan” akan berbenturan dengan keinginan dan hawa nafsunya.
+
+**إذن مهمة العلوم الأخرى هي نقل المعلوم إلى المتعلم.. وأطالب الإنسان بأن يصوغ حركته في الحياة وفق ما قرره الله من افعل ولا تفعل.**
+
+Dengan demikian, tugas ilmu-ilmu lainnya adalah memindahkan pengetahuan kepada orang yang mempelajarinya. Adapun dalam agama, saya menuntut manusia untuk membentuk perilaku kehidupannya sesuai dengan ketetapan Allah berupa perintah dan larangan.
+
+**ولذلك عندما يقال إن علم الدين قد فشل.. فليس معنى ذلك أن الناس لا تعرف أحكام الدين.. ولكن معناه أنها لا تطبق هذه الأحكام.**
+
+Karena itu, ketika dikatakan bahwa pengajaran agama telah gagal, hal tersebut bukan berarti manusia tidak mengetahui hukum-hukum agama. Maksudnya adalah bahwa mereka tidak menerapkan hukum-hukum tersebut.
+
+**ونظرا لأن الدين يتدخل في حركة الحياة لينظمها بأفعل ولا تفعل.. والنفس دائما لا تتقبل ما يقيد هواها وشهواتها.. فيبدأ الأبناء الذين سمعوا من آدم ومن بعدهم من ذريتهم...**
+
+Karena agama turut mengatur gerak kehidupan melalui perintah dan larangan, sedangkan jiwa manusia pada dasarnya tidak selalu menerima sesuatu yang membatasi keinginan dan hawa nafsunya, anak-anak yang mendengar ajaran dari Adam, begitu pula keturunan mereka setelahnya, mulai ...
+
+---
+
 ## Page_id 57
 
 **النص العربي**
