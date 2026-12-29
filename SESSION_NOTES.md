@@ -426,3 +426,11 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Temuan utama: batas kolom baca desktop 1040px; target sentuh header ponsel berpotensi di bawah 44px; CSS mengandung aturan lama/override; RTL otomatis baru terjamin untuk blockquote Arab; offset scroll heading tidak sepenuhnya cocok dengan tinggi header; belum ada penanda halaman aktif.
 - Tidak ada kode UI yang diubah. Jangan menganggap masalah telah diperbaiki.
 - Berikutnya: baseline visual pada 320/390/768/1440px, lalu perbaiki target sentuh dan lebar kolom baca, validasi RTL, konsolidasikan CSS, dan uji navigasi runtime.
+
+
+## 2026-12-29 — Validasi navigasi oleh pengguna
+
+- Pengguna menguji navigasi kategori dan artikel; hasil normal.
+- Pengguna menguji tautan internal dan daftar isi; hasil normal.
+- Tidak ada perubahan kode yang diperlukan berdasarkan dua rangkaian uji ini.
+- Lanjutan audit UI: validasi visual/responsif, lebar kolom baca, target sentuh header, dan RTL paragraf/tabel Arab.
