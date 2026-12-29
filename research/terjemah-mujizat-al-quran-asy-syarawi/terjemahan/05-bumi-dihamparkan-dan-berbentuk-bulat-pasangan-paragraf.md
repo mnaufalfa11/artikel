@@ -790,85 +790,115 @@ Makna penyembuhan, makna rahmat, dan makna ayat yang mulia ini adalah bahwa tida
 
 ## Page_id 61
 
-**النص العربي**
-
-هذه القضية..نحن نقول يعالج..لان التشريعات عندما تأتي تعالج واقعا موجودا في المجتمع..وفسادا انتشر..ولذلك فهي تعالجه لتشفى الناس منه..وبعد ذلك عندما نتبع تعاليم الله..لا يأتي لنا الفساد..ولا الافات..ولا أمراض المجتمع..وفي هذه الحالة يكون هذا الدين وقاية لنا من آفات المجتمع وانحرافاته..ولذلك يقول الله ﷾ في القرآن.. (وننزل من القرآن ما هو شفاء ورحمة) شفاء معناها أنه سيعالج الانحرافات والفساد الموجود في المجتمع..ورحمة معناها انه يمنع أن تأتي هذه الداءات الى المجتمع..وذلك عين الرحمة..رسول الله ﷺ جاء للعالمين عموما..زمانا ومكانا..بمبادئ..هذه المبادئ رحمة..ومعنى الرحمة اننا لو اتبعناها..لن يقع فساد في المجتمع..يضطرنا أن نعالج..وعندما نغفل عن هذه المبادئ..يوجد لهذه الغفلة آثار ضارة في المجتمع..نبدأ في التفكير في العلاج..فنكتشف اننا تركنا مبدأ كذا ومبدأ كذا..مما أمر به الله..فيبدأ العلاج بمنهج الله..اذن فقول الله (وما أرسلناك الا رحمة للعالمين) ..معناه انك جئت بمنهج من عندنا تبلغه للناس..لو أنهم اتبعوا هذا المنهج..لعمتهم الرحمة بحيث لا يوجد شقاء انساني في المجتمع ولا فساد..والدين ليس موضوعه الاخرة فقط..بل هو ينظم حركة الانسان في الدنيا..ينظم حركة حياته..أما الاخرة ففيها الجزاء..الجزاء على اتباعك المنهج..أما ما أمر به الله..أو عدم اتباعك له..تطبيق الدين..وتعاليم الدين
-
-**Terjemahan Indonesia**
+**هذه القضية.. نحن نقول يعالج.. لأن التشريعات عندما تأتي تعالج واقعا موجودا في المجتمع.. وفسادا انتشر.. ولذلك فهي تعالجه لتشفى الناس منه.**
 
 Persoalan ini kita sebut sebagai sesuatu yang diobati, karena ketika hukum-hukum agama datang, hukum-hukum tersebut menangani kenyataan yang telah ada di tengah masyarakat dan kerusakan yang telah menyebar. Hukum-hukum itu datang untuk mengobati kerusakan tersebut agar manusia terbebas darinya.
 
+**وبعد ذلك عندما نتبع تعاليم الله.. لا يأتي لنا الفساد.. ولا الآفات.. ولا أمراض المجتمع.**
+
 Setelah itu, ketika kita mengikuti ajaran Allah, kerusakan, penyakit sosial, dan berbagai persoalan masyarakat tidak akan muncul dalam kehidupan kita.
+
+**وفي هذه الحالة يكون هذا الدين وقاية لنا من آفات المجتمع وانحرافاته.**
 
 Dalam keadaan seperti ini, agama menjadi perlindungan bagi kita dari berbagai penyakit dan penyimpangan masyarakat.
 
-Karena itu, Allah berfirman di dalam Al-Qur’an:
+**ولذلك يقول الله ﷾ في القرآن: ﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ﴾.**
 
-“Dan Kami turunkan dari Al-Qur’an sesuatu yang menjadi penawar dan rahmat.”
+Karena itu, Allah berfirman di dalam Al-Qur’an, “Dan Kami turunkan dari Al-Qur’an sesuatu yang menjadi penawar dan rahmat.”
 
-Makna “penawar” adalah bahwa Al-Qur’an menangani penyimpangan dan kerusakan yang terdapat dalam masyarakat.
+**شفاء معناها أنه سيعالج الانحرافات والفساد الموجود في المجتمع.. ورحمة معناها أنه يمنع أن تأتي هذه الداءات إلى المجتمع.. وذلك عين الرحمة.**
 
-Adapun makna “rahmat” adalah bahwa Al-Qur’an mencegah berbagai penyakit sosial itu muncul di tengah masyarakat. Itulah hakikat rahmat.
+Makna “penawar” adalah bahwa Al-Qur’an menangani penyimpangan dan kerusakan yang terdapat dalam masyarakat. Adapun makna “rahmat” adalah bahwa Al-Qur’an mencegah berbagai penyakit sosial itu muncul di tengah masyarakat. Itulah hakikat rahmat.
+
+**رسول الله ﷺ جاء للعالمين عموما.. زمانا ومكانا.. بمبادئ.. هذه المبادئ رحمة.**
 
 Rasulullah ﷺ diutus untuk seluruh alam secara umum, mencakup seluruh zaman dan tempat, dengan membawa prinsip-prinsip. Prinsip-prinsip tersebut merupakan rahmat.
 
+**ومعنى الرحمة أننا لو اتبعناها.. لن يقع فساد في المجتمع.. يضطرنا أن نعالج.**
+
 Makna rahmat adalah bahwa jika kita mengikuti prinsip-prinsip tersebut, kerusakan tidak akan terjadi dalam masyarakat sehingga kita tidak perlu terus-menerus mengobatinya.
 
-Ketika kita lalai terhadap prinsip-prinsip tersebut, kelalaian itu menimbulkan dampak buruk dalam masyarakat. Kita kemudian mulai memikirkan cara mengobatinya dan mendapati bahwa kita telah meninggalkan prinsip-prinsip tertentu yang diperintahkan Allah.
+**وعندما نغفل عن هذه المبادئ.. يوجد لهذه الغفلة آثار ضارة في المجتمع.. نبدأ في التفكير في العلاج.**
 
-Maka, pengobatan harus dimulai dengan kembali kepada pedoman Allah.
+Ketika kita lalai terhadap prinsip-prinsip tersebut, kelalaian itu menimbulkan dampak buruk dalam masyarakat. Kita kemudian mulai memikirkan cara mengobatinya.
+
+**فنكتشف أننا تركنا مبدأ كذا ومبدأ كذا.. مما أمر به الله.. فيبدأ العلاج بمنهج الله.**
+
+Kita mendapati bahwa kita telah meninggalkan prinsip-prinsip tertentu yang diperintahkan Allah. Maka, pengobatan harus dimulai dengan kembali kepada pedoman Allah.
+
+**إذن فقول الله: ﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ﴾.. معناه أنك جئت بمنهج من عندنا تبلغه للناس.**
 
 Dengan demikian, makna firman Allah, “Dan Kami tidak mengutus engkau melainkan sebagai rahmat bagi seluruh alam,” adalah bahwa engkau datang membawa pedoman dari Kami untuk disampaikan kepada manusia.
 
+**لو أنهم اتبعوا هذا المنهج.. لعمتهم الرحمة بحيث لا يوجد شقاء إنساني في المجتمع ولا فساد.**
+
 Seandainya mereka mengikuti pedoman tersebut, rahmat akan meliputi mereka, sehingga tidak akan ada kesengsaraan manusia dan kerusakan di tengah masyarakat.
+
+**والدين ليس موضوعه الآخرة فقط.. بل هو ينظم حركة الإنسان في الدنيا.. ينظم حركة حياته.**
 
 Agama bukan hanya membahas kehidupan akhirat. Agama juga mengatur kehidupan manusia di dunia dan mengatur seluruh gerak kehidupannya.
 
-Adapun akhirat adalah tempat pemberian balasan, yaitu balasan atas kepatuhanmu terhadap pedoman tersebut.
+**أما الآخرة ففيها الجزاء.. الجزاء على اتباعك المنهج.. أما ما أمر به الله أو عدم اتباعك له.. تطبيق الدين وتعاليم الدين...**
+
+Adapun akhirat adalah tempat pemberian balasan, yaitu balasan atas kepatuhanmu terhadap pedoman tersebut, atau atas ketidakpatuhanmu terhadap perintah Allah dan ajaran agama...
 
 ---
 
 ## Page_id 62
 
-**النص العربي**
+**مقصود بها أولئك الموجودون في الدنيا.. مصداقا لقوله تعالى: ﴿لِتُنْذِرَ مَنْ كَانَ حَيًّا﴾.**
 
-.مقصود بها أولئك الموجودون في الدنيا..مصداقا لقوله تعالى (لتنذر من كان حيا) ..والجزاء على الشئ ليس هو عين موضوعه..لذلك فان الدين لا يقتصر على الغيبيات فقط..فالغيبيات يصدقها من آمن بالله..لانها جاءت عن الله اما غير المؤمن فليس له الا واقع الحياة ولابد أن يبين لنا واقع الحياة أن هذا المنهج الذي جاء من عند الله..لو اتبع كما يريده الله فسيختفى الشقاء من المجتمع..ولذلك نجد القرآن يفسر ذلك تفسيرا دقيقا.. (فمن اتبع هداى فلا يضل ولا يشقى..ومن اعرض عن ذكري فان له معيشة ضنكا) ..هذا في الدنيا..ثم قال تعالى: (ونحشره يوم القيامة أعمى) ..قول الله معيشة ضنكا..يدل على أن تعاليم الله نزلت لتحمى الانسان من ضنك وشقاء المعيشة في الدنيا..والشقاء البشري ليس اقتصاديا فحسب..لا يتعلق بالمال وحده..وانما معنى ضنك المعيشة هو الضيق..في المعيشة..وهذا له أسباب متعددة..فقد يملك الانسان أموالا طائلة..ومع ذلك يضيق بحياته..ذلك أن جوانب النفس البشرية جوانب شتى..قد يشبع المال جانبا منها..وتبقى الجوانب الاخرى في ضيق وشقاء..ولذلك نجد أن انسانا يملك أموالا طائلة..قد يرغمه ظرف من ظروفه أن ينتحر..لماذا؟..لقد ضربت مثلا لذلك بالسويد..وهي أعلى دول العالم في نصيب الفرد من ترف الحياة..ومع ذلك فان الاحصاءات تقول انها من أعلى دول العالم في الانتحار والامراض العصبية والنفسية..المسألة ليست مسألة مادية فقط..وشقاء الحياة لا يجب أن يؤخذ على أنه فقط جانب المال..بل هناك جوانب أخرى تسبب لصاحبها شقاء انسانيا أكثر من قلة المال..
+Yang dimaksud adalah orang-orang yang hidup di dunia, sesuai dengan firman Allah, “Agar engkau memberi peringatan kepada orang yang hidup.”
 
-**Terjemahan Indonesia**
+**والجزاء على الشيء ليس هو عين موضوعه.. لذلك فإن الدين لا يقتصر على الغيبيات فقط.**
 
-Adapun perintah Allah dan kepatuhan atau ketidakpatuhan manusia terhadapnya, serta penerapan ajaran agama, semuanya ditujukan kepada manusia yang hidup di dunia.
+Balasan atas suatu perkara bukanlah perkara itu sendiri. Karena itu, agama tidak terbatas pada perkara-perkara gaib saja.
 
-Hal ini sesuai dengan firman Allah:
+**فالغيبيات يصدقها من آمن بالله.. لأنها جاءت عن الله.**
 
-“Agar engkau memberi peringatan kepada orang yang hidup.”
+Orang yang beriman kepada Allah akan membenarkan perkara gaib karena berita tersebut datang dari Allah.
 
-Balasan atas suatu perkara bukanlah perkara itu sendiri.
-
-Karena itu, agama tidak terbatas pada perkara-perkara gaib saja. Orang yang beriman kepada Allah akan membenarkan perkara gaib karena berita tersebut datang dari Allah.
+**أما غير المؤمن فليس له إلا واقع الحياة.. ولا بد أن يبين لنا واقع الحياة أن هذا المنهج الذي جاء من عند الله.. لو اتبع كما يريده الله فسيختفي الشقاء من المجتمع.**
 
 Adapun orang yang tidak beriman, baginya yang tersedia hanyalah kenyataan kehidupan. Karena itu, kenyataan kehidupan harus menunjukkan kepada kita bahwa pedoman yang datang dari Allah, jika diikuti sebagaimana yang dikehendaki Allah, akan menghilangkan kesengsaraan dari masyarakat.
 
-Karena itu, kita mendapati Al-Qur’an menjelaskan persoalan tersebut dengan sangat terperinci:
+**ولذلك نجد القرآن يفسر ذلك تفسيرا دقيقا: ﴿فَمَنِ اتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشْقَى ۝ وَمَنْ أَعْرَضَ عَنْ ذِكْرِي فَإِنَّ لَهُ مَعِيشَةً ضَنْكًا﴾.**
 
-“Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka. Dan barang siapa berpaling dari peringatan-Ku, maka sesungguhnya baginya kehidupan yang sempit.”
+Karena itu, kita mendapati Al-Qur’an menjelaskan persoalan tersebut dengan sangat terperinci: “Barang siapa mengikuti petunjuk-Ku, dia tidak akan sesat dan tidak akan celaka. Dan barang siapa berpaling dari peringatan-Ku, maka sesungguhnya baginya kehidupan yang sempit.”
 
-Kemudian Allah berfirman:
+**هذا في الدنيا.. ثم قال تعالى: ﴿وَنَحْشُرُهُ يَوْمَ الْقِيَامَةِ أَعْمَى﴾.**
 
-“Dan Kami akan mengumpulkannya pada hari Kiamat dalam keadaan buta.”
+Hal tersebut berkaitan dengan kehidupan dunia. Kemudian Allah berfirman, “Dan Kami akan mengumpulkannya pada hari Kiamat dalam keadaan buta.”
+
+**قول الله: معيشة ضنكا.. يدل على أن تعاليم الله نزلت لتحمي الإنسان من ضنك وشقاء المعيشة في الدنيا.**
 
 Firman Allah, “baginya kehidupan yang sempit,” menunjukkan bahwa ajaran Allah diturunkan untuk melindungi manusia dari kesempitan dan kesengsaraan hidup di dunia.
 
+**والشقاء البشري ليس اقتصاديا فحسب.. لا يتعلق بالمال وحده.**
+
 Kesengsaraan manusia tidak hanya berkaitan dengan ekonomi dan tidak terbatas pada persoalan harta.
+
+**وإنما معنى ضنك المعيشة هو الضيق في المعيشة.. وهذا له أسباب متعددة.**
 
 Makna kehidupan yang sempit adalah kehidupan yang terasa sesak. Hal itu memiliki banyak sebab.
 
-Seseorang mungkin memiliki harta yang sangat melimpah, tetapi tetap merasa sempit dalam menjalani hidupnya. Sebab, jiwa manusia memiliki berbagai sisi. Harta mungkin dapat memenuhi salah satu sisi tersebut, tetapi sisi-sisi lainnya masih dapat mengalami kesempitan dan kesengsaraan.
+**فقد يملك الإنسان أموالا طائلة.. ومع ذلك يضيق بحياته.**
 
-Karena itu, kita mendapati seseorang yang memiliki harta sangat banyak, tetapi suatu keadaan dalam hidupnya dapat mendorongnya untuk bunuh diri.
+Seseorang mungkin memiliki harta yang sangat melimpah, tetapi tetap merasa sempit dalam menjalani hidupnya.
 
-Mengapa demikian?
+**ذلك أن جوانب النفس البشرية جوانب شتى.. قد يشبع المال جانبا منها.. وتبقى الجوانب الأخرى في ضيق وشقاء.**
+
+Sebab, jiwa manusia memiliki berbagai sisi. Harta mungkin dapat memenuhi salah satu sisi tersebut, tetapi sisi-sisi lainnya masih dapat mengalami kesempitan dan kesengsaraan.
+
+**ولذلك نجد أن إنسانا يملك أموالا طائلة.. قد يرغمه ظرف من ظروفه أن ينتحر.. لماذا؟**
+
+Karena itu, kita mendapati seseorang yang memiliki harta sangat banyak, tetapi suatu keadaan dalam hidupnya dapat mendorongnya untuk bunuh diri. Mengapa demikian?
+
+**لقد ضربت مثلا لذلك بالسويد.. وهي أعلى دول العالم في نصيب الفرد من ترف الحياة.. ومع ذلك فإن الإحصاءات تقول إنها من أعلى دول العالم في الانتحار والأمراض العصبية والنفسية.**
 
 Saya pernah memberikan contoh tentang Swedia, yang disebut sebagai salah satu negara dengan tingkat kemakmuran hidup per kapita tertinggi di dunia. Meskipun demikian, menurut statistik yang dikutip pengarang, negara tersebut termasuk negara dengan angka bunuh diri serta penyakit saraf dan kejiwaan yang tinggi.
+
+**المسألة ليست مسألة مادية فقط.. وشقاء الحياة لا يجب أن يؤخذ على أنه فقط جانب المال.. بل هناك جوانب أخرى تسبب لصاحبها شقاء إنسانيا أكثر من قلة المال.**
 
 Persoalannya bukan hanya persoalan materi. Kesengsaraan hidup tidak boleh dipahami hanya dari sisi harta. Masih ada berbagai sisi lain yang dapat menyebabkan seseorang mengalami kesengsaraan manusiawi yang lebih berat daripada kemiskinan.
 
@@ -876,117 +906,139 @@ Persoalannya bukan hanya persoalan materi. Kesengsaraan hidup tidak boleh dipaha
 
 ## Page_id 63
 
-**النص العربي**
+### إذا خالفنا انكشفت العورة
 
-إذا خالفنا انكشفت العورة نكون الان قد وصلنا الى أن رسول الله ﷺ جاء عاما لجميع الازمان والامكنة بمبادئ هي الرحمة..لو اتبعت لنجونا من الشقاء في الدنيا..وأخذنا الجزاء في الاخرة..وهذه هي الرحمة..كل هذا يفسر لنا ما حدث لادم..وهو أن الله ﷾ منعه أن يقرب الشجرة فلما ذاقا الشجرة..بدت
-لهما سوأتهما..يعني العورة بدت عند المخالفة..فأي عورة في مجتمع من المجتمعات..إذا بحثت عن أسبابها وجدت انها حدث بسبب مبدأ من مبادئ الله عطل في الارض..ولو لم يحصل ذلك لما وجد الجمال في الكون..إذا كان المستقيم وغير المستقيم أمرهما سواء في الحياة..لا يكون هذا جمالا..ولو أن الطالب المجتهد والطالب الذي لا يذاكر نجحا لا يكون هذا جمالا في الحياة..بل أنه يكون جمالا يورث قبحا..لانه قد تساوى من اجتهد ومن لم يجتهد..وبذلك لن يجتهد أحد..فلو لم يوجد الشقاء والفساد في البيئات التي تبتعد عن منهج الله..لما كان ذلك جمالا ولا شهادة للدين..أن الشهادة للدين ان الجماعة التي تبتعد عن منهج الله يحدث لها شقاء وداءات وفساد وانحرافات..وبذلك يدلل الله ﷾ في الحياة الدنيا..ومن واقع تجربتها على صدق منهجه وتعاليمه..فتح التوبة امام البشر الا ان هناك معنى أوسع أود أن أضيفه..ذلك أن السماء قبل الرسالة المحمدية..كانت لا تطلب من الرسل الا مجرد البلاغ..وهي التي تتولى التأديب..تأديب
+**نكون الآن قد وصلنا إلى أن رسول الله ﷺ جاء عاما لجميع الأزمنة والأمكنة بمبادئ هي الرحمة.. لو اتبعت لنجونا من الشقاء في الدنيا.. وأخذنا الجزاء في الآخرة.**
 
-**Terjemahan Indonesia**
+Sekarang kita telah sampai pada kesimpulan bahwa Rasulullah ﷺ diutus secara universal untuk seluruh zaman dan tempat dengan membawa prinsip-prinsip yang merupakan rahmat. Jika prinsip-prinsip tersebut diikuti, kita akan selamat dari kesengsaraan di dunia dan memperoleh balasan di akhirat.
 
-### Jika Prinsip Dilanggar, Aib Akan Terbuka
+**وهذه هي الرحمة.. كل هذا يفسر لنا ما حدث لآدم.. وهو أن الله ﷾ منعه أن يقرب الشجرة.. فلما ذاقا الشجرة بدت لهما سوآتهما.**
 
-Sekarang kita telah sampai pada kesimpulan bahwa Rasulullah ﷺ diutus secara universal untuk seluruh zaman dan tempat dengan membawa prinsip-prinsip yang merupakan rahmat.
+Itulah rahmat. Semua ini membantu kita memahami apa yang terjadi pada Adam. Allah melarang Adam mendekati pohon tertentu. Namun, ketika Adam dan pasangannya memakan buah dari pohon tersebut, tampaklah aurat mereka.
 
-Jika prinsip-prinsip tersebut diikuti, kita akan selamat dari kesengsaraan di dunia dan memperoleh balasan di akhirat. Itulah rahmat.
-
-Semua ini membantu kita memahami apa yang terjadi pada Adam.
-
-Allah Yang Mahatinggi melarang Adam mendekati pohon tertentu. Namun, ketika Adam dan pasangannya memakan buah dari pohon tersebut, tampaklah aurat mereka.
+**يعني العورة بدت عند المخالفة.**
 
 Artinya, aurat itu tersingkap ketika mereka melanggar larangan.
 
+**فأي عورة في مجتمع من المجتمعات.. إذا بحثت عن أسبابها وجدت أنها حدثت بسبب مبدأ من مبادئ الله عطل في الأرض.**
+
 Demikian pula, setiap aib yang muncul dalam suatu masyarakat, jika ditelusuri sebab-sebabnya, akan ditemukan bahwa hal tersebut terjadi karena salah satu prinsip Allah tidak diterapkan di bumi.
 
-Seandainya hal itu tidak terjadi, keindahan dalam kehidupan tidak akan tampak.
+**ولو لم يحصل ذلك لما وجد الجمال في الكون.. إذا كان المستقيم وغير المستقيم أمرهما سواء في الحياة.. لا يكون هذا جمالا.**
 
-Jika orang yang lurus dan orang yang tidak lurus memiliki keadaan yang sama dalam kehidupan, hal itu bukanlah keindahan.
+Seandainya hal itu tidak terjadi, keindahan dalam kehidupan tidak akan tampak. Jika orang yang lurus dan orang yang tidak lurus memiliki keadaan yang sama dalam kehidupan, hal itu bukanlah keindahan.
 
-Seandainya siswa yang rajin belajar dan siswa yang tidak pernah belajar sama-sama lulus, hal itu juga bukan keindahan dalam kehidupan. Bahkan, keadaan tersebut justru merupakan keindahan yang melahirkan keburukan, karena orang yang bersungguh-sungguh disamakan dengan orang yang tidak bersungguh-sungguh. Akibatnya, tidak seorang pun akan terdorong untuk belajar dengan tekun.
+**ولو أن الطالب المجتهد والطالب الذي لا يذاكر نجحا.. لا يكون هذا جمالا في الحياة.. بل إنه يكون جمالا يورث قبحا.**
+
+Seandainya siswa yang rajin belajar dan siswa yang tidak pernah belajar sama-sama lulus, hal itu juga bukan keindahan dalam kehidupan. Bahkan, keadaan tersebut justru merupakan keindahan yang melahirkan keburukan.
+
+**لأنه قد تساوى من اجتهد ومن لم يجتهد.. وبذلك لن يجتهد أحد.**
+
+Sebab, orang yang bersungguh-sungguh disamakan dengan orang yang tidak bersungguh-sungguh. Akibatnya, tidak seorang pun akan terdorong untuk belajar dengan tekun.
+
+**فلو لم يوجد الشقاء والفساد في البيئات التي تبتعد عن منهج الله.. لما كان ذلك جمالا ولا شهادة للدين.**
 
 Seandainya tidak ada kesengsaraan dan kerusakan pada lingkungan yang menjauh dari pedoman Allah, hal itu tidak akan menjadi keindahan dan tidak pula menjadi bukti kebenaran agama.
 
+**إن الشهادة للدين أن الجماعة التي تبتعد عن منهج الله يحدث لها شقاء وداءات وفساد وانحرافات.**
+
 Bukti kebenaran agama, menurut pengarang, adalah bahwa kelompok masyarakat yang menjauh dari pedoman Allah akan mengalami kesengsaraan, penyakit sosial, kerusakan, dan penyimpangan.
 
-Dengan demikian, Allah Yang Mahatinggi menunjukkan di dalam kehidupan dunia, melalui kenyataan yang dialami manusia, kebenaran pedoman dan ajaran-Nya.
+**وبذلك يدلل الله ﷾ في الحياة الدنيا.. ومن واقع تجربتها.. على صدق منهجه وتعاليمه.**
 
-### Dibukanya Pintu Tobat bagi Manusia
+Dengan demikian, Allah menunjukkan di dalam kehidupan dunia, melalui kenyataan yang dialami manusia, kebenaran pedoman dan ajaran-Nya.
 
-Namun, ada makna yang lebih luas yang ingin saya tambahkan.
+### فتح التوبة أمام البشر
 
-Sebelum risalah Muhammad ﷺ, langit tidak menuntut para rasul selain sekadar menyampaikan risalah. Adapun pelaksanaan hukuman dan pendisiplinan ...
+**إلا أن هناك معنى أوسع أود أن أضيفه.. ذلك أن السماء قبل الرسالة المحمدية كانت لا تطلب من الرسل إلا مجرد البلاغ.. وهي التي تتولى التأديب.. تأديب...**
 
-**[Kalimat berlanjut pada page_id 64.]**
+Namun, ada makna yang lebih luas yang ingin saya tambahkan. Sebelum risalah Muhammad ﷺ, tugas para rasul hanya menyampaikan risalah, sedangkan pelaksanaan hukuman dan pendisiplinan ...
 
 ---
 
 ## Page_id 64
 
-**النص العربي**
+**المخالفين.. وقد ذكر الله ﷾ هذا في القرآن.. منهم من أغرقنا.. ومنهم من خسفنا به الأرض.. ومنهم أخذته الصيحة.**
 
-المخالفين..وقد ذكر الله ﷾ هذا في القرآن..منهم من أغرقنا..ومنهم من خسفنا به الارض..ومنهم أخذته الصيحة..السماء هي التي كانت تؤدب العاصين
-..والرسل كان عليهم البلاغ..لكن في عهد الرسول ﵊..أمن الله الاسلام على أنه هو الذي يقوم بتأديب المخالف..فالذي يعصى تعاليم الله.
-فان له معيشة صنكا في الدنيا غير عذاب الاخرة..ولذلك كانت رسالة محمد ﷺ انه رحمة للعالمين..للكافر والمؤمن منهم..ذلك أن السماء لم تعجل بعذابهم في الدنيا..كما كان يعجل بالمخالفين للرسل في الامم السابقة..تركت لهم فرصة التوبة..وما كان الله ليعذبهم وأنت فيهم..وما كان الله معذبهم وهم يستغفرون..فكان الله ﷾ قد أرسل نبيه رحمة للعالم كله دون تمييز بين مؤمن وغير مؤمن رحمة من عذاب السماء في الدنيا..وليفتح أمامهم أبواب التوبة عن المعاصي فيغفر لهم في الاخرة..وهذا هو معنى الاية الكريمة: (وما أرسلناك الا رحمة للعالمين) .
+... orang-orang yang melanggar perintah Allah. Allah telah menyebutkan hal ini di dalam Al-Qur’an. Di antara mereka ada yang Kami tenggelamkan, ada yang Kami benamkan ke dalam bumi, dan ada pula yang ditimpa suara keras yang membinasakan.
 
-**Terjemahan Indonesia**
-
-... orang-orang yang melanggar perintah Allah.
-
-Allah telah menyebutkan hal ini di dalam Al-Qur’an. Di antara mereka ada yang Kami tenggelamkan, ada yang Kami benamkan ke dalam bumi, dan ada pula yang ditimpa suara keras yang membinasakan.
+**السماء هي التي كانت تؤدب العاصين.. والرسل كان عليهم البلاغ.**
 
 Pada masa umat-umat terdahulu, langitlah yang menghukum orang-orang yang durhaka, sedangkan tugas para rasul adalah menyampaikan risalah.
 
+**لكن في عهد الرسول ﷺ.. أمن الله الإسلام على أنه هو الذي يقوم بتأديب المخالف.. فالذي يعصي تعاليم الله.**
+
 Namun, pada masa Rasulullah ﷺ, Allah menjadikan agama Islam berada dalam perlindungan-Nya, dan Allah-lah yang menangani orang-orang yang melanggar ajaran-Nya.
+
+**فإن له معيشة ضنكا في الدنيا غير عذاب الآخرة.**
 
 Orang yang melanggar ajaran Allah akan mengalami kehidupan yang sempit di dunia, selain azab di akhirat.
 
+**ولذلك كانت رسالة محمد ﷺ أنها رحمة للعالمين.. للكافر والمؤمن منهم.**
+
 Karena itu, risalah Muhammad ﷺ merupakan rahmat bagi seluruh alam, baik bagi orang-orang kafir maupun orang-orang beriman.
+
+**ذلك أن السماء لم تعجل بعذابهم في الدنيا.. كما كان يعجل بالمخالفين للرسل في الأمم السابقة.. تركت لهم فرصة التوبة.**
 
 Allah tidak segera menurunkan azab kepada mereka di dunia sebagaimana azab yang dahulu disegerakan kepada orang-orang yang menentang para rasul pada umat-umat terdahulu. Mereka diberi kesempatan untuk bertobat.
 
-Allah berfirman:
+**وما كان الله ليعذبهم وأنت فيهم.. وما كان الله معذبهم وهم يستغفرون.**
 
-“Allah tidak akan menyiksa mereka selama engkau (Muhammad) berada di tengah-tengah mereka. Dan Allah tidak akan menyiksa mereka selama mereka memohon ampun.”
+Allah berfirman, “Allah tidak akan menyiksa mereka selama engkau (Muhammad) berada di tengah-tengah mereka. Dan Allah tidak akan menyiksa mereka selama mereka memohon ampun.”
+
+**فكان الله ﷾ قد أرسل نبيه رحمة للعالم كله دون تمييز بين مؤمن وغير مؤمن.. رحمة من عذاب السماء في الدنيا.. وليفتح أمامهم أبواب التوبة عن المعاصي فيغفر لهم في الآخرة.**
 
 Dengan demikian, Allah telah mengutus Nabi-Nya sebagai rahmat bagi seluruh dunia, tanpa membedakan orang beriman dan orang yang tidak beriman. Risalah itu menjadi rahmat yang melindungi mereka dari azab Allah di dunia dan membuka di hadapan mereka pintu-pintu tobat dari berbagai kemaksiatan, sehingga Allah mengampuni mereka di akhirat.
 
-Inilah makna ayat yang mulia:
+**وهذا هو معنى الآية الكريمة: ﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ﴾.**
 
-“Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
-
-### Lailatulqadar
+Inilah makna ayat yang mulia, “Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
 
 ---
 
 ## Page_id 65
 
-**النص العربي**
+### ليلة القدر
 
-ليلة القدر (ليلة القدر هي الليلة التي نزل فيها القرآن..والقرآن ازلى لانه صفة من الله ﷾..ولذلك فان القرآن نزل في هذه الليلة من اللوح المحفوظ الى السماء الدنيا ليباشر مهمته بافعل ولا تفعل..) ولو أخذنا اختلاف السنة القمرية عن السنة الشمسية لوجدنا أن ليلة القدر..جاءت في كل يوم من أيام السنة..فرمضان يأتي في الربيع والخريف والصيف والشتاء..أي أنه يدور في العام كله..في كل فصل من فصوله..ما من شهر من شهور السنة الشمسية الا وشهد رمضان أو جزءا من رمضان..ومع طول الزمن نجد أن ليلة القدر هي الاخرى قد مرت في العام كله..في كل يوم من أيامه..واختيار الليل هنا لانه الوقت الذي تكون فيه العبادة لله وحده..فيه صفاء وهدوء..وفيه صدق التعبير..فالذي يرائى بعبادة الله لا يمكن أن يقوم الليل..والذي يراد أن يقال عنه أنه رجل صالح..رياء أو نفاقا لا يمكن أن يقوم الليل..ولكن الذي يقوم الليل هو الخاشع لله ﷾ المؤمن به.
-وعندما يختار الله وقتا من الاوقات..أو مكانا من الامكنة أو شخصا من الاشخاص لينعم عليه بما شاء..ويصطفيه لرسالته أو لابلاغ خلقه منهجه..فهذا الاختيار هو خير للبشرية كلها..فاختيار مكة مثلا مكانا لبيت الله الحرام هو في نفس الوقت تكريم للعالم كله..فالناس من جميع انحاء العالم تذهب هناك لتحج وتؤدى المناسك وتتوب الى الله وتستغفره وتعود إلى بلادها مغفورة
+**ليلة القدر هي الليلة التي نزل فيها القرآن.. والقرآن أزلي لأنه صفة من الله ﷾.**
 
-**Terjemahan Indonesia**
+Lailatulqadar adalah malam ketika Al-Qur’an diturunkan. Al-Qur’an bersifat azali karena merupakan sifat Allah.
 
-Lailatulqadar adalah malam ketika Al-Qur’an diturunkan.
+**ولذلك فإن القرآن نزل في هذه الليلة من اللوح المحفوظ إلى السماء الدنيا.. ليباشر مهمته بأفعل ولا تفعل.**
 
-Al-Qur’an bersifat azali karena merupakan sifat Allah Yang Mahatinggi. Karena itu, pada malam tersebut Al-Qur’an diturunkan dari Lauh Mahfuz ke langit dunia untuk memulai pelaksanaan tugasnya melalui perintah dan larangan.
+Karena itu, pada malam tersebut Al-Qur’an diturunkan dari Lauh Mahfuz ke langit dunia untuk memulai pelaksanaan tugasnya melalui perintah dan larangan.
+
+**ولو أخذنا اختلاف السنة القمرية عن السنة الشمسية.. لوجدنا أن ليلة القدر جاءت في كل يوم من أيام السنة.**
 
 Jika kita memperhatikan perbedaan antara tahun kamariah dan tahun syamsiah, kita akan mendapati bahwa Lailatulqadar bergerak melewati seluruh musim dalam setahun.
 
+**فرمضان يأتي في الربيع والخريف والصيف والشتاء.. أي أنه يدور في العام كله.. في كل فصل من فصوله.**
+
 Bulan Ramadan terkadang datang pada musim semi, musim gugur, musim panas, dan musim dingin. Artinya, Ramadan berputar melalui seluruh musim dalam setahun.
+
+**ما من شهر من شهور السنة الشمسية إلا وشهد رمضان أو جزءا من رمضان.. ومع طول الزمن نجد أن ليلة القدر هي الأخرى قد مرت في العام كله.. في كل يوم من أيامه.**
 
 Tidak ada bulan dalam kalender syamsiah yang tidak pernah dilewati oleh Ramadan atau sebagian bulan Ramadan. Seiring berjalannya waktu, Lailatulqadar pun akan melewati seluruh bagian tahun.
 
+**واختيار الليل هنا لأنه الوقت الذي تكون فيه العبادة لله وحده.. فيه صفاء وهدوء.. وفيه صدق التعبير.**
+
 Pemilihan waktu malam memiliki alasan tersendiri, karena malam merupakan waktu ketika ibadah dapat dilakukan dengan lebih khusyuk kepada Allah semata. Pada malam hari terdapat ketenangan dan kejernihan, serta ketulusan dalam mengungkapkan diri.
+
+**فالذي يرائي بعبادة الله لا يمكن أن يقوم الليل.. والذي يراد أن يقال عنه إنه رجل صالح رياء أو نفاقا لا يمكن أن يقوم الليل.**
 
 Orang yang beribadah kepada Allah demi mencari pujian manusia tidak akan mampu melaksanakan ibadah malam. Orang yang ingin dikenal sebagai orang saleh karena riya atau kemunafikan juga tidak akan mampu melaksanakan ibadah malam.
 
-Orang yang melaksanakan ibadah malam adalah orang yang tunduk dan khusyuk kepada Allah Yang Mahatinggi serta beriman kepada-Nya.
+**ولكن الذي يقوم الليل هو الخاشع لله ﷾ المؤمن به.**
+
+Orang yang melaksanakan ibadah malam adalah orang yang tunduk dan khusyuk kepada Allah serta beriman kepada-Nya.
+
+**وعندما يختار الله وقتا من الأوقات.. أو مكانا من الأمكنة.. أو شخصا من الأشخاص لينعم عليه بما شاء.. ويصطفيه لرسالته أو لإبلاغ خلقه منهجه.. فهذا الاختيار هو خير للبشرية كلها.**
 
 Ketika Allah memilih suatu waktu, tempat, atau seseorang untuk dianugerahi karunia-Nya dan dipilih untuk mengemban risalah atau menyampaikan pedoman-Nya kepada makhluk, pilihan tersebut merupakan kebaikan bagi seluruh umat manusia.
 
-Pemilihan Makkah sebagai tempat berdirinya Baitullah al-Haram, misalnya, sekaligus merupakan kemuliaan bagi seluruh dunia. Orang-orang dari berbagai penjuru dunia datang ke sana untuk berhaji, melaksanakan manasik, bertobat kepada Allah, memohon ampun kepada-Nya, lalu kembali ke negeri masing-masing dalam keadaan diampuni dosa-dosanya.
+**فاختيار مكة مثلا مكانا لبيت الله الحرام هو في نفس الوقت تكريم للعالم كله.. فالناس من جميع أنحاء العالم تذهب هناك لتحج وتؤدي المناسك وتتوب إلى الله وتستغفره وتعود إلى بلادها مغفورة...**
 
----
+Pemilihan Makkah sebagai tempat berdirinya Baitullah al-Haram, misalnya, sekaligus merupakan kemuliaan bagi seluruh dunia. Orang-orang dari berbagai penjuru dunia datang ke sana untuk berhaji, melaksanakan manasik, bertobat kepada Allah, memohon ampun kepada-Nya, lalu kembali ke negeri masing-masing dalam keadaan diampuni dosa-dosanya...
 
 ## Page_id 66
 
