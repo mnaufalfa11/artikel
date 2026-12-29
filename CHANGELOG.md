@@ -324,3 +324,22 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Memperbarui `ROADMAP.md`: mencatat fondasi pengalaman membaca dan pencarian sidebar yang ternyata sudah diimplementasikan, tetapi masih menunggu audit/validasi.
 
 - Memperbaiki tampilan kegagalan inisialisasi katalog agar pesan error terlihat ketika `articles/index.json` gagal dimuat atau tidak dapat diproses.
+
+
+## 2026-12-29 — Audit lanjutan parser Markdown dan navigasi
+
+**Temuan dan perbaikan:**
+- Parser inline sebelumnya memasukkan teks Markdown biasa ke HTML tanpa melakukan escape terhadap tag HTML mentah. Karena hasil parser dipasang melalui `innerHTML`, konten HTML mentah berpotensi menyisipkan elemen atau atribut aktif.
+- Teks inline kini meng-escape karakter `<` dan `>` sebelum pemformatan Markdown. Inline code dipisahkan lebih dahulu agar karakter tersebut tetap tampil benar di dalam blok kode. Elemen HTML yang dihasilkan parser sendiri tetap berfungsi.
+- Hash kategori yang mengandung percent-encoding tidak valid kini ditangani dengan fallback teks, sehingga `decodeURIComponent()` tidak menghentikan seluruh router.
+- Ditambahkan nomor versi permintaan rute. Jika pengguna berpindah artikel/halaman sebelum permintaan Markdown sebelumnya selesai, hasil permintaan lama diabaikan agar tidak menimpa halaman yang sedang dibuka.
+
+**Batas validasi:**
+- Ini adalah perbaikan berbasis inspeksi kode, bukan hasil uji penetrasi atau pengujian browser langsung.
+- Pencarian kode GitHub untuk pola HTML aktif dan tautan Markdown dengan fragmen tidak menemukan kecocokan, tetapi hasil pencarian kode bukan jaminan bahwa seluruh konten bebas dari pola tersebut.
+- Belum ada test suite otomatis atau browser test yang dapat dijalankan dari sesi ini. Perlu validasi langsung setelah perubahan ter-deploy.
+
+**Langkah berikutnya:**
+- Audit validasi struktur `articles/index.json` dan ketahanan data tidak lengkap/salah tipe.
+- Audit perilaku navigasi hash, tautan lokal `.md`, TOC, dan tombol salin kode.
+- Setelah itu lakukan uji browser desktop dan ponsel; jangan menandai validasi UI selesai sebelum pengujian benar-benar dilakukan.
