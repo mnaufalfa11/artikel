@@ -2,7 +2,7 @@
 title: MCP Shamela: Membawa Maktabah Syamilah ke Era Kecerdasan Buatan
 category: Tutorial
 date: 2026-12-25
-author: Arsip Tutorial
+author: Dokumentasi
 tags: [MCP, Shamela Link, Maktabah Syamilah, AI, penelitian kitab]
 description: Cara baru menelusuri, membaca, dan meneliti ribuan kitab turats dengan bantuan AI.
 ---
