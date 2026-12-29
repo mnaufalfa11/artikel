@@ -434,3 +434,21 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Pengguna menguji tautan internal dan daftar isi; hasil normal.
 - Tidak ada perubahan kode yang diperlukan berdasarkan dua rangkaian uji ini.
 - Lanjutan audit UI: validasi visual/responsif, lebar kolom baca, target sentuh header, dan RTL paragraf/tabel Arab.
+
+## 2026-12-29 — Audit tampilan lanjutan
+
+**Yang diperiksa:**
+- CSS/HTML terbaru, struktur Beranda, tipografi pembaca artikel, responsivitas header, dan dukungan RTL.
+- Tangkapan desktop 1440px dan ponsel 390px berhasil diminta. URL gambar tidak dapat diperiksa secara visual pada sesi ini, sehingga validasi visual langsung tetap terbuka.
+
+**Temuan:**
+- Kolom baca prosa desktop belum dibatasi tersendiri; kontainer maksimum 1040px terlalu longgar untuk bacaan panjang.
+- Tinggi target sentuh menu ponsel diperkirakan 37–38px, di bawah target 44px.
+- CSS masih menyimpan selector lama dan aturan yang ditimpa berulang.
+- RTL otomatis hanya diberikan parser pada blockquote Arab, belum pada paragraf dan sel tabel.
+- Isi artikel ponsel sekitar 15.7px dengan line-height 1.72 masih wajar.
+- Beranda ringkas, kategori satu kolom di ponsel, dan daftar judul tanpa kartu besar tetap sesuai keputusan desain.
+
+**Perubahan kode:** tidak ada. Jangan mengubah CSS sebelum baseline visual dapat diperiksa dan dibandingkan.
+
+**Langkah berikutnya:** dapatkan pemeriksaan visual langsung pada 320px, 390px, 768px, dan 1440px; kemudian prioritaskan lebar kolom baca, tinggi target sentuh, pengujian RTL, dan konsolidasi CSS. Jangan mengulang uji navigasi kategori/artikel, tautan internal, dan daftar isi yang telah dilaporkan normal oleh pengguna.
