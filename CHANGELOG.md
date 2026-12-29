@@ -1,3 +1,11 @@
+## 2026-12-29 — Audit lanjutan tampilan
+
+- Memeriksa ulang CSS/HTML, rendering landing page, dan aturan tipografi artikel.
+- Mengonfirmasi kolom prosa desktop belum dibatasi terpisah; target sentuh header ponsel diperkirakan 37–38px; CSS masih memiliki selector lama dan override berulang; RTL otomatis belum mencakup paragraf/tabel Arab.
+- Menilai ukuran isi artikel ponsel sekitar 15.7px dengan line-height 1.72 masih wajar.
+- Tangkapan desktop 1440px dan ponsel 390px berhasil diminta, tetapi gambar tidak dapat diperiksa secara visual pada sesi ini. Tidak ada klaim lulus inspeksi visual manual.
+- Tidak ada perubahan kode UI. Rincian: docs/audit-ui-2026-12-29.md.
+
 ## 2026-12-29 — Hasil uji navigasi oleh pengguna
 
 - Pengguna menguji navigasi Beranda → kategori → artikel dan melaporkan berjalan normal.
