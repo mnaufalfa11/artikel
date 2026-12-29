@@ -1,6 +1,6 @@
 # Status dan Checklist
 
-**Status umum:** draf terjemahan bahasa Indonesia page_id 1–80 telah dibuat. Format dwibahasa paragraf demi paragraf baru diterapkan pada pengantar (page_id 1–3). Lima berkas bagian utama masih harus dikonversi dengan mencocokkan teks Arab sumber. Verifikasi isi dan penyuntingan final tetap terbuka.
+**Status umum:** draf terjemahan bahasa Indonesia page_id 1–80 telah dibuat. Pengantar (page_id 1–3) sudah disajikan Arab–Indonesia. Berkas bagian pertama (page_id 4–21) kini telah dilengkapi teks Arab sumber per unit halaman, disusul terjemahan Indonesianya. Penyelarasan batas paragraf Arab dan Indonesia secara satu-per-satu masih perlu penyuntingan editorial karena teks Syamilah tidak selalu menandai pemisah paragraf. Empat berkas bagian berikutnya belum dikonversi. Verifikasi isi dan penyuntingan final tetap terbuka.
 
 **Objek:** معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi.  
 **Sumber:** Maktabah Syamilah, book ID 1120, author ID 17.
@@ -21,7 +21,9 @@
 - [x] Membuat glosarium awal.
 - [x] Membuat catatan verifikasi teks, ayat, hadis, dan klaim ilmiah.
 - [x] Menetapkan format Arab asli diikuti terjemahan untuk setiap paragraf.
-- [ ] Menerapkan format dwibahasa paragraf demi paragraf pada kelima berkas bagian utama.
+- [x] Menambahkan teks Arab sumber dan terjemahan Indonesia pada berkas bagian pertama (page_id 4–21), dengan susunan per unit halaman.
+- [ ] Menyelaraskan batas paragraf Arab dan terjemahan secara satu-per-satu pada berkas bagian pertama.
+- [ ] Menerapkan format dwibahasa pada empat berkas bagian utama berikutnya.
 - [ ] Menyelesaikan satu sistem transliterasi dan penyuntingan konsistensi seluruh naskah.
 
 ## Tahap 3 — Penerjemahan draf
