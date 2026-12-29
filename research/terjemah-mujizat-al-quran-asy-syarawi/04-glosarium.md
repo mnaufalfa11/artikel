@@ -32,3 +32,8 @@ Glosarium hanya diisi berdasarkan istilah yang benar-benar ditemukan dalam teks 
 | المشارق والمغارب | Tempat-tempat terbit dan terbenam | Pembahasan matahari | Bentuk jamak dipertahankan sesuai ayat. |
 | الأجنة | Janin / embriologi | Pembahasan ilmu penciptaan | Pilih “janin” untuk individu dan “embriologi” untuk bidang ilmu. |
 | مستقبلات الألم | Reseptor rasa sakit | Pembahasan kulit | Istilah ilmiah modern dalam catatan penerjemah, bukan lafaz teks Arab. |
+
+| تصور | Pembentukan konsep | Definisi ilmu pada bagian Al-Qur’an dan ilmu | Istilah teknis logika/epistemologi; pertahankan transliterasi saat diperlukan. |
+| تصديق | Pembenaran / penetapan | Definisi ilmu pada bagian Al-Qur’an dan ilmu | Istilah teknis logika/epistemologi; dibedakan dari taṣawwur. |
+| الغيث | Hujan | Pembahasan air dan kehidupan | Padanan kontekstual. |
+| المزن | Awan pembawa hujan | QS. Al-Waqi‘ah | Padanan kontekstual. |
