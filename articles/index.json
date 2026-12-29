@@ -3,6 +3,102 @@
   "siteDescription": "Kumpulan tulisan keislaman dan dokumentasi teknis berbasis Markdown.",
   "articles": [
     {
+      "id": "mujizat-al-quran-muqaddimah",
+      "title": "Pendahuluan: Mukjizat Al-Qur’an",
+      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/00-muqaddimah.md",
+      "category": "Terjemahan",
+      "tags": [
+        "Al-Qur’an",
+        "asy-Sya‘rawi",
+        "bahasa Arab",
+        "terjemahan kitab"
+      ],
+      "date": "2026-12-29",
+      "author": "Arsip Artikel",
+      "description": "Pengantar kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi, disajikan dalam paragraf Arab yang diikuti terjemahan Indonesia.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "mujizat-al-quran-bagian-1",
+      "title": "Mukjizat Al-Qur’an",
+      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/01-mujizat-al-quran-pasangan-paragraf.md",
+      "category": "Terjemahan",
+      "tags": [
+        "Al-Qur’an",
+        "mukjizat Al-Qur’an",
+        "asy-Sya‘rawi",
+        "bahasa Arab"
+      ],
+      "date": "2026-12-29",
+      "author": "Arsip Artikel",
+      "description": "Bagian pertama معجزة القرآن, page_id 4–21. Teks Arab disajikan per paragraf pendek dan langsung diikuti terjemahan Indonesia.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "mujizat-al-quran-bagian-2",
+      "title": "Mereka Bersaksi tentang Al-Qur’an meskipun Kafir",
+      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/02-syahadah-al-quran-pasangan-paragraf.md",
+      "category": "Terjemahan",
+      "tags": [
+        "Al-Qur’an",
+        "kesaksian",
+        "asy-Sya‘rawi",
+        "bahasa Arab"
+      ],
+      "date": "2026-12-29",
+      "author": "Arsip Artikel",
+      "description": "Bagian kedua معجزة القرآن, page_id 22–32, dalam format bacaan Arab dan terjemahan Indonesia berpasangan.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "mujizat-al-quran-bagian-3",
+      "title": "Tanda-Tanda Kekuasaan Allah di Bumi",
+      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md",
+      "category": "Terjemahan",
+      "tags": [
+        "ayat kauniyah",
+        "Al-Qur’an",
+        "asy-Sya‘rawi",
+        "bahasa Arab"
+      ],
+      "date": "2026-12-29",
+      "author": "Arsip Artikel",
+      "description": "Bagian ketiga معجزة القرآن, page_id 33–35, membahas sejumlah tanda kekuasaan Allah di bumi.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "mujizat-al-quran-bagian-4",
+      "title": "Al-Qur’an dan Ilmu Pengetahuan",
+      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/04-al-quran-dan-ilmu-pasangan-paragraf.md",
+      "category": "Terjemahan",
+      "tags": [
+        "Al-Qur’an dan sains",
+        "ilmu pengetahuan",
+        "asy-Sya‘rawi",
+        "bahasa Arab"
+      ],
+      "date": "2026-12-29",
+      "author": "Arsip Artikel",
+      "description": "Bagian keempat معجزة القرآن, page_id 36–42, tentang hubungan ayat Al-Qur’an, ilmu, dan pengetahuan.",
+      "section": "Keislaman"
+    },
+    {
+      "id": "mujizat-al-quran-bagian-5",
+      "title": "Bumi Dihamparkan, Padahal Berbentuk Bulat",
+      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md",
+      "category": "Terjemahan",
+      "tags": [
+        "bumi",
+        "ayat kauniyah",
+        "Al-Qur’an",
+        "asy-Sya‘rawi"
+      ],
+      "date": "2026-12-29",
+      "author": "Arsip Artikel",
+      "description": "Bagian kelima معجزة القرآن, page_id 43–80, mengenai ungkapan Al-Qur’an tentang bumi dan pembahasan pengarang.",
+      "section": "Keislaman"
+    },
+    {
       "id": "fikih-salat-idul-fitri",
       "title": "Fikih Salat Idul Fitri",
       "file": "articles/fikih-salat-idul-fitri.md",
