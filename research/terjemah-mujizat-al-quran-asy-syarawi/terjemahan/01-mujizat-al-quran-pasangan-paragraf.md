@@ -903,6 +903,10 @@ Seandainya berita tersebut tidak benar, tentu orang-orang itu akan berkata, “K
 
 ## Page_id 15
 
+**والكلام الذي يدعيه محمد بأنه يأتي من عند الله كلام غير صحيح.**
+
+“Adapun perkataan yang diklaim Muhammad berasal dari Allah, menurut tuduhan mereka, adalah perkataan yang tidak benar.” Kalimat ini merupakan kelanjutan dari page_id 14.
+
 **ولكن هؤلاء بهتوا من أن القرآن مزق حجاب نفوسهم فلم يستطيعوا ردا.. وبهتوا لأن الله أخرج ما في صدورهم.. وعراهم أمام الناس جميعا.**
 
 Akan tetapi, mereka terdiam kebingungan karena Al-Qur’an telah menyingkap tabir jiwa mereka. Mereka tidak mampu memberikan bantahan. Mereka terkejut karena Allah telah mengeluarkan apa yang tersembunyi di dalam dada mereka dan membuka keadaan mereka di hadapan semua orang.
