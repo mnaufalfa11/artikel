@@ -401,3 +401,5 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Eksplorasi artikel dilakukan melalui Beranda dan halaman kategori; navigasi artikel sebelumnya/berikutnya tetap dipertahankan.
 - Dokumentasi konteks dan roadmap diselaraskan dengan keputusan desain terbaru.
 - Belum dilakukan uji browser langsung setelah perubahan ini.
+
+**Koreksi catatan historis:** entri audit sebelumnya yang menyebut sidebar/pencarian sidebar sebagai fitur aktif merekam kondisi kode pada saat itu, bukan keputusan desain final. Keputusan terbaru pada 2026-12-29 menggantinya: sidebar dihapus seluruhnya.
