@@ -5,69 +5,45 @@ Proyek ini menerjemahkan kitab معجزة القرآن karya Syaikh Muhammad Mut
 ## Identitas
 - Repository: https://github.com/mnaufalfa11/artikel
 - Branch: main
-- Folder: research/terjemah-mujizat-al-quran-asy-syarawi/
+- Folder: `research/terjemah-mujizat-al-quran-asy-syarawi/`
 - Maktabah Syamilah book ID: 1120
 - Author ID: 17 (الشعراوي)
 - Satu jilid; 80 halaman menurut katalog.
 - Teks tersedia dan dapat dibaca.
-- Editor, penerbit, dan edisi belum diketahui dari metadata.
+- Pada page_id 80 terdapat kolofon `مطابع المختار الإسلامي دار السلام`; identitas penerbit/lokasi belum dipastikan.
 
 ## Pembedaan wajib
-Objeknya معجزة القرآن, bukan معجزات الرسول.
-
-## Aturan melanjutkan
-Baca README, status, metode, daftar isi, dan catatan perkembangan. Gunakan MCP Maktabah Syamilah untuk membaca teks sumber. Terjemahkan berurutan secara utuh, simpan page_id, pisahkan teks pengarang dari catatan penerjemah, verifikasi ayat dan kutipan, perbarui glosarium/checklist/catatan perkembangan, dan jangan mengarang bibliografi.
+Objeknya **معجزة القرآن**, bukan **معجزات الرسول**.
 
 ## Posisi terakhir
-Kerangka proyek, metadata katalog, dan daftar isi telah dibuat/diperiksa. Belum ada bagian kitab yang diterjemahkan.
+Draf terjemahan seluruh teks Syamilah page_id 1–80 telah dibuat:
+- `terjemahan/00-muqaddimah.md` — page_id 1–3; pengantar ditandatangani Ahmad Zain.
+- `terjemahan/01-mujizat-al-quran.md` — معجزة القرآن, page_id 4–21.
+- `terjemahan/02-syahadah-al-quran.md` — وشهدوا للقرآن وهم كافرون, page_id 22–32.
+- `terjemahan/03-ayat-allah-di-bumi.md` — آيات الله في الارض, page_id 33–35.
+- `terjemahan/04-al-quran-dan-ilmu.md` — القرآن والعلم, page_id 36–42.
+- `terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat.md` — والأرض مددنا وهي كرة, page_id 43–80.
 
-## Tugas berikutnya
-Baca muqaddimah melalui Syamilah, periksa data bibliografi yang mungkin ada di halaman awal, lalu mulai terjemahan secara berurutan.
+Page_id 78–79 dalam teks Syamilah mengulang redaksi yang sudah muncul; pengulangan ditandai dan tidak diterjemahkan dua kali. Page_id 80 memuat kolofon.
 
+## Tahap proyek sekarang
+Penerjemahan draf seluruh teks selesai. **Verifikasi dan penyuntingan belum selesai.** Banyak catatan terbuka menyangkut:
+- redaksi Syamilah yang janggal atau rusak OCR;
+- identifikasi dan penyelarasan ayat Al-Qur’an;
+- takhrij hadis dan nukilan yang dinisbatkan kepada ulama;
+- klaim ilmiah (biologi, embriologi, fisika, astronomi);
+- klaim sejarah dan statistik;
+- konsistensi istilah, transliterasi, dan bahasa Indonesia;
+- identitas percetakan/penerbit dari kolofon.
 
-## Pembaruan posisi — 2026-12-29
+## Aturan melanjutkan
+1. Baca README, status, metode, bibliografi, glosarium, catatan verifikasi, dan catatan perkembangan.
+2. Gunakan MCP Maktabah Syamilah book_id 1120 untuk pemeriksaan teks sumber.
+3. Jangan menganggap pernyataan pengarang sebagai fakta ilmiah/historis yang telah terverifikasi.
+4. Pisahkan teks pengarang, ayat, hadis, kutipan, dan komentar penerjemah.
+5. Jangan membetulkan teks Arab yang rusak secara diam-diam.
+6. Perbarui catatan verifikasi dan checklist setelah setiap tahap audit.
+7. Jangan menyebut naskah final sebelum audit paragraf, rujukan, atribusi, dan penyuntingan selesai.
 
-- Pendahuluan page_id 1–3 telah diterjemahkan dan disimpan di `terjemahan/00-muqaddimah.md`. Penulis pengantar: Ahmad Zain, sesuai tanda tangan di akhir teks.
-- Bagian utama معجزة القرآن dimulai pada page_id 4. Page_id 4–6 telah diterjemahkan dalam `terjemahan/01-mujizat-al-quran.md`.
-- Lanjutkan dari page_id 7, bukan dari awal lagi. Bagian utama berakhir menurut daftar isi pada awal page_id 21; pastikan batas bagian diperiksa.
-- Baca sumber langsung melalui MCP Shamela book_id 1120. Pertahankan page_id sebagai ID internal Syamilah, bukan nomor cetak.
-- Periksa catatan verifikasi dan glosarium sebelum melanjutkan. Jangan menganggap seluruh kitab selesai.
-
-
-## Pembaruan posisi — 2026-12-29
-
-- Pendahuluan page_id 1–3 telah diterjemahkan di `terjemahan/00-muqaddimah.md`; pengantar ditandatangani Ahmad Zain.
-- Bagian pertama `معجزة القرآن` page_id 4–21 telah diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
-- Terjemahan bagian pertama belum melalui verifikasi akhir; catatan teks, ayat, dan klaim historis tercantum di akhir berkas dan dokumen 05-catatan-verifikasi.md.
-- Langkah berikutnya: mulai bagian `وشهدوا للقرآن وهم كافرون` pada page_id 22. Gunakan MCP Shamela book_id 1120, title_id 3, atau baca dari page_id 22 secara bertahap.
-- Page_id adalah ID internal Syamilah, bukan nomor halaman cetak.
-
-
-## Pembaruan posisi — 2026-12-29
-
-- Pendahuluan page_id 1–3 selesai diterjemahkan di `terjemahan/00-muqaddimah.md` (pengantar Ahmad Zain).
-- Bagian `معجزة القرآن` page_id 4–21 selesai diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
-- Bagian `وشهدوا للقرآن وهم كافرون` page_id 22–32 selesai diterjemahkan di `terjemahan/02-syahadah-al-quran.md`.
-- Kedua bagian utama belum melalui verifikasi akhir dan penyuntingan. Catatan masalah teks, ayat, dan klaim ilmiah ada pada berkas terjemahan serta 05-catatan-verifikasi.md.
-- Langkah berikutnya: mulai `آيات الله في الارض` pada page_id 33, melalui MCP Shamela book_id 1120, title_id 4.
-
-
-## Pembaruan posisi — 2026-12-29
-
-- Pendahuluan page_id 1–3 selesai diterjemahkan di `terjemahan/00-muqaddimah.md` (pengantar Ahmad Zain).
-- `معجزة القرآن` page_id 4–21 selesai diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
-- `وشهدوا للقرآن وهم كافرون` page_id 22–32 selesai diterjemahkan di `terjemahan/02-syahadah-al-quran.md`.
-- `آيات الله في الارض` page_id 33–35 selesai diterjemahkan di `terjemahan/03-ayat-allah-di-bumi.md`.
-- Ketiga bagian utama belum melalui verifikasi akhir dan penyuntingan. Periksa catatan verifikasi, khususnya klaim ilmiah yang perlu diuji secara independen.
-- Langkah berikutnya: mulai `القرآن والعلم` pada page_id 36 melalui MCP Shamela book_id 1120, title_id 5.
-
-
-## Pembaruan posisi — 2026-12-29
-
-- Pendahuluan page_id 1–3 selesai diterjemahkan di `terjemahan/00-muqaddimah.md` (pengantar Ahmad Zain).
-- `معجزة القرآن` page_id 4–21 selesai diterjemahkan di `terjemahan/01-mujizat-al-quran.md`.
-- `وشهدوا للقرآن وهم كافرون` page_id 22–32 selesai diterjemahkan di `terjemahan/02-syahadah-al-quran.md`.
-- `آيات الله في الارض` page_id 33–35 selesai diterjemahkan di `terjemahan/03-ayat-allah-di-bumi.md`.
-- `القرآن والعلم` page_id 36–42 selesai diterjemahkan di `terjemahan/04-al-quran-dan-ilmu.md`.
-- Keempat bagian belum melalui verifikasi akhir dan penyuntingan. Catatan masalah teks, rujukan ayat, klaim ilmiah, dan istilah teknis berada di dokumen verifikasi serta akhir masing-masing terjemahan.
-- Langkah berikutnya: mulai `والأرض مددنا وهي كرة` pada page_id 43 melalui MCP Shamela book_id 1120, title_id 6.
+## Langkah berikutnya
+Mulai audit rujukan Al-Qur’an secara sistematis, lalu takhrij hadis dan nukilan yang muncul dalam naskah. Setelah itu lakukan audit klaim ilmiah dan sejarah, baru penyuntingan bahasa akhir.
