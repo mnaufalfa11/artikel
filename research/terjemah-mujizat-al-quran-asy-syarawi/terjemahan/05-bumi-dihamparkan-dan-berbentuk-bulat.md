@@ -1072,3 +1072,141 @@ Seakan-akan Allah hendak mengatakan, “Sesungguhnya malam Lailatulqadar lebih b
 5. Seribu bulan secara hitungan kalender adalah 83 tahun dan 4 bulan jika satu tahun terdiri dari 12 bulan, bukan tepat 80 tahun. Teks pengarang menggunakan pendekatan sekitar 80 tahun; perbedaan ini dicatat untuk penyuntingan.
 6. Pertanyaan apakah satu Lailatulqadar lebih utama daripada Lailatulqadar pada tahun-tahun berikutnya merupakan pertanyaan retoris pengarang. Jangan mengubahnya menjadi kesimpulan fikih tanpa rujukan.
 7. Penjelasan tentang Lailatulqadar sebagai malam penetapan takdir dan malam kemuliaan perlu dibandingkan dengan penjelasan mufasir dan ulama tentang asal-usul istilah *qadr*.
+
+
+### Page_id 73
+
+... ukuran bilangan. Dengan demikian, maknanya adalah bahwa Lailatulqadar lebih baik daripada seluruh rentang waktu, sepanjang apa pun waktu tersebut.
+
+Namun, lebih baik daripada seribu bulan dalam hal apa?
+
+Hal itu berlaku bagi Rasulullah ﷺ dan umat beliau.
+
+Rasulullah ﷺ pernah mendengar tentang seorang laki-laki yang mengangkat senjata di jalan Allah selama seribu tahun. Beliau merasa bahwa umur umatnya terlalu singkat dibandingkan dengan hal tersebut.
+
+Seakan-akan Allah hendak memberikan kabar gembira kepada beliau. Allah berfirman bahwa umat beliau memiliki satu malam. Jika mereka menghidupkannya dengan ibadah yang sungguh-sungguh kepada Allah, malam itu akan mencukupi mereka sebagai pengganti seribu bulan.
+
+Seribu bulan dalam hal apa? Dalam hal mengangkat senjata di jalan Allah.
+
+Maknanya, Allah Yang Mahatinggi mengganti bagi umat Muhammad, dalam waktu yang singkat, sesuatu yang setara dengan apa yang diperoleh umat-umat lain melalui waktu yang sangat panjang.
+
+Akan tetapi, Allah juga hendak memberikan kepada kita pemahaman lain mengenai Lailatulqadar.
+
+Malam itu merupakan waktu turunnya para malaikat dengan membawa rahmat Allah ke bumi.
+
+Turunnya rahmat Allah ke bumi berlangsung melalui hukum-hukum dan ketentuan-ketentuan tertentu. Akal tidak menolak kemungkinan bahwa setiap hukum atau ketentuan memiliki jenis malaikat yang menjalankan tugasnya.
+
+Malaikat adalah makhluk gaib ciptaan Allah. Setiap ketentuan, seperti pembagian rezeki, rahmat, dan kematian, memiliki malaikat yang menjalankan tugasnya.
+
+Buktinya, Allah berfirman tentang para malaikat:
+
+“Demi para malaikat yang mengatur urusan.”
+
+Artinya, Allah menciptakan para malaikat sebagai makhluk gaib untuk melaksanakan tugas-tugas gaib tertentu dalam kehidupan.
+
+Boleh jadi Lailatulqadar dikhususkan sebagai malam turunnya Al-Qur’an karena sejak dahulu Allah telah memilihnya sebagai tempat turunnya berbagai ketetapan-Nya ke bumi.
+
+Berbagai ketetapan diturunkan kepada para malaikat, kemudian para malaikat menjalankan tugas-tugas tersebut sepanjang tahun.
+
+Kemudian Allah Ta‘ala berfirman:
+
+“Sejahteralah malam itu sampai terbit fajar.”
+
+Ayat ini menunjukkan kepada kita bahwa apa yang turun pada malam Lailatulqadar tidak hanya berkaitan dengan Al-Qur’an.
+
+Allah berfirman:
+
+“Pada malam itu turun para malaikat dan Ruh (Jibril).”
+
+Ruh yang Terpercaya, yaitu Jibril, turun membawa Al-Qur’an. Adapun para malaikat turun membawa berbagai kebaikan dari Allah bagi bumi.
+
+Artinya, para malaikat turun untuk berbagai tugas lain selain membawa Al-Qur’an. Setiap malaikat menjalankan tugas yang telah dikhususkan Allah baginya terhadap manusia.
+
+### Page_id 74
+
+Kemudian Allah berfirman:
+
+“Sejahteralah malam itu sampai terbit fajar.”
+
+Maknanya, tidak ada yang turun pada malam tersebut selain segala sesuatu yang membawa kebaikan dan keselamatan.
+
+Sebab, berbagai ketetapan Allah yang membawa kebaikan turun melalui hukum-hukum-Nya demi kebaikan manusia dalam seluruh aspek kehidupan mereka.
+
+Hal ini berkaitan dengan aspek material kehidupan.
+
+Adapun dari sisi spiritual, kebaikan terbesar yang turun pada malam tersebut adalah Al-Qur’an, yang meletakkan pedoman terakhir bagi kehidupan manusia di bumi.
+
+Selama kita menyambut apa yang diturunkan pada malam itu dan menjadikannya sebagai pedoman hidup, seluruh alam akan dipenuhi kedamaian, rahmat, dan keberkahan.
+
+Dengan demikian, kedamaian Lailatulqadar adalah kedamaian bagi seluruh zaman. Kedamaian itu tidak akan pernah rusak.
+
+Kedamaian telah diturunkan pada malam Lailatulqadar. Akan tetapi, kitalah yang melaksanakannya atau tidak melaksanakannya.
+
+Jika kita melaksanakannya, kedamaian Lailatulqadar akan meluas ke seluruh zaman. Namun, jika kita menerima pedoman itu tetapi menonaktifkan fungsinya, kedamaian memang telah turun pada malam Lailatulqadar, tetapi kitalah yang tidak mau mengambil manfaat darinya.
+
+Sepatutnya kita menghabiskan malam Lailatulqadar dalam penghambaan yang tulus kepada Allah.
+
+Jika kita menghabiskan malam tersebut dengan beribadah kepada Allah sebagaimana mestinya, berarti kita telah menghidupkan kembali waktu ketika sesuatu yang dicintai Allah diturunkan, yaitu Al-Qur’an, pedoman yang menjelaskan kepada kita kemurnian penghambaan kepada Allah Yang Mahabenar.
+
+Dengan demikian, perayaan kita terhadap Lailatulqadar merupakan kegembiraan kita atas malam tersebut dan atas apa yang diturunkan di dalamnya.
+
+Kita tidak akan benar-benar bergembira atas apa yang diturunkan pada malam itu kecuali jika pengaruhnya telah memancar pada jiwa kita dalam bentuk kejernihan, dan pada perilaku kita dalam bentuk ketundukan serta kerendahan hati.
+
+Pada saat itulah, seakan-akan Allah Yang Mahatinggi berfirman:
+
+“Selama hamba-Ku bergembira atas pedoman-Ku dan memuliakan malam ketika pedoman itu mulai diturunkan, tidak ada balasan baginya di sisi-Ku selain bahwa Aku mengampuninya.”
+
+### Page_id 75
+
+### Menentukan Malam Lailatulqadar di Bulan Ramadan
+
+Selanjutnya, kita sampai kepada pembahasan mengenai penentuan malam tersebut.
+
+Allah Yang Mahatinggi berfirman:
+
+“Sesungguhnya Kami menurunkannya pada malam Lailatulqadar.”
+
+Al-Qur’an diturunkan pada malam Lailatulqadar.
+
+Dalam ayat yang lain Allah berfirman:
+
+“Bulan Ramadan adalah (bulan) yang di dalamnya diturunkan Al-Qur’an.”
+
+Dengan demikian, Al-Qur’an diturunkan pada bulan Ramadan, tetapi juga diturunkan di luar bulan Ramadan.
+
+Artinya, awal penurunan atau awal dimulainya pelaksanaan tugas Al-Qur’an di alam semesta terjadi pada bulan Ramadan.
+
+Namun, Lailatulqadar berputar di dalam rentang waktu. Artinya, malam tersebut telah melewati setiap hari dalam perjalanan waktu.
+
+Perbedaan antara tahun kamariah dan tahun syamsiah adalah sekitar sebelas hari. Perbedaan ini menyebabkan Ramadan terkadang datang pada musim dingin, musim panas, musim gugur, dan musim semi.
+
+Dengan demikian, Ramadan bergerak melalui seluruh hari dan musim dalam satu tahun.
+
+Jika kita memperhitungkan perbedaan tersebut dalam rentang waktu yang panjang, kita akan mendapati bahwa sejak awal penciptaan hingga sekarang, Lailatulqadar setidaknya pernah bertepatan satu kali dengan setiap hari dalam kalender tahunan.
+
+Lailatulqadar berputar di dunia sehingga mencakup setiap hari di dalamnya, dan dengan demikian mencakup seluruh rentang waktu.
+
+Bagi kita, Lailatulqadar berada di bulan Ramadan. Namun, jika dilihat berdasarkan perhitungan waktu, malam tersebut berputar melalui setiap hari dalam tahun.
+
+Adapun orang yang mengatakan, “Carilah Lailatulqadar pada sepuluh malam terakhir,” atau “pada malam-malam ganjil dari sepuluh malam terakhir Ramadan,” jika ia menyebutkan sesuatu yang bergantung pada jumlah hari kedua puluh, tentu akan muncul perbedaan.
+
+Sebab, Ramadan terkadang berlangsung selama tiga puluh hari dan terkadang dua puluh sembilan hari.
+
+Ketika Ramadan berlangsung selama dua puluh sembilan hari dan kita mencari Lailatulqadar pada sepuluh malam terakhir, pencarian itu dimulai dari malam kedua puluh. Dengan demikian, malam-malam ganjilnya adalah malam kedua puluh satu, dua puluh tiga, dua puluh lima, dan seterusnya.
+
+Namun, jika Ramadan berlangsung selama tiga puluh hari, sepuluh malam terakhir dimulai pada malam kedua puluh satu. Dengan demikian, kita mencarinya pada malam kedua puluh satu, dua puluh tiga, dua puluh lima, dan seterusnya.
+
+Di sini muncul sebuah pertanyaan: ketika kita berada pada tanggal dua puluh Ramadan, bagaimana kita mengetahui ...
+
+**[Kalimat berlanjut pada page_id 76.]**
+
+## Catatan penerjemah dan verifikasi tambahan
+
+1. Riwayat tentang seorang laki-laki yang beribadah atau berjihad selama seribu tahun dan kegelisahan Nabi ﷺ mengenai singkatnya umur umat beliau belum diverifikasi. Jangan menyebutnya sebagai hadis sahih sebelum ditemukan sumber dan redaksinya.
+2. Pernyataan bahwa setiap hukum alam memiliki jenis malaikat yang menjalankan tugasnya merupakan penjelasan teologis pengarang. Perlu dibedakan antara teks Al-Qur’an yang menyebut malaikat pengatur urusan dan rincian pembagian tugas yang disampaikan pengarang.
+3. Kutipan `فالمدبرات أمرا` merujuk pada QS. An-Nazi‘at [79]: 5.
+4. Kutipan `تنزل الملائكة والروح فيها` dan `سلام هي حتى مطلع الفجر` merujuk pada QS. Al-Qadr [97]: 4–5.
+5. Ucapan yang dinisbatkan kepada Allah pada akhir page_id 74 merupakan gaya penjelasan retoris pengarang, bukan kutipan ayat atau hadis. Jangan mencetaknya seolah-olah firman Allah secara harfiah.
+6. Kutipan `شهر رمضان الذي أنزل فيه القرآن` merujuk pada QS. Al-Baqarah [2]: 185.
+7. Pernyataan bahwa Lailatulqadar telah bertepatan dengan setiap hari kalender sejak awal penciptaan merupakan konstruksi argumentasi pengarang berdasarkan pergeseran kalender kamariah. Perlu diperiksa secara matematis dan tidak boleh diperlakukan sebagai penentuan tanggal Lailatulqadar.
+8. Pembahasan sepuluh malam terakhir dan malam ganjil pada page_id 75 masih berupa pengantar argumen. Jangan menyimpulkan posisi fikih pengarang sebelum membaca kelanjutannya.
