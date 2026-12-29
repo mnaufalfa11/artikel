@@ -604,78 +604,87 @@ Karena agama turut mengatur gerak kehidupan melalui perintah dan larangan, sedan
 
 ## Page_id 57
 
-**النص العربي**
+**يبدأون يتناسون شيئا مما أمر به الله.. ومع مرور الوقت يزداد هذا التناسي والتراخي فيما طلبه الله من خلقه.**
 
-يبدأون يتناسون شيئا مما أمر به الله ومع مرور الوقت يزداد هذا التناسى والتراخي فيما طلبه الله من خلقه..فيرسل الله ﷾ رسولا إليهم ليذكرهم بأن الرسل في الاصل لم تأت..لكى تبدأ الرسالة أو تبدأ نقل تعاليم الله الى خلقه..لان الله ﷾ قد أعطاهم المنهج مع الخلق..ولو ظلوا محافظين على الدين كما أنزله الله..ما احتاج البشر الى الرسل..ولكن يأتي رسول ليذكر..ثم ينسى الناس..وتمر فترة من الوقت يتركون فيها دين الله..فيأتي رسول آخر ليذكر..وهكذا..بل انه في بعض الازمان يبعث الله أكثر من رسول واحد في نفس الوقت..مثلما حدث مع ابراهيم ولوط..فقد أرسلا
-في وقت واحد..وقد يأتي الرسول الى بيئة محتاجة للتذكير بمنهج الله..ولا يأتي رسول الى قوم آخرين يعيشون في نفس الزمن..ولكن في بقعة أخرى ويبعون منهج الله أتباعا سليما..اذن فالديانات كلها..انما تهدف الى بقاء المنهج الالهي الذي صاحب الانسان الاول..حتى ينظم حركته في الارض..وتأتي الرسل تذكر من نسى أو انحرف..أو خالف هذا المنهج من ذرية آدم..وذلك نظرا لان المنهج يتطلب سلوكا يتعارض مع شهوات النفس وتحدث الغفلة والنسيان والانحراف.
-وقد عبر الرسول ﵊ عن ذلك بالنومة..وهي الغفلة عن المنهج أو تعاليم الدين..فقال ينام الرجل النومة فتقبض الامانة من قلبه..فيظل أثرها مثل أثر الوكت وهو الحرق البسيط..ومعنى ذلك أن
+Mereka mulai melupakan sebagian dari apa yang diperintahkan Allah. Seiring berjalannya waktu, kelalaian dan kelonggaran mereka terhadap apa yang diminta Allah dari makhluk-Nya semakin bertambah.
 
-**Terjemahan Indonesia**
+**فيرسل الله ﷾ رسولا إليهم ليذكرهم.. بأن الرسل في الأصل لم تأت لكي تبدأ الرسالة أو تبدأ نقل تعاليم الله إلى خلقه.**
 
-... melupakan sebagian dari apa yang diperintahkan Allah.
+Kemudian Allah mengutus seorang rasul kepada mereka untuk mengingatkan. Pada dasarnya, para rasul tidak datang untuk memulai risalah atau memulai penyampaian ajaran Allah kepada makhluk-Nya.
 
-Seiring berjalannya waktu, kelalaian dan kelonggaran mereka terhadap apa yang diminta Allah dari makhluk-Nya semakin bertambah.
+**لأن الله ﷾ قد أعطاهم المنهج مع الخلق.. ولو ظلوا محافظين على الدين كما أنزله الله.. ما احتاج البشر إلى الرسل.**
 
-Kemudian Allah Yang Mahatinggi mengutus seorang rasul kepada mereka untuk mengingatkan.
+Sebab, Allah telah memberikan pedoman hidup kepada manusia sejak awal penciptaannya. Seandainya manusia terus menjaga agama sebagaimana diturunkan Allah, mereka tidak akan membutuhkan para rasul.
 
-Pada dasarnya, para rasul tidak datang untuk memulai risalah atau memulai penyampaian ajaran Allah kepada makhluk-Nya, karena Allah telah memberikan pedoman hidup kepada manusia sejak awal penciptaannya.
-
-Seandainya manusia terus menjaga agama sebagaimana diturunkan Allah, mereka tidak akan membutuhkan para rasul.
+**ولكن يأتي رسول ليذكر.. ثم ينسى الناس.. وتمر فترة من الوقت يتركون فيها دين الله.. فيأتي رسول آخر ليذكر.. وهكذا.**
 
 Akan tetapi, seorang rasul datang untuk mengingatkan. Kemudian manusia kembali lupa. Berlalu suatu masa ketika mereka meninggalkan agama Allah, lalu datang rasul yang lain untuk mengingatkan mereka. Demikianlah seterusnya.
 
+**بل إنه في بعض الأزمان يبعث الله أكثر من رسول واحد في نفس الوقت.. مثلما حدث مع إبراهيم ولوط.. فقد أرسلا في وقت واحد.**
+
 Bahkan, pada sebagian masa Allah mengutus lebih dari seorang rasul pada waktu yang sama, sebagaimana yang terjadi pada Ibrahim dan Luth. Keduanya diutus pada masa yang sama.
+
+**وقد يأتي الرسول إلى بيئة محتاجة للتذكير بمنهج الله.. ولا يأتي رسول إلى قوم آخرين يعيشون في نفس الزمن ولكن في بقعة أخرى ويتبعون منهج الله اتباعا سليما.**
 
 Terkadang seorang rasul diutus kepada suatu lingkungan yang membutuhkan peringatan tentang pedoman Allah, sementara tidak diutus rasul kepada kaum lain yang hidup pada masa yang sama, tetapi berada di wilayah yang berbeda dan tetap menjalankan pedoman Allah dengan baik.
 
+**إذن فالديانات كلها إنما تهدف إلى بقاء المنهج الإلهي الذي صاحب الإنسان الأول.. حتى ينظم حركته في الأرض.**
+
 Dengan demikian, seluruh agama bertujuan menjaga pedoman ilahi yang telah menyertai manusia pertama, agar pedoman tersebut mengatur kehidupan manusia di bumi.
+
+**وتأتي الرسل تذكر من نسي أو انحرف أو خالف هذا المنهج من ذرية آدم.. وذلك نظرا لأن المنهج يتطلب سلوكا يتعارض مع شهوات النفس.. وتحدث الغفلة والنسيان والانحراف.**
 
 Para rasul datang untuk mengingatkan orang-orang dari keturunan Adam yang lupa, menyimpang, atau melanggar pedoman tersebut. Hal ini terjadi karena pedoman itu menuntut perilaku yang terkadang bertentangan dengan hawa nafsu manusia, sehingga timbullah kelalaian, lupa, dan penyimpangan.
 
-Rasulullah ﷺ menggambarkan keadaan tersebut dengan istilah “tidur”, yaitu kelalaian terhadap pedoman atau ajaran agama.
+**وقد عبر الرسول ﷺ عن ذلك بالنومة.. وهي الغفلة عن المنهج أو تعاليم الدين.. فقال: ينام الرجل النومة فتقبض الأمانة من قلبه.. فيظل أثرها مثل أثر الوكت..**
 
-Beliau bersabda:
+Rasulullah ﷺ menggambarkan keadaan tersebut dengan istilah “tidur”, yaitu kelalaian terhadap pedoman atau ajaran agama. Beliau bersabda, “Seseorang tidur sejenak, lalu amanah dicabut dari hatinya. Bekasnya tetap ada seperti bekas luka bakar ringan ...”
 
-“Seseorang tidur sejenak, lalu amanah dicabut dari hatinya. Bekasnya tetap ada seperti bekas luka bakar ringan ...”
+**ومعنى ذلك أن...**
 
-**[Kutipan hadis berlanjut pada page_id 58.]**
+Maksudnya adalah bahwa ...
 
 ---
 
 ## Page_id 58
 
-**النص العربي**
-
-الرجل يغفل عن دينه..فتقبض الامانة من قلبه..أي اشعاع الايمان..فيظل أثرها مثل أثر الوكت..ثم ينام النومة أي يغفل مرة أخرى..فيظل أثرها من أثر المجل - وهو ما يحدث عندما تضع جمرة مشتعلة على يدك - كجمر دحرجته على رجلك فنفط فتراه منتبرا وليس به شئ..هذه هي كيفية دخول الغفلة الى النفس البشرية..ينام عن هذا قليلا..ويغفل عن هذا قليلا..وفي حديث آخر تعرض الفتن على القلوب كالحصير عودا عودا..أي
-بطريقة نسج الحصير العود الاول ثم الثاني ثم الثالث..فأيما قلب أشربها نكتت فيه نكتة..سوداء..وأيما قلب أنكرها نكتت فيه نكتة بيضاء..حتى تكون على قلبين..على أبيض مثل الصفا.
-لا تضره فتنة ما دامت السموات والارض..والاخر أسود مرباد..لا يعرف معروفا ولا ينكر منكرا..وذلك هو الراني..الذي قال فيه الله ﷾ (كلا بل ران على قلوبهم) أي انتهت صلتهم بالله بغفلتهم الكاملة عن أحكام الدين.
-اذن مواكب الرسل كلها جاءت لكي تذكر بالعهد الاول الذي أعطى لادم والذي عبر الله ﷾ عنه بقوله (فأما يأتينكم منى هدى) ..لكن الغفلة تطرأ على القلب..ومن رحمة الله يرسل رسولا يذكر الناس بالمنهج..لكل زمان وكل مكان وسيدنا محمد ﵊..جاء على فترة من الرسل..تلاحظ ان رسالته ﷺ لم تكن لقوم معينين..ولا لجنس بشرى معين خلافا للرسل السابقين..فيقول الله ﷾ لنبيه..
-
-**Terjemahan Indonesia**
+**الرجل يغفل عن دينه.. فتقبض الأمانة من قلبه.. أي إشعاع الإيمان.. فيظل أثرها مثل أثر الوكت.**
 
 Ketika seseorang lalai terhadap agamanya, amanah dicabut dari hatinya, yaitu cahaya keimanan. Bekasnya tetap ada seperti bekas luka bakar ringan.
 
+**ثم ينام النومة.. أي يغفل مرة أخرى.. فيظل أثرها من أثر المجل.. وهو ما يحدث عندما تضع جمرة مشتعلة على يدك.. كجمر دحرجته على رجلك فنفط.. فتراه منتبرا وليس به شيء.**
+
 Kemudian ia tidur lagi, yakni kembali lalai. Bekasnya menjadi seperti bekas luka bakar yang lebih dalam, sebagaimana ketika bara api diletakkan di tangan atau digelindingkan di atas kaki, lalu kulit melepuh dan tampak menonjol, meskipun tidak ada luka terbuka.
+
+**هذه هي كيفية دخول الغفلة إلى النفس البشرية.. ينام عن هذا قليلا.. ويغفل عن هذا قليلا.**
 
 Demikianlah cara kelalaian memasuki jiwa manusia. Seseorang tertidur dan lalai sedikit demi sedikit, kemudian kembali lalai pada perkara yang lain.
 
+**وفي حديث آخر تعرض الفتن على القلوب كالحصير عودا عودا.. أي بطريقة نسج الحصير.. العود الأول ثم الثاني ثم الثالث.**
+
 Dalam hadis yang lain disebutkan bahwa berbagai fitnah ditampakkan kepada hati seperti anyaman tikar, helai demi helai. Maksudnya, sebagaimana tikar dianyam dengan memasukkan helai pertama, kemudian helai kedua, lalu helai ketiga.
 
-Hati mana pun yang menerima fitnah itu akan diberi satu titik hitam. Adapun hati yang mengingkarinya akan diberi satu titik putih. Hingga akhirnya hati manusia terbagi menjadi dua macam.
+**فأيما قلب أشربها نكتت فيه نكتة سوداء.. وأيما قلب أنكرها نكتت فيه نكتة بيضاء.**
 
-Pertama, hati yang putih seperti batu yang licin. Fitnah tidak akan membahayakannya selama langit dan bumi masih ada.
+Hati mana pun yang menerima fitnah itu akan diberi satu titik hitam. Adapun hati yang mengingkarinya akan diberi satu titik putih.
 
-Kedua, hati yang hitam keabu-abuan, yang tidak lagi mengenali perkara yang baik dan tidak mengingkari perkara yang mungkar. Itulah hati yang tertutup oleh karat, sebagaimana disebutkan dalam firman Allah Yang Mahatinggi:
+**حتى تكون على قلبين.. على أبيض مثل الصفا.. لا تضره فتنة ما دامت السماوات والأرض.. والآخر أسود مربادا.. لا يعرف معروفا ولا ينكر منكرا.**
 
-“Sekali-kali tidak! Bahkan, apa yang mereka kerjakan itu telah menutupi hati mereka.”
+Hingga akhirnya hati manusia terbagi menjadi dua macam. Pertama, hati yang putih seperti batu yang licin. Fitnah tidak akan membahayakannya selama langit dan bumi masih ada. Kedua, hati yang hitam keabu-abuan, yang tidak lagi mengenali perkara yang baik dan tidak mengingkari perkara yang mungkar.
 
-Artinya, hubungan mereka dengan Allah telah berakhir akibat kelalaian mereka yang menyeluruh terhadap hukum-hukum agama.
+**وذلك هو الران.. الذي قال فيه الله ﷾: ﴿كَلَّا بَلْ رَانَ عَلَى قُلُوبِهِمْ﴾.. أي انتهت صلتهم بالله بغفلتهم الكاملة عن أحكام الدين.**
 
-Dengan demikian, seluruh rangkaian pengutusan para rasul datang untuk mengingatkan manusia tentang perjanjian pertama yang diberikan kepada Adam, yang diungkapkan Allah melalui firman-Nya:
+Itulah hati yang tertutup oleh karat, sebagaimana disebutkan dalam firman Allah, “Sekali-kali tidak! Bahkan, apa yang mereka kerjakan itu telah menutupi hati mereka.” Artinya, hubungan mereka dengan Allah telah berakhir akibat kelalaian mereka yang menyeluruh terhadap hukum-hukum agama.
 
-“Jika benar-benar datang petunjuk-Ku kepadamu ...”
+**إذن مواكب الرسل كلها جاءت لكي تذكر بالعهد الأول الذي أعطي لآدم.. والذي عبر الله ﷾ عنه بقوله: ﴿فَإِمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى﴾.**
+
+Dengan demikian, seluruh rangkaian pengutusan para rasul datang untuk mengingatkan manusia tentang perjanjian pertama yang diberikan kepada Adam, yang diungkapkan Allah melalui firman-Nya, “Jika benar-benar datang petunjuk-Ku kepadamu ...”
+
+**لكن الغفلة تطرأ على القلب.. ومن رحمة الله يرسل رسولا يذكر الناس بالمنهج.. لكل زمان وكل مكان.**
 
 Akan tetapi, kelalaian dapat muncul dalam hati manusia. Karena rahmat-Nya, Allah mengutus seorang rasul untuk mengingatkan manusia kepada pedoman hidup, pada setiap zaman dan tempat.
+
+**وسيدنا محمد ﷺ جاء على فترة من الرسل.. تلاحظ أن رسالته ﷺ لم تكن لقوم معينين.. ولا لجنس بشري معين خلافا للرسل السابقين.**
 
 Junjungan kita Muhammad ﷺ diutus pada masa terputusnya pengutusan para rasul. Kita memperhatikan bahwa risalah beliau tidak ditujukan kepada kaum tertentu dan tidak pula kepada bangsa manusia tertentu, berbeda dengan para rasul sebelumnya.
 
@@ -683,82 +692,101 @@ Junjungan kita Muhammad ﷺ diutus pada masa terputusnya pengutusan para rasul. 
 
 ## Page_id 59
 
-**النص العربي**
+**فيقول الله ﷾ لنبيه: ﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ﴾.. ثم يقول الله: ﴿لِلنَّاسِ كَافَّةً﴾.**
 
-(وما أرسلناك الا رحمة للعالمين) ثم يقول الله (للناس كافة) ..رسالة النبي ﷺ أخذت هنا عمومية..عمومية المكان..ثم يقول الله ﷾ خاتم النبيين..اذن أخذت الرسالة هنا عمومية الزمان
-أيضا..أخذت عمومية للزمان والمكان..ولذلك يجب أن يأتي التشريع لكل زمان..وكل مكان..ولكن لماذا جاءت الرسالة..رسالة النبي ﷺ..لها عمومية المكان..وعمومية الزمان..هذا أيضا من اعجاز القرآن..ذلك أن الله ﷾ في علمه ان آفات البشرية كلها ستصبح آفات واحدة..ذلك ان العالم كلما تقدم وازداد اتصاله..توحدت الافات التي يشكو منها..فقبل رسالة محمد ﷺ..كان هناك انعزال في الدنيا..لا توجد اتصالات بين المجتمعات البشرية..وكان كل مجتمع بشري يعيش وينتهى..دون أن يدرى مجتمع بشري آخر في مكان بعيد عنه..ذلك أن الاتصالات بين المجتمعات البشرية المختلفة..كانت شبه معدومة لبعد المسافة..وضعف وسائل المواصلات أو انعدامها..وعدم تقدم العلم الذي يمكن البشر من الاتصالات ببعضهم البعض في أوقات قصيرة..ومن هنا كان لكل مجتمع آفاته الخاصة..وأمراضه..وانحرافاته..وغفلته عن الدين..وكانت الرسل تأتى الى هذه المجتمعات.
-لتذكر بمنهج الله ولكنها كانت ترسل الى مجتمع بعينه كعاد وثمود وآل لوط وغيرهم..بل كما قلت في أحيان كان يرسل الله ﷾ أكثر من رسول في نفس الوقت..هذا ليعالج آفات مجتمع..وهذا ليعالج مجتمعا آخر..كما حدث مع لوط وابراهيم مثلا..
+Allah berfirman kepada Nabi-Nya, “Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.” Kemudian Allah berfirman, “Untuk seluruh manusia.”
 
-**Terjemahan Indonesia**
-
-Allah berfirman kepada Nabi-Nya:
-
-“Dan Kami tidak mengutus engkau (Muhammad) melainkan untuk (menjadi) rahmat bagi seluruh alam.”
-
-Kemudian Allah berfirman:
-
-“Untuk seluruh manusia.”
+**رسالة النبي ﷺ أخذت هنا عمومية.. عمومية المكان.**
 
 Dengan demikian, risalah Nabi ﷺ memiliki sifat universal dari segi tempat.
 
-Kemudian Allah menyatakan bahwa beliau adalah penutup para nabi. Artinya, risalah tersebut juga memiliki sifat universal dari segi waktu.
+**ثم يقول الله ﷾ خاتم النبيين.. إذن أخذت الرسالة هنا عمومية الزمان أيضا.. أخذت عمومية للزمان والمكان.**
 
-Jadi, risalah itu mencakup seluruh tempat dan seluruh zaman. Karena itu, syariat harus hadir untuk setiap zaman dan setiap tempat.
+Kemudian Allah menyatakan bahwa beliau adalah penutup para nabi. Artinya, risalah tersebut juga memiliki sifat universal dari segi waktu. Jadi, risalah itu mencakup seluruh tempat dan seluruh zaman.
 
-Namun, mengapa risalah Nabi ﷺ memiliki cakupan tempat dan waktu yang universal?
+**ولذلك يجب أن يأتي التشريع لكل زمان.. وكل مكان.**
 
-Hal ini juga merupakan salah satu kemukjizatan Al-Qur’an.
+Karena itu, syariat harus hadir untuk setiap zaman dan setiap tempat.
 
-Allah Yang Mahatinggi mengetahui bahwa seluruh penyakit dan persoalan umat manusia pada akhirnya akan menjadi persoalan yang sama.
+**ولكن لماذا جاءت الرسالة.. رسالة النبي ﷺ.. لها عمومية المكان وعمومية الزمان؟ هذا أيضا من إعجاز القرآن.**
 
-Semakin maju dunia dan semakin erat hubungan antarmanusia, semakin serupa pula berbagai persoalan yang mereka hadapi.
+Namun, mengapa risalah Nabi ﷺ memiliki cakupan tempat dan waktu yang universal? Hal ini juga merupakan salah satu kemukjizatan Al-Qur’an.
+
+**ذلك أن الله ﷾ في علمه أن آفات البشرية كلها ستصبح آفات واحدة.. ذلك أن العالم كلما تقدم وازداد اتصاله.. توحدت الآفات التي يشكو منها.**
+
+Allah mengetahui bahwa seluruh penyakit dan persoalan umat manusia pada akhirnya akan menjadi persoalan yang sama. Semakin maju dunia dan semakin erat hubungan antarmanusia, semakin serupa pula berbagai persoalan yang mereka hadapi.
+
+**فقبل رسالة محمد ﷺ.. كان هناك انعزال في الدنيا.. لا توجد اتصالات بين المجتمعات البشرية.**
 
 Sebelum risalah Muhammad ﷺ, dunia masih terpisah-pisah. Belum ada hubungan yang kuat antara masyarakat manusia yang satu dan masyarakat lainnya.
 
-Setiap masyarakat hidup dan berakhir tanpa mengetahui keadaan masyarakat lain yang berada jauh darinya. Hubungan antarmasyarakat yang berbeda hampir tidak ada karena jarak yang jauh, sarana transportasi yang lemah atau bahkan tidak tersedia, serta ilmu pengetahuan yang belum berkembang sehingga manusia dapat saling berhubungan dalam waktu singkat.
+**وكان كل مجتمع بشري يعيش وينتهي.. دون أن يدري مجتمع بشري آخر في مكان بعيد عنه.**
 
-Karena itu, setiap masyarakat memiliki persoalan, penyakit, penyimpangan, dan kelalaian terhadap agama yang khas bagi mereka sendiri.
+Setiap masyarakat hidup dan berakhir tanpa mengetahui keadaan masyarakat lain yang berada jauh darinya.
 
-Para rasul datang kepada masyarakat-masyarakat tersebut untuk mengingatkan mereka kepada pedoman Allah. Akan tetapi, setiap rasul diutus kepada masyarakat tertentu, seperti kaum ‘Ad, Tsamud, kaum Luth, dan yang lainnya.
+**ذلك أن الاتصالات بين المجتمعات البشرية المختلفة كانت شبه معدومة.. لبعد المسافة وضعف وسائل المواصلات أو انعدامها.. وعدم تقدم العلم الذي يمكن البشر من الاتصالات ببعضهم البعض في أوقات قصيرة.**
 
-Bahkan, sebagaimana telah saya katakan, terkadang Allah Yang Mahatinggi mengutus lebih dari seorang rasul pada waktu yang sama. Seorang rasul diutus untuk menangani persoalan suatu masyarakat, sedangkan rasul yang lain menangani masyarakat yang berbeda, sebagaimana yang terjadi pada Luth dan Ibrahim.
+Hubungan antarmasyarakat yang berbeda hampir tidak ada karena jarak yang jauh, sarana transportasi yang lemah atau bahkan tidak tersedia, serta ilmu pengetahuan yang belum berkembang sehingga manusia dapat saling berhubungan dalam waktu singkat.
+
+**ومن هنا كان لكل مجتمع آفاته الخاصة.. وأمراضه.. وانحرافاته.. وغفلته عن الدين.. وكانت الرسل تأتي إلى هذه المجتمعات لتذكر بمنهج الله.**
+
+Karena itu, setiap masyarakat memiliki persoalan, penyakit, penyimpangan, dan kelalaian terhadap agama yang khas bagi mereka sendiri. Para rasul datang kepada masyarakat-masyarakat tersebut untuk mengingatkan mereka kepada pedoman Allah.
+
+**ولكنها كانت ترسل إلى مجتمع بعينه كعاد وثمود وآل لوط وغيرهم.**
+
+Akan tetapi, setiap rasul diutus kepada masyarakat tertentu, seperti kaum ‘Ad, Tsamud, kaum Luth, dan yang lainnya.
+
+**بل كما قلت في أحيان كان يرسل الله ﷾ أكثر من رسول في نفس الوقت.. هذا ليعالج آفات مجتمع.. وهذا ليعالج مجتمعا آخر.. كما حدث مع لوط وإبراهيم مثلا.**
+
+Bahkan, sebagaimana telah saya katakan, terkadang Allah mengutus lebih dari seorang rasul pada waktu yang sama. Seorang rasul diutus untuk menangani persoalan suatu masyarakat, sedangkan rasul yang lain menangani masyarakat yang berbeda, sebagaimana yang terjadi pada Luth dan Ibrahim.
 
 ---
 
 ## Page_id 60
 
-**النص العربي**
-
-كان هناك انعزال ... وكان هذا الانعزال يجعل الداءات مختلفة..ويتم ارسال الرسل الى كل مجتمع لتذكير أهله..ولكن الان وبعد أن التقى العالم وارتقى..توحدت الداءات..أو أصبحت كلها حول دائرة واحدة ... يحدث شئ في أمريكا فيصبح عندك بعد ساعة واحدة..تكاد تكون هناك وحدة الافات في العالم كله..آفة البشرية واحدة في البلاد المتقدمة..وفي البلاد غير المتقدمة..لانه حدث النقاء بشري..وعندما يحدث الحادث يعرفه العالم كله بعد دقائق..ما دامت الافات قد توحدت نتيجة للاتصال البشري الكبير الذي تم..فلابد من وحدة المعالجة..وهكذا انبأنا الله ﷾ في القرآن الكريم منذ وقت نزوله..ان العالم سيتقدم ليصبح وحدة واحدة..وان الافات في العالم تكاد نتوحد نتيجة الاتصال السريع بين أجزائه..ولذلك لابد من وحدة المعالجة..فأرسل هذا الدين رحمة للعالمين..وهذا معنى كلمة رحمة للعالمين..أي للعالم كله الذي يستوحد داءاته وآفاته..ولابد أن يكون المعالج واحد يشمل الجميع.
-وما دام رسول الله ﷺ خاتم النبيين..فمعنى ذلك أن الدين الذي سيأتي به سيعالج آفات العالم..وانه سيكون رحمة للعالمين في كل زمن حتى تقوم الساعة..معنى الشفاء ومعنى الرحمة ومعنى هذه الاية الكريمة..انه لا توجد قضية في العالم تمس حياة البشرية..الا وموجودة في منهج الله ما يعالج
-
-**Terjemahan Indonesia**
+**كان هناك انعزال.. وكان هذا الانعزال يجعل الداءات مختلفة.. ويتم إرسال الرسل إلى كل مجتمع لتذكير أهله.**
 
 Pada masa itu terdapat keterpisahan antarmasyarakat. Keterpisahan tersebut menyebabkan persoalan yang mereka hadapi berbeda-beda, sehingga para rasul diutus kepada setiap masyarakat untuk mengingatkan penduduknya.
 
+**ولكن الآن وبعد أن التقى العالم وارتقى.. توحدت الداءات.. أو أصبحت كلها حول دائرة واحدة.**
+
 Akan tetapi, sekarang, setelah dunia saling terhubung dan mengalami kemajuan, berbagai persoalan manusia menjadi serupa atau bahkan berkisar pada satu lingkup persoalan yang sama.
+
+**يحدث شيء في أمريكا فيصبح عندك بعد ساعة واحدة.. تكاد تكون هناك وحدة الآفات في العالم كله.**
 
 Sesuatu terjadi di Amerika, lalu satu jam kemudian engkau sudah mengetahuinya. Hampir terjadi keseragaman persoalan di seluruh dunia.
 
-Persoalan manusia di negara maju dan negara yang belum maju menjadi serupa, karena hubungan antarmanusia semakin erat. Ketika suatu peristiwa terjadi, seluruh dunia mengetahuinya hanya dalam beberapa menit.
+**آفة البشرية واحدة في البلاد المتقدمة وفي البلاد غير المتقدمة.. لأنه حدث الترابط البشري.**
+
+Persoalan manusia di negara maju dan negara yang belum maju menjadi serupa, karena hubungan antarmanusia semakin erat.
+
+**وعندما يحدث الحادث يعرفه العالم كله بعد دقائق.**
+
+Ketika suatu peristiwa terjadi, seluruh dunia mengetahuinya hanya dalam beberapa menit.
+
+**ما دامت الآفات قد توحدت نتيجة للاتصال البشري الكبير الذي تم.. فلا بد من وحدة المعالجة.**
 
 Selama berbagai persoalan manusia menjadi serupa sebagai akibat dari hubungan antarmanusia yang semakin luas, tentu diperlukan satu pedoman penyelesaian yang menyeluruh.
 
-Demikianlah Allah Yang Mahatinggi telah memberitahukan kepada kita di dalam Al-Qur’an sejak masa turunnya bahwa dunia akan berkembang hingga menjadi satu kesatuan, dan bahwa berbagai persoalan manusia akan semakin serupa akibat hubungan yang cepat di antara berbagai wilayahnya.
+**وهكذا أنبأنا الله ﷾ في القرآن الكريم منذ وقت نزوله.. أن العالم سيتقدم ليصبح وحدة واحدة.. وأن الآفات في العالم تكاد تتوحد نتيجة الاتصال السريع بين أجزائه.**
 
-Karena itu, diperlukan satu pedoman penyelesaian.
+Demikianlah Allah telah memberitahukan kepada kita di dalam Al-Qur’an sejak masa turunnya bahwa dunia akan berkembang hingga menjadi satu kesatuan, dan bahwa berbagai persoalan manusia akan semakin serupa akibat hubungan yang cepat di antara berbagai wilayahnya.
 
-Maka, agama ini diutus sebagai rahmat bagi seluruh alam.
+**ولذلك لا بد من وحدة المعالجة.. فأرسل هذا الدين رحمة للعالمين.**
+
+Karena itu, diperlukan satu pedoman penyelesaian. Maka, agama ini diutus sebagai rahmat bagi seluruh alam.
+
+**وهذا معنى كلمة رحمة للعالمين.. أي للعالم كله الذي تتوحد داءاته وآفاته.. ولا بد أن يكون المعالج واحدا يشمل الجميع.**
 
 Inilah makna ungkapan “rahmat bagi seluruh alam”: rahmat bagi seluruh dunia yang berbagai persoalannya semakin serupa, sehingga diperlukan satu penanganan yang mencakup semuanya.
 
+**وما دام رسول الله ﷺ خاتم النبيين.. فمعنى ذلك أن الدين الذي سيأتي به سيعالج آفات العالم.. وأنه سيكون رحمة للعالمين في كل زمن حتى تقوم الساعة.**
+
 Selama Rasulullah ﷺ adalah penutup para nabi, hal itu berarti agama yang beliau bawa akan menangani berbagai persoalan dunia. Agama tersebut akan menjadi rahmat bagi seluruh alam pada setiap zaman hingga hari kiamat.
 
+**معنى الشفاء ومعنى الرحمة ومعنى هذه الآية الكريمة.. أنه لا توجد قضية في العالم تمس حياة البشرية.. إلا وموجودة في منهج الله ما يعالج...**
+
 Makna penyembuhan, makna rahmat, dan makna ayat yang mulia ini adalah bahwa tidak ada satu pun persoalan di dunia yang menyentuh kehidupan umat manusia, melainkan di dalam pedoman Allah terdapat sesuatu yang dapat menanganinya ...
-
-**[Kalimat berlanjut pada page_id 61.]**
-
----
 
 ## Page_id 61
 
