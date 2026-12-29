@@ -22,7 +22,7 @@ Konten artikel disimpan sebagai berkas Markdown. Daftar artikel dan metadata dik
 
 - `index.html`: kerangka halaman situs.
 - `style.css`: seluruh gaya tampilan.
-- `app.js`: logika pemuatan artikel, pencarian, navigasi, dan interaksi pembaca.
+- `app.js`: logika pemuatan katalog, navigasi hash, rendering Markdown, daftar isi, dan interaksi pembaca.
 - `articles/index.json`: indeks artikel dan metadata.
 - `articles/`: berkas Markdown artikel keislaman.
 - `docs/`: berkas Markdown tutorial dan aset pendukung.
@@ -93,3 +93,11 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Pembaca kembali ke Beranda melalui menu header untuk menjelajahi daftar artikel dan kategori.
 - Header tetap memuat Beranda, Kategori (dropdown dinamis), dan Tentang.
 - Navigasi artikel sebelumnya/berikutnya tetap dipertahankan.
+
+
+## Hasil audit UI (2026-12-29)
+
+- Audit UI awal dicatat di `docs/audit-ui-2026-12-29.md`.
+- Struktur visual dan keputusan desain saat ini dipertahankan; belum ada perubahan CSS/HTML pada audit ini.
+- Prioritas perbaikan: lebar kolom baca desktop, target sentuh navigasi ponsel, cakupan RTL untuk paragraf/tabel Arab, dan konsolidasi CSS lama setelah baseline visual tersedia.
+- Validasi browser interaktif pada beberapa ukuran layar masih terbuka.
