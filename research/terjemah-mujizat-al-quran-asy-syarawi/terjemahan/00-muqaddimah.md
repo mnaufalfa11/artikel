@@ -108,6 +108,9 @@ Kini saya merasa bangga dapat mempersembahkan buku yang ditulis oleh Yang Mulia 
 
 **Nama penulis pengantar:** Ahmad Zain.
 
+> **Status naskah:** Terjemahan kerja yang diterbitkan untuk dibaca dan ditinjau. Pemenggalan paragraf merupakan rekonstruksi editorial. Naskah belum selesai diverifikasi terhadap edisi cetak; kutipan ayat, hadis, bacaan OCR, dan klaim ilmiah masih dalam proses pemeriksaan.
+
+
 ## Catatan penerjemah dan verifikasi
 
 1. **Atribusi pengantar:** teks berakhir dengan nama أحمد زين. Karena itu, pengantar ini diatribusikan kepada Ahmad Zain, bukan kepada asy-Sya‘rawi. Peran atau jabatan Ahmad Zain belum dapat dipastikan hanya dari halaman ini.
