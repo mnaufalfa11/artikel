@@ -19,8 +19,8 @@
 - [ ] Menetapkan format catatan ayat, hadis, dan kutipan.
 
 ## Tahap 3 — Penerjemahan
-- [ ] مقدمة (page_id 1).
-- [ ] معجزة القرآن (page_id 4).
+- [x] مقدمة (page_id 1–3), diterjemahkan; pengantar ditandatangani Ahmad Zain.
+- [~] معجزة القرآن (page_id 4–21); page_id 4–6 telah diterjemahkan, sisanya masih dikerjakan.
 - [ ] وشهدوا للقرآن وهم كافرون (page_id 22).
 - [ ] آيات الله في الارض (page_id 33).
 - [ ] القرآن والعلم (page_id 36).
