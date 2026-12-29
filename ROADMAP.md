@@ -57,7 +57,7 @@ Roadmap ini mencatat urutan pengembangan yang telah disepakati. Status diperbaru
 **Status: Belum dimulai**
 
 - [ ] Mode terang dan gelap, dengan preferensi yang tersimpan di browser.
-- [x] Pencarian artikel pada sidebar, mencakup judul, deskripsi, tag, kategori, dan koleksi.
+- [ ] Evaluasi kebutuhan pencarian global pada Beranda (sidebar pembaca telah dihapus berdasarkan keputusan desain 2026-12-29).
 - [ ] Bookmark lokal.
 - [ ] Pengaturan ukuran huruf.
 - [ ] Berbagi artikel dengan dukungan salin tautan sebagai alternatif.
@@ -75,7 +75,7 @@ Sebuah tahap baru dinyatakan selesai setelah:
 
 ## Prioritas saat ini
 
-Selesaikan validasi browser Tahap 1 dan Tahap 2 terlebih dahulu. Fondasi Tahap 3 dan pencarian sidebar ternyata sudah ada, sehingga jangan membangunnya ulang; audit dan sempurnakan implementasi yang tersedia setelah validasi dasar lolos. Perbaikan routing dan validasi URL Markdown tercatat pada audit teknis 2026-12-29.
+Selesaikan validasi browser Tahap 1 dan Tahap 2 terlebih dahulu. Fondasi Tahap 3 sudah tersedia sebagian. Sidebar pembaca telah dihapus; navigasi eksplorasi artikel berpusat pada Beranda dan halaman kategori. Perbaikan routing dan validasi URL Markdown tercatat pada audit teknis 2026-12-29.
 
 
 ## Catatan publikasi konten (2026-12-27)
