@@ -896,3 +896,44 @@ a:hover {
 
 .article-footer > div { flex: 1 1 0; min-width: 0; }
 .article-nav-title { overflow-wrap: break-word; }
+
+
+/* Navigasi jenis konten dan daftar isi buku */
+.content-type-index {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.content-type-index a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 58px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color, #e4e8e4);
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--surface, #fff);
+}
+.content-type-index a:hover { border-color: var(--accent, #215d3e); }
+.content-type-index small {
+  color: var(--muted, #68736c);
+  font-size: .85em;
+  font-weight: 500;
+}
+.home-item-type {
+  display: inline-block;
+  margin-right: 10px;
+  color: var(--muted, #68736c);
+  font-size: .78em;
+  font-weight: 600;
+}
+.book-chapter-heading { scroll-margin-top: 90px; }
+@media (max-width: 600px) {
+  .content-type-index { grid-template-columns: 1fr; gap: 8px; }
+  .content-type-index a { min-height: 48px; }
+  .home-item-type { display: block; margin: 0 0 3px; }
+}
