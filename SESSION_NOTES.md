@@ -565,3 +565,12 @@ Pengguna mengirim screenshot ponsel yang memperlihatkan kartu Sebelumnya dan Sel
 - Status: draf terjemahan selesai, verifikasi dan penyuntingan belum selesai.
 - Langkah berikutnya: audit semua ayat dan terjemahannya; takhrij hadis/nukilan; verifikasi klaim ilmiah dan sejarah; periksa redaksi OCR dan bibliografi; lalu penyuntingan akhir.
 - Pembedaan wajib: proyek ini menerjemahkan معجزة القرآن, bukan معجزات الرسول.
+
+
+## 2027-01-01 — Hirarki jenis konten diterapkan
+
+- Katalog publik sekarang memakai `items` dan tipe `article`, `book`, serta `manuscript`.
+- Enam entri bagian terjemahan معجزة القرآن telah digabung menjadi satu item buku dengan enam bagian internal.
+- Navigasi utama menyediakan halaman Artikel, Buku, dan Naskah; kategori tetap dapat mengelompokkan lintas tipe.
+- Belum ada naskah publik yang dimasukkan, sehingga halaman Naskah saat ini kosong.
+- Validasi browser visual/interaktif masih perlu dilakukan setelah GitHub Pages memperbarui deployment.
