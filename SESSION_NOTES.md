@@ -1,3 +1,14 @@
+## Sesi 2027-01-01 — Implementasi kategori jamak
+
+- Repository: `mnaufalfa11/artikel`, branch `main`.
+- Katalog `articles/index.json` telah dimigrasikan dari `category: "Nama"` ke `categories: ["Nama"]` untuk seluruh entri yang sudah ada. Nilai kategori tidak diubah.
+- `app.js` kini menormalkan kategori menjadi array, mengumpulkan semua kategori dari seluruh artikel, menghitung artikel unik per kategori, memfilter artikel berdasarkan setiap kategori, dan menampilkan semua kategori pada metadata pratinjau/pembaca.
+- Metadata lama `category` tetap didukung sebagai fallback.
+- `index.html` menaikkan cache JavaScript ke `app.js?v=8`.
+- Kategori kedua/ketiga belum ditambahkan otomatis karena perlu keputusan editorial berdasarkan isi masing-masing artikel.
+- `section` masih merupakan pengelompokan tunggal warisan; model koleksi jamak dan hierarki buku/terjemahan belum diimplementasikan pada perubahan ini.
+- Validasi statis dilakukan setelah commit: JSON, sintaks JavaScript, konsistensi metadata, filter kategori, dan referensi file. Pengujian browser visual tetap perlu dilakukan.
+
 ## Tambahan lanjutan — 2026-12-27
 
 - Pencarian frasa persis «بقية عن عمر بن هارون», «بقية حدثنا عمر بن هارون», «بقية حدثني عمر بن هارون», dan «بقية عمر بن هارون» tidak menemukan halaman cocok pada korpus Shamela yang tersedia.
