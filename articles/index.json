@@ -18,7 +18,9 @@
       "description": "Membahas alasan font berkualitas bisa dibagikan gratis, mulai dari pendanaan perusahaan teknologi dan strategi freemium hingga portofolio desainer serta gerakan open source.",
       "section": "Umum",
       "categories": [
-        "Tipografi"
+        "Tipografi",
+        "Desain Digital",
+        "Open Source"
       ]
     },
     {
@@ -36,7 +38,9 @@
       "description": "Pengantar kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi, disajikan dalam paragraf Arab yang diikuti terjemahan Indonesia.",
       "section": "Keislaman",
       "categories": [
-        "Terjemahan"
+        "Terjemahan",
+        "Al-Qur’an",
+        "Mukjizat Al-Qur’an"
       ]
     },
     {
@@ -54,7 +58,10 @@
       "description": "Bagian pertama معجزة القرآن, page_id 4–21. Teks Arab disajikan per paragraf pendek dan langsung diikuti terjemahan Indonesia.",
       "section": "Keislaman",
       "categories": [
-        "Terjemahan"
+        "Terjemahan",
+        "Al-Qur’an",
+        "Mukjizat Al-Qur’an",
+        "Kenabian"
       ]
     },
     {
@@ -72,7 +79,10 @@
       "description": "Bagian kedua معجزة القرآن, page_id 22–32, dalam format bacaan Arab dan terjemahan Indonesia berpasangan.",
       "section": "Keislaman",
       "categories": [
-        "Terjemahan"
+        "Terjemahan",
+        "Al-Qur’an",
+        "Keimanan",
+        "Mukjizat Al-Qur’an"
       ]
     },
     {
@@ -90,7 +100,10 @@
       "description": "Bagian ketiga معجزة القرآن, page_id 33–35, membahas sejumlah tanda kekuasaan Allah di bumi.",
       "section": "Keislaman",
       "categories": [
-        "Terjemahan"
+        "Terjemahan",
+        "Al-Qur’an",
+        "Tafsir",
+        "Tanda Kekuasaan Allah"
       ]
     },
     {
@@ -108,7 +121,10 @@
       "description": "Bagian keempat معجزة القرآن, page_id 36–42, tentang hubungan ayat Al-Qur’an, ilmu, dan pengetahuan.",
       "section": "Keislaman",
       "categories": [
-        "Terjemahan"
+        "Terjemahan",
+        "Al-Qur’an",
+        "Ilmu Pengetahuan",
+        "Mukjizat Al-Qur’an"
       ]
     },
     {
@@ -126,7 +142,10 @@
       "description": "Bagian kelima معجزة القرآن, page_id 43–80, mengenai ungkapan Al-Qur’an tentang bumi dan pembahasan pengarang.",
       "section": "Keislaman",
       "categories": [
-        "Terjemahan"
+        "Terjemahan",
+        "Al-Qur’an",
+        "Tafsir",
+        "Ilmu Pengetahuan"
       ]
     },
     {
@@ -145,7 +164,10 @@
       "description": "Kesunahan Idul Fitri, ketentuan takbir, tata cara salat dua rakaat, dan hukum makmum masbuk berdasarkan rujukan fikih mazhab Syafi'i.",
       "section": "Keislaman",
       "categories": [
-        "Fikih"
+        "Fikih",
+        "Ibadah",
+        "Salat",
+        "Hari Raya"
       ]
     },
     {
@@ -164,7 +186,10 @@
       "description": "Kajian sanad dan penilaian ulama terhadap hadis من قام ليلتي العيدين محتسبا لله, beserta pemeriksaan jalur-jalur periwayatan dan sebab kelemahannya.",
       "section": "Keislaman",
       "categories": [
-        "Hadis"
+        "Hadis",
+        "Takhrij Hadis",
+        "Sanad",
+        "Hari Raya"
       ]
     },
     {
@@ -184,7 +209,10 @@
       "description": "Menelaah ambiguitas dhamir pada sanad Amr bin Syu'aib dari ayahnya, dari kakeknya, berdasarkan penjelasan Adz-Dzahabi dalam Tarikh al-Islam.",
       "section": "Keislaman",
       "categories": [
-        "Hadis"
+        "Hadis",
+        "Ilmu Hadis",
+        "Sanad",
+        "Perawi"
       ]
     },
     {
@@ -202,7 +230,9 @@
       "description": "Kisah perjalanan Nabi Yaqub ke Fadan-Aram, pernikahannya dengan Liya dan Rahel, serta keturunannya, berdasarkan saduran dari kitab An-Nubuwwah wal Anbiya.",
       "section": "Keislaman",
       "categories": [
-        "Kisah Nabi"
+        "Kisah Nabi",
+        "Sejarah Para Nabi",
+        "Al-Qur’an"
       ]
     },
     {
@@ -219,7 +249,9 @@
       "description": "Prinsip-prinsip dasar menjaga adab dalam perjalanan menuntut ilmu.",
       "section": "Keislaman",
       "categories": [
-        "Adab"
+        "Adab",
+        "Pendidikan Islam",
+        "Menuntut Ilmu"
       ]
     },
     {
@@ -237,7 +269,10 @@
       "description": "Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan istighatsah.",
       "section": "Keislaman",
       "categories": [
-        "Akidah"
+        "Akidah",
+        "Tawassul",
+        "Istighatsah",
+        "Dalil Al-Qur’an dan Hadis"
       ]
     },
     {
@@ -255,7 +290,10 @@
       "description": "Panduan memberi nama anak menurut sunnah, disertai kutipan ulama dan rujukan Maktabah Syamilah.",
       "section": "Keislaman",
       "categories": [
-        "Keluarga"
+        "Keluarga",
+        "Pendidikan Anak",
+        "Adab Islami",
+        "Fikih"
       ]
     },
     {
@@ -272,7 +310,10 @@
       "description": "Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.",
       "section": "Tutorial",
       "categories": [
-        "Dasar"
+        "Dokumentasi",
+        "Pengembangan Web",
+        "Markdown",
+        "GitHub Pages"
       ]
     },
     {
@@ -290,7 +331,9 @@
       "description": "Demonstrasi lengkap heading, list, blockquote, kode program, tabel, dan gambar dari docs/assets/.",
       "section": "Tutorial",
       "categories": [
-        "Referensi"
+        "Dokumentasi",
+        "Markdown",
+        "Pengembangan Web"
       ]
     },
     {
@@ -308,7 +351,10 @@
       "description": "Perbandingan skema partisi GPT dan MS-DOS/MBR serta panduan memilihnya.",
       "section": "Tutorial",
       "categories": [
-        "Penyimpanan"
+        "Komputer",
+        "Penyimpanan",
+        "Partisi Disk",
+        "Sistem Operasi"
       ]
     },
     {
@@ -327,7 +373,9 @@
       "description": "Ringkasan karakteristik dan skenario penggunaan EXT4, Btrfs, dan XFS.",
       "section": "Tutorial",
       "categories": [
-        "Penyimpanan"
+        "Linux",
+        "Penyimpanan",
+        "Sistem Berkas"
       ]
     },
     {
@@ -346,6 +394,10 @@
       "description": "Cara baru menelusuri, membaca, dan meneliti ribuan kitab turats dengan bantuan AI.",
       "section": "Tutorial",
       "categories": [
+        "Kecerdasan Buatan",
+        "MCP",
+        "Maktabah Syamilah",
+        "Penelitian Islam",
         "Tutorial"
       ]
     }
