@@ -988,6 +988,7 @@
       beranda: 'beranda',
       tentang: 'tentang',
       article: 'artikel',
+      artikel: 'artikel',
       book: 'buku',
       manuscript: 'naskah'
     };
