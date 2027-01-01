@@ -699,7 +699,7 @@
     showLanding(`
       <section class="landing-page-heading">
         <p class="eyebrow">TENTANG</p><h1>Tentang Artikel</h1>
-        <p>Artikel menghimpun tulisan keislaman dan dokumentasi teknis. Konten disimpan dalam format Markdown agar mudah dibaca, diperbarui, dan dikembangkan.</p>
+        <p>Situs ini menghimpun artikel, buku, dan naskah. Kategori digunakan lintas jenis konten agar setiap materi dapat ditemukan melalui beberapa topik yang relevan.</p>
         <a class="text-link" href="#beranda">← Kembali ke beranda</a>
       </section>
       <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`, 'Tentang');
@@ -878,10 +878,12 @@
 
   function renderArticleFooterNav() {
     if (!dom.articleFooter) return;
-    const currentIndex = state.items.findIndex(a => a.id === state.currentArticle.id);
+    const currentType = state.currentArticle.type || 'article';
+    const siblings = state.items.filter(item => (item.type || 'article') === currentType);
+    const currentIndex = siblings.findIndex(item => item.id === state.currentArticle.id);
 
-    const prevArticle = currentIndex > 0 ? state.items[currentIndex - 1] : null;
-    const nextArticle = currentIndex < state.items.length - 1 ? state.items[currentIndex + 1] : null;
+    const prevArticle = currentIndex > 0 ? siblings[currentIndex - 1] : null;
+    const nextArticle = currentIndex < siblings.length - 1 ? siblings[currentIndex + 1] : null;
 
     if (!prevArticle && !nextArticle) {
       dom.articleFooter.classList.add('hidden');
