@@ -1,7 +1,7 @@
 {
   "siteTitle": "Artikel",
   "siteDescription": "Kumpulan tulisan keislaman dan dokumentasi teknis berbasis Markdown.",
-  "articles": [
+  "items": [
     {
       "id": "bikin-font-gak-simpel-kok-gratis",
       "title": "Bikin Font Itu Gak Simpel, Terus Kok Bisa Gratis?",
@@ -21,130 +21,78 @@
         "Tipografi",
         "Desain Digital",
         "Open Source"
-      ]
-    },
-    {
-      "id": "mujizat-al-quran-muqaddimah",
-      "title": "Pendahuluan: Mukjizat Al-Qur’an",
-      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/00-muqaddimah.md",
-      "tags": [
-        "Al-Qur’an",
-        "asy-Sya‘rawi",
-        "bahasa Arab",
-        "terjemahan kitab"
       ],
-      "date": "2026-12-29",
-      "author": "Arsip Artikel",
-      "description": "Pengantar kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi, disajikan dalam paragraf Arab yang diikuti terjemahan Indonesia.",
-      "section": "Keislaman",
-      "categories": [
-        "Terjemahan",
-        "Al-Qur’an",
-        "Mukjizat Al-Qur’an"
-      ]
+      "type": "article"
     },
     {
-      "id": "mujizat-al-quran-bagian-1",
+      "id": "mujizat-al-quran",
+      "type": "book",
       "title": "Mukjizat Al-Qur’an",
-      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/01-mujizat-al-quran-pasangan-paragraf.md",
-      "tags": [
-        "Al-Qur’an",
-        "mukjizat Al-Qur’an",
-        "asy-Sya‘rawi",
-        "bahasa Arab"
-      ],
+      "originalTitle": "معجزة القرآن",
+      "file": null,
       "date": "2026-12-29",
-      "author": "Arsip Artikel",
-      "description": "Bagian pertama معجزة القرآن, page_id 4–21. Teks Arab disajikan per paragraf pendek dan langsung diikuti terjemahan Indonesia.",
+      "author": "Muhammad Mutawalli asy-Sya‘rawi",
+      "description": "Terjemahan kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi. Teks Arab disajikan berpasangan dengan terjemahan Indonesia per paragraf.",
       "section": "Keislaman",
       "categories": [
         "Terjemahan",
         "Al-Qur’an",
         "Mukjizat Al-Qur’an",
-        "Kenabian"
-      ]
-    },
-    {
-      "id": "mujizat-al-quran-bagian-2",
-      "title": "Mereka Bersaksi tentang Al-Qur’an meskipun Kafir",
-      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/02-syahadah-al-quran-pasangan-paragraf.md",
-      "tags": [
-        "Al-Qur’an",
-        "kesaksian",
-        "asy-Sya‘rawi",
-        "bahasa Arab"
-      ],
-      "date": "2026-12-29",
-      "author": "Arsip Artikel",
-      "description": "Bagian kedua معجزة القرآن, page_id 22–32, dalam format bacaan Arab dan terjemahan Indonesia berpasangan.",
-      "section": "Keislaman",
-      "categories": [
-        "Terjemahan",
-        "Al-Qur’an",
+        "Kenabian",
         "Keimanan",
-        "Mukjizat Al-Qur’an"
-      ]
-    },
-    {
-      "id": "mujizat-al-quran-bagian-3",
-      "title": "Tanda-Tanda Kekuasaan Allah di Bumi",
-      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md",
-      "tags": [
-        "ayat kauniyah",
-        "Al-Qur’an",
-        "asy-Sya‘rawi",
-        "bahasa Arab"
-      ],
-      "date": "2026-12-29",
-      "author": "Arsip Artikel",
-      "description": "Bagian ketiga معجزة القرآن, page_id 33–35, membahas sejumlah tanda kekuasaan Allah di bumi.",
-      "section": "Keislaman",
-      "categories": [
-        "Terjemahan",
-        "Al-Qur’an",
-        "Tafsir"
-      ]
-    },
-    {
-      "id": "mujizat-al-quran-bagian-4",
-      "title": "Al-Qur’an dan Ilmu Pengetahuan",
-      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/04-al-quran-dan-ilmu-pasangan-paragraf.md",
-      "tags": [
-        "Al-Qur’an dan sains",
-        "ilmu pengetahuan",
-        "asy-Sya‘rawi",
-        "bahasa Arab"
-      ],
-      "date": "2026-12-29",
-      "author": "Arsip Artikel",
-      "description": "Bagian keempat معجزة القرآن, page_id 36–42, tentang hubungan ayat Al-Qur’an, ilmu, dan pengetahuan.",
-      "section": "Keislaman",
-      "categories": [
-        "Terjemahan",
-        "Al-Qur’an",
-        "Ilmu Pengetahuan",
-        "Mukjizat Al-Qur’an"
-      ]
-    },
-    {
-      "id": "mujizat-al-quran-bagian-5",
-      "title": "Bumi Dihamparkan, Padahal Berbentuk Bulat",
-      "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md",
-      "tags": [
-        "bumi",
-        "ayat kauniyah",
-        "Al-Qur’an",
-        "asy-Sya‘rawi"
-      ],
-      "date": "2026-12-29",
-      "author": "Arsip Artikel",
-      "description": "Bagian kelima معجزة القرآن, page_id 43–80, mengenai ungkapan Al-Qur’an tentang bumi dan pembahasan pengarang.",
-      "section": "Keislaman",
-      "categories": [
-        "Terjemahan",
-        "Al-Qur’an",
         "Tafsir",
         "Ilmu Pengetahuan"
+      ],
+      "tags": [
+        "Al-Qur’an",
+        "asy-Sya‘rawi",
+        "terjemahan kitab",
+        "mukjizat Al-Qur’an",
+        "bahasa Arab"
+      ],
+      "chapters": [
+        {
+          "title": "Pendahuluan",
+          "arabicTitle": "مقدمة",
+          "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/00-muqaddimah.md",
+          "pageStart": 1,
+          "pageEnd": 3
+        },
+        {
+          "title": "Mukjizat Al-Qur’an",
+          "arabicTitle": "معجزة القرآن",
+          "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/01-mujizat-al-quran-pasangan-paragraf.md",
+          "pageStart": 4,
+          "pageEnd": 21
+        },
+        {
+          "title": "Mereka Bersaksi tentang Al-Qur’an Padahal Mereka Kafir",
+          "arabicTitle": "وشهدوا للقرآن وهم كافرون",
+          "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/02-syahadah-al-quran-pasangan-paragraf.md",
+          "pageStart": 22,
+          "pageEnd": 32
+        },
+        {
+          "title": "Tanda-Tanda Kekuasaan Allah di Bumi",
+          "arabicTitle": "آيات الله في الأرض",
+          "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md",
+          "pageStart": 33,
+          "pageEnd": 35
+        },
+        {
+          "title": "Al-Qur’an dan Ilmu Pengetahuan",
+          "arabicTitle": "القرآن والعلم",
+          "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/04-al-quran-dan-ilmu-pasangan-paragraf.md",
+          "pageStart": 36,
+          "pageEnd": 42
+        },
+        {
+          "title": "Bumi Dihamparkan, Padahal Berbentuk Bulat",
+          "arabicTitle": "والأرض مددنا وهي كرة",
+          "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md",
+          "pageStart": 43,
+          "pageEnd": 80
+        }
       ]
     },
     {
@@ -166,7 +114,8 @@
         "Fikih",
         "Ibadah",
         "Hari Raya"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "takhrij-hadis-malam-dua-hari-raya",
@@ -188,7 +137,8 @@
         "Takhrij Hadis",
         "Sanad",
         "Hari Raya"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "sanad-ambigu-amr-bin-syu-aib",
@@ -210,7 +160,8 @@
         "Hadis",
         "Ilmu Hadis",
         "Sanad"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "kisah-nabi-yaqub",
@@ -230,7 +181,8 @@
         "Kisah Nabi",
         "Sejarah",
         "Al-Qur’an"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "adab-thalabul-ilmi",
@@ -249,7 +201,8 @@
         "Adab",
         "Pendidikan Islam",
         "Menuntut Ilmu"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "tawassul-istighathah",
@@ -271,7 +224,8 @@
         "Istighatsah",
         "Al-Qur’an",
         "Hadis"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "nama-adalah-doa",
@@ -292,7 +246,8 @@
         "Pendidikan Anak",
         "Adab",
         "Fikih"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "panduan-memulai",
@@ -311,7 +266,8 @@
         "Dokumentasi",
         "Pengembangan Web",
         "Markdown"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "contoh-sintaks",
@@ -331,7 +287,8 @@
         "Dokumentasi",
         "Markdown",
         "Pengembangan Web"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "gpt-vs-msdos",
@@ -351,7 +308,8 @@
         "Komputer",
         "Penyimpanan",
         "Sistem Operasi"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "ext4-btrfs-xfs",
@@ -372,7 +330,8 @@
         "Linux",
         "Penyimpanan",
         "Sistem Berkas"
-      ]
+      ],
+      "type": "article"
     },
     {
       "id": "mcp-shamela",
@@ -394,7 +353,8 @@
         "MCP",
         "Penelitian Islam",
         "Dokumentasi"
-      ]
+      ],
+      "type": "article"
     }
   ]
 }
