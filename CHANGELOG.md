@@ -1,5 +1,14 @@
 ## 2026-12-29 — Pembenahan tampilan awal
 
+## 2027-01-01 — Dukungan banyak kategori per artikel
+
+- Skema katalog kini memakai properti `categories` berupa array; satu artikel dapat terdaftar pada beberapa kategori tanpa menggandakan berkas Markdown.
+- Navigasi kategori, daftar kategori di Beranda, dropdown, daftar artikel kategori, dan label kategori pada halaman artikel membaca seluruh kategori.
+- Hitungan kategori menghitung artikel unik, bukan jumlah kemunculan label.
+- Properti lama `category` tetap dibaca sebagai fallback untuk menjaga kompatibilitas konten lama, tetapi entri katalog aktif telah dimigrasikan ke `categories`.
+- Penetapan kategori substantif yang sudah ada tidak diubah; penambahan kategori kedua/ketiga dapat dilakukan langsung pada array metadata.
+
+
 - Membatasi kolom baca prosa hingga 780px dan wadah artikel hingga 820px pada desktop.
 - Menaikkan tinggi minimum target sentuh navigasi header menjadi 44px dan menyesuaikan padding/ukuran huruf pada layar sempit.
 - Menyelaraskan tinggi header 68px desktop / 60px ponsel dengan offset scroll heading.
