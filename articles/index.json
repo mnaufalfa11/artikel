@@ -3,6 +3,23 @@
   "siteDescription": "Kumpulan tulisan keislaman dan dokumentasi teknis berbasis Markdown.",
   "articles": [
     {
+      "id": "bikin-font-gak-simpel-kok-gratis",
+      "title": "Bikin Font Itu Gak Simpel, Terus Kok Bisa Gratis?",
+      "file": "articles/bikin-font-gak-simpel-kok-gratis.md",
+      "category": "Tipografi",
+      "tags": [
+        "font",
+        "tipografi",
+        "desain huruf",
+        "open source",
+        "lisensi"
+      ],
+      "date": "2027-01-01",
+      "author": "Arsip Artikel",
+      "description": "Membahas alasan font berkualitas bisa dibagikan gratis, mulai dari pendanaan perusahaan teknologi dan strategi freemium hingga portofolio desainer serta gerakan open source.",
+      "section": "Umum"
+    },
+    {
       "id": "mujizat-al-quran-muqaddimah",
       "title": "Pendahuluan: Mukjizat Al-Qur’an",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/00-muqaddimah.md",
