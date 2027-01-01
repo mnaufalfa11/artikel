@@ -142,3 +142,12 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [x] Mempertahankan ID, jalur Markdown, tanggal, dan metadata lain.
 - [x] Memperbarui panduan penambahan dokumen agar menggunakan array `categories`.
 - [ ] Meninjau kembali taksonomi kategori setelah model koleksi dan struktur buku/terjemahan dirancang.
+
+
+## Struktur katalog jenis konten — 2027-01-01
+
+- [x] Memisahkan jenis konten utama menjadi Artikel, Buku, dan Naskah.
+- [x] Menjadikan kategori lintas jenis konten.
+- [x] Menggabungkan bagian terjemahan kitab معجزة القرآن menjadi satu item Buku dengan daftar isi internal.
+- [ ] Menambahkan item Naskah setelah naskah pertama tersedia.
+- [ ] Uji browser untuk navigasi jenis, kategori lintas jenis, dan daftar isi buku.
