@@ -132,3 +132,13 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Pemeriksaan struktur: kurung kurawal seimbang. Belum ada parser CSS eksternal atau uji browser otomatis; validasi visual tetap diperlukan, terutama footer navigasi artikel.
 - Koreksi akhir konsolidasi: aturan breakpoint khusus <=340px dipertahankan kembali dalam sumber final; commit tambahan `442c77ec0848f702a853fd1e0f510b843365f3a7`. GitHub raw `main/style.css` mengonfirmasi dua blok override akhir sudah tidak ada dan aturan <=340px tetap tersedia.
 - Saat pemeriksaan terakhir, GitHub Pages masih menyajikan HTML/CSS versi sebelumnya (belum memanggil `style.css?v=9`); jangan nyatakan konsolidasi sudah tampil publik sebelum cache/deployment terbarui.
+
+
+## Dukungan banyak kategori per artikel (2027-01-01)
+
+- Metadata katalog menggunakan `categories` sebagai array string. Contoh: `"categories": ["Pendidikan", "Teknologi"]`.
+- Satu artikel tetap memiliki satu ID dan satu berkas Markdown, tetapi dapat muncul pada halaman beberapa kategori.
+- Daftar kategori dan hitungan pada Beranda/dropdown dihitung dari seluruh array; hitungan menggunakan jumlah artikel unik.
+- Filter halaman kategori mencocokkan setiap elemen `categories`.
+- `app.js` masih menerima properti lama `category` sebagai fallback untuk kompatibilitas, tetapi metadata baru harus memakai `categories`.
+- Kategori tidak menentukan kepemilikan konten. Properti `section` tetap dipertahankan sebagai pengelompokan lama dan belum dimigrasikan menjadi model koleksi jamak.
