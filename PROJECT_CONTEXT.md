@@ -150,3 +150,13 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Satu artikel tetap memiliki satu ID dan satu file Markdown; kategori tambahan hanya menambah titik penemuan, bukan salinan konten.
 - Kategori untuk terjemahan kitab mencakup penanda `Terjemahan` dan tema isi bab. Ini pengelompokan sementara pada katalog artikel; restrukturisasi menjadi Buku → Versi Terjemahan → Bab tetap menjadi pekerjaan terpisah.
 - Kategori lintas bidang ditetapkan secara editorial dengan menghindari label yang terlalu sempit; kategori tidak otomatis mengubah properti `section` yang masih dipakai sebagai koleksi lama.
+
+
+## Hirarki jenis konten (2027-01-01)
+
+Situs mengelompokkan materi publik berdasarkan jenis konten utama:
+- **Artikel**: tulisan mandiri.
+- **Buku**: karya dengan daftar isi/bab yang tampil di dalam halaman buku, bukan sebagai entri katalog terpisah.
+- **Naskah**: teks seperti lirik lagu, qasidah, nadzam, matan, doa, atau teks sejenis.
+
+Kategori bersifat lintas jenis konten dan satu item dapat memiliki beberapa kategori. Data katalog memakai properti `items`, setiap item memiliki `type` (`article`, `book`, atau `manuscript`), dan buku menyimpan daftar bagian pada properti `chapters`. Bab buku tidak dimasukkan sebagai item mandiri. Jenis tambahan hanya ditambahkan jika membutuhkan struktur atau tampilan yang berbeda.
