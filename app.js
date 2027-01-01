@@ -9,7 +9,7 @@
 
   // State Aplikasi
   const state = {
-    articles: [],
+    items: [],
     currentArticle: null,
     routeVersion: 0,
     tocItems: [],
@@ -731,6 +731,7 @@
     // Fallback: pencarian berdasarkan file name atau id
     if (!article) {
       article = state.items.find(a => {
+        if (!a.file) return false;
         const f = a.file.replace(/^docs\//, '').replace(/\.md$/, '');
         return f === id || a.file === id;
       });
@@ -774,7 +775,7 @@
           if (!res.ok) throw new Error(`Gagal mengambil berkas ${filePath} (${res.status} ${res.statusText})`);
           const rawMarkdown = await res.text();
           const parsed = parseFrontmatter(rawMarkdown);
-          chapterParts.push(`## ${chapter.title}${chapter.arabicTitle ? `\n\n*<span lang="ar" dir="rtl">${chapter.arabicTitle}</span>*` : ''}\n\n${parsed.content.trim()}`);
+          chapterParts.push(`## ${chapter.title}${chapter.arabicTitle ? `\n\n*${chapter.arabicTitle}*` : ''}\n\n${parsed.content.trim()}`);
         }
         if (routeVersion !== state.routeVersion) return;
         content = chapterParts.join('\n\n---\n\n');
@@ -808,7 +809,7 @@
     } catch (err) {
       if (routeVersion !== state.routeVersion) return;
       console.error(err);
-      renderError('Gagal Memuat Berkas', `Terjadi kesalahan saat memuat artikel "${article.title}": ${err.message}.`);
+      renderError('Gagal Memuat Berkas', `Terjadi kesalahan saat memuat ${getTypeLabel(article).toLowerCase()} "${article.title}": ${err.message}.`);
     }
   }
 
@@ -983,8 +984,15 @@
     document.querySelectorAll('.site-nav-link[aria-current="page"]').forEach(link => {
       link.removeAttribute('aria-current');
     });
-    if (activeRoute === 'beranda' || activeRoute === 'tentang') {
-      const activeLink = document.querySelector(`.site-nav-link[data-nav="${activeRoute}"]`);
+    const navKeys = {
+      beranda: 'beranda',
+      tentang: 'tentang',
+      article: 'artikel',
+      book: 'buku',
+      manuscript: 'naskah'
+    };
+    if (navKeys[activeRoute]) {
+      const activeLink = document.querySelector(`.site-nav-link[data-nav="${navKeys[activeRoute]}"]`);
       if (activeLink) activeLink.setAttribute('aria-current', 'page');
     } else if (activeRoute === 'kategori' && dom.categoryToggle) {
       dom.categoryToggle.setAttribute('aria-current', 'page');
@@ -1005,8 +1013,8 @@
       return;
     }
     if (rawHash.startsWith('jenis/')) {
-      updateHeaderNav('jenis');
       const type = rawHash.slice('jenis/'.length);
+      updateHeaderNav(type);
       if (['article', 'book', 'manuscript'].includes(type)) renderTypePage(type);
       else renderHomePage();
       return;
