@@ -149,4 +149,4 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Seluruh 19 entri katalog kini memiliki minimal dua kategori berdasarkan pokok bahasan isi masing-masing.
 - Satu artikel tetap memiliki satu ID dan satu file Markdown; kategori tambahan hanya menambah titik penemuan, bukan salinan konten.
 - Kategori untuk terjemahan kitab mencakup penanda `Terjemahan` dan tema isi bab. Ini pengelompokan sementara pada katalog artikel; restrukturisasi menjadi Buku → Versi Terjemahan → Bab tetap menjadi pekerjaan terpisah.
-- Kategori lintas bidang ditetapkan secara editorial; kategori tidak otomatis mengubah properti `section` yang masih dipakai sebagai koleksi lama.
+- Kategori lintas bidang ditetapkan secara editorial dengan menghindari label yang terlalu sempit; kategori tidak otomatis mengubah properti `section` yang masih dipakai sebagai koleksi lama.
