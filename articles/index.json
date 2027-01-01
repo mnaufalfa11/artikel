@@ -102,8 +102,7 @@
       "categories": [
         "Terjemahan",
         "Al-Qur’an",
-        "Tafsir",
-        "Tanda Kekuasaan Allah"
+        "Tafsir"
       ]
     },
     {
@@ -166,7 +165,6 @@
       "categories": [
         "Fikih",
         "Ibadah",
-        "Salat",
         "Hari Raya"
       ]
     },
@@ -211,8 +209,7 @@
       "categories": [
         "Hadis",
         "Ilmu Hadis",
-        "Sanad",
-        "Perawi"
+        "Sanad"
       ]
     },
     {
@@ -231,7 +228,7 @@
       "section": "Keislaman",
       "categories": [
         "Kisah Nabi",
-        "Sejarah Para Nabi",
+        "Sejarah",
         "Al-Qur’an"
       ]
     },
@@ -272,7 +269,8 @@
         "Akidah",
         "Tawassul",
         "Istighatsah",
-        "Dalil Al-Qur’an dan Hadis"
+        "Al-Qur’an",
+        "Hadis"
       ]
     },
     {
@@ -292,7 +290,7 @@
       "categories": [
         "Keluarga",
         "Pendidikan Anak",
-        "Adab Islami",
+        "Adab",
         "Fikih"
       ]
     },
@@ -312,8 +310,7 @@
       "categories": [
         "Dokumentasi",
         "Pengembangan Web",
-        "Markdown",
-        "GitHub Pages"
+        "Markdown"
       ]
     },
     {
@@ -353,7 +350,6 @@
       "categories": [
         "Komputer",
         "Penyimpanan",
-        "Partisi Disk",
         "Sistem Operasi"
       ]
     },
@@ -396,9 +392,8 @@
       "categories": [
         "Kecerdasan Buatan",
         "MCP",
-        "Maktabah Syamilah",
         "Penelitian Islam",
-        "Tutorial"
+        "Dokumentasi"
       ]
     }
   ]
