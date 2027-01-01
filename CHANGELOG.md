@@ -503,3 +503,14 @@ Rancangan buku dokumen 16 diperluas secara substantif. Bab III kini menjadi bab 
 - Menemukan kolofon `مطابع المختار الإسلامي دار السلام`; identitas percetakan/penerbit/lokasi belum dipastikan.
 - Memperbarui status, bibliografi, glosarium, catatan verifikasi, README proyek, konteks sesi, research/README.md, dan SESSION_NOTES.md.
 - Status bergeser ke tahap verifikasi dan penyuntingan. Draf belum final.
+
+
+## 2027-01-01 — Hirarki Artikel, Buku, dan Naskah
+
+- Mengubah katalog dari daftar artikel menjadi daftar item dengan tipe `article`, `book`, dan `manuscript`.
+- Menambahkan navigasi dan halaman indeks untuk Artikel, Buku, dan Naskah.
+- Kategori tetap lintas jenis konten dan dapat dimiliki beberapa item.
+- Menggabungkan enam entri pendahuluan/bagian terjemahan معجزة القرآن menjadi satu entri Buku dengan enam bagian di halaman buku.
+- Bagian buku tidak lagi muncul sebagai entri tersendiri dalam daftar umum atau halaman kategori.
+- Menambahkan gaya responsif untuk indeks jenis konten.
+- Naskah belum memiliki item karena belum ada berkas naskah publik yang dipilih.
