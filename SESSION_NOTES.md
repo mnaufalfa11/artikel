@@ -1,3 +1,11 @@
+## Sesi 2027-01-01 — Kategorisasi seluruh artikel lama
+
+- Seluruh 19 artikel/dokumen dalam `articles/index.json` telah diberi kategori jamak berdasarkan isi.
+- Setiap entri memiliki minimal dua kategori; tidak ada ID atau path konten yang berubah.
+- Kelompok terjemahan *معجزة القرآن* mempertahankan label `Terjemahan` dan memperoleh kategori tematik tambahan sesuai bagian: Al-Qur’an, mukjizat, kenabian, keimanan, tafsir, tanda kekuasaan Allah, dan ilmu pengetahuan.
+- Dokumen tutorial teknis dikategorikan menurut subjek: dokumentasi, pengembangan web, Markdown, GitHub Pages, komputer, penyimpanan, partisi, Linux, sistem berkas, AI, MCP, dan penelitian Islam.
+- `docs/panduan-memulai.md` diperbarui untuk mengajarkan properti `categories` berbentuk array.
+- Penetapan kategori adalah klasifikasi editorial awal dan dapat ditinjau ulang. Properti `section`/koleksi lama tidak diubah; hierarki khusus terjemahan masih menunggu restrukturisasi terpisah.
 ## Sesi 2027-01-01 — Implementasi kategori jamak
 
 - Repository: `mnaufalfa11/artikel`, branch `main`.
