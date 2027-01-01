@@ -142,3 +142,11 @@ Gunakan data indeks sebagai sumber utama untuk membangun daftar artikel, kategor
 - Filter halaman kategori mencocokkan setiap elemen `categories`.
 - `app.js` masih menerima properti lama `category` sebagai fallback untuk kompatibilitas, tetapi metadata baru harus memakai `categories`.
 - Kategori tidak menentukan kepemilikan konten. Properti `section` tetap dipertahankan sebagai pengelompokan lama dan belum dimigrasikan menjadi model koleksi jamak.
+
+
+## Penerapan kategori jamak pada seluruh artikel lama (2027-01-01)
+
+- Seluruh 19 entri katalog kini memiliki minimal dua kategori berdasarkan pokok bahasan isi masing-masing.
+- Satu artikel tetap memiliki satu ID dan satu file Markdown; kategori tambahan hanya menambah titik penemuan, bukan salinan konten.
+- Kategori untuk terjemahan kitab mencakup penanda `Terjemahan` dan tema isi bab. Ini pengelompokan sementara pada katalog artikel; restrukturisasi menjadi Buku → Versi Terjemahan → Bab tetap menjadi pekerjaan terpisah.
+- Kategori lintas bidang ditetapkan secara editorial; kategori tidak otomatis mengubah properti `section` yang masih dipakai sebagai koleksi lama.
