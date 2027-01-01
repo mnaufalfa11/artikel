@@ -125,3 +125,12 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [ ] Verifikasi visual hasil konsolidasi pada ponsel; desktop tetap menunggu sesi komputer.
 - [ ] Validasi browser dan overflow pada 320px, 390px, 768px, dan 1440px.- [x] Memastikan aturan khusus viewport <=340px tetap dipertahankan pada sumber final (commit `442c77e`).
 - [ ] Menunggu GitHub Pages memuat `style.css?v=9`, lalu verifikasi visual ulang navigasi artikel dan responsivitas ponsel.
+
+
+## Pembaruan katalog — banyak kategori per artikel (2027-01-01)
+
+- [x] Mengganti metadata kategori tunggal menjadi array `categories`.
+- [x] Menampilkan satu artikel pada semua kategori yang ditetapkan tanpa menggandakan file.
+- [x] Menghitung artikel unik per kategori dan mempertahankan fallback untuk metadata lama.
+- [ ] Menetapkan kategori tambahan pada masing-masing artikel berdasarkan isi, bukan tebakan otomatis.
+- [ ] Merancang migrasi `section` menjadi relasi koleksi jamak sebagai tahap terpisah.
