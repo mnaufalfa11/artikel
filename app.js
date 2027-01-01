@@ -548,7 +548,7 @@
         throw new Error(`Gagal membaca articles/index.json (${res.status} ${res.statusText})`);
       }
       const data = await res.json();
-      state.articles = data.articles || [];
+      state.items = data.items || data.articles || [];
       state.siteConfig = {
         siteTitle: data.siteTitle || 'Artikel',
         siteDescription: data.siteDescription || ''
@@ -575,9 +575,29 @@
     return normalizeCategories(article.categories || article.category || 'Umum');
   }
 
+  function getTypeLabel(item) {
+    const labels = { article: 'Artikel', book: 'Buku', manuscript: 'Naskah' };
+    return labels[item.type || 'article'] || 'Artikel';
+  }
+
+  function renderTypePage(type) {
+    const labels = { article: 'Artikel', book: 'Buku', manuscript: 'Naskah' };
+    const label = labels[type] || 'Konten';
+    const items = state.items.filter(item => (item.type || 'article') === type);
+    const content = `
+      <section class="landing-page-heading">
+        <p class="eyebrow">JENIS KONTEN</p><h1>${label}</h1>
+        <p>${items.length} ${label.toLowerCase()}.</p>
+        <a class="text-link" href="#beranda">← Kembali ke beranda</a>
+      </section>
+      <div class="article-preview-list">${items.map(item => articleLink(item)).join('') || '<p>Belum ada konten dalam bagian ini.</p>'}</div>
+      <footer class="site-footer">Artikel · Ruang baca dan dokumentasi.</footer>`;
+    showLanding(content, label);
+  }
+
   function getCategories() {
     const categories = new Map();
-    state.articles.forEach(article => {
+    state.items.forEach(article => {
       getArticleCategories(article).forEach(name => {
         if (!categories.has(name)) categories.set(name, new Set());
         categories.get(name).add(article.id);
@@ -600,7 +620,7 @@
   function articleLink(article, compact = false) {
     return `
       <a class="article-preview-link${compact ? ' compact' : ''}" href="#${escapeHtml(article.id)}">
-        <span class="article-preview-section">${escapeHtml(article.section || 'Artikel')} · ${escapeHtml(getArticleCategories(article).join(' · '))}</span>
+        <span class="article-preview-section">${escapeHtml(getTypeLabel(article))} · ${escapeHtml(getArticleCategories(article).join(' · '))}</span>
         <strong>${escapeHtml(article.title)}</strong>
         ${article.description ? `<span class="article-preview-description">${escapeHtml(article.description)}</span>` : ''}
         <span class="article-preview-date">${escapeHtml(article.date || '')}</span>
@@ -628,21 +648,32 @@
   }
 
   function renderHomePage() {
-    const articles = [...state.articles].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     const categories = getCategories();
+    const types = [
+      ['article', 'Artikel'],
+      ['book', 'Buku'],
+      ['manuscript', 'Naskah']
+    ];
     const content = `
       <section class="landing-hero">
-        <h1>Gagasan, pengetahuan, dan panduan dalam satu ruang.</h1>
-        <p class="hero-description">Tulisan keislaman dan dokumentasi teknis yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
+        <h1>Gagasan, pengetahuan, dan naskah dalam satu ruang.</h1>
+        <p class="hero-description">Kumpulan artikel, buku, dan naskah yang disusun agar mudah ditelusuri dan nyaman dibaca.</p>
+      </section>
+      <section class="browse-section home-types-section">
+        <div class="section-heading"><h2>Jelajahi</h2></div>
+        <div class="content-type-index">${types.map(([type, label]) => {
+          const count = state.items.filter(item => (item.type || 'article') === type).length;
+          return `<a href="#jenis/${type}"><span>${label}</span><small>${count}</small></a>`;
+        }).join('')}</div>
       </section>
       <section class="browse-section home-categories-section">
         <div class="section-heading"><h2>Kategori</h2></div>
         <div class="category-index">${categories.map(([name]) => `<a href="#kategori/${encodeURIComponent(name)}"><span>${escapeHtml(name)}</span><span aria-hidden="true">→</span></a>`).join('')}</div>
       </section>
       <section class="home-articles-section">
-        <div class="section-heading"><h2>Semua Artikel</h2></div>
-        <nav class="home-article-list" aria-label="Semua artikel">
-          ${articles.map(article => `<a class="home-article-link" href="#${escapeHtml(article.id)}">${escapeHtml(article.title)}</a>`).join('') || '<p>Belum ada artikel.</p>'}
+        <div class="section-heading"><h2>Semua Konten</h2></div>
+        <nav class="home-article-list" aria-label="Semua konten">
+          ${[...state.items].sort((a, b) => (b.date || '').localeCompare(a.date || '')).map(item => `<a class="home-article-link" href="#${escapeHtml(item.id)}"><span class="home-item-type">${escapeHtml(getTypeLabel(item))}</span>${escapeHtml(item.title)}</a>`).join('') || '<p>Belum ada konten.</p>'}
         </nav>
       </section>
       <footer class="site-footer">Artikel.</footer>`;
@@ -650,13 +681,13 @@
   }
 
   function renderCategoryPage(category) {
-    const articles = state.articles.filter(a =>
+    const articles = state.items.filter(a =>
       getArticleCategories(a).some(name => name.toLowerCase() === category.toLowerCase())
     );
     const content = `
       <section class="landing-page-heading">
         <p class="eyebrow">KATEGORI</p><h1>${escapeHtml(category)}</h1>
-        <p>${articles.length} artikel dalam kategori ini.</p>
+        <p>${articles.length} konten dalam kategori ini.</p>
         <a class="text-link" href="#beranda">← Kembali ke beranda</a>
       </section>
       <div class="article-preview-list">${articles.map(a => articleLink(a)).join('') || '<p>Belum ada artikel dalam kategori ini.</p>'}</div>
@@ -695,11 +726,11 @@
   }
 
   async function loadArticleById(id, routeVersion) {
-    let article = state.articles.find(a => a.id === id);
+    let article = state.items.find(a => a.id === id);
     
     // Fallback: pencarian berdasarkan file name atau id
     if (!article) {
-      article = state.articles.find(a => {
+      article = state.items.find(a => {
         const f = a.file.replace(/^docs\//, '').replace(/\.md$/, '');
         return f === id || a.file === id;
       });
@@ -708,7 +739,7 @@
     if (!article) {
       if (dom.landingView) dom.landingView.classList.add('hidden');
       if (dom.appLayout) dom.appLayout.classList.remove('hidden');
-      renderError('Artikel Tidak Ditemukan', `Tidak ada artikel dengan ID atau jalur "${id}" dalam articles/index.json.`);
+      renderError('Konten Tidak Ditemukan', `Tidak ada konten dengan ID atau jalur "${id}" dalam articles/index.json.`);
       return;
     }
 
@@ -731,16 +762,32 @@
 
     try {
       // Relative fetch: 'docs/panduan-memulai.md' tanpa slash di awal
-      const filePath = article.file.replace(/^\/+/, '');
+      let meta = {};
+      let content = '';
 
-      const res = await fetch(filePath);
-      if (!res.ok) {
-        throw new Error(`Gagal mengambil berkas ${filePath} (${res.status} ${res.statusText})`);
+      if (article.type === 'book') {
+        const chapterParts = [];
+        for (const chapter of (article.chapters || [])) {
+          const filePath = String(chapter.file || '').replace(/^\/+/, '');
+          if (!filePath) continue;
+          const res = await fetch(filePath);
+          if (!res.ok) throw new Error(`Gagal mengambil berkas ${filePath} (${res.status} ${res.statusText})`);
+          const rawMarkdown = await res.text();
+          const parsed = parseFrontmatter(rawMarkdown);
+          chapterParts.push(`## ${chapter.title}${chapter.arabicTitle ? `\n\n*<span lang="ar" dir="rtl">${chapter.arabicTitle}</span>*` : ''}\n\n${parsed.content.trim()}`);
+        }
+        if (routeVersion !== state.routeVersion) return;
+        content = chapterParts.join('\n\n---\n\n');
+      } else {
+        const filePath = String(article.file || '').replace(/^\/+/, '');
+        const res = await fetch(filePath);
+        if (!res.ok) throw new Error(`Gagal mengambil berkas ${filePath} (${res.status} ${res.statusText})`);
+        const rawMarkdown = await res.text();
+        if (routeVersion !== state.routeVersion) return;
+        const parsed = parseFrontmatter(rawMarkdown);
+        meta = parsed.meta;
+        content = parsed.content;
       }
-
-      const rawMarkdown = await res.text();
-      if (routeVersion !== state.routeVersion) return;
-      const { meta, content } = parseFrontmatter(rawMarkdown);
 
       // Gabungkan metadata dari frontmatter dengan metadata index.json
       const mergedMeta = {
@@ -748,7 +795,7 @@
         date: meta.date || article.date,
         author: meta.author || article.author || 'Penulis',
         categories: normalizeCategories(article.categories || meta.categories || meta.category || article.category || 'Tutorial'),
-        section: article.section || 'Artikel',
+        section: getTypeLabel(article),
         description: meta.description || article.description || '',
         tags: meta.tags || article.tags || []
       };
@@ -830,10 +877,10 @@
 
   function renderArticleFooterNav() {
     if (!dom.articleFooter) return;
-    const currentIndex = state.articles.findIndex(a => a.id === state.currentArticle.id);
+    const currentIndex = state.items.findIndex(a => a.id === state.currentArticle.id);
 
-    const prevArticle = currentIndex > 0 ? state.articles[currentIndex - 1] : null;
-    const nextArticle = currentIndex < state.articles.length - 1 ? state.articles[currentIndex + 1] : null;
+    const prevArticle = currentIndex > 0 ? state.items[currentIndex - 1] : null;
+    const nextArticle = currentIndex < state.items.length - 1 ? state.items[currentIndex + 1] : null;
 
     if (!prevArticle && !nextArticle) {
       dom.articleFooter.classList.add('hidden');
@@ -955,6 +1002,13 @@
     if (rawHash === 'tentang') {
       updateHeaderNav('tentang');
       renderAboutPage();
+      return;
+    }
+    if (rawHash.startsWith('jenis/')) {
+      updateHeaderNav('jenis');
+      const type = rawHash.slice('jenis/'.length);
+      if (['article', 'book', 'manuscript'].includes(type)) renderTypePage(type);
+      else renderHomePage();
       return;
     }
     if (rawHash.startsWith('kategori/')) {
