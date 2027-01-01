@@ -564,13 +564,28 @@
     }
   }
 
+  function normalizeCategories(value) {
+    const values = Array.isArray(value) ? value : [value];
+    return [...new Set(values
+      .map(item => String(item || '').trim())
+      .filter(Boolean))];
+  }
+
+  function getArticleCategories(article) {
+    return normalizeCategories(article.categories || article.category || 'Umum');
+  }
+
   function getCategories() {
     const categories = new Map();
     state.articles.forEach(article => {
-      const name = article.category || 'Umum';
-      categories.set(name, (categories.get(name) || 0) + 1);
+      getArticleCategories(article).forEach(name => {
+        if (!categories.has(name)) categories.set(name, new Set());
+        categories.get(name).add(article.id);
+      });
     });
-    return [...categories.entries()].sort((a, b) => a[0].localeCompare(b[0], 'id'));
+    return [...categories.entries()]
+      .map(([name, articleIds]) => [name, articleIds.size])
+      .sort((a, b) => a[0].localeCompare(b[0], 'id'));
   }
 
   function renderCategoryMenu() {
@@ -585,7 +600,7 @@
   function articleLink(article, compact = false) {
     return `
       <a class="article-preview-link${compact ? ' compact' : ''}" href="#${escapeHtml(article.id)}">
-        <span class="article-preview-section">${escapeHtml(article.section || 'Artikel')} · ${escapeHtml(article.category || 'Umum')}</span>
+        <span class="article-preview-section">${escapeHtml(article.section || 'Artikel')} · ${escapeHtml(getArticleCategories(article).join(' · '))}</span>
         <strong>${escapeHtml(article.title)}</strong>
         ${article.description ? `<span class="article-preview-description">${escapeHtml(article.description)}</span>` : ''}
         <span class="article-preview-date">${escapeHtml(article.date || '')}</span>
@@ -635,7 +650,9 @@
   }
 
   function renderCategoryPage(category) {
-    const articles = state.articles.filter(a => (a.category || 'Umum').toLowerCase() === category.toLowerCase());
+    const articles = state.articles.filter(a =>
+      getArticleCategories(a).some(name => name.toLowerCase() === category.toLowerCase())
+    );
     const content = `
       <section class="landing-page-heading">
         <p class="eyebrow">KATEGORI</p><h1>${escapeHtml(category)}</h1>
@@ -730,7 +747,7 @@
         title: meta.title || article.title,
         date: meta.date || article.date,
         author: meta.author || article.author || 'Penulis',
-        category: meta.category || article.category || 'Tutorial',
+        categories: normalizeCategories(article.categories || meta.categories || meta.category || article.category || 'Tutorial'),
         section: article.section || 'Artikel',
         description: meta.description || article.description || '',
         tags: meta.tags || article.tags || []
@@ -756,7 +773,8 @@
     if (dom.articleHeader) {
       dom.articleHeader.classList.remove('hidden');
       dom.articleTitle.textContent = meta.title;
-      dom.articleCategory.textContent = meta.section ? `${meta.section} · ${meta.category}` : meta.category;
+      const categoryLabels = normalizeCategories(meta.categories);
+      dom.articleCategory.textContent = [meta.section, ...categoryLabels].filter(Boolean).join(' · ');
       
       if (meta.description) {
         dom.articleDescription.textContent = meta.description;
