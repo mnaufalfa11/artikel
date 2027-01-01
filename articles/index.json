@@ -6,7 +6,6 @@
       "id": "bikin-font-gak-simpel-kok-gratis",
       "title": "Bikin Font Itu Gak Simpel, Terus Kok Bisa Gratis?",
       "file": "articles/bikin-font-gak-simpel-kok-gratis.md",
-      "category": "Tipografi",
       "tags": [
         "font",
         "tipografi",
@@ -17,13 +16,15 @@
       "date": "2027-01-01",
       "author": "Arsip Artikel",
       "description": "Membahas alasan font berkualitas bisa dibagikan gratis, mulai dari pendanaan perusahaan teknologi dan strategi freemium hingga portofolio desainer serta gerakan open source.",
-      "section": "Umum"
+      "section": "Umum",
+      "categories": [
+        "Tipografi"
+      ]
     },
     {
       "id": "mujizat-al-quran-muqaddimah",
       "title": "Pendahuluan: Mukjizat Al-Qur’an",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/00-muqaddimah.md",
-      "category": "Terjemahan",
       "tags": [
         "Al-Qur’an",
         "asy-Sya‘rawi",
@@ -33,13 +34,15 @@
       "date": "2026-12-29",
       "author": "Arsip Artikel",
       "description": "Pengantar kitab معجزة القرآن karya Muhammad Mutawalli asy-Sya‘rawi, disajikan dalam paragraf Arab yang diikuti terjemahan Indonesia.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Terjemahan"
+      ]
     },
     {
       "id": "mujizat-al-quran-bagian-1",
       "title": "Mukjizat Al-Qur’an",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/01-mujizat-al-quran-pasangan-paragraf.md",
-      "category": "Terjemahan",
       "tags": [
         "Al-Qur’an",
         "mukjizat Al-Qur’an",
@@ -49,13 +52,15 @@
       "date": "2026-12-29",
       "author": "Arsip Artikel",
       "description": "Bagian pertama معجزة القرآن, page_id 4–21. Teks Arab disajikan per paragraf pendek dan langsung diikuti terjemahan Indonesia.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Terjemahan"
+      ]
     },
     {
       "id": "mujizat-al-quran-bagian-2",
       "title": "Mereka Bersaksi tentang Al-Qur’an meskipun Kafir",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/02-syahadah-al-quran-pasangan-paragraf.md",
-      "category": "Terjemahan",
       "tags": [
         "Al-Qur’an",
         "kesaksian",
@@ -65,13 +70,15 @@
       "date": "2026-12-29",
       "author": "Arsip Artikel",
       "description": "Bagian kedua معجزة القرآن, page_id 22–32, dalam format bacaan Arab dan terjemahan Indonesia berpasangan.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Terjemahan"
+      ]
     },
     {
       "id": "mujizat-al-quran-bagian-3",
       "title": "Tanda-Tanda Kekuasaan Allah di Bumi",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/03-ayat-allah-di-bumi-pasangan-paragraf.md",
-      "category": "Terjemahan",
       "tags": [
         "ayat kauniyah",
         "Al-Qur’an",
@@ -81,13 +88,15 @@
       "date": "2026-12-29",
       "author": "Arsip Artikel",
       "description": "Bagian ketiga معجزة القرآن, page_id 33–35, membahas sejumlah tanda kekuasaan Allah di bumi.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Terjemahan"
+      ]
     },
     {
       "id": "mujizat-al-quran-bagian-4",
       "title": "Al-Qur’an dan Ilmu Pengetahuan",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/04-al-quran-dan-ilmu-pasangan-paragraf.md",
-      "category": "Terjemahan",
       "tags": [
         "Al-Qur’an dan sains",
         "ilmu pengetahuan",
@@ -97,13 +106,15 @@
       "date": "2026-12-29",
       "author": "Arsip Artikel",
       "description": "Bagian keempat معجزة القرآن, page_id 36–42, tentang hubungan ayat Al-Qur’an, ilmu, dan pengetahuan.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Terjemahan"
+      ]
     },
     {
       "id": "mujizat-al-quran-bagian-5",
       "title": "Bumi Dihamparkan, Padahal Berbentuk Bulat",
       "file": "research/terjemah-mujizat-al-quran-asy-syarawi/terjemahan/05-bumi-dihamparkan-dan-berbentuk-bulat-pasangan-paragraf.md",
-      "category": "Terjemahan",
       "tags": [
         "bumi",
         "ayat kauniyah",
@@ -113,13 +124,15 @@
       "date": "2026-12-29",
       "author": "Arsip Artikel",
       "description": "Bagian kelima معجزة القرآن, page_id 43–80, mengenai ungkapan Al-Qur’an tentang bumi dan pembahasan pengarang.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Terjemahan"
+      ]
     },
     {
       "id": "fikih-salat-idul-fitri",
       "title": "Fikih Salat Idul Fitri",
       "file": "articles/fikih-salat-idul-fitri.md",
-      "category": "Fikih",
       "tags": [
         "fikih",
         "salat Idul Fitri",
@@ -130,13 +143,15 @@
       "date": "2026-12-27",
       "author": "Arsip Artikel",
       "description": "Kesunahan Idul Fitri, ketentuan takbir, tata cara salat dua rakaat, dan hukum makmum masbuk berdasarkan rujukan fikih mazhab Syafi'i.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Fikih"
+      ]
     },
     {
       "id": "takhrij-hadis-malam-dua-hari-raya",
       "title": "Takhrij Hadis Menghidupkan Dua Malam Hari Raya",
       "file": "articles/takhrij-hadis-malam-dua-hari-raya.md",
-      "category": "Hadis",
       "tags": [
         "takhrij",
         "hadis daif",
@@ -147,13 +162,15 @@
       "date": "2026-12-27",
       "author": "Arsip Artikel",
       "description": "Kajian sanad dan penilaian ulama terhadap hadis من قام ليلتي العيدين محتسبا لله, beserta pemeriksaan jalur-jalur periwayatan dan sebab kelemahannya.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Hadis"
+      ]
     },
     {
       "id": "sanad-ambigu-amr-bin-syu-aib",
       "title": "Sanad Ambigu dalam Riwayat Amr bin Syu'aib dari Ayahnya, dari Kakeknya",
       "file": "articles/sanad-ambigu-amr-bin-syu-aib.md",
-      "category": "Hadis",
       "tags": [
         "sanad",
         "hadis",
@@ -165,13 +182,15 @@
       "date": "2026-12-27",
       "author": "Arsip Artikel",
       "description": "Menelaah ambiguitas dhamir pada sanad Amr bin Syu'aib dari ayahnya, dari kakeknya, berdasarkan penjelasan Adz-Dzahabi dalam Tarikh al-Islam.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Hadis"
+      ]
     },
     {
       "id": "kisah-nabi-yaqub",
       "title": "Kisah Nabi Yaqub",
       "file": "articles/kisah-nabi-yaqub.md",
-      "category": "Kisah Nabi",
       "tags": [
         "Nabi Yaqub",
         "kisah nabi",
@@ -181,13 +200,15 @@
       "date": "2026-12-27",
       "author": "Arsip Artikel",
       "description": "Kisah perjalanan Nabi Yaqub ke Fadan-Aram, pernikahannya dengan Liya dan Rahel, serta keturunannya, berdasarkan saduran dari kitab An-Nubuwwah wal Anbiya.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Kisah Nabi"
+      ]
     },
     {
       "id": "adab-thalabul-ilmi",
       "title": "Adab Menuntut Ilmu",
       "file": "articles/adab-thalabul-ilmi.md",
-      "category": "Adab",
       "tags": [
         "ilmu",
         "adab",
@@ -196,13 +217,15 @@
       "date": "2026-12-25",
       "author": "Wawasan Keislaman",
       "description": "Prinsip-prinsip dasar menjaga adab dalam perjalanan menuntut ilmu.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Adab"
+      ]
     },
     {
       "id": "tawassul-istighathah",
       "title": "Tawassul dan Istighatsah: Tidak Otomatis Syirik",
       "file": "articles/tawassul-istighathah.md",
-      "category": "Akidah",
       "tags": [
         "tawassul",
         "istighatsah",
@@ -212,13 +235,15 @@
       "date": "2026-12-25",
       "author": "Wawasan Keislaman",
       "description": "Pengertian dan dalil Al-Qur'an serta hadis tentang tawassul dan istighatsah.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Akidah"
+      ]
     },
     {
       "id": "nama-adalah-doa",
       "title": "Nama Adalah Doa: Adab Memberi Nama Anak Menurut Sunnah",
       "file": "articles/nama-adalah-doa.md",
-      "category": "Keluarga",
       "tags": [
         "nama anak",
         "sunnah",
@@ -228,13 +253,15 @@
       "date": "2026-12-26",
       "author": "Wawasan Keislaman",
       "description": "Panduan memberi nama anak menurut sunnah, disertai kutipan ulama dan rujukan Maktabah Syamilah.",
-      "section": "Keislaman"
+      "section": "Keislaman",
+      "categories": [
+        "Keluarga"
+      ]
     },
     {
       "id": "panduan-memulai",
       "title": "Panduan Memulai Situs Artikel",
       "file": "docs/panduan-memulai.md",
-      "category": "Dasar",
       "tags": [
         "panduan",
         "setup",
@@ -243,13 +270,15 @@
       "date": "2026-12-25",
       "author": "Tim Pengembang",
       "description": "Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.",
-      "section": "Tutorial"
+      "section": "Tutorial",
+      "categories": [
+        "Dasar"
+      ]
     },
     {
       "id": "contoh-sintaks",
       "title": "Uji Coba Elemen Markdown",
       "file": "docs/contoh-sintaks.md",
-      "category": "Referensi",
       "tags": [
         "markdown",
         "tabel",
@@ -259,13 +288,15 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Demonstrasi lengkap heading, list, blockquote, kode program, tabel, dan gambar dari docs/assets/.",
-      "section": "Tutorial"
+      "section": "Tutorial",
+      "categories": [
+        "Referensi"
+      ]
     },
     {
       "id": "gpt-vs-msdos",
       "title": "GPT vs MS-DOS/MBR",
       "file": "docs/gpt-vs-msdos.md",
-      "category": "Penyimpanan",
       "tags": [
         "gpt",
         "mbr",
@@ -275,13 +306,15 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Perbandingan skema partisi GPT dan MS-DOS/MBR serta panduan memilihnya.",
-      "section": "Tutorial"
+      "section": "Tutorial",
+      "categories": [
+        "Penyimpanan"
+      ]
     },
     {
       "id": "ext4-btrfs-xfs",
       "title": "Memilih EXT4, Btrfs, atau XFS",
       "file": "docs/ext4-btrfs-xfs.md",
-      "category": "Penyimpanan",
       "tags": [
         "linux",
         "filesystem",
@@ -292,13 +325,15 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Ringkasan karakteristik dan skenario penggunaan EXT4, Btrfs, dan XFS.",
-      "section": "Tutorial"
+      "section": "Tutorial",
+      "categories": [
+        "Penyimpanan"
+      ]
     },
     {
       "id": "mcp-shamela",
       "title": "MCP Shamela: Membawa Maktabah Syamilah ke Era Kecerdasan Buatan",
       "file": "docs/mcp-shamela.md",
-      "category": "Tutorial",
       "tags": [
         "MCP",
         "Shamela Link",
@@ -309,7 +344,10 @@
       "date": "2026-12-25",
       "author": "Dokumentasi",
       "description": "Cara baru menelusuri, membaca, dan meneliti ribuan kitab turats dengan bantuan AI.",
-      "section": "Tutorial"
+      "section": "Tutorial",
+      "categories": [
+        "Tutorial"
+      ]
     }
   ]
 }
