@@ -1,5 +1,14 @@
 ## 2026-12-29 — Pembenahan tampilan awal
 
+## 2027-01-01 — Kategori jamak untuk seluruh artikel lama
+
+- Seluruh 19 entri katalog kini memiliki minimal dua kategori tematik.
+- Kategori ditetapkan berdasarkan isi tulisan: tipografi/desain, tema Al-Qur’an, fikih, hadis, kisah nabi, adab, akidah, keluarga, dokumentasi, Linux, penyimpanan, dan AI/MCP.
+- Tidak ada file Markdown, ID, atau isi artikel yang digandakan maupun dihapus.
+- Panduan Memulai diperbarui agar contoh metadata baru menggunakan `categories` berbentuk array.
+- Kategori terjemahan saat ini masih berupa label katalog; pengelompokan Buku → Terjemahan → Bab belum diterapkan.
+
+
 ## 2027-01-01 — Dukungan banyak kategori per artikel
 
 - Skema katalog kini memakai properti `categories` berupa array; satu artikel dapat terdaftar pada beberapa kategori tanpa menggandakan berkas Markdown.
