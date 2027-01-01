@@ -2,7 +2,7 @@
 title: Panduan Memulai Situs Artikel
 date: 2026-12-25
 author: Tim Pengembang
-category: Dasar
+categories: ["Dokumentasi", "Pengembangan Web"]
 tags: ["panduan", "setup", "offline"]
 description: Pengenalan lengkap sistem pembaca artikel statis dan cara menambahkan dokumen baru.
 ---
@@ -21,7 +21,7 @@ Situs Artikel adalah pembaca artikel Markdown statis dan mandiri tanpa ketergant
 
 Berikut beberapa kemampuan bawaan aplikasi ini:
 
-1. **Frontmatter Parser:** Ekstraksi otomatis metadata judul, tanggal, kategori, tag, dan deskripsi.
+1. **Frontmatter Parser:** Ekstraksi otomatis metadata judul, tanggal, beberapa kategori, tag, dan deskripsi.
 2. **Offline & Statis:** Beroperasi tanpa lingkungan server yang kompleks dan hanya memerlukan server web statis.
 3. **Format Markdown Kaya:**
    - Heading berjenjang (`#` hingga `######`)
@@ -45,7 +45,7 @@ Simpan berkas `.md` di `articles/` untuk koleksi Keislaman atau `docs/` untuk ko
 title: Panduan Dasar Git
 date: 2026-12-25
 author: Pengembang
-category: Version Control
+categories: ["Pengembangan Web", "Version Control", "Git"]
 tags: [git, cli, devops]
 description: Perintah dasar git untuk pemula.
 ---
@@ -62,7 +62,7 @@ Buka berkas `articles/index.json` dan tambahkan entri artikel Anda pada array `a
   "id": "panduan-git",
   "title": "Panduan Dasar Git",
   "file": "docs/panduan-git.md",
-  "category": "Version Control",
+  "categories": ["Pengembangan Web", "Version Control", "Git"],
   "tags": ["git", "cli", "devops"],
   "date": "2026-12-25",
   "author": "Pengembang",
