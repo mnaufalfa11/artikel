@@ -134,3 +134,11 @@ Pembenahan awal sudah diterapkan: kolom prosa 780px, wadah artikel 820px, target
 - [x] Menghitung artikel unik per kategori dan mempertahankan fallback untuk metadata lama.
 - [ ] Menetapkan kategori tambahan pada masing-masing artikel berdasarkan isi, bukan tebakan otomatis.
 - [ ] Merancang migrasi `section` menjadi relasi koleksi jamak sebagai tahap terpisah.
+
+
+## Penerapan kategori pada artikel lama (2027-01-01)
+
+- [x] Menetapkan kategori jamak untuk seluruh 19 entri katalog berdasarkan isi.
+- [x] Mempertahankan ID, jalur Markdown, tanggal, dan metadata lain.
+- [x] Memperbarui panduan penambahan dokumen agar menggunakan array `categories`.
+- [ ] Meninjau kembali taksonomi kategori setelah model koleksi dan struktur buku/terjemahan dirancang.
